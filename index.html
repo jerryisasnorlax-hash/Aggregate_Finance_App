@@ -202,7 +202,7 @@ textarea{font:inherit;font-size:16px;color:var(--ink);width:100%;min-height:180p
 <dialog id="adlg"><form id="af" method="dialog" novalidate>
  <h2 id="adt">Add asset</h2>
  <div class="chips" id="acls" role="radiogroup" aria-label="Asset type"></div>
- <label for="as">Symbol</label><input id="as" maxlength="24" placeholder="e.g. AMZN, VTI, FACGX" autocapitalize="characters" autocomplete="off" spellcheck="false">
+ <label for="as">Symbol</label><input id="as" maxlength="24" placeholder="e.g. AMZN, VTI, VFIAX" autocapitalize="characters" autocomplete="off" spellcheck="false">
  <div class="two"><div><label for="aq">Quantity</label><input id="aq" type="number" inputmode="decimal" step="any" min="0" placeholder="43"></div>
  <div><label for="ab">Cost basis</label><div class="cb"><input id="ab" type="number" inputmode="decimal" step="any" min="0" placeholder="122.25"><select id="cm" aria-label="Cost basis is"><option value="u">per unit</option><option value="t">total</option></select></div></div></div>
  <label for="ap">Current price <span style="opacity:.7">(optional)</span></label><input id="ap" type="number" inputmode="decimal" step="any" min="0" placeholder="Same as cost if blank">
@@ -352,18 +352,18 @@ h3{font-weight:600;font-size:16px;margin:18px 0 4px}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const CLS={Stock:{c:'EQ',sig:.32,b:1.15},ETF:{c:'ETF',sig:.18,b:1},'Mutual Fund':{c:'MF',sig:.2,b:1.05},'Bond Fund':{c:'FI-FUND',sig:.06,b:.3},Bond:{c:'FI',sig:.07,b:-.1},'Structured Note':{c:'SN',sig:.12,b:.6},Crypto:{c:'CRY',sig:.62,b:1.4},Commodity:{c:'CMD',sig:.22,b:.15},Cash:{c:'CSH',sig:0,b:0}};
-// Positions from the user's NetXInvestor screenshot, Dec 4 2026. cost = (value - unrealised G/L) / qty; pc = price - day change.
+
 const DEF=[]; // starts empty: everything you add stays only on this device
 const DEFACC=[];
 const ETFS=new Set('SPY VOO IVV VTI QQQ VXUS VEA VWO IWM DIA SCHD BND AGG TLT IEF SHY GLD SLV XLK XLF XLE XLV ARKK VUG VTV VYM VNQ EFA EEM HYG LQD JEPI SMH SOXX'.split(' '));
 const guess=s=>/^(BTC|ETH|SOL|DOGE|XRP|ADA)(-?USD)?$/.test(s)?'Crypto':/^(USD|CASH)|^[A-Z]{4}XX$/.test(s)?'Cash':ETFS.has(s)?'ETF':/^[A-Z]{4}X$/.test(s)?'Mutual Fund':/^\d{3}|^[A-Z0-9]{9}$/.test(s)&&/\d/.test(s)?'Bond':'Stock';
 const SNAP=[
- {h:'Dow snaps its seven-day rally while the Nasdaq gains despite a slump in Nvidia shares',s:'CNBC',u:'https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html',t:'Dec 3',imp:'h',rel:['NVDA','SCGL6405901','VTI','FACGX']},
- {h:'NSA and two other federal agencies warn AI-driven discoveries could weaken encryption in use today; cybersecurity stocks jump',s:'Swingfolio',u:'https://swingfolio.com/daily/us/2026-12-03/afternoon',t:'Dec 3',imp:'h',rel:['VTI','FACGX']},
- {h:'10-year Treasury yield rises about 2 bp to roughly 5.09% after strong claims and ISM data; dollar index near 105',s:'BabyPips',u:'https://babypips.com/news/daily-financial-forex-market-recap-2026-12-03',t:'Dec 3',imp:'h',rel:['PRHCX','WAGA','VXUS']},
- {h:'Fed is in its blackout period ahead of the December 8–9 FOMC meeting',s:'TheStreet Pro',u:'https://pro.thestreet.com/stock-market-today/2026-12-01',t:'Dec 1',imp:'h',rel:['PRHCX','WAGA','VTI']},
- {h:'Bitcoin falls to a two-year low on the encryption warning as crypto-linked shares slide',s:'Capp Notes',u:'https://cappnotes.substack.com/p/closing-look-thursday-december-3',t:'Dec 3',imp:'m',rel:['BTC']},
- {h:'Meta drops almost 3%, Microsoft about 2% and Amazon 1%; Bank of America and JPMorgan slip',s:'CNBC',u:'https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html',t:'Dec 3',imp:'m',rel:['AMZN','FACGX']},
+ {h:'Dow snaps its seven-day rally while the Nasdaq gains despite a slump in Nvidia shares',s:'CNBC',u:'https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html',t:'Dec 3',imp:'h',rel:[]},
+ {h:'NSA and two other federal agencies warn AI-driven discoveries could weaken encryption in use today; cybersecurity stocks jump',s:'Swingfolio',u:'https://swingfolio.com/daily/us/2026-12-03/afternoon',t:'Dec 3',imp:'h',rel:[]},
+ {h:'10-year Treasury yield rises about 2 bp to roughly 5.09% after strong claims and ISM data; dollar index near 105',s:'BabyPips',u:'https://babypips.com/news/daily-financial-forex-market-recap-2026-12-03',t:'Dec 3',imp:'h',rel:[]},
+ {h:'Fed is in its blackout period ahead of the December 8–9 FOMC meeting',s:'TheStreet Pro',u:'https://pro.thestreet.com/stock-market-today/2026-12-01',t:'Dec 1',imp:'h',rel:[]},
+ {h:'Bitcoin falls to a two-year low on the encryption warning as crypto-linked shares slide',s:'Capp Notes',u:'https://cappnotes.substack.com/p/closing-look-thursday-december-3',t:'Dec 3',imp:'m',rel:[]},
+ {h:'Meta drops almost 3%, Microsoft about 2% and Amazon 1%; Bank of America and JPMorgan slip',s:'CNBC',u:'https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html',t:'Dec 3',imp:'m',rel:[]},
  {h:'WTI crude falls about 3.6% to near $85 a barrel',s:'BabyPips',u:'https://babypips.com/news/daily-financial-forex-market-recap-2026-12-03',t:'Dec 3',imp:'m',rel:[]},
  {h:'Oil jumped 4.9% to $86.41 on Dec 1 after fresh attacks on shipping in the Strait of Hormuz',s:'Finviz',u:'https://finviz.com/news/428862/tech-rally-drives-dow-to-6th-straight-win',t:'Dec 1',imp:'l',rel:[]}];
 
@@ -811,7 +811,7 @@ $('#pf').onsubmit=e=>{e.preventDefault();const raw=$('#pt').value.trim();if(/^[\
  save();$('#pdlg').close();all();renderNews();$('#imsg').textContent=`Added ${L.length} position${L.length>1?'s':''} from your list.`;if(live)quotes()};
 $('#simb').onclick=()=>{simOn=!simOn;$('#simb').setAttribute('aria-pressed',simOn);$('#simb').textContent='Simulate movement: '+(simOn?'on':'off');if(!live)$('#feed').textContent=simOn?'Simulated ticks':'Prices as of your statement'};
 
-// ---- CSV import (NetXInvestor / any broker positions export) ----
+// ---- CSV import (broker positions export) ----
 const csvRows=t=>{const R=[];let row=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}else if(c==='"')q=true;else if(c===','){row.push(f);f=''}else if(c==='\n'||c==='\r'){if(c==='\r'&&t[i+1]==='\n')i++;row.push(f);R.push(row);row=[];f=''}else f+=c}row.push(f);R.push(row);return R.filter(r=>r.some(x=>x.trim()))};
 const numv=s=>{s=String(s||'').trim();if(!s||/^n\/?a$|^-+$/i.test(s))return null;const neg=/^\(.*\)$/.test(s)||/^-/.test(s);const v=parseFloat(s.replace(/[^0-9.]/g,''));return isFinite(v)?(neg?-v:v):null};
 function importCSV(text){const R=csvRows(text);const hi=R.findIndex(r=>r.some(c=>/symbol|ticker|cusip/i.test(c))&&r.some(c=>/quantity|shares|units/i.test(c)));
