@@ -290,8 +290,10 @@ h3{font-weight:600;font-size:16px;margin:18px 0 4px}
 .pulse{width:9px;height:9px;border-radius:50%;background:var(--up);animation:pl 1.4s ease-in-out infinite}.pulse.sim{background:var(--sky)}.pulse.off{background:var(--mu);animation:none}
 @keyframes pl{50%{opacity:.25}}
 .tfig{position:relative;height:280px;margin:10px 0}.tfig>svg{position:absolute;inset:0;width:100%;height:100%}
-.tst{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--mu)}.tst b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
-.tl{list-style:none;margin:12px 0 0;padding:0;max-height:260px;overflow:auto}.tl li{display:grid;grid-template-columns:104px minmax(0,1fr) 28px 60px;white-space:nowrap;gap:8px;padding:7px 2px;border-top:1px solid var(--ln);font-size:14px;font-variant-numeric:tabular-nums}
+.tst{display:flex;flex-direction:column;gap:0;font-size:14px;color:var(--mu)}.tst b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.tl{list-style:none;margin:12px 0 0;padding:0;max-height:260px;overflow:auto}.tsr{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;width:100%;padding:6px 0;border-top:1px solid var(--ln)}.tsr:first-child{border-top:0}.tsr.x .tsh{color:var(--sky)}.tsh{min-width:130px;font-weight:600;color:var(--ink)}
+.sb2{align-self:center;line-height:18px;font-size:11px;font-weight:700;text-align:center;border-radius:5px;padding:1px 0;background:rgba(169,192,214,.14);color:var(--mu)}.sb2.x{background:rgba(143,211,255,.18);color:var(--sky)}
+.tl li{display:grid;grid-template-columns:96px minmax(0,1fr) 40px 24px 52px;white-space:nowrap;gap:8px;padding:7px 2px;border-top:1px solid var(--ln);font-size:14px;font-variant-numeric:tabular-nums}
 .tl li .num{text-align:right}.tl .ar{text-align:center;font-weight:700}
 .daily{color:var(--mu);padding:28px 8px;text-align:center}
 </style>
@@ -304,6 +306,7 @@ h3{font-weight:600;font-size:16px;margin:18px 0 4px}
  <div class="tk">
   <div class="tkh"><h3>Live ticks</h3><span class="live"><i class="pulse" id="tdot"></i><span id="tsrc">—</span></span></div>
   <div class="tfig" id="tfigw"><svg id="tchart" role="img" aria-label="Live tick chart with up and down markers"></svg></div>
+  <p class="note" id="tleg" hidden style="margin:2px 0 8px">Solid line and ▲▼ = regular hours (9:30 AM–4:00 PM ET) · dashed line, △▽ and shaded band = extended hours</p>
   <div class="tst" id="tst"></div>
   <ol class="tl" id="tl" aria-label="Recent ticks"></ol>
  </div>
@@ -493,7 +496,7 @@ function renderTop(){P=port();$('#tv').textContent=money(S.assets.length?P.T:0,0
  $('#upl').textContent=money(P.upl,0);$('#upl').className='num '+pc(P.upl);$('#pvol').textContent=(P.ann*100).toFixed(1)+'%';
  $('#pvar').textContent=money(-P.var95*P.T,0);$('#pbeta').textContent=P.beta==null?'—':P.beta.toFixed(2);
  const v=P.val.slice(-pR-1);chart($('#pchart'),v,DATES.slice(-pR-1),v[v.length-1]>=v[0]?'#5be3a8':'#ff6f96');
- const t=S.assets.map(a=>{const ch=a.price/a.prev-1,g=a.q*(a.price-a.cost);return`<a class="ti" href="#asset-${slug(a.id)}" draggable="false" title="${esc(a.name||a.sym)}: you own ${esc(String(+a.q.toFixed(4)))}, worth ${esc(money(a.q*a.price,0))}"><b>${esc(a.sym)}</b>${esc(px(a.price))} <span class="${pc(ch)}">${esc(pct(ch))}</span><small class="${pc(g)}" style="margin-left:8px;font-size:12px">${g>=0?'▲':'▼'}${esc(money(Math.abs(g),0))}</small></a>`}).join('');
+ const t=S.assets.map(a=>{const ch=a.price/a.prev-1,g=a.q*(a.price-a.cost);return`<a class="ti" href="#asset-${slug(a.id)}" draggable="false" title="${esc(a.name||a.sym)}: you own ${esc(String(+a.q.toFixed(4)))}, worth ${esc(money(a.q*a.price,0))}"><b>${esc(a.sym)}</b>${esc(px(a.price))} <span class="${pc(ch)}">${esc(pct(ch))}</span>${(()=>{const x=extInfo(a);return x&&Math.abs(x.ch)>=5e-5?`<small style="margin-left:6px;font-size:12px;color:var(--sky)">${x.se.s==='after'?'AH':'PRE'} <span class="${pc(x.ch)}">${esc(pct(x.ch))}</span></small>`:''})()}<small class="${pc(g)}" style="margin-left:8px;font-size:12px">${g>=0?'▲':'▼'}${esc(money(Math.abs(g),0))}</small></a>`}).join('');
  $('#tape').innerHTML=t+t;
  $('#risk').innerHTML=S.assets.map((a,i)=>({a,c:P.con[i]})).sort((x,y)=>y.c-x.c).map(({a,c})=>`<div class="bar"><span class="sym">${esc(a.sym)}</span><span><i style="width:${Math.max(0,Math.min(100,c*100)).toFixed(1)}%;${c<0?'background:var(--up)':''}"></i></span><span class="num">${(c*100).toFixed(1)}%</span></div>`).join('')+'<p class="note">Negative share means it hedges the rest.</p>'}
 function spark(a){const v=a.hist.slice(-22),mn=Math.min(...v),mx=Math.max(...v),sp=mx-mn||1;return`<svg class="sp" viewBox="0 0 80 28" preserveAspectRatio="none" aria-hidden="true"><path d="${v.map((x,i)=>(i?'L':'M')+(i*80/(v.length-1)).toFixed(1)+' '+(26-(x-mn)/sp*24).toFixed(1)).join('')}" fill="none" stroke="${v[v.length-1]>=v[0]?'#5be3a8':'#ff6f96'}" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>`}
@@ -533,19 +536,36 @@ const roP=new ResizeObserver(()=>renderTop());roP.observe($('#pchart'));
 const roD=new ResizeObserver(()=>renderDetail());roD.observe($('#dchart'));
 
 let assetFrom='portfolio';addEventListener('hashchange',e=>{const o=new URL(e.oldURL).hash.slice(1);if(location.hash.startsWith('#asset-')&&o&&!o.startsWith('asset-'))assetFrom=o});$('#aback').onclick=()=>{location.hash=assetFrom||'portfolio'};$('#aedit').onclick=()=>openA(sel);
-// ---- live tick engine ----
+// ---- live tick engine (session-aware: pre-market / regular / after-hours) ----
 const INTRA=a=>/^(Stock|ETF|Crypto|Commodity)$/.test(a.cls);
+const SLAB={pre:'PRE',regular:'REG',after:'AH',closed:'—',cont:'24/7'};
+const SNAME={pre:'Pre-market',regular:'Regular session',after:'After hours',cont:'24/7 trading'};
+const isX=s=>s==='pre'||s==='after';
+const tickSess=(a,t)=>EXT(a)?session(new Date(t)).s:'cont';
+function lastRegularTs(){let t=Date.now();if(session(new Date(t)).s==='regular')return t;for(let k=0;k<6*24*12;k++){t-=300000;if(session(new Date(t)).s==='regular'){for(let j=0;j<5;j++){if(session(new Date(t+60000)).s==='regular')t+=60000;else break}return t}}return Date.now()-3600000}
 let TK=null,tkT=null,ws=null,tkN=0;
-function pushTick(p,v,t){if(!TK||!(p>0))return;const a=TK.a,L=TK.ticks,prev=L.length?L[L.length-1].p:p,d=p>prev?1:p<prev?-1:0;
- L.push({p,v,t,d});if(L.length>150)L.shift();if(d>0)TK.up++;else if(d<0)TK.dn++;TK.hi=Math.max(TK.hi,p);TK.lo=Math.min(TK.lo,p);TK.vol+=v||0;
+function pushTick(p,v,t,s){if(!TK||!(p>0))return;const a=TK.a,L=TK.ticks,prev=L.length?L[L.length-1].p:p,d=p>prev?1:p<prev?-1:0;s=s||tickSess(a,t);
+ L.push({p,v,t,d,s});if(L.length>180)L.shift();
  a.price=p;a.hist[a.hist.length-1]=p;S.assets.forEach(x=>{if(x!==a&&x.sym===a.sym&&x.cls===a.cls){x.price=p;x.hist[x.hist.length-1]=p}});hdr(a);renderTick();extAlert(a);if(++tkN%6===0){renderDetail()}}
+function bridge(p0,p1,n,step){const w=[0];for(let i=1;i<n;i++)w.push(w[i-1]+gauss(Math.random)*step);const end=Math.log(p1/p0),adj=end-w[n-1];return w.map((x,i)=>p0*Math.exp(x+adj*i/Math.max(1,n-1)))}
+function seedTicks(a,step){const now=Date.now(),se=session().s,vol=()=>Math.round(1+Math.random()*400);let out=[];
+ const add=(ps,t0,dt,s,vf)=>ps.forEach((p,i)=>out.push({p,v:Math.max(1,Math.round(vol()*(vf||1))),t:t0+i*dt,s}));
+ if(!EXT(a)){add(bridge(a.price*Math.exp(gauss(Math.random)*step*6),a.price,45,step),now-45000,1000,'cont')}
+ else if(se==='regular'){add(bridge(a.price*Math.exp(gauss(Math.random)*step*6),a.price,45,step),now-45000,1000,'regular')}
+ else{const tc=lastRegularTs(),closeP=a.close||a.price;
+  add(bridge(closeP*Math.exp(gauss(Math.random)*step*6),closeP,28,step),tc-27*20000,20000,'regular');
+  if(se==='after')add(bridge(closeP,a.price,22,step*1.4).slice(1),now-21*1500,1500,'after',.3);
+  else if(se==='pre')add(bridge(closeP,a.price,22,step*1.4).slice(1),now-21*1500,1500,'pre',.3);
+  else if(a.close&&Math.abs(a.price/a.close-1)>1e-6)add(bridge(a.close,a.price,16,step*1.4).slice(1),tc+60000,600000,'after',.3)}
+ out.forEach((k,i)=>{const pr=i?out[i-1].p:k.p;k.d=k.p>pr?1:k.p<pr?-1:0});return out}
 function startSim(){if(tkT||!TK)return;const a=TK.a,step=Math.max(par(a).sig,.004)/Math.sqrt(390*60)*2.5;
- if(!TK.ticks.length){const n=45,path=[0];for(let i=1;i<n;i++)path.push(path[i-1]+gauss(Math.random)*step);const sh=path[n-1],now=Date.now();
-  path.forEach((x,i)=>{const p=a.price*Math.exp(x-sh),pr=i?TK.ticks[i-1].p:p;TK.ticks.push({p,v:Math.round(1+Math.random()*400),t:now-(n-i)*1000,d:p>pr?1:p<pr?-1:0})});
-  TK.ticks.forEach(k=>{if(k.d>0)TK.up++;else if(k.d<0)TK.dn++;TK.hi=Math.max(TK.hi,k.p);TK.lo=Math.min(TK.lo,k.p);TK.vol+=k.v})}
- TK.sim=true;const go=()=>{const L=TK.ticks,last=L[L.length-1].p;pushTick(last*Math.exp(gauss(Math.random)*step),Math.round(1+Math.random()*400),Date.now());tkT=setTimeout(go,(600+Math.random()*900)*(extInfo(a)?2.5:1))};tkT=setTimeout(go,700)}
+ if(!TK.ticks.length)TK.ticks=seedTicks(a,step);TK.sim=true;
+ const go=()=>{const s=tickSess(a,Date.now());if(s==='closed'){TK.frozen=true;renderTick();tkT=setTimeout(go,60000);return}TK.frozen=false;
+  const L=TK.ticks,last=L[L.length-1].p;pushTick(last*Math.exp(gauss(Math.random)*step*(isX(s)?1.4:1)),Math.round((1+Math.random()*400)*(isX(s)?.3:1)),Date.now(),s);
+  tkT=setTimeout(go,(600+Math.random()*900)*(isX(s)?2.5:1))};
+ if(EXT(a)&&session().s==='closed'){TK.frozen=true;tkT=setTimeout(go,60000)}else tkT=setTimeout(go,700)}
 function startTicks(){stopTicks();const a=S.assets.find(x=>x.id===sel);if(!a)return;
- TK={a,base:a.price,baseH:a.hist[a.hist.length-1],ticks:[],up:0,dn:0,hi:a.price,lo:a.price,vol:0,sim:false,ws:false};
+ TK={a,base:a.price,baseH:a.hist[a.hist.length-1],ticks:[],sim:false,ws:false,frozen:false};
  if(INTRA(a)){if(live&&S.keys.fh&&a.feed!=='-'){try{ws=new WebSocket('wss://ws.finnhub.io?token='+encodeURIComponent(S.keys.fh));const sym=a.feed||a.sym;
   ws.onopen=()=>{ws.send(JSON.stringify({type:'subscribe',symbol:sym}));TK.ws=true;renderTick()};
   ws.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch(_){return}if(m.type==='trade')for(const d of m.data||[])if(d.s===sym)pushTick(d.p,d.v,d.t)};
@@ -554,25 +574,33 @@ function startTicks(){stopTicks();const a=S.assets.find(x=>x.id===sel);if(!a)ret
 function stopTicks(){clearTimeout(tkT);tkT=null;if(ws){try{ws.close()}catch(e){}ws=null}
  if(TK&&TK.sim&&!live){for(const x of S.assets)if(x===TK.a||(x.sym===TK.a.sym&&x.cls===TK.a.cls)){x.price=TK.base;x.hist[x.hist.length-1]=TK.baseH;x._lp=null}}TK=null}
 const hms=t=>new Date(t).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',second:'2-digit'});
+function segStats(K){if(!K.length)return null;let up=0,dn=0,hi=-Infinity,lo=Infinity,vol=0;for(const k of K){if(k.d>0)up++;else if(k.d<0)dn++;hi=Math.max(hi,k.p);lo=Math.min(lo,k.p);vol+=k.v||0}return{up,dn,hi,lo,vol,first:K[0],last:K[K.length-1],n:K.length}}
 function renderTick(){const svg=$('#tchart');if(!TK){return}const a=TK.a;
- if(!INTRA(a)){$('#tfigw').hidden=true;$('#tdot').className='pulse off';$('#tsrc').textContent='Priced once a day';
+ if(!INTRA(a)){$('#tfigw').hidden=true;$('#tdot').className='pulse off';$('#tsrc').textContent='Priced once a day';$('#tleg').hidden=true;
   $('#tst').innerHTML=`<span>${esc(a.cls)}s don't trade tick by tick. ${a.cls==='Cash'?'Cash holds at $1.00.':'The price updates once each trading day after the close (NAV).'} Last price <b>${esc(px(a.price))}</b>, previous <b>${esc(px(a.prev))}</b>.</span>`;$('#tl').innerHTML='';return}
- $('#tfigw').hidden=false;$('#tdot').className='pulse'+(TK.ws?'':' sim');
- $('#tsrc').textContent=(TK.ws?'Live trades · Finnhub':'Simulated ticks — connect a live feed for real trades')+(extInfo(a)?(extInfo(a).se.s==='after'?' · after hours':' · pre-market'):'');
+ $('#tfigw').hidden=false;const nowS=EXT(a)?session().s:'cont';
+ $('#tdot').className='pulse'+(TK.frozen?' off':TK.ws?'':' sim');
+ $('#tsrc').textContent=TK.frozen?'Market closed · showing the last session':`${TK.ws?'Live trades · Finnhub':'Simulated ticks'} · ${SNAME[nowS]||''}`;
  const L=TK.ticks;if(!L.length){svg.innerHTML='';$('#tst').innerHTML='<span>Waiting for the first trade…</span>';$('#tl').innerHTML='';return}
- const W=svg.clientWidth,H=svg.clientHeight;if(W&&H){const pr=W<520?54:70,pl=6,pt=14,pb=24,ps=L.map(k=>k.p);let mn=Math.min(...ps),mx=Math.max(...ps);const pad=(mx-mn||mn*.0005)*.15;mn-=pad;mx+=pad;
-  const X=i=>pl+i*(W-pl-pr)/Math.max(1,L.length-1),Y=v=>pt+(mx-v)*(H-pt-pb)/(mx-mn);const last=L[L.length-1],col=last.p>=L[0].p?'#5be3a8':'#ff6f96';
-  let s=`<defs><linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity=".25"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs>`;
+ const hasX=L.some(k=>isX(k.s));$('#tleg').hidden=!hasX;
+ const W=svg.clientWidth,H=svg.clientHeight;if(W&&H){const pr=W<520?54:70,pl=6,pt=22,pb=24,ps=L.map(k=>k.p);let mn=Math.min(...ps),mx=Math.max(...ps);const pad=(mx-mn||mn*.0005)*.15;mn-=pad;mx+=pad;
+  const X=i=>pl+i*(W-pl-pr)/Math.max(1,L.length-1),Y=v=>pt+(mx-v)*(H-pt-pb)/(mx-mn),half=(W-pl-pr)/Math.max(1,L.length-1)/2;const last=L[L.length-1],col=last.p>=L[0].p?'#5be3a8':'#ff6f96';
+  const runs=[];L.forEach((k,i)=>{const r=runs[runs.length-1];if(r&&r.s===k.s)r.b=i;else runs.push({s:k.s,a:i,b:i})});
+  let s=`<defs><linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity=".22"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs>`;
+  for(const r of runs)if(isX(r.s)){const x0=Math.max(pl,X(r.a)-half),x1=Math.min(W-pr,X(r.b)+half);s+=`<rect x="${x0}" y="${pt-16}" width="${Math.max(0,x1-x0)}" height="${H-pb-pt+16}" fill="rgba(143,211,255,.08)"/><text x="${x0+5}" y="${pt-4}" fill="#8fd3ff" font-size="11" font-weight="600">${r.s==='after'?'After hours':'Pre-market'}</text>`}
   [mx-pad,(mx+mn)/2,mn+pad].forEach(v=>{s+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(143,211,255,.1)"/><text x="${W-pr+6}" y="${Y(v)+4}" fill="#a9c0d6" font-size="11">${esc(px(v))}</text>`});
   if(a.prev>mn&&a.prev<mx)s+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(a.prev)}" y2="${Y(a.prev)}" stroke="#a9c0d6" stroke-dasharray="2 4"/><text x="${pl+4}" y="${Y(a.prev)-5}" fill="#a9c0d6" font-size="11">prev close</text>`;
-  const d=L.map((k,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(k.p).toFixed(1)).join('');
-  s+=`<path d="${d}L${X(L.length-1)} ${H-pb}L${X(0)} ${H-pb}Z" fill="url(#tg)"/><path d="${d}" fill="none" stroke="${col}" stroke-width="1.8"/>`;
-  const r=W<520?3.2:4;L.forEach((k,i)=>{if(!k.d)return;const x=X(i),y=Y(k.p);s+=k.d>0?`<path d="M${x} ${y-r-3}l${r} ${r*1.6}h${-2*r}z" fill="#5be3a8"/>`:`<path d="M${x} ${y+r+3}l${r} ${-r*1.6}h${-2*r}z" fill="#ff6f96"/>`});
+  for(let k=1;k<runs.length;k++){const r=runs[k],p=runs[k-1],bx=(X(p.b)+X(r.a))/2,lab=p.s==='regular'&&r.s==='after'?'Close':p.s==='pre'&&r.s==='regular'?'Open':p.s==='regular'&&r.s==='pre'?'':'';if(isX(r.s)||isX(p.s))s+=`<line x1="${bx}" x2="${bx}" y1="${pt-16}" y2="${H-pb}" stroke="#8fd3ff" stroke-dasharray="3 3" opacity=".7"/>${lab?`<text x="${bx-4}" y="${H-pb-6}" fill="#8fd3ff" font-size="11" text-anchor="end">${lab} ${esc(px(L[p.b].p))}</text>`:''}`}
+  const d=L.map((k,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(k.p).toFixed(1)).join('');s+=`<path d="${d}L${X(L.length-1)} ${H-pb}L${X(0)} ${H-pb}Z" fill="url(#tg)"/>`;
+  for(const r of runs){const i0=Math.max(0,r.a-1),seg=L.slice(i0,r.b+1).map((k,j)=>(j?'L':'M')+X(i0+j).toFixed(1)+' '+Y(k.p).toFixed(1)).join('');s+=`<path d="${seg}" fill="none" stroke="${col}" stroke-width="${isX(r.s)?1.6:1.9}"${isX(r.s)?' stroke-dasharray="5 3"':''}/>`}
+  const rr=W<520?3.2:4;L.forEach((k,i)=>{if(!k.d)return;const x=X(i),y=Y(k.p),c=k.d>0?'#5be3a8':'#ff6f96',paint=isX(k.s)?`fill="#0a2540" stroke="${c}" stroke-width="1.4"`:`fill="${c}"`;s+=k.d>0?`<path d="M${x} ${y-rr-3}l${rr} ${rr*1.6}h${-2*rr}z" ${paint}/>`:`<path d="M${x} ${y+rr+3}l${rr} ${-rr*1.6}h${-2*rr}z" ${paint}/>`});
   const ly=Y(last.p);s+=`<line x1="${pl}" x2="${W-pr}" y1="${ly}" y2="${ly}" stroke="${col}" stroke-dasharray="4 4" opacity=".7"/><circle cx="${X(L.length-1)}" cy="${ly}" r="5" fill="${col}"/><rect x="${W-pr+2}" y="${ly-11}" width="${pr-4}" height="22" rx="6" fill="${col}"/><text x="${W-pr/2}" y="${ly+4}" text-anchor="middle" fill="#06213a" font-size="12" font-weight="600">${esc(px(last.p))}</text>`;
   s+=`<text x="${pl}" y="${H-6}" fill="#a9c0d6" font-size="11">${esc(hms(L[0].t))}</text><text x="${W-pr}" y="${H-6}" fill="#a9c0d6" font-size="11" text-anchor="end">${esc(hms(last.t))}</text>`;svg.innerHTML=s}
- const f=L[0],l=L[L.length-1],mv=l.p-f.p,span=Math.max(1,(l.t-f.t)/60000);
- $('#tst').innerHTML=`<span>Since tracking <b class="${pc(mv)}">${mv>0?'+':''}${esc(money(mv,a.price<10?4:2))}</b></span><span class="up">▲ <b>${TK.up}</b> upticks</span><span class="dn">▼ <b>${TK.dn}</b> downticks</span><span>High <b>${esc(px(TK.hi))}</b></span><span>Low <b>${esc(px(TK.lo))}</b></span><span>Pace <b>${(L.length/span).toFixed(0)}</b>/min</span><span>Volume <b>${TK.vol.toLocaleString('en-US')}</b></span>`;
- $('#tl').innerHTML=L.slice(-14).reverse().map(k=>`<li><span>${esc(hms(k.t))}</span><span class="num">${esc(px(k.p))}</span><span class="ar ${k.d>0?'up':k.d<0?'dn':''}">${k.d>0?'▲':k.d<0?'▼':'–'}</span><span class="num note">${esc(k.v)}</span></li>`).join('')}
+ const RG=segStats(L.filter(k=>k.s==='regular'||k.s==='cont')),XS=segStats(L.filter(k=>isX(k.s))),xs=L.find(k=>isX(k.s))?.s;
+ const row=(title,st,ref,refLab,cls)=>st?`<div class="tsr ${cls||''}"><b class="tsh">${esc(title)}</b><span>${ref?`${esc(refLab)} <b class="${pc(st.last.p-ref)}">${esc(pct(st.last.p/ref-1))}</b>`:`Last <b>${esc(px(st.last.p))}</b>`}</span><span class="up">▲ <b>${st.up}</b></span><span class="dn">▼ <b>${st.dn}</b></span><span>High <b>${esc(px(st.hi))}</b></span><span>Low <b>${esc(px(st.lo))}</b></span><span>Vol <b>${st.vol.toLocaleString('en-US')}</b></span></div>`:'';
+ const closeP=RG&&XS?RG.last.p:null;
+ $('#tst').innerHTML=row(EXT(a)?'Regular session':'24/7',RG,EXT(a)?a.prev:null,'vs prev close')+row(SNAME[xs]||'Extended',XS,closeP||a.close||a.prev,xs==='after'?'since close':'vs prev close','x');
+ $('#tl').innerHTML=L.slice(-16).reverse().map(k=>`<li><span>${esc(hms(k.t))}</span><span class="num">${esc(px(k.p))}</span><span class="sb2 ${isX(k.s)?'x':''}">${esc(SLAB[k.s]||'')}</span><span class="ar ${k.d>0?'up':k.d<0?'dn':''}">${k.d>0?(isX(k.s)?'△':'▲'):k.d<0?(isX(k.s)?'▽':'▼'):'–'}</span><span class="num note">${esc(k.v)}</span></li>`).join('')}
 const roT=new ResizeObserver(()=>renderTick());roT.observe($('#tchart'));
 // ---- unified accounts: cash, cards, loans, investments, crypto ----
 const AT={Checking:{g:'cash'},Savings:{g:'cash'},'Credit card':{g:'credit',liab:1},Loan:{g:'loan',liab:1},Investment:{g:'inv'},Crypto:{g:'crypto'},'Other asset':{g:'other'}};
@@ -757,7 +785,7 @@ function session(d){const t=etNow(d);if(['Sat','Sun'].includes(t.wd)||HOL.has(t.
  return{s:'closed',ds:t.ds,label:'Market closed · overnight'}}
 const EXT=a=>a.cls==='Stock'||a.cls==='ETF';
 const isExt=()=>{const s=session().s;return s==='pre'||s==='after'};
-function extInfo(a){const se=session();if(!EXT(a)||(se.s!=='pre'&&se.s!=='after'))return null;const base=se.s==='after'?(a.close||a.price):a.prev;return{se,base,ch:base?a.price/base-1:0}}
+function extInfo(a){const se=session();if(!EXT(a)||(se.s!=='pre'&&se.s!=='after'))return null;const base=se.s==='after'?(a.close||a.price):(a.close||a.prev);return{se,base,ch:base?a.price/base-1:0}}
 let sess0=null;
 function notify(title,body){S.notes=S.notes||[];S.notes.unshift({t:Date.now(),title,body,read:false});S.notes.length=Math.min(S.notes.length,40);save();badge();
  document.querySelector('.toast')?.remove();const t=document.createElement('div');t.className='toast';t.innerHTML=`<span><b>${esc(title)}</b><br><span class="note">${esc(body)}</span></span><button>View</button>`;document.body.append(t);
@@ -773,6 +801,7 @@ $('#ndev').onchange=async e=>{if(!e.target.checked){S.devAlerts=false;save();ret
 function mkt(){const se=session(),key=se.ds+':'+se.s,ex=S.assets.filter(EXT);
  $('#mdot').className='dot'+(se.s==='regular'?' on':se.s==='closed'?'':' ext');$('#mkt').textContent=se.label;
  if(se.s==='after')S.assets.forEach(a=>{if(EXT(a)&&a.closeD!==se.ds){a.close=a.price;a.closeD=se.ds}});
+ if(se.s==='pre'||se.s==='closed')S.assets.forEach(a=>{if(EXT(a)&&!a.close){a.close=a.price;a.closeD=se.ds}});
  const bn=$('#sess');if((se.s==='after'||se.s==='pre')&&S.sessHide!==key&&ex.length){bn.hidden=false;$('#sesst').innerHTML=`<b>${se.s==='after'?'After-hours':'Pre-market'} trading is on</b> until ${se.s==='after'?(EARLY.has(se.ds)?'5:00':'8:00')+' PM':'9:30 AM'} ET for ${esc(ex.map(a=>a.sym).join(', '))}. Volume is thinner, so prices can jump. Mutual funds and notes don’t trade until the next close.`}else bn.hidden=true;
  if(S.lastSess!==key){const prev=S.lastSess;S.lastSess=key;
   if(se.s==='after'&&ex.length)notify('After-hours trading is open',`${ex.map(a=>a.sym).join(', ')} can trade until ${EARLY.has(se.ds)?'5:00':'8:00'} PM ET. Regular-session closing prices are locked in.`);
