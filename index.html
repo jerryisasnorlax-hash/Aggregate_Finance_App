@@ -358,7 +358,9 @@ h3{font-weight:600;font-size:16px;margin:18px 0 4px}
   <label for="sge">Email</label><input id="sge" type="email" autocomplete="username" inputmode="email">
   <label for="sgp">Password</label><input id="sgp" type="password" autocomplete="current-password" minlength="8">
   <p class="note" id="sgmsg" aria-live="polite"></p>
-  <div class="act"><button type="button" id="sgup">Create account</button><span class="grow"></span><button type="button" id="sgcan">Cancel</button><button type="button" class="pri" id="sgin1">Sign in</button></div></div>
+  <div class="act"><button type="button" id="sgup">Create account</button><span class="grow"></span><button type="button" id="sgcan">Cancel</button><button type="button" class="pri" id="sgin1">Sign in</button></div>
+  <p style="margin:12px 0 0"><button type="button" id="sgfp" class="ed" style="background:none;border:0;color:var(--sky);padding:0">Forgot password?</button></p></div>
+ <div id="sgnew" hidden><p>Choose a new password for <b id="sgnewwho"></b>.</p><label for="sgnp">New password</label><input id="sgnp" type="password" autocomplete="new-password" minlength="8"><p class="note" id="sgnmsg" aria-live="polite"></p><div class="act"><span class="grow"></span><button type="button" class="pri" id="sgnset">Save new password</button></div></div>
  <div id="sgout" hidden><p>Signed in as <b id="sgwho"></b>. Changes sync automatically.</p><div class="act"><button type="button" id="sgoutb" class="danger">Sign out</button><span class="grow"></span><button type="button" class="pri" id="sgcan2">Done</button></div></div>
 </form></dialog>
 <dialog id="ndlg"><div>
@@ -913,9 +915,9 @@ async function sbInit(){if(!SBCFG.url||!SBCFG.key)return;syncUI('Sign in to sync
  await new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js';s.onload=ok;s.onerror=no;document.head.append(s)}).catch(()=>{syncUI('Sync unavailable','bad')});
  if(!window.supabase)return;SB=window.supabase.createClient(SBCFG.url,SBCFG.key,{auth:{persistSession:true,autoRefreshToken:true,storageKey:'mdesk.auth'}});
  const {data}=await SB.auth.getSession();if(data&&data.session)sbSignedIn(data.session.user);
- SB.auth.onAuthStateChange((ev,ses)=>{if(ev==='SIGNED_IN'&&ses&&(!SY.doc||SY.uid!==ses.user.id))sbSignedIn(ses.user);if(ev==='SIGNED_OUT'){if(SY.unsub)try{SY.unsub()}catch(e){};SY.doc=null;SY.ready=false;SY.uid=null;syncUI('Sign in to sync','bad')}})}
+ SB.auth.onAuthStateChange((ev,ses)=>{if(ev==='PASSWORD_RECOVERY'&&ses){$('#sgin').hidden=true;$('#sgout').hidden=true;$('#sgnew').hidden=false;$('#sgnewwho').textContent=ses.user.email||'';$('#sgnmsg').textContent='';if(!$('#sgdlg').open)$('#sgdlg').showModal();return}if(ev==='SIGNED_IN'&&ses&&(!SY.doc||SY.uid!==ses.user.id))sbSignedIn(ses.user);if(ev==='SIGNED_OUT'){if(SY.unsub)try{SY.unsub()}catch(e){};SY.doc=null;SY.ready=false;SY.uid=null;syncUI('Sign in to sync','bad')}})}
 function sbSignedIn(u){SY.uid=u.id;SY.email=u.email;try{if(localStorage.getItem('mdesk.syncuser')!==u.id){localStorage.setItem('mdesk.syncuser',u.id);SY.last=null;localStorage.removeItem('mdesk.synced')}}catch(e){}startSync(sbDoc(SB,u.id))}
-function openSyncDlg(){const on=!!(SB&&SY.uid);$('#sgin').hidden=on;$('#sgout').hidden=!on;$('#sgwho').textContent=SY.email||'';$('#sgmsg').textContent='';$('#sgdlg').showModal()}
+function openSyncDlg(){const on=!!(SB&&SY.uid);$('#sgnew').hidden=true;$('#sgin').hidden=on;$('#sgout').hidden=!on;$('#sgwho').textContent=SY.email||'';$('#sgmsg').textContent='';$('#sgdlg').showModal()}
 (async()=>{try{if(window.claude&&claude.use){const db=await claude.use('db'),us=await claude.use('user');if(db&&us){const id=await us.id();if(id){startSync(db.doc('data/users/'+id+'/market-desk'));return}}}}catch(e){}
  if(SBCFG.url)sbInit()})();
 $('#sgf').onsubmit=e=>e.preventDefault();
@@ -924,7 +926,10 @@ const sgAct=async mode=>{const em=$('#sge').value.trim(),pw=$('#sgp').value;if(!
  const r=mode==='up'?await SB.auth.signUp({email:em,password:pw,options:{emailRedirectTo:location.origin+location.pathname}}):await SB.auth.signInWithPassword({email:em,password:pw});
  if(r.error){$('#sgmsg').textContent=r.error.message;return}if(mode==='up'&&!r.data.session){$('#sgmsg').textContent='Check your email and tap the confirmation link, then come back and Sign in.';return}
  $('#sgp').value='';$('#sgdlg').close()};
-$('#sgin1').onclick=()=>sgAct('in');$('#sgup').onclick=()=>sgAct('up');$('#sgcan').onclick=$('#sgcan2').onclick=()=>$('#sgdlg').close();
+$('#sgin1').onclick=()=>sgAct('in');
+$('#sgfp').onclick=async()=>{const em=$('#sge').value.trim();if(!em){$('#sgmsg').textContent='Type your email above first, then tap Forgot password.';$('#sge').focus();return}if(!SB){$('#sgmsg').textContent='Sync service not reachable. Check your connection.';return}
+ const r=await SB.auth.resetPasswordForEmail(em,{redirectTo:location.origin+location.pathname});$('#sgmsg').textContent=r.error?r.error.message:'If that email has a Market Desk account, a reset link is on its way. Open it, choose a new password, then sign in here.'};
+$('#sgnset').onclick=async()=>{const pw=$('#sgnp').value;if(pw.length<8){$('#sgnmsg').textContent='Use at least 8 characters.';return}const r=await SB.auth.updateUser({password:pw});if(r.error){$('#sgnmsg').textContent=r.error.message;return}$('#sgnp').value='';$('#sgnmsg').textContent='Password updated. You are signed in.';setTimeout(()=>$('#sgdlg').close(),1200)};$('#sgup').onclick=()=>sgAct('up');$('#sgcan').onclick=$('#sgcan2').onclick=()=>$('#sgdlg').close();
 $('#sgoutb').onclick=async()=>{try{await SB.auth.signOut()}catch(e){}$('#sgdlg').close()};
 $('#sync').onclick=()=>{if(SB)openSyncDlg();else if(SY.ready)pushNow()};
 
