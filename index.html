@@ -38,7 +38,7 @@ input,select{min-height:44px;padding:0 12px;border-radius:10px;border:1px solid 
 .tabs{position:fixed;left:0;right:0;bottom:0;z-index:6;display:grid;grid-template-columns:repeat(4,1fr);background:#071d34;border-top:1px solid var(--ln);padding-bottom:env(safe-area-inset-bottom)}
 .tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:60px;color:var(--mu);text-decoration:none;font-size:13px}.tabs a svg{width:22px;height:22px}.tabs a[aria-current=page]{color:var(--sky)}
 </style>
-<div class="apwrap"><header class="appbar"><b>Market Desk</b><span class="grow"></span><button id="instb" hidden>Install app</button><button id="bell" class="bellb" aria-label="Notifications"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 16V11a6 6 0 1 1 12 0v5l1.5 2h-15z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><i id="bellc" hidden>0</i></button><button id="opent">Live feeds</button></header>
+<div class="apwrap"><header class="appbar"><b>Market Desk</b><span class="grow"></span><button id="instb" hidden>Install app</button><button id="sync" class="sync" hidden type="button" title="Sync with your Claude account"></button><button id="bell" class="bellb" aria-label="Notifications"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 16V11a6 6 0 1 1 12 0v5l1.5 2h-15z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><i id="bellc" hidden>0</i></button><button id="opent">Live feeds</button></header>
 <nav class="secbar" id="secbar" aria-label="Money sections"></nav></div>
 
 <style>
@@ -60,6 +60,7 @@ input,select{min-height:44px;padding:0 12px;border-radius:10px;border:1px solid 
 .pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--mu);border:1px solid var(--ln);border-radius:99px;padding:4px 12px;margin:0 6px 6px 0}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--pk)}.dot.on{background:var(--up)}.dot.ext{background:var(--sky);box-shadow:0 0 0 3px rgba(143,211,255,.2)}
 .sess{display:flex;gap:12px;align-items:center;padding:10px max(4vw,16px);background:#123a63;border-bottom:1px solid var(--ln);font-size:14px}.sess span{flex:1}.sess button{min-height:36px;font-size:14px;padding:0 12px}
+.sync{min-height:34px!important;padding:0 10px!important;font-size:12px!important;border-radius:99px!important;background:none!important;color:var(--mu)}.sync::before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--sky);margin-right:6px;vertical-align:1px}.sync.ok::before{background:var(--up)}.sync.bad::before{background:var(--pk)}
 .bellb{position:relative;width:42px;padding:0!important;display:inline-flex;align-items:center;justify-content:center}.bellb i{position:absolute;top:-4px;right:-4px;min-width:18px;height:18px;border-radius:9px;background:var(--pk);color:#2a0612;font-size:11px;font-weight:700;font-style:normal;display:flex;align-items:center;justify-content:center;padding:0 4px}
 .xh{display:inline-block;font-size:11px;font-weight:600;color:#06213a;background:var(--sky);border-radius:5px;padding:1px 6px;margin-left:6px;vertical-align:2px}.xh.c{background:#b9a6ff}
 .nl{list-style:none;padding:0;margin:10px 0;max-height:55vh;overflow:auto}.nl li{display:flex;flex-direction:column;gap:2px;padding:10px 4px;border-bottom:1px solid var(--ln)}.nl li.unread b::before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--pk);margin-right:8px}.nl small{color:var(--mu);font-size:12px}
@@ -351,6 +352,15 @@ h3{font-weight:600;font-size:16px;margin:18px 0 4px}
 <section class="band" id="briefband" style="padding-top:0"><div class="wrap"><div class="agent" id="briefout" aria-live="polite"></div></div></section>
 </div>
 <nav class="tabs" aria-label="Sections"><a href="#home" data-t="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg>Hub</a><a href="#portfolio" data-t="portfolio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/></svg>Investments</a><a href="#news" data-t="news"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h10M7 13h6"/></svg>News</a><a href="#agent" data-t="agent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M9 10h.01M15 10h.01M9 15c1.5 1 4.5 1 6 0"/></svg>Agent</a></nav>
+<dialog id="sgdlg"><form id="sgf" method="dialog" novalidate>
+ <h2>Sync your devices</h2>
+ <div id="sgin"><p class="note">Sign in with the same email on your iPad, iPhone and Mac to keep Market Desk in step. Your data is protected so only your login can read it.</p>
+  <label for="sge">Email</label><input id="sge" type="email" autocomplete="username" inputmode="email">
+  <label for="sgp">Password</label><input id="sgp" type="password" autocomplete="current-password" minlength="8">
+  <p class="note" id="sgmsg" aria-live="polite"></p>
+  <div class="act"><button type="button" id="sgup">Create account</button><span class="grow"></span><button type="button" id="sgcan">Cancel</button><button type="button" class="pri" id="sgin1">Sign in</button></div></div>
+ <div id="sgout" hidden><p>Signed in as <b id="sgwho"></b>. Changes sync automatically.</p><div class="act"><button type="button" id="sgoutb" class="danger">Sign out</button><span class="grow"></span><button type="button" class="pri" id="sgcan2">Done</button></div></div>
+</form></dialog>
 <dialog id="ndlg"><div>
  <h2>Notifications</h2><p class="note">Session changes (pre-market, open, after hours) and moves of 2% or more outside regular hours.</p>
  <ul class="nl" id="nlist"></ul>
@@ -374,6 +384,7 @@ const CLS={Stock:{c:'EQ',sig:.32,b:1.15},ETF:{c:'ETF',sig:.18,b:1},'Mutual Fund'
 
 const DEF=[]; // starts empty: everything you add stays only on this device
 const DEFACC=[];
+const SEEDV=2;
 const ETFS=new Set('SPY VOO IVV VTI QQQ VXUS VEA VWO IWM DIA SCHD BND AGG TLT IEF SHY GLD SLV XLK XLF XLE XLV ARKK VUG VTV VYM VNQ EFA EEM HYG LQD JEPI SMH SOXX'.split(' '));
 const guess=s=>/^(BTC|ETH|SOL|DOGE|XRP|ADA)(-?USD)?$/.test(s)?'Crypto':/^(USD|CASH)|^[A-Z]{4}XX$/.test(s)?'Cash':ETFS.has(s)?'ETF':/^[A-Z]{4}X$/.test(s)?'Mutual Fund':/^\d{3}|^[A-Z0-9]{9}$/.test(s)&&/\d/.test(s)?'Bond':'Stock';
 const SNAP=[
@@ -389,7 +400,13 @@ const SNAP=[
 let S;try{S=JSON.parse(localStorage.getItem('mdesk.app'))}catch(e){}
 if(!S||!Array.isArray(S.assets))S={assets:DEF.map(a=>({...a})),keys:{fh:'',av:''}};
 if(!Array.isArray(S.accounts)){S.accounts=DEFACC.map(a=>({...a}));if(DEFACC[0])S.assets.forEach(a=>{if(!a.acct)a.acct=DEFACC[0].id})}
-const save=()=>{if(S.assets.length&&!S.accounts.some(a=>(a.type==='Investment'||a.type==='Crypto')&&a.track!=='manual')){S.accounts.push({id:'inv',type:'Investment',name:'Investments',track:'holdings'});S.assets.forEach(a=>{if(!a.acct)a.acct='inv'})}try{localStorage.setItem('mdesk.app',JSON.stringify({assets:S.assets.map(({hist,dates,src,prev,_lp,anch,...a})=>a),accounts:S.accounts,keys:S.keys,tx:S.tx,cats:S.cats,notes:S.notes,lastSess:S.lastSess,sessHide:S.sessHide,devAlerts:S.devAlerts}))}catch(e){}};
+// one-time refresh from the Dec 4 afternoon statements; keeps everything the user added
+if((S.seed||0)<SEEDV&&DEF.length){for(const ac of DEFACC)if(!S.accounts.some(a=>a.id===ac.id))S.accounts.push({...ac});
+ for(const d of DEF){const ex=S.assets.find(a=>a.sym===d.sym&&(a.acct||'nx')===d.acct);
+  if(ex){Object.assign(ex,{q:d.q,cost:d.cost,price:d.price,acct:d.acct});if(d.pc!=null)ex.pc=d.pc;else delete ex.pc;delete ex.close;delete ex.closeD;delete ex.anch}
+  else S.assets.push({...d})}
+ S.seed=SEEDV;S.__seeded=true}
+const save=()=>{if(S.assets.length&&!S.accounts.some(a=>(a.type==='Investment'||a.type==='Crypto')&&a.track!=='manual')){S.accounts.push({id:'inv',type:'Investment',name:'Investments',track:'holdings'});S.assets.forEach(a=>{if(!a.acct)a.acct='inv'})}try{localStorage.setItem('mdesk.app',JSON.stringify({assets:S.assets.map(({hist,dates,src,prev,_lp,anch,...a})=>a),accounts:S.accounts,keys:S.keys,seed:S.seed,tx:S.tx,cats:S.cats,notes:S.notes,lastSess:S.lastSess,sessHide:S.sessHide,devAlerts:S.devAlerts}))}catch(e){}try{if(SY&&!SY.applying){markLocal();queuePush()}}catch(e){}};
 let sel=S.assets[0]?.id,live=false,news=SNAP.slice(),newsLive=false,pR=252,dR=126,samp=null;
 
 const hash=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
@@ -846,6 +863,71 @@ document.addEventListener('touchstart',e=>{const t=e.touches[0];if(e.touches.len
 document.addEventListener('touchend',e=>{if(!sw)return;const t=e.changedTouches[0],dx=t.clientX-sw.x,dy=t.clientY-sw.y;const s0=sw;sw=null;
  if(Date.now()-s0.t>700||Math.abs(dx)<70||Math.abs(dy)>Math.abs(dx)*.6||$('#secbar').hidden)return;const i=SEC.findIndex(s=>s[0]===secCur());if(i<0)return;const n=SEC[i+(dx<0?1:-1)];if(n)location.hash=n[0]},{passive:true});
 
+// ---- sync through the viewer's Claude account (private per person) ----
+var SY={doc:null,dev:'',last:null,lu:0,busy:false,again:false,timer:null,applying:false,ready:false,unsub:null,lt:null};
+try{SY.dev=localStorage.getItem('mdesk.dev')||'';if(!SY.dev){SY.dev='d'+Math.random().toString(36).slice(2,10);localStorage.setItem('mdesk.dev',SY.dev)}SY.last=localStorage.getItem('mdesk.synced');SY.lu=+localStorage.getItem('mdesk.lu')||0}catch(e){SY.dev=SY.dev||'d'+Math.random().toString(36).slice(2,10)}
+function payloadObj(){return{assets:S.assets.map(({hist,dates,src,prev,_lp,anch,close,closeD,ahAlert,...a})=>a),accounts:S.accounts,tx:S.tx||[],cats:S.cats||{},seed:S.seed}}
+function payloadStr(o){let s=JSON.stringify(o||payloadObj());if(s.length>240000){const o2=o||payloadObj();while(s.length>240000&&o2.tx.length){o2.tx=o2.tx.slice(0,Math.floor(o2.tx.length*.9));s=JSON.stringify(o2)}}return s}
+function syncUI(t,c){const el=$('#sync');if(!el)return;el.hidden=false;el.textContent=t;el.className='sync'+(c?' '+c:'')}
+function markLocal(){try{const p=payloadStr();if(p!==localStorage.getItem('mdesk.lp')){localStorage.setItem('mdesk.lp',p);SY.lu=Date.now();localStorage.setItem('mdesk.lu',String(SY.lu))}}catch(e){}}
+function setLast(p){SY.last=p;try{localStorage.setItem('mdesk.synced',p)}catch(e){}}
+async function pushNow(){if(!SY.doc||!SY.ready||SY.applying)return;if(SY.busy){SY.again=true;return}const p=payloadStr();if(p===SY.last){syncUI('Synced','ok');return}
+ SY.busy=true;syncUI('Syncing…');try{await SY.doc.set({p,updated:Date.now(),dev:SY.dev});setLast(p);syncUI('Synced','ok')}
+ catch(e){const c=e&&e.code;syncUI(c==='quota_exceeded'?'Sync full · saved here':c==='revoked'||c==='not_granted'?'Sync off · saved here':'Not synced yet · saved here','bad');if(c==='unavailable')setTimeout(queuePush,4000+Math.random()*3000)}
+ SY.busy=false;if(SY.again){SY.again=false;queuePush()}}
+function queuePush(){if(!SY.doc||!SY.ready||SY.applying)return;clearTimeout(SY.timer);syncUI('Syncing…');SY.timer=setTimeout(pushNow,1200)}
+function parseP(p){try{const R=JSON.parse(p);return R&&Array.isArray(R.assets)&&Array.isArray(R.accounts)?R:null}catch(e){return null}}
+function unionById(a,b){const m=new Map();for(const x of a||[])if(x&&x.id!=null)m.set(x.id,x);for(const x of b||[])if(x&&x.id!=null)m.set(x.id,x);return[...m.values()]}
+function mergeP(R,L,remoteWins){const W=remoteWins?R:L,O=remoteWins?L:R;const tx=unionById(O.tx,W.tx).sort((a,b)=>(b.d+b.id).localeCompare(a.d+a.id));
+ const cats={};for(const src of [O.cats||{},W.cats||{}])for(const k in src)if(Array.isArray(src[k]))cats[k]=[...new Set([...(cats[k]||[]),...src[k]])];
+ return{assets:unionById(O.assets,W.assets),accounts:unionById(O.accounts,W.accounts),tx,cats,seed:Math.max(+R.seed||0,+L.seed||0)}}
+function applyObj(R){SY.applying=true;try{
+ S.assets=R.assets.filter(x=>x&&typeof x.sym==='string'&&x.id!=null);S.assets.forEach(a=>{if(!(a.price>0))a.price=a.cost||1;simHist(a,a.price)});
+ S.accounts=R.accounts.filter(a=>a&&typeof a.id==='string'&&AT[a.type]);S.tx=Array.isArray(R.tx)?R.tx:[];S.cats=R.cats&&typeof R.cats==='object'?R.cats:{};if(R.seed!=null)S.seed=R.seed;
+ if(!S.assets.some(a=>a.id===sel))sel=S.assets[0]?.id;save();markLocal()}finally{SY.applying=false}
+ all();renderNews();renderHome();refreshAcctSel();renderSec();
+ if(!$('#s-asset').hidden&&!S.assets.some(a=>a.id===sel))location.hash='portfolio';else if(!$('#s-acct').hidden&&!xResolve(location.hash.slice(1)))location.hash='home'}
+function onRemote(snap){if(snap.metadata&&snap.metadata.fromCache&&!SY.ready)return;clearTimeout(SY.lt);
+ const d=snap.exists?snap.data():null,rp=d&&typeof d.p==='string'?d.p:null,R=rp?parseP(rp):null,L=payloadObj(),lp=payloadStr(L);
+ if(!SY.ready){SY.ready=true;
+  if(!R){syncUI('Syncing…');pushNow();return}
+  if(rp===lp){setLast(rp);syncUI('Synced','ok');return}
+  if(SY.last===null){applyObj(mergeP(R,L,true));setLast(null);pushNow();return}          // first sync on this device: keep both
+  if(lp===SY.last){applyObj(R);setLast(rp);syncUI('Synced','ok');return}                 // no local edits: take the account copy
+  if(rp===SY.last){pushNow();return}                                                     // only this device changed
+  applyObj(mergeP(R,L,(+d.updated||0)>SY.lu));pushNow();return}                          // both changed: merge, newest wins
+ if(!R||d.dev===SY.dev||rp===SY.last||rp===lp)return;
+ if(lp!==SY.last){applyObj(mergeP(R,L,(+d.updated||0)>SY.lu));pushNow()}else{applyObj(R);setLast(rp);syncUI('Synced','ok')}}
+const SBCFG={url:'https://kqfdnfjicocdvfeatrhx.supabase.co',key:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtxZmRuZmppY29jZHZmZWF0cmh4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY0MzU5NzEsImV4cCI6MjExMjAxMTk3MX0.eL22_IVkYxbidwYlS7j1XzX76HYlrUwbZc5zy71Cjrg'};
+function sbDoc(cl,uid){let last=null;const mk=r=>{let d=null;try{d=r&&r.payload?JSON.parse(r.payload):null}catch(e){}return{exists:!!d,data:()=>d,metadata:{fromCache:false,hasPendingWrites:false}}};
+ const pull=async()=>{const {data,error}=await cl.from('market_desk').select('payload').eq('user_id',uid).maybeSingle();if(error)throw error;return data};
+ return{set:async d=>{const {error}=await cl.from('market_desk').upsert({user_id:uid,payload:JSON.stringify(d),dev:d.dev,updated_at:new Date().toISOString()});if(error)throw{code:/JWT|auth/i.test(error.message)?'revoked':'unavailable',message:error.message}},
+  onSnapshot:(next,err)=>{let first=true;const go=()=>pull().then(r=>{const s=r?r.payload:null;if(first||s!==last){first=false;last=s;next(mk(r))}}).catch(e=>{if(first)err&&err({code:'unavailable',message:String(e.message||e)})});go();
+   const ch=cl.channel('md-'+uid).on('postgres_changes',{event:'*',schema:'public',table:'market_desk',filter:'user_id=eq.'+uid},pl=>{const r=pl.new;if(r&&r.payload&&r.payload!==last){last=r.payload;next(mk(r))}}).subscribe();
+   const vis=()=>{if(!document.hidden)go()};document.addEventListener('visibilitychange',vis);const iv=setInterval(go,30000);
+   return()=>{clearInterval(iv);document.removeEventListener('visibilitychange',vis);try{cl.removeChannel(ch)}catch(e){}}}}}
+function startSync(doc){SY.doc=doc;SY.ready=false;syncUI('Connecting…');clearTimeout(SY.lt);SY.lt=setTimeout(()=>syncUI('Offline · saved here','bad'),10000);
+ if(SY.unsub)try{SY.unsub()}catch(e){};SY.unsub=doc.onSnapshot(onRemote,e=>{clearTimeout(SY.lt);syncUI(e&&e.code==='revoked'?'Sync off · saved here':'Not synced · saved here','bad')})}
+let SB=null;
+async function sbInit(){if(!SBCFG.url||!SBCFG.key)return;syncUI('Sign in to sync','bad');
+ await new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js';s.onload=ok;s.onerror=no;document.head.append(s)}).catch(()=>{syncUI('Sync unavailable','bad')});
+ if(!window.supabase)return;SB=window.supabase.createClient(SBCFG.url,SBCFG.key,{auth:{persistSession:true,autoRefreshToken:true,storageKey:'mdesk.auth'}});
+ const {data}=await SB.auth.getSession();if(data&&data.session)sbSignedIn(data.session.user);
+ SB.auth.onAuthStateChange((ev,ses)=>{if(ev==='SIGNED_IN'&&ses&&(!SY.doc||SY.uid!==ses.user.id))sbSignedIn(ses.user);if(ev==='SIGNED_OUT'){if(SY.unsub)try{SY.unsub()}catch(e){};SY.doc=null;SY.ready=false;SY.uid=null;syncUI('Sign in to sync','bad')}})}
+function sbSignedIn(u){SY.uid=u.id;SY.email=u.email;try{if(localStorage.getItem('mdesk.syncuser')!==u.id){localStorage.setItem('mdesk.syncuser',u.id);SY.last=null;localStorage.removeItem('mdesk.synced')}}catch(e){}startSync(sbDoc(SB,u.id))}
+function openSyncDlg(){const on=!!(SB&&SY.uid);$('#sgin').hidden=on;$('#sgout').hidden=!on;$('#sgwho').textContent=SY.email||'';$('#sgmsg').textContent='';$('#sgdlg').showModal()}
+(async()=>{try{if(window.claude&&claude.use){const db=await claude.use('db'),us=await claude.use('user');if(db&&us){const id=await us.id();if(id){startSync(db.doc('data/users/'+id+'/market-desk'));return}}}}catch(e){}
+ if(SBCFG.url)sbInit()})();
+$('#sgf').onsubmit=e=>e.preventDefault();
+const sgAct=async mode=>{const em=$('#sge').value.trim(),pw=$('#sgp').value;if(!em||pw.length<8){$('#sgmsg').textContent='Enter your email and a password of at least 8 characters.';return}if(!SB){$('#sgmsg').textContent='Sync service not reachable. Check your connection.';return}
+ $('#sgmsg').textContent=mode==='up'?'Creating account…':'Signing in…';
+ const r=mode==='up'?await SB.auth.signUp({email:em,password:pw,options:{emailRedirectTo:location.origin+location.pathname}}):await SB.auth.signInWithPassword({email:em,password:pw});
+ if(r.error){$('#sgmsg').textContent=r.error.message;return}if(mode==='up'&&!r.data.session){$('#sgmsg').textContent='Check your email and tap the confirmation link, then come back and Sign in.';return}
+ $('#sgp').value='';$('#sgdlg').close()};
+$('#sgin1').onclick=()=>sgAct('in');$('#sgup').onclick=()=>sgAct('up');$('#sgcan').onclick=$('#sgcan2').onclick=()=>$('#sgdlg').close();
+$('#sgoutb').onclick=async()=>{try{await SB.auth.signOut()}catch(e){}$('#sgdlg').close()};
+$('#sync').onclick=()=>{if(SB)openSyncDlg();else if(SY.ready)pushNow()};
+
 // ---- router ----
 function route(){const h=location.hash.slice(1)||'home';let scr=['home','portfolio','news','agent'].includes(h)?h:'home';
  if(h.startsWith('acct-')||h.startsWith('grp-')){const r=xResolve(h);if(r){XV=r;scr='acct';if(h.startsWith('grp-'))prevGrp='#'+h}}else prevGrp=null;
@@ -970,6 +1052,7 @@ const runBrief=()=>{if(location.hash!=='#agent')location.hash='agent';ask(ctx()+
 $('#brief').onclick=runBrief;$('#brief2').onclick=runBrief;
 const goP=()=>{const q=$('#pq').value.trim();if(q)ask(ctx()+'\n\nUser question: '+q,$('#briefout'))};$('#pqgo').onclick=goP;$('#pq').onkeydown=e=>{if(e.key==='Enter')goP()};
 
+if(S.__seeded){delete S.__seeded;save()}
 all();renderNews();route();mkt();
 }
 </script>
