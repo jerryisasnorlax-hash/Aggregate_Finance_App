@@ -19,7 +19,7 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
 .band{padding:clamp(20px,3.5vw,48px) max(4vw,16px)}.wrap{max-width:1240px;margin:0 auto}
 h2{font-weight:300;font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 6px}.note{color:var(--mu);font-size:13px}
-.up{color:var(--up)}.dn{color:var(--dn)}.num{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.up{color:var(--up)}.dn{color:var(--dn)}.owe{color:#ffb38a}.num{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
 button,input,select{font:inherit;font-size:16px;color:var(--ink)}
 button{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--ln);background:var(--pn2);cursor:pointer}
 button.pri{background:var(--sky);color:#06213a;border:0;font-weight:600}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
@@ -70,6 +70,7 @@ input,select{min-height:44px;padding:0 12px;border-radius:10px;border:1px solid 
 </style>
 <div class="screen" id="s-home" hidden>
 <style>
+.nwk.k3{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:520px){.nwk.k3{grid-template-columns:1fr 1fr}.nwk.k3>div:last-child:nth-child(odd){grid-column:1/-1}}
 .nwk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--ln);border:1px solid var(--ln);border-radius:14px;overflow:hidden;margin:18px 0}
 .nwk div{background:var(--pn);padding:12px 14px}.nwk span{display:block;color:var(--mu);font-size:13px}.nwk strong{display:block;font-weight:600;font-size:clamp(16px,4.2vw,20px);font-variant-numeric:tabular-nums}
 @media(max-width:620px){.nwk{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -87,7 +88,7 @@ input,select{min-height:44px;padding:0 12px;border-radius:10px;border:1px solid 
 .py small{display:block;color:var(--mu);font-size:13px}.py .due{font-size:13px;border-radius:8px;padding:4px 8px;white-space:nowrap}.due.soon{background:rgba(255,111,150,.18);color:var(--dn)}.due.ok{background:rgba(143,211,255,.12);color:var(--sky)}.due.paid{background:rgba(91,227,168,.16);color:var(--up)}
 .empty{border:1px dashed var(--ln);border-radius:14px;padding:18px;color:var(--mu);text-align:center;margin-top:10px}
 .po{list-style:none;padding:0;margin:10px 0 0;counter-reset:p}.po li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;padding:9px 0;border-bottom:1px solid var(--ln);font-size:15px}.po li::before{counter-increment:p;content:counter(p);color:var(--sky);font-weight:600}
-.seg{display:inline-flex;border:1px solid var(--ln);border-radius:10px;overflow:hidden}.seg button{border:0;border-radius:0;background:none;min-height:40px}.seg button[aria-pressed=true]{background:var(--sky);color:#06213a;font-weight:600}
+.seg button{white-space:nowrap;padding:0 12px;font-size:14px}.seg{display:inline-flex;max-width:100%;overflow-x:auto;border:1px solid var(--ln);border-radius:10px;overflow:hidden}.seg button{border:0;border-radius:0;background:none;min-height:40px}.seg button[aria-pressed=true]{background:var(--sky);color:#06213a;font-weight:600}
 </style>
 <section class="band"><div class="wrap">
  <div class="note">Net worth</div>
@@ -106,7 +107,7 @@ input,select{min-height:44px;padding:0 12px;border-radius:10px;border:1px solid 
  <div id="pays"></div>
 </div></section>
 <section class="band"><div class="wrap">
- <h2>Scheduled &amp; recurring</h2><p class="note">Payments dated in the future don’t change balances until their day, and repeating ones post themselves each time. Net worth only moves when they post. “Truly available” is the cash you’d have left after them.</p>
+ <h2>Scheduled &amp; recurring</h2><p class="note">Payments dated in the future don’t change balances until their day, and repeating ones post themselves each time. Net worth only moves when they post. “Free bank cash” is what your checking and savings would have left after them.</p>
  <div id="sched"></div>
 </div></section>
 <section class="band" style="background:#08213b"><div class="wrap">
@@ -137,7 +138,7 @@ input,select{min-height:44px;padding:0 12px;border-radius:10px;border:1px solid 
 .nwk a{display:block;background:var(--pn);padding:12px 14px;color:var(--ink);text-decoration:none}.nwk a:hover{background:var(--pn2)}.nwk a span{display:block;color:var(--mu);font-size:13px}.nwk a strong{display:block;font-weight:600;font-size:clamp(16px,4.2vw,20px);font-variant-numeric:tabular-nums}
 .xb{margin-top:26px}.xr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:12px 4px;border-bottom:1px solid var(--ln);color:var(--ink);text-decoration:none;background:none;border-left:0;border-right:0;border-top:0;border-radius:0;width:100%;text-align:left;min-height:56px}
 a.xr:hover,button.xr:hover{background:var(--pn)}.xr b{font-weight:600}.xr .num{font-weight:600}.xr small{grid-column:1/-1;color:var(--mu);font-size:13px}.xr .ub{grid-column:1/-1;margin:2px 0}
-.hist{list-style:none;padding:0;margin:8px 0 0}.hist li{display:flex;justify-content:space-between;gap:12px;padding:9px 2px;border-bottom:1px solid var(--ln);font-size:15px}
+.hist{list-style:none;padding:0;margin:8px 0 0}.hist .num{flex:none;padding-left:10px}.hist li>span:first-child{min-width:0}.hist li{display:flex;justify-content:space-between;gap:12px;padding:9px 2px;border-bottom:1px solid var(--ln);font-size:15px}
 .cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.cmp div{background:var(--pn);border:1px solid var(--ln);border-radius:12px;padding:12px}.cmp span{display:block;color:var(--mu);font-size:13px}.cmp strong{font-size:18px;font-variant-numeric:tabular-nums}
 </style>
 <section class="band"><div class="wrap">
@@ -193,7 +194,7 @@ tbody tr{cursor:pointer}th:first-child,td:first-child{position:sticky;left:0;z-i
 .hr{display:grid;grid-template-columns:minmax(0,1fr) 80px minmax(92px,auto) 78px;gap:12px;align-items:center;padding:12px 4px;border-bottom:1px solid var(--ln);color:var(--ink);text-decoration:none;min-height:64px}
 .hr:hover{background:var(--pn)}.hr:focus-visible{outline:2px solid var(--sky);outline-offset:-2px}
 .hn b,.hv b{display:block;font-weight:600;font-size:17px}.hn small,.hv small{display:block;color:var(--mu);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hv{text-align:right;font-variant-numeric:tabular-nums}.sp{width:80px;height:28px}
+.hn small{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.35}.hv{text-align:right;font-variant-numeric:tabular-nums}.sp{width:80px;height:28px}
 .dp{justify-self:end;font-size:14px;font-weight:600;border-radius:8px;padding:5px 8px;min-width:72px;text-align:center;font-variant-numeric:tabular-nums;background:rgba(169,192,214,.12)}
 .dp.up{background:rgba(91,227,168,.16)}.dp.dn{background:rgba(255,111,150,.16)}
 @media(max-width:480px){.hr{grid-template-columns:minmax(0,1fr) auto 74px;gap:10px}.sp{display:none}}
@@ -212,7 +213,7 @@ tbody tr{cursor:pointer}th:first-child,td:first-child{position:sticky;left:0;z-i
 <style>
 .tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0 6px}.btnl{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--ln);background:var(--pn2);color:var(--ink);font-size:16px;cursor:pointer;margin:0}
 .vh{position:absolute;width:1px;height:1px;opacity:0}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 6px}.chips label{display:block;margin:0;cursor:pointer}.chips input{position:absolute;opacity:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 6px}.chips label{display:block;margin:0;cursor:pointer}.chips label{position:relative}.chips input{position:absolute;opacity:0;width:1px!important;height:1px;min-height:0!important;padding:0;border:0;margin:0;left:0;top:0;pointer-events:none}
 .chips span{display:inline-flex;align-items:center;min-height:38px;padding:0 13px;border-radius:99px;border:1px solid var(--ln);color:var(--ink);font-size:14px}
 .chips input:checked+span{background:var(--sky);color:#06213a;border-color:var(--sky);font-weight:600}.chips input:focus-visible+span{outline:2px solid var(--sky);outline-offset:2px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cb{display:flex;gap:6px}.cb input{flex:1 1 0;width:0}.cb select{flex:0 0 104px;width:104px;padding:0 8px}#as{text-transform:uppercase}input[type=number]{-moz-appearance:textfield}input::-webkit-outer-spin-button,input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}@media(max-width:420px){.two{grid-template-columns:1fr}}
@@ -303,7 +304,7 @@ h3{font-weight:600;font-size:16px;margin:18px 0 4px}
 .posc div{background:var(--pn);padding:12px 14px}.posc span{display:block;color:var(--mu);font-size:13px}.posc strong{display:block;font-weight:600;font-size:clamp(16px,4.4vw,19px);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 @media(max-width:520px){.posc{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .tk{background:#071d34;border:1px solid var(--ln);border-radius:16px;padding:16px}
-.tkh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.tkh h3{margin:0;flex:1}.live{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:var(--mu)}
+.tkh{display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap}.tkh h3{margin:0;flex:1 0 auto;white-space:nowrap}.live{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:var(--mu)}
 .pulse{width:9px;height:9px;border-radius:50%;background:var(--up);animation:pl 1.4s ease-in-out infinite}.pulse.sim{background:var(--sky)}.pulse.off{background:var(--mu);animation:none}
 @keyframes pl{50%{opacity:.25}}
 .tfig{position:relative;height:280px;margin:10px 0}.tfig>svg{position:absolute;inset:0;width:100%;height:100%}
@@ -463,7 +464,8 @@ function M(a){const c=a.hist,n=c.length,r=lr(c),ret=k=>n-1-k>=0?c[n-1]/c[n-1-k]-
   sharpe:ann?(mean(r)*252-.04)/ann:null,beta,rsi:l?100-100/(1+g/l):(g?100:50),s20:sma(c,20),s50:sma(c,50),s200:sma(c,200),macd:md[n-1],msig:sg[n-1],r}}
 const pct=(v,d=2)=>v==null||!isFinite(v)?'—':Math.abs(v)<5*10**-(d+3)?(0).toFixed(d)+'%':(v>0?'+':'')+(v*100).toFixed(d)+'%';
 const pc=v=>v==null?'':v>0?'up':v<0?'dn':'';
-const money=(v,d)=>v==null||!isFinite(v)?'—':(v<0?'-':'')+'$'+Math.abs(v).toLocaleString('en-US',{minimumFractionDigits:d??(Math.abs(v)<10?2:Math.abs(v)<1000?2:0),maximumFractionDigits:d??(Math.abs(v)<10?4:Math.abs(v)<1000?2:0)});
+const money0=(v,d)=>v==null||!isFinite(v)?'—':(v<0?'-':'')+'$'+Math.abs(v).toLocaleString('en-US',{minimumFractionDigits:d??(Math.abs(v)<10?2:Math.abs(v)<1000?2:0),maximumFractionDigits:d??(Math.abs(v)<10?4:Math.abs(v)<1000?2:0)});
+const money=(v,d)=>{const s=money0(v,d);return /^-\$0(\.0+)?$/.test(s)?s.slice(1):s};
 const px=v=>money(v,v<10?4:2);
 
 function codes(a,m){const out=[['SYM',a.sym],['MIC',a.ex||'—'],['CLASS',CLS[a.cls]?.c||a.cls],['SECTOR',a.sec||'—'],['CCY','USD']];
@@ -648,9 +650,9 @@ let st='av';
 function renderHome(){if(!S.accounts)return;renderX();if(!$('#secbar').hidden)renderSecAmts();if($('#s-home').hidden)return;const T=totals(),LQ=liquidity();
  $('#nw').textContent=money(T.nw,0);$('#nw').className='big num '+(T.nw<0?'dn':'');
  $('#nwsub').innerHTML=`${esc(money(T.assets,0))} in assets − ${esc(money(T.debt,0))} owed${T.day?` · investments <span class="${pc(T.day)}">${esc(money(T.day,0))}</span> today`:''}`;
- {const AV=availCash(30),TC=totalCommitted(),NC=nwCommitted();$('#avl').innerHTML=TC?`${NC.out?`Includes <b class="dn">${esc(money(NC.out,0))}</b> promised to scheduled bills → <b class="up">${esc(money(T.nw-NC.out,0))} not yet spoken for</b>`:'None of it is promised to outside bills'}${NC.moves?` · <span>${esc(money(NC.moves,0))} more is scheduled to move between your accounts or pay down debt, which doesn’t change net worth</span>`:''}<br>Cash on hand <b>${esc(money(AV.cash,0))}</b> · <b class="${AV.avail<0?'dn':'up'}">${esc(money(AV.avail,0))} truly available</b> after what leaves in the next 30 days`:`Cash on hand <b>${esc(money(AV.cash,0))}</b> · nothing scheduled, so it’s all available`}
+ {const AV=availCash(30),TC=totalCommitted(),NC=nwCommitted();$('#avl').innerHTML=TC?`${NC.out?`Includes <b class="dn">${esc(money(NC.out,0))}</b> promised to scheduled bills → <b class="up">${esc(money(T.nw-NC.out,0))} not yet spoken for</b>`:'None of it is promised to outside bills'}${NC.moves?` · <span>${esc(money(NC.moves,0))} more is scheduled to move between your accounts or pay down debt, which doesn’t change net worth</span>`:''}<br>Bank cash <b>${esc(money(AV.cash,0))}</b> · <b class="${AV.avail<0?'dn':'up'}">${esc(money(AV.avail,0))} free</b> after what leaves in the next 30 days`:`Bank cash <b>${esc(money(AV.cash,0))}</b> · nothing scheduled, so it’s all free`}
  const k=(l,v,c)=>`<div><span>${l}</span><strong class="${c||''}">${esc(v)}</strong></div>`;
- const kl=(l,v,h,c)=>`<a href="#${h}"><span>${l} ›</span><strong class="${c||''}">${esc(v)}</strong></a>`;$('#nwk').innerHTML=`<div><span>Free &amp; liquid</span><strong class="up">${esc(money(LQ.liquid,0))}</strong></div><div><span>Yours but not free</span><strong class="dn">${esc(money(LQ.illiquid,0))}</strong></div>`+kl('Cash',money(T.g.cash,0),'grp-cash')+kl('Investments',money(T.g.inv,0),'grp-inv')+kl('Crypto',money(T.g.crypto,0),'grp-crypto')+kl('Debt',money(T.debt,0),'grp-debt',T.debt>0?'dn':'');
+ const kl=(l,v,h,c)=>`<a href="#${h}"><span>${l} ›</span><strong class="${c||''}">${esc(v)}</strong></a>`;$('#nwk').innerHTML=`<div><span>Free &amp; liquid (bank + brokerage cash)</span><strong class="up">${esc(money(LQ.liquid,0))}</strong></div><div><span>Yours but not free</span><strong class="dn">${esc(money(LQ.illiquid,0))}</strong></div>`+kl('Cash',money(T.g.cash,0),'grp-cash')+kl('Investments',money(T.g.inv,0),'grp-inv')+kl('Crypto',money(T.g.crypto,0),'grp-crypto')+kl('Debt',money(T.debt,0),'grp-debt',T.debt>0?'owe':'');
  const bar=(ks,tot)=>ks.map(g=>T.g[g]>0&&tot>0?`<i style="width:${(T.g[g]/tot*100).toFixed(2)}%;background:${GC[g]}" title="${g}"></i>`:'').join('');const mx=Math.max(T.assets,T.debt)||1;
  $('#sba').innerHTML=liqBar(LQ,mx);$('#sbl').innerHTML=bar(['credit','loan'],mx);
  $('#nwlg').innerHTML=liqLegend(LQ);$('#nwlg2').innerHTML=GR.filter(g=>(g[0]==='credit'||g[0]==='loan')&&T.g[g[0]]>0).map(g=>`<span style="--c:${g[2]}">${esc(g[1])} ${esc(money(T.g[g[0]],0))}</span>`).join('')||'<span class="note">No debt recorded</span>';
@@ -659,13 +661,13 @@ function renderHome(){if(!S.accounts)return;renderX();if(!$('#secbar').hidden)re
   return`<div class="py"><div><b>${esc(a.name)}</b><small>${esc(n.d.toLocaleDateString('en-US',{month:'short',day:'numeric'}))} · min ${esc(money(Math.min(minPay(a),b),2))}${a.pay?` · plan ${esc(money(Math.min(planPay(a),b),2))}`:''}</small></div><span class="due ${paid?'paid':n.days<=7?'soon':'ok'}">${esc(lab)}</span>${paid?'<span></span>':`<button class="ed" data-pay="${esc(a.id)}">Pay ${esc(money(amt,0))}</button>`}</div>`}).join('')
   :`<div class="empty">${S.accounts.some(a=>AT[a.type].liab)?'Nothing due in the next 45 days. Add a due day to a card or loan to track it.':'Add a credit card or loan to track due dates and payments.'}</div>`;
  const grp=GR.map(([g,l,c])=>{const L=S.accounts.filter(a=>AT[a.type].g===g);if(!L.length)return'';const tot=L.reduce((s,a)=>s+aBal(a),0);
-  const gk=g;return`<div class="ag"><button class="agh" type="button" data-grp="${gk}"><h3>${esc(l)}</h3><b class="${AT[L[0].type].liab?'dn':''}">${esc(money(tot,0))}</b></button>`+L.map(a=>{const b=aBal(a);let sub='',ex='';
-   if(a.type==='Credit card'){const u=a.lim?b/a.lim:null;sub=[a.inst,a.lim?`${(u*100).toFixed(0)}% of ${money(+a.lim,0)} limit`:'',a.apr?`${a.apr}% APR`:''].filter(Boolean).join(' · ');if(u!=null)ex=`<div class="ub"><i style="width:${Math.min(100,u*100).toFixed(1)}%;background:${u>.3?'var(--dn)':'var(--sky)'}"></i></div>`}
+  const gk=g;return`<div class="ag"><button class="agh" type="button" data-grp="${gk}"><h3>${esc(l)}</h3><b class="${AT[L[0].type].liab?'owe':''}">${esc(money(tot,0))}</b></button>`+L.map(a=>{const b=aBal(a);let sub='',ex='';
+   if(a.type==='Credit card'){const u=a.lim?b/a.lim:null;sub=[a.inst,a.lim?`${(u*100).toFixed(0)}% of ${money(+a.lim,0)} limit`:'',a.apr?`${a.apr}% APR`:''].filter(Boolean).join(' · ');if(u!=null)ex=`<div class="ub"><i style="width:${Math.min(100,u*100).toFixed(1)}%;background:${u>.3?'#ffb38a':'var(--sky)'}"></i></div>`}
    else if(a.type==='Loan')sub=[a.inst,a.apr?`${a.apr}% APR`:'',a.pay?`${money(+a.pay,0)}/mo`:''].filter(Boolean).join(' · ');
    else if(isHold(a)){const h=hOf(a.id),d=aDay(a);sub=`${a.inst?a.inst+' · ':''}${h.length} holding${h.length===1?'':'s'} · <span class="${pc(d)}">${esc(money(d,0))} today</span>`;return`<button class="ac" data-acc="${esc(a.id)}"><div class="acr"><b>${esc(a.name)}</b><span class="num">${esc(money(b,2))}</span></div><div class="acs">${sub}</div>${setAsideBar(a)}${acctLiqBar(a)}</button>`}
    else sub=[a.inst,a.type,a.apy?`${a.apy}% APY`:''].filter(Boolean).join(' · ');
    const n=AT[a.type].liab?nextDue(a):null;if(n&&b>0)sub+=` · due ${n.d.toLocaleDateString('en-US',{month:'short',day:'numeric'})}`;
-   return`<button class="ac" data-acc="${esc(a.id)}"><div class="acr"><b>${esc(a.name)}</b><span class="num ${AT[a.type].liab&&b>0?'dn':''}">${esc(money(b,2))}</span></div>${ex}<div class="acs">${esc(sub)}${a.upd?` · updated ${esc(a.upd)}`:''}</div>${setAsideBar(a)}${acctLiqBar(a)}</button>`}).join('')+'</div>'}).join('');
+   return`<button class="ac" data-acc="${esc(a.id)}"><div class="acr"><b>${esc(a.name)}</b><span class="num ${AT[a.type].liab&&b>0?'owe':''}">${esc(money(b,2))}</span></div>${ex}<div class="acs">${esc(sub)}${a.upd?` · updated ${esc(a.upd)}`:''}</div>${setAsideBar(a)}${acctLiqBar(a)}</button>`}).join('')+'</div>'}).join('');
  $('#accs').innerHTML=(grp?grp+secNav():'')||'<div class="empty">No accounts yet. Tap + Add account to add checking, savings, credit cards, loans, investment or crypto accounts.</div>';
  renderPlan();renderFlow();renderSched();renderSpent()}
 function renderPlan(){const r=payoff(st,$('#xtra').value),o=payoff(st==='av'?'sn':'av',$('#xtra').value);
@@ -745,7 +747,7 @@ function renderX(){if(!XV||$('#s-acct').hidden)return;XV=xResolve(location.hash.
  if(!A.length){$('#xt').textContent=XV.t;$('#xedit').hidden=true;$('#xkind').textContent='No accounts yet';$('#xv').textContent=money(0,2);$('#xv').className='big num';$('#xsub').innerHTML='';$('#xk').innerHTML='';$('#xchartw').hidden=true;$('#xtop').innerHTML='';
   $('#xbody').innerHTML=`<div class="empty" style="margin-top:20px">Nothing in ${esc(XV.t.toLowerCase())} yet.<br><button class="pri" data-addtype="${esc(ADDT[XV.grp]||'Checking')}" style="margin-top:12px">+ Add ${esc((ADDT[XV.grp]||'account').toLowerCase())} account</button></div>`+secNav();return}
  $('#xt').textContent=XV.t;$('#xedit').hidden=!one;$('#xkind').textContent=one?[one.type,one.inst].filter(Boolean).join(' · '):`${A.length} account${A.length===1?'':'s'}`;
- const tot=A.reduce((s,a)=>s+aBal(a),0);$('#xv').textContent=money(tot,2);$('#xv').className='big num'+(kind==='debt'&&tot>0?' dn':'');
+ const tot=A.reduce((s,a)=>s+aBal(a),0);$('#xv').textContent=money(tot,2);$('#xv').className='big num'+(kind==='debt'&&tot>0?' owe':'');
  let body='';
  if(kind==='hold'){const ids=new Set(A.filter(isHold).map(a=>a.id)),H=S.assets.filter(x=>ids.has(x.acct||S.accounts.find(isHold)?.id)),man=A.filter(a=>!isHold(a)).reduce((s,a)=>s+(+a.bal||0),0);
   const val=H.reduce((s,x)=>s+x.q*x.price,0),cost=H.reduce((s,x)=>s+x.q*x.cost,0),gain=val-cost,day=H.reduce((s,x)=>s+x.q*(x.price-x.prev),0);
@@ -772,7 +774,7 @@ function renderX(){if(!XV||$('#s-acct').hidden)return;XV=xResolve(location.hash.
   if(r&&tot>0){const ds=r.ser.map((_,i)=>{const d=new Date();d.setMonth(d.getMonth()+i);return d});chart($('#xchart'),r.ser,ds,'#ff6f96');$('#xcn').textContent=r.never?'At these payments the balance never reaches zero.':`Paying ${money(r.budget,0)} a month (your planned payments, highest APR first).`}
   if(rm&&r&&tot>0)body+=`<div class="xb"><h3>Minimum only vs your plan</h3><div class="cmp"><div><span>Minimum payments only</span><strong>${rm.never?'Never paid off':esc(rm.m+' months')}</strong><span>${rm.never?'interest outgrows payments':esc(money(rm.int,0)+' interest')}</span></div><div><span>Your plan · ${esc(money(r.budget,0))}/mo</span><strong class="up">${r.never?'Never':esc(r.m+' months')}</strong><span>${r.never?'':esc(money(r.int,0)+' interest')}${!rm.never&&!r.never&&rm.int-r.int>1?esc(' · saves '+money(rm.int-r.int,0)):''}</span></div></div><p class="note">Set a planned payment above the minimum on a card or loan to shorten this.</p></div>`;
   body+=`<div class="xb${one?'':' xacc'}"><h3>${one?'Details':'Accounts'}</h3>${A.slice().sort((x,y)=>aBal(y)-aBal(x)).map(a=>{const b=aBal(a),n=nextDue(a),u=a.type==='Credit card'&&a.lim?b/a.lim:null,fin=r&&r.D?r.D.find(d=>d.a===a)?.fin:null;
-   const inner=`<b>${esc(a.name)}</b><span class="num ${b>0?'dn':''}">${esc(money(b,2))}</span><div class="ub"><i style="width:${tot?(b/tot*100).toFixed(1):0}%;background:var(--dn)"></i></div><small>${esc([a.inst,a.apr?a.apr+'% APR':'',b>0?money(b*(+a.apr||0)/1200,2)+' interest/mo':'',u!=null?(u*100).toFixed(0)+'% of '+money(+a.lim,0)+' limit':'',b>0&&n?'due '+n.d.toLocaleDateString('en-US',{month:'short',day:'numeric'}):'',fin?'paid off in '+fin+' mo':''].filter(Boolean).join(' · '))}</small>`;
+   const inner=`<b>${esc(a.name)}</b><span class="num ${b>0?'owe':''}">${esc(money(b,2))}</span><div class="ub"><i style="width:${tot?(b/tot*100).toFixed(1):0}%;background:#ffb38a"></i></div><small>${esc([a.inst,a.apr?a.apr+'% APR':'',b>0?money(b*(+a.apr||0)/1200,2)+' interest/mo':'',u!=null?(u*100).toFixed(0)+'% of '+money(+a.lim,0)+' limit':'',b>0&&n?'due '+n.d.toLocaleDateString('en-US',{month:'short',day:'numeric'}):'',fin?'paid off in '+fin+' mo':''].filter(Boolean).join(' · '))}</small>`;
    return one?`<div class="xr">${inner}</div>`:`<a class="xr" href="#acct-${slug(a.id)}">${inner}</a>`}).join('')||'<div class="empty">No debts yet.</div>'}</div>`;
   if(!one){const MP={},PD={};for(const a of A){const b=aBal(a);if(b>0)MP[a.name]=Math.min(planPay(a),b);for(const t of txFor(a.id))if(t.f>0)PD[a.name]=(PD[a.name]||0)+t.f}body+=`<div class="xb"><div class="dd" style="gap:24px"><div><h3>Monthly payments by debt</h3>${donut(MP,DPALO,'per month')}</div><div><h3>Payments made so far</h3>${donut(PD,DPAL,'paid')}</div></div></div>`}
   const L=A.flatMap(a=>(a.log||[]).map(l=>({...l,n:a.name}))).sort((x,y)=>y.d<x.d?-1:1).slice(0,20);
@@ -889,7 +891,7 @@ $('#mvf').onsubmit=e=>{e.preventDefault();const v=fv('#mva');if(!v||v<=0){$('#mv
  const A=mvA;ts.querySelector('button').onclick=()=>{A.bal=before.a;if(o)o.bal=before.o;S.tx=S.tx.filter(x=>x!==t);save();renderHome();ts.remove()};setTimeout(()=>ts.remove(),6000)};
 // signed flow of a tx from one account's point of view
 const txFor=id=>S.tx.filter(t=>t.acct===id||t.link===id).map(t=>({...t,f:t.acct===id?t.flow:-t.flow,other:t.acct===id?t.link:t.acct}));
-function txRow(t,id){const a=S.accounts.find(x=>x.id===id),liab=a&&AT[a.type].liab,o=S.accounts.find(x=>x.id===t.other);const up=liab?t.f<0:t.f>0;
+function txRow(t,id){if(t.acct!==id&&/^Transfer (in|out)$/.test(t.cat))t={...t,cat:t.cat==='Transfer out'?'Transfer in':'Transfer out'};const a=S.accounts.find(x=>x.id===id),liab=a&&AT[a.type].liab,o=S.accounts.find(x=>x.id===t.other);const up=liab?t.f<0:t.f>0;
  return`<li><span><b>${esc(t.cat)}</b><small class="note" style="display:block">${esc(new Date(t.d+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}))}${o?' · '+(t.f>0?'from ':'to ')+esc(o.name):''}${t.note?' · '+esc(t.note):''}</small></span><span class="num ${liab?(up?'dn':'up'):(up?'up':'dn')}">${up?'+':'−'}${esc(money(Math.abs(t.f),2))}${liab?(up?' owed':' paid'):''}</span></li>`}
 // month summary for the hub
 let fm=0;
@@ -907,7 +909,7 @@ function catBars(M,col,pal){const PL=pal||PAL;const E=Object.entries(M).sort((a,
 function renderFlow(){const el=$('#flow');if(!el)return;const s=flowSummary(),ti=Object.values(s.IN).reduce((a,b)=>a+b,0),to=Object.values(s.OUT).reduce((a,b)=>a+b,0),tb=Object.values(s.BOR).reduce((a,b)=>a+b,0);
  $('#fmon').textContent=s.d.toLocaleDateString('en-US',{month:'long',year:'numeric'});$('#fnext').disabled=fm>=0;
  el.innerHTML=!S.tx.length?'<div class="empty">Open any checking, savings, card or loan account and use Add money, Take out, Charge or Borrow to start tracking where money comes from and goes.</div>':
- `<div class="nwk" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div><span>Money in</span><strong class="up">${esc(money(ti,0))}</strong></div><div><span>Money out</span><strong class="dn">${esc(money(to,0))}</strong></div><div><span>Net</span><strong class="${pc(ti-to)}">${esc(money(ti-to,0))}</strong></div></div>
+ `<div class="nwk k3"><div><span>Money in</span><strong class="up">${esc(money(ti,0))}</strong></div><div><span>Money out</span><strong class="dn">${esc(money(to,0))}</strong></div><div><span>Net</span><strong class="${pc(ti-to)}">${esc(money(ti-to,0))}</strong></div></div>
  <div class="dd" style="gap:24px"><div><h3>Where money came from</h3>${donut(s.IN,DPAL,'money in')}</div><div><h3>Where it went</h3>${donut(s.OUT,DPALO,'money out')}</div></div>${tb?`<div class="xb"><h3>New borrowing</h3>${catBars(s.BOR,'#ff9fb8')}</div>`:''}`}
 $('#fprev').onclick=()=>{fm--;renderFlow()};$('#fnext').onclick=()=>{if(fm<0){fm++;renderFlow()}};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-mv]');if(b)openMove(b.dataset.mv,+b.dataset.sign)});
@@ -953,7 +955,7 @@ function donut(M,pal,sub,max){let E=Object.entries(M).filter(e=>e[1]>0).sort((a,
 function renderSched(){const el=$('#sched');if(!el)return;const t=todayY(),h60=ymd(new Date(Date.now()+60*864e5)),AV=availCash(30),NM=necMonthly(),nmT=Object.values(NM).reduce((s,v)=>s+v,0);
  const occ=[];for(const s of S.sched)for(const d of occurrences(s,h60))occ.push({s,d});occ.sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:0);
  const k=(l,v,c,e)=>`<div><span>${l}</span><strong class="${c||''}">${esc(v)}</strong>${e?`<em class="note" style="font-style:normal;font-size:12px">${esc(e)}</em>`:''}</div>`;
- el.innerHTML=`<div class="nwk" style="grid-template-columns:repeat(3,minmax(0,1fr))">${k('Necessary each month',money(nmT,0),'','recurring bills + loan/card payments')}${k('Leaving cash in 30 days',money(AV.out,0),AV.out?'dn':'',S.sched.length+' scheduled item'+(S.sched.length===1?'':'s'))}${k('Truly available cash',money(AV.avail,0),AV.avail<0?'dn':'up','after those payments')}</div>
+ el.innerHTML=`<div class="nwk k3">${k('Necessary each month',money(nmT,0),'','recurring bills + loan/card payments')}${k('Leaving cash in 30 days',money(AV.out,0),AV.out?'dn':'',S.sched.length+' scheduled item'+(S.sched.length===1?'':'s'))}${k('Free bank cash',money(AV.avail,0),AV.avail<0?'dn':'up','checking & savings after those payments')}</div>
  <div class="dd" style="gap:24px"><div><h3>Necessary monthly payments</h3>${donut(NM,DPALO,'per month')}</div>
  <div><h3>Coming up (60 days)</h3>${occ.length?`<ul class="hist sch">${occ.slice(0,25).map(({s,d},i)=>{const first=d===s.date,amt=outAmt(s)||Math.abs(s.flow);return`<li><span><b>${esc(s.cat)}</b>${s.rec?`<span class="xh" style="background:#b9a6ff">${esc(REPS[s.rec])}</span>`:'<span class="xh">Scheduled</span>'}${s.ess?'<span class="xh" style="background:#ffd6a5">Necessary</span>':''}<small class="note" style="display:block">${esc(new Date(d+'T12:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}))} · ${esc(schedLabel(s))}${s.note?' · '+esc(s.note):''}</small>${first?`<span class="schb"><button type="button" class="ed" data-sp="${esc(s.id)}">Pay now</button>${s.rec?`<button type="button" class="ed" data-ss="${esc(s.id)}">Skip once</button>`:''}<button type="button" class="ed danger" data-sd="${esc(s.id)}">${s.rec?'Stop':'Cancel'}</button></span>`:''}</span><span class="num ${cashDelta(s)<0||outAmt(s)?'dn':'up'}">${esc(money(amt,2))}</span></li>`}).join('')}</ul>`:'<div class="empty">Nothing scheduled. When you add money, take money out or record a payment, pick a future date or a repeat and it shows up here.</div>'}</div></div>`}
 document.addEventListener('click',e=>{const p=e.target.closest('[data-sp],[data-ss],[data-sd]');if(!p)return;const id=p.dataset.sp||p.dataset.ss||p.dataset.sd,s=S.sched.find(x=>x.id===id);if(!s)return;
@@ -996,7 +998,7 @@ function renderSpent(){const el=$('#spent');if(!el)return;const [f,t,lab]=spentR
  const SC=S.sched.reduce((s,x)=>s+(x.date>todayY()||x.rec?outAmt(x):0),0);
  document.querySelectorAll('#spr button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===spR));
  el.innerHTML=!L.length?`<div class="empty">Nothing spent ${esc(lab)} yet. Money appears here once it has actually left an account: a purchase, a bill, a loan payment or a withdrawal. Scheduled payments move here on their date.</div>`:
- `<div class="nwk" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div><span>Spent ${esc(lab)}</span><strong class="dn">${esc(money(tot,0))}</strong></div><div><span>Purchases / payments</span><strong>${L.length}</strong></div><div><span>Still scheduled (not spent yet)</span><strong>${esc(money(SC,0))}</strong></div></div>
+ `<div class="nwk k3"><div><span>Spent ${esc(lab)}</span><strong class="dn">${esc(money(tot,0))}</strong></div><div><span>Purchases / payments</span><strong>${L.length}</strong></div><div><span>Still scheduled (not spent yet)</span><strong>${esc(money(SC,0))}</strong></div></div>
  <div class="dd" style="gap:24px"><div><h3>What it was spent on</h3>${donut(C,DPALO,'spent')}</div><div><h3>Which account it came from</h3>${donut(A,DPAL,'from accounts')}</div></div>
  <div class="xb"><h3>Spending ${esc(lab)}</h3><ul class="hist">${L.slice(0,30).map(x=>`<li><span><b>${esc(x.cat)}</b><span class="xh" style="background:#ff9fb8">Spent</span><small class="note" style="display:block">${esc(new Date(x.d+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}))} · from ${esc(x.from)}${x.to?' → '+esc(x.to):''}${x.note?' · '+esc(x.note):''}</small></span><span class="num dn">−${esc(money(x.amt,2))}</span></li>`).join('')}</ul>${L.length>30?`<p class="note">Showing the latest 30 of ${L.length}.</p>`:''}</div>`}
 document.getElementById('spr').onclick=e=>{const b=e.target.closest('button');if(b){spR=b.dataset.r;renderSpent()}};
