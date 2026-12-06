@@ -74,7 +74,8 @@ input,select{min-height:44px;padding:0 12px;border-radius:10px;border:1px solid 
 .nwk div{background:var(--pn);padding:12px 14px}.nwk span{display:block;color:var(--mu);font-size:13px}.nwk strong{display:block;font-weight:600;font-size:clamp(16px,4.2vw,20px);font-variant-numeric:tabular-nums}
 @media(max-width:620px){.nwk{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .donut{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:8px}.donut svg{width:170px;height:170px;flex:none}.dleg{list-style:none;margin:0;padding:0;flex:1;min-width:180px}.dleg li{display:grid;grid-template-columns:12px minmax(0,1fr) auto 40px;gap:8px;align-items:center;padding:5px 0;font-size:14px;border-bottom:1px solid var(--ln)}.dleg i{width:12px;height:12px;border-radius:3px}.dleg em{font-style:normal;color:var(--mu);text-align:right;font-size:13px}
-.avl{font-size:15px;margin:6px 0 0;color:var(--mu)}.avl b{color:var(--ink)}
+.avl{font-size:15px;margin:6px 0 0;color:var(--mu);line-height:1.6}
+.cbar{display:flex;height:9px;border-radius:5px;overflow:hidden;background:rgba(169,192,214,.14);margin:8px 0 3px}.cbar .f{background:var(--up)}.cbar .c{background:repeating-linear-gradient(135deg,#ff6f96 0 5px,rgba(255,111,150,.45) 5px 10px)}.avl b{color:var(--ink)}
 .sch li{align-items:flex-start}.schb{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.schb .ed{min-height:32px;padding:0 10px;font-size:13px}
 .sb{display:flex;height:14px;border-radius:7px;overflow:hidden;background:rgba(169,192,214,.12);margin:6px 0 4px}.sb i{display:block;height:100%}
 .lg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mu)}.lg span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;background:var(--c)}
@@ -641,7 +642,7 @@ let st='av';
 function renderHome(){if(!S.accounts)return;renderX();if(!$('#secbar').hidden)renderSecAmts();if($('#s-home').hidden)return;const T=totals();
  $('#nw').textContent=money(T.nw,0);$('#nw').className='big num '+(T.nw<0?'dn':'');
  $('#nwsub').innerHTML=`${esc(money(T.assets,0))} in assets − ${esc(money(T.debt,0))} owed${T.day?` · investments <span class="${pc(T.day)}">${esc(money(T.day,0))}</span> today`:''}`;
- {const AV=availCash(30);$('#avl').innerHTML=`Cash on hand <b>${esc(money(AV.cash,0))}</b>${AV.out?` − <b class="dn">${esc(money(AV.out,0))}</b> scheduled in the next 30 days = <b class="${AV.avail<0?'dn':'up'}">${esc(money(AV.avail,0))} truly available</b>`:' · nothing scheduled, so it’s all available'}`}
+ {const AV=availCash(30),TC=totalCommitted(),NC=nwCommitted();$('#avl').innerHTML=TC?`${NC.out?`Includes <b class="dn">${esc(money(NC.out,0))}</b> promised to scheduled bills → <b class="up">${esc(money(T.nw-NC.out,0))} not yet spoken for</b>`:'None of it is promised to outside bills'}${NC.moves?` · <span>${esc(money(NC.moves,0))} more is scheduled to move between your accounts or pay down debt, which doesn’t change net worth</span>`:''}<br>Cash on hand <b>${esc(money(AV.cash,0))}</b> · <b class="${AV.avail<0?'dn':'up'}">${esc(money(AV.avail,0))} truly available</b> after what leaves in the next 30 days`:`Cash on hand <b>${esc(money(AV.cash,0))}</b> · nothing scheduled, so it’s all available`}
  const k=(l,v,c)=>`<div><span>${l}</span><strong class="${c||''}">${esc(v)}</strong></div>`;
  const kl=(l,v,h,c)=>`<a href="#${h}"><span>${l} ›</span><strong class="${c||''}">${esc(v)}</strong></a>`;$('#nwk').innerHTML=kl('Cash',money(T.g.cash,0),'grp-cash')+kl('Investments',money(T.g.inv,0),'grp-inv')+kl('Crypto',money(T.g.crypto,0),'grp-crypto')+kl('Debt',money(T.debt,0),'grp-debt',T.debt>0?'dn':'');
  const bar=(ks,tot)=>ks.map(g=>T.g[g]>0&&tot>0?`<i style="width:${(T.g[g]/tot*100).toFixed(2)}%;background:${GC[g]}" title="${g}"></i>`:'').join('');const mx=Math.max(T.assets,T.debt)||1;
@@ -655,10 +656,10 @@ function renderHome(){if(!S.accounts)return;renderX();if(!$('#secbar').hidden)re
   const gk=g;return`<div class="ag"><button class="agh" type="button" data-grp="${gk}"><h3>${esc(l)}</h3><b class="${AT[L[0].type].liab?'dn':''}">${esc(money(tot,0))}</b></button>`+L.map(a=>{const b=aBal(a);let sub='',ex='';
    if(a.type==='Credit card'){const u=a.lim?b/a.lim:null;sub=[a.inst,a.lim?`${(u*100).toFixed(0)}% of ${money(+a.lim,0)} limit`:'',a.apr?`${a.apr}% APR`:''].filter(Boolean).join(' · ');if(u!=null)ex=`<div class="ub"><i style="width:${Math.min(100,u*100).toFixed(1)}%;background:${u>.3?'var(--dn)':'var(--sky)'}"></i></div>`}
    else if(a.type==='Loan')sub=[a.inst,a.apr?`${a.apr}% APR`:'',a.pay?`${money(+a.pay,0)}/mo`:''].filter(Boolean).join(' · ');
-   else if(isHold(a)){const h=hOf(a.id),d=aDay(a);sub=`${a.inst?a.inst+' · ':''}${h.length} holding${h.length===1?'':'s'} · <span class="${pc(d)}">${esc(money(d,0))} today</span>`;return`<button class="ac" data-acc="${esc(a.id)}"><div class="acr"><b>${esc(a.name)}</b><span class="num">${esc(money(b,2))}</span></div><div class="acs">${sub}</div></button>`}
+   else if(isHold(a)){const h=hOf(a.id),d=aDay(a);sub=`${a.inst?a.inst+' · ':''}${h.length} holding${h.length===1?'':'s'} · <span class="${pc(d)}">${esc(money(d,0))} today</span>`;return`<button class="ac" data-acc="${esc(a.id)}"><div class="acr"><b>${esc(a.name)}</b><span class="num">${esc(money(b,2))}</span></div><div class="acs">${sub}</div>${setAsideBar(a)}</button>`}
    else sub=[a.inst,a.type,a.apy?`${a.apy}% APY`:''].filter(Boolean).join(' · ');
    const n=AT[a.type].liab?nextDue(a):null;if(n&&b>0)sub+=` · due ${n.d.toLocaleDateString('en-US',{month:'short',day:'numeric'})}`;
-   return`<button class="ac" data-acc="${esc(a.id)}"><div class="acr"><b>${esc(a.name)}</b><span class="num ${AT[a.type].liab&&b>0?'dn':''}">${esc(money(b,2))}</span></div>${ex}<div class="acs">${esc(sub)}${a.upd?` · updated ${esc(a.upd)}`:''}</div></button>`}).join('')+'</div>'}).join('');
+   return`<button class="ac" data-acc="${esc(a.id)}"><div class="acr"><b>${esc(a.name)}</b><span class="num ${AT[a.type].liab&&b>0?'dn':''}">${esc(money(b,2))}</span></div>${ex}<div class="acs">${esc(sub)}${a.upd?` · updated ${esc(a.upd)}`:''}</div>${setAsideBar(a)}</button>`}).join('')+'</div>'}).join('');
  $('#accs').innerHTML=(grp?grp+secNav():'')||'<div class="empty">No accounts yet. Tap + Add account to add checking, savings, credit cards, loans, investment or crypto accounts.</div>';
  renderPlan();renderFlow();renderSched()}
 function renderPlan(){const r=payoff(st,$('#xtra').value),o=payoff(st==='av'?'sn':'av',$('#xtra').value);
@@ -774,7 +775,8 @@ function renderX(){if(!XV||$('#s-acct').hidden)return;XV=xResolve(location.hash.
   $('#xk').innerHTML=kp('Accounts',String(A.length))+kp('Share of assets',(totals().assets?tot/totals().assets*100:0).toFixed(1)+'%')+(kind==='cash'?kp('Interest per year',money(apyI*12,0),'up','at entered APYs')+kp('Months of payments covered',(()=>{const m=S.accounts.filter(a=>AT[a.type].liab&&aBal(a)>0).reduce((s,a)=>s+planPay(a),0);return m?(tot/m).toFixed(1):'—'})(),'','vs monthly debt payments'):kp('Last updated',one?.upd||'—'));
   $('#xchartw').hidden=true;
   body+=`<div class="xb${one?'':' xacc'}"><h3>${one?'Details':'Accounts'}</h3>${A.slice().sort((x,y)=>aBal(y)-aBal(x)).map(a=>{const b=aBal(a),inner=`<b>${esc(a.name)}</b><span class="num">${esc(money(b,2))}</span><div class="ub"><i style="width:${tot?(b/tot*100).toFixed(1):0}%;background:var(--sky)"></i></div><small>${esc([a.inst,a.type,a.apy?a.apy+'% APY · '+money(b*a.apy/1200,2)+'/mo':'',a.upd?'updated '+a.upd:''].filter(Boolean).join(' · '))}</small>`;return one?`<div class="xr">${inner}</div>`:`<a class="xr" href="#acct-${slug(a.id)}">${inner}</a>`}).join('')||'<div class="empty">No accounts here yet.</div>'}</div>`}
- if(one&&isHold(one))body=`<div class="tools" style="margin-top:20px"><button class="pri" type="button" data-addh="${esc(one.id)}">+ Add holding to this account</button></div>`+body;
+ if(one&&!AT[one.type].liab&&(committed(one.id)||S.sched.some(s=>s.acct===one.id||s.to===one.id)))body=setAsideSection(one)+body;
+ if(one&&isHold(one))body=`<div class="tools" style="margin-top:20px"><button class="pri" type="button" data-addh="${esc(one.id)}">+ Add holding to this account</button><button type="button" data-mv="${esc(one.id)}" data-sign="-1">− Withdraw or schedule</button><button type="button" data-mv="${esc(one.id)}" data-sign="1">+ Deposit cash</button></div>`+body;
  if(kind==='hold'&&H_LINK())body=`<div class="tools" style="margin-top:20px"><a class="btnl" href="#portfolio">Live portfolio, ticks &amp; analysis ›</a></div>`+body;
  if(one&&!isHold(one)){const L=DIRL[kindOf(one)];body=`<div class="tools" style="margin-top:20px"><button class="pri" type="button" data-mv="${esc(one.id)}" data-sign="${kindOf(one)==='asset'?1:-1}">${esc(kindOf(one)==='asset'?'+ '+L[0]:L[1])}</button><button type="button" data-mv="${esc(one.id)}" data-sign="${kindOf(one)==='asset'?-1:1}">${esc(kindOf(one)==='asset'?'− '+L[1]:L[0])}</button></div>`+body;
   const T=txFor(one.id).sort((a,b)=>(b.d+b.id).localeCompare(a.d+a.id));const C={};T.forEach(t=>{const k=(AT[one.type].liab?(t.f<0?'Added':'Paid down'):(t.f>0?'In':'Out'))+' · '+t.cat;C[k]=(C[k]||0)+Math.abs(t.f)});
@@ -786,7 +788,9 @@ function renderX(){if(!XV||$('#s-acct').hidden)return;XV=xResolve(location.hash.
   if(kind==='cash'){const Oc={};T.forEach(t=>{if(t.f<0){const o=S.accounts.find(x=>x.id===t.other);if(!isCashAcct(o))Oc[t.cat]=(Oc[t.cat]||0)-t.f}});const AV=availCash(30);
    body+=`<div class="xb"><div class="dd" style="gap:24px"><div><h3>Spending from cash by category</h3>${donut(Oc,DPALO,'all time')}</div><div><h3>Cash vs what’s scheduled</h3>${donut(AV.out?{'Truly available':Math.max(0,AV.avail),'Scheduled to go out (30 days)':AV.out}:{'Available':AV.cash},['#5be3a8','#ff6f96'],'cash')}</div></div></div>`}
   if(T.length)body+=`<div class="xb"><h3>Recent activity</h3><ul class="hist">${T.slice(0,15).map(t=>txRow(t,t._a).replace('<b>',`<b>${esc(S.accounts.find(x=>x.id===t._a)?.name||'')} · `)).join('')}</ul></div>`}
- $('#xbody').innerHTML=body+secNav();$('#xtop').innerHTML='';const xa=$('#xbody .xacc');if(xa&&!one)$('#xtop').append(xa)}
+ $('#xbody').innerHTML=body+secNav();$('#xtop').innerHTML='';const xa=$('#xbody .xacc');if(xa&&!one)$('#xtop').append(xa);
+ const pj=$('#xproj');if(pj&&one){const P=projSeries(one.id,60);chart(pj,P.vals,P.dates,P.vals[P.vals.length-1]>=P.vals[0]?'#5be3a8':'#ff6f96')}
+ if(one&&!AT[one.type].liab&&committed(one.id))$('#xsub').innerHTML+=` <span class="note">·</span> <span class="dn">${esc(money(committed(one.id),0))} set aside</span> <span class="note">·</span> <b class="up">${esc(money(aBal(one)-committed(one.id),0))} free</b>`}
 let prevGrp=null;
 $('#xback').onclick=()=>{location.hash=location.hash.startsWith('#acct-')&&prevGrp?prevGrp:'home'};
 $('#xedit').onclick=()=>XV?.one&&openAcc(XV.one.id);
@@ -847,7 +851,7 @@ const kindOf=a=>a.type==='Credit card'?'credit':a.type==='Loan'?'loan':'asset';
 const DIRL={asset:['Add money','Take out'],credit:['Payment or refund','New charge'],loan:['Payment','Borrow / refinance']};
 const catKey=(a,f)=>kindOf(a)+(f>0?'+':'-');
 const catList=k=>[...(CATS[k]||[]),...((S.cats[k])||[])];
-function applyFlow(a,f){if(isHold(a))return;const liab=!!AT[a.type].liab;a.bal=(+a.bal||0)+(liab?-f:f);if(liab&&a.bal<0)a.bal=0;a.upd=new Date().toLocaleDateString('en-US',{month:'short',day:'numeric'})}
+function applyFlow(a,f){if(isHold(a)){const C=hOf(a.id).filter(x=>x.cls==='Cash');if(f>=0){let c=C[0];if(!c){c={sym:'CASH',name:'Cash',cls:'Cash',q:0,cost:1,price:1,feed:'-',acct:a.id};c.id=uid('CASH',a.id);simHist(c,1);S.assets.push(c)}c.q+=f}else{let need=-f;for(const c of C){const t=Math.min(c.q,need);c.q-=t;need-=t;if(need<=0)break}if(need>0){const c=C[0]||(()=>{const n={sym:'CASH',name:'Cash',cls:'Cash',q:0,cost:1,price:1,feed:'-',acct:a.id};n.id=uid('CASH',a.id);simHist(n,1);S.assets.push(n);return n})();c.q-=need}}return}const liab=!!AT[a.type].liab;a.bal=(+a.bal||0)+(liab?-f:f);if(liab&&a.bal<0)a.bal=0;a.upd=new Date().toLocaleDateString('en-US',{month:'short',day:'numeric'})}
 let mvA=null,mvF=1,mvCat=null,mvEssT=false;
 function openMove(id,sign){mvA=S.accounts.find(a=>a.id===id);if(!mvA)return;mvF=sign;mvCat=null;const L=DIRL[kindOf(mvA)];
  $('#mvt').textContent=mvA.name;$('#mvdir').innerHTML=`<button type="button" data-f="1" aria-pressed="${sign>0}">${esc(L[0])}</button><button type="button" data-f="-1" aria-pressed="${sign<0}">${esc(L[1])}</button>`;
@@ -859,6 +863,7 @@ function mvRender(){const k=catKey(mvA,mvF),L=catList(k);if(mvCat&&!L.includes(m
  document.querySelectorAll('#mvdir button').forEach(b=>b.setAttribute('aria-pressed',(+b.dataset.f>0)===(mvF>0)));mvPrev()}
 function mvPrev(){const v=fv('#mva')||0,b=aBal(mvA),liab=!!AT[mvA.type].liab,nb=Math.max(liab?0:-Infinity,b+(liab?-mvF:mvF)*v);const o=S.accounts.find(a=>a.id===$('#mvlink').value);
  let s=`${esc(mvA.name)}: ${esc(money(b,2))} → <b>${esc(money(nb,2))}</b>${liab?' owed':''}`;if(o){const ob=aBal(o),ol=!!AT[o.type].liab,onb=Math.max(ol?0:-Infinity,ob+(ol?mvF:-mvF)*v);s+=`<br>${esc(o.name)}: ${esc(money(ob,2))} → <b>${esc(money(onb,2))}</b>${ol?' owed':''}`}
+ if(isHold(mvA)&&mvF<0&&v){const cash=hOf(mvA.id).filter(x=>x.cls==='Cash').reduce((t,x)=>t+x.q,0);if(v>cash)s+=`<br><span class="dn">Only ${esc(money(cash,2))} is held as cash here — sell holdings to cover the rest before the payment date.</span>`}
  const dsel=$('#mvd').value,rec=$('#mvr').value,fut=dsel&&dsel>ymd(new Date());if(v&&(fut||rec))s=`<b style="color:var(--sky)">${fut?'Scheduled for '+esc(new Date(dsel+'T12:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}))+' — balances stay the same until then.':'Recorded today.'}${rec?' Repeats '+esc(REP[rec].toLowerCase())+'.':''}</b><br>${fut?'On that date: ':''}`+s;
  $('#mvprev').innerHTML=v?s:'Enter an amount.'}
 $('#mvdir').onclick=e=>{const b=e.target.closest('button');if(b){mvF=+b.dataset.f;mvRender()}};
@@ -943,6 +948,28 @@ function renderSched(){const el=$('#sched');if(!el)return;const t=todayY(),h60=y
 document.addEventListener('click',e=>{const p=e.target.closest('[data-sp],[data-ss],[data-sd]');if(!p)return;const id=p.dataset.sp||p.dataset.ss||p.dataset.sd,s=S.sched.find(x=>x.id===id);if(!s)return;
  if(p.dataset.sp){const d=todayY();postSched(s,d);if(s.rec)s.date=nextDate(s.date,s.rec);else S.sched=S.sched.filter(x=>x!==s);notify('Payment posted',`${s.cat} · ${money(outAmt(s)||Math.abs(s.flow),2)} recorded today.`)}
  else if(p.dataset.ss){s.date=nextDate(s.date,s.rec)}else{S.sched=S.sched.filter(x=>x!==s)}save();renderHome()});
+
+// ---- money set aside: full balance stays, but scheduled outflows are earmarked until their date ----
+const HZ=30;
+function commits(id){const a=S.accounts.find(x=>x.id===id);if(!a||AT[a.type].liab)return[];const until=ymd(new Date(Date.now()+HZ*864e5)),out=[];
+ for(const s of S.sched){let f=0;if(s.acct===id)f+=s.flow;if(s.to===id)f-=s.flow;if(f>=0)continue;for(const d of(s.rec?occurrences(s,until):[s.date]))out.push({s,d,amt:-f})}
+ return out.sort((x,y)=>x.d<y.d?-1:x.d>y.d?1:0)}
+const committed=id=>commits(id).reduce((t,c)=>t+c.amt,0);
+function totalCommitted(){return S.accounts.reduce((t,a)=>t+committed(a.id),0)}
+function nwCommitted(){const until=ymd(new Date(Date.now()+HZ*864e5));let out=0,moves=0;for(const s of S.sched){const n=(s.rec?occurrences(s,until):[s.date]).length;if(s.to){const a=S.accounts.find(x=>x.id===s.acct);if(a&&!AT[a.type].liab&&s.flow<0||a&&AT[a.type].liab&&s.flow>0)moves+=Math.abs(s.flow)*n;else moves+=Math.abs(s.flow)*n}else if(s.flow<0)out+=-s.flow*n}return{out,moves}}
+const fmtD=d=>new Date(d+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric'});
+function setAsideBar(a){const b=aBal(a),c=committed(a.id);if(!c||AT[a.type].liab)return'';const C=commits(a.id),free=b-c,fp=b>0?Math.max(0,Math.min(100,free/b*100)):0,cp=b>0?Math.min(100-fp,c/b*100):100;
+ return`<div class="cbar" title="${esc(money(c,2))} set aside, ${esc(money(free,2))} free"><i class="f" style="width:${fp.toFixed(1)}%"></i><i class="c" style="width:${cp.toFixed(1)}%"></i></div><div class="acs"><span class="dn">${esc(money(c,0))} set aside</span> for ${C.length} payment${C.length===1?'':'s'} (next leaves ${esc(fmtD(C[0].d))}) · <b class="${free<0?'dn':'up'}">${esc(money(free,0))} ${free<0?'short':'free'}</b></div>`}
+// projected balance for the next 60 days, stepping on each scheduled date
+function projSeries(id,days){const a=S.accounts.find(x=>x.id===id);const liab=!!AT[a.type].liab,until=ymd(new Date(Date.now()+days*864e5)),ev={};
+ for(const s of S.sched){let f=0;if(s.acct===id)f+=s.flow;if(s.to===id)f-=s.flow;if(!f)continue;for(const d of(s.rec?occurrences(s,until):[s.date]))if(d<=until)ev[d]=(ev[d]||0)+(liab?-f:f)}
+ let b=aBal(a);const vals=[],dates=[];for(let i=0;i<=days;i++){const dt=new Date(Date.now()+i*864e5),k=ymd(dt);if(ev[k])b+=ev[k];vals.push(b);dates.push(dt)}return{vals,dates,ev}}
+function setAsideSection(a){const C=commits(a.id),b=aBal(a),c=committed(a.id);if(AT[a.type].liab)return'';
+ const rows=C.map(x=>`<li><span><b>${esc(x.s.cat)}</b>${x.s.rec?`<span class="xh" style="background:#b9a6ff">${esc(REPS[x.s.rec])}</span>`:'<span class="xh">Scheduled</span>'}<small class="note" style="display:block">leaves this account on ${esc(new Date(x.d+'T12:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}))}${x.s.to&&x.s.to!==a.id?' → '+esc(S.accounts.find(z=>z.id===x.s.to)?.name||''):x.s.acct!==a.id?' → '+esc(S.accounts.find(z=>z.id===x.s.acct)?.name||''):''}</small></span><span class="num dn">−${esc(money(x.amt,2))}</span></li>`).join('');
+ return`<div class="xb"><h3>Set aside for upcoming payments</h3><p class="note">The full balance is still in this account, but this much is already promised and leaves on the dates below.</p>
+ <div class="cmp"><div><span>In the account now</span><strong>${esc(money(b,2))}</strong></div><div><span>Free to use</span><strong class="${b-c<0?'dn':'up'}">${esc(money(b-c,2))}</strong><span>${esc(money(c,2))} set aside</span></div></div>
+ ${setAsideBar(a)}${C.length?`<ul class="hist">${rows}</ul>`:''}
+ <h3 style="margin-top:20px">Balance over the next 60 days</h3><div class="fig" style="min-height:220px"><svg id="xproj" role="img" aria-label="Projected balance"></svg></div><p class="note">Steps down on each scheduled payment date and up on scheduled deposits.</p></div>`}
 
 // ---- section bar, prev/next and swipe ----
 const SEC=[['home','Hub'],['grp-cash','Checking & savings'],['grp-inv','Investments'],['grp-crypto','Crypto'],['grp-credit','Credit cards'],['grp-loan','Loans'],['grp-debt','All debt'],['grp-other','Other']];
