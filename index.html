@@ -209,6 +209,10 @@ tbody tr{cursor:pointer}th:first-child,td:first-child{position:sticky;left:0;z-i
  <div class="hl" id="rows" role="list"></div>
 <h3 style="margin-top:28px">Risk share of portfolio</h3><p class="note">How much of total portfolio volatility each holding contributes.</p><div id="risk"></div>
 </div></section>
+<section class="band" id="minband"><div class="wrap">
+ <div class="tkh"><h2 style="margin:0;flex:1 0 auto">Minute by minute</h2><button type="button" class="ed" id="minfeed">Live feeds</button></div>
+ <div id="minb"></div>
+</div></section>
 <section class="band" id="taxband"><div class="wrap">
  <div class="tkh"><h2 style="margin:0;flex:1 0 auto">Capital gains &amp; taxes</h2><button type="button" class="ed" id="taxset">Tax settings</button></div>
  <p class="note" id="taxsub"></p>
@@ -325,7 +329,7 @@ h3{font-weight:600;font-size:16px;margin:18px 0 4px}
 .daily{color:var(--mu);padding:28px 8px;text-align:center}
 .taxb{background:var(--pn);border:1px solid var(--ln);border-radius:14px;padding:12px 14px;margin:-8px 0 20px;font-size:15px;line-height:1.5}.taxb b{font-variant-numeric:tabular-nums}.taxb:empty{display:none}
 .trl{list-style:none;padding:0;margin:8px 0 14px}.trl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:10px 0;border-top:1px solid var(--ln);font-size:15px}.trl small{color:var(--mu);font-size:13px;grid-column:1/-1}
-.tht{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 18px;font-variant-numeric:tabular-nums}.tht th{color:var(--mu);font-weight:500;text-align:right;padding:6px 4px}.tht th:first-child,.tht td:first-child{text-align:left}.tht td{text-align:right;padding:8px 4px;border-top:1px solid var(--ln)}
+.tht{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 18px;font-variant-numeric:tabular-nums}.mint td:first-child,.mint th:first-child{background:transparent!important;position:static!important}.mint td small{display:block;color:var(--mu);font-size:12px;font-weight:400}.mint td{vertical-align:middle}.tht th{color:var(--mu);font-weight:500;text-align:right;padding:6px 4px}.tht th:first-child,.tht td:first-child{text-align:left}.tht td{text-align:right;padding:8px 4px;border-top:1px solid var(--ln)}
 @media(max-width:520px){.tht .hm{display:none}}
 </style>
 <section class="band"><div class="wrap">
@@ -442,7 +446,7 @@ h3{font-weight:600;font-size:16px;margin:18px 0 4px}
 </div></dialog>
 <dialog id="feeds"><form method="dialog" id="ff">
  <h2>Live data feeds</h2>
- <p class="note">Quotes and headlines come from Finnhub (free key at finnhub.io). Optional real daily history comes from Alpha Vantage (free key at alphavantage.co). Keys are kept only in this browser. Enter them once on each device.</p>
+ <p class="note">Quotes and headlines come from Finnhub (free key at finnhub.io). Optional real daily history comes from Alpha Vantage (free key at alphavantage.co). Keys are kept only on this device and reconnect automatically each time you open the app. With a Finnhub key, US stock, ETF and crypto prices update every 20 seconds and are recorded minute by minute. The Claude version can't reach outside data, so use the Home Screen app for live prices.</p>
  <label for="kfh">Finnhub API key</label><input id="kfh" autocomplete="off">
  <label for="kav">Alpha Vantage API key (optional)</label><input id="kav" autocomplete="off">
  <p id="fmsg" class="note" aria-live="polite"></p>
@@ -603,7 +607,7 @@ function lastRegularTs(){let t=Date.now();if(session(new Date(t)).s==='regular')
 let TK=null,tkT=null,ws=null,tkN=0;
 function pushTick(p,v,t,s){if(!TK||!(p>0))return;const a=TK.a,L=TK.ticks,prev=L.length?L[L.length-1].p:p,d=p>prev?1:p<prev?-1:0;s=s||tickSess(a,t);
  L.push({p,v,t,d,s});if(L.length>180)L.shift();
- if(!TK.sim){a.price=p;a.hist[a.hist.length-1]=p;S.assets.forEach(x=>{if(x!==a&&x.sym===a.sym&&x.cls===a.cls){x.price=p;x.hist[x.hist.length-1]=p}})}hdr(a);renderTick();extAlert(a);if(++tkN%6===0){renderDetail()}}
+ if(!TK.sim){minRec(a.feed||a.sym,p,t);a.price=p;a.hist[a.hist.length-1]=p;S.assets.forEach(x=>{if(x!==a&&x.sym===a.sym&&x.cls===a.cls){x.price=p;x.hist[x.hist.length-1]=p}})}hdr(a);renderTick();extAlert(a);if(++tkN%6===0){renderDetail()}}
 function bridge(p0,p1,n,step){const w=[0];for(let i=1;i<n;i++)w.push(w[i-1]+gauss(Math.random)*step);const end=Math.log(p1/p0),adj=end-w[n-1];return w.map((x,i)=>p0*Math.exp(x+adj*i/Math.max(1,n-1)))}
 function seedTicks(a,step){const now=Date.now(),se=session().s,vol=()=>Math.round(1+Math.random()*400);let out=[];
  const add=(ps,t0,dt,s,vf)=>ps.forEach((p,i)=>out.push({p,v:Math.max(1,Math.round(vol()*(vf||1))),t:t0+i*dt,s}));
@@ -1340,14 +1344,35 @@ function renderTax(){if(!$('#taxg'))return;const c=taxCfg(),R=realized(),base=fe
 $('#trl').onclick=e=>{const b=e.target.closest('[data-trdel]');if(!b)return;S.trades=(S.trades||[]).filter(t=>t.id!==b.dataset.trdel);save();renderTax()};
 
 
+// ---- minute-by-minute tracker (real quotes only, never simulated ticks) ----
+var IN_CLAUDE=!(location.protocol==='https:'&&!/claude|anthropic|usercontent/.test(location.hostname));
+var MIN=(()=>{try{const m=JSON.parse(localStorage.getItem('mdesk.min')||'null');if(m&&typeof m.d==='string'&&m.r&&typeof m.r==='object')return m}catch(e){}return{d:'',r:{},pv:[]}})(),minDirty=false,lastLive=0,liveErr=0;
+function minRec(sym,p,t){if(!(p>0))return;t=t||Date.now();const d=etNow(new Date(t)).ds;if(d!==etNow().ds)return;if(MIN.d!==d)MIN={d,r:{},pv:[]};
+ const L=MIN.r[sym]=MIN.r[sym]||[],m=Math.floor(t/6e4);if(L.length&&L[L.length-1][0]===m)L[L.length-1][1]=p;else if(!L.length||m>L[L.length-1][0])L.push([m,p]);if(L.length>1000)L.shift();minDirty=true}
+function minPV(){if(MIN.d!==etNow().ds)return;const v=S.assets.filter(a=>a.cls!=='Cash'&&INTRA(a)).reduce((s,a)=>s+a.q*a.price,0);if(!(v>0))return;const m=Math.floor(Date.now()/6e4),P=MIN.pv;if(P.length&&P[P.length-1][0]===m)P[P.length-1][1]=v;else P.push([m,v]);if(P.length>1000)P.shift();minDirty=true}
+function minSave(){if(!minDirty)return;minDirty=false;try{localStorage.setItem('mdesk.min',JSON.stringify(MIN))}catch(e){}}
+function minAt(L,m){for(let i=L.length-1;i>=0;i--)if(L[i][0]<=m)return L[i][1];return null}
+function minLine(P,w,h,col){if(!P||P.length<2)return'';const v=P.map(x=>x[1]),mn=Math.min(...v),mx=Math.max(...v),sp=mx-mn||1,t0=P[0][0],t1=P[P.length-1][0]||t0+1;
+ return`<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" style="width:100%;height:${h}px;display:block" aria-hidden="true"><path d="${P.map((x,i)=>(i?'L':'M')+((x[0]-t0)/Math.max(1,t1-t0)*w).toFixed(1)+' '+(h-2-(x[1]-mn)/sp*(h-4)).toFixed(1)).join('')}" fill="none" stroke="${col}" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>`}
+function renderMin(){const el=$('#minb');if(!el)return;const now=Math.floor(Date.now()/6e4),se=session(),H=[...new Map(S.assets.filter(a=>a.cls!=='Cash'&&a.feed!=='-').map(a=>[a.feed||a.sym,a])).values()];
+ const st=live?(Date.now()-lastLive<90e3?`<span class="dot on"></span> Live · Finnhub · updated ${Math.max(0,Math.round((Date.now()-lastLive)/1e3))}s ago`:`<span class="dot ext"></span> Live feed reconnecting…`):`<span class="dot"></span> Not live · prices update about hourly${IN_CLAUDE?' (this Claude version can’t reach price services)':' · tap Live feeds and add a free Finnhub key for minute-by-minute prices'}`;
+ const P=MIN.d===etNow().ds?MIN.pv:[],p0=P.length?P[0][1]:0,p1=P.length?P[P.length-1][1]:0;
+ const rows=H.map(a=>{const k=a.feed||a.sym,L=(MIN.d===etNow().ds&&MIN.r[k])||[],last=L.length?L[L.length-1]:null,lp=last?last[1]:a.price,ch=(n)=>{const b=minAt(L,(last?last[0]:now)-n);return b?lp/b-1:null},f=v=>v==null?'<span class="note">—</span>':`<span class="${pc(v)}">${esc(pct(v))}</span>`,dc=a.prev?lp/a.prev-1:null;const lastDay=!L.length&&(!INTRA(a)||a.qs==='close'||!a.qt);
+  return`<tr><td><a href="#asset-${slug(a.id)}" style="color:var(--ink)"><b>${esc(a.sym)}</b></a><small>${last?esc(new Date(last[0]*6e4).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})):a.qt?esc(quoteNote(a).split(' · ')[0]):'no update today'}</small></td><td class="num">${esc(px(lp))}</td><td>${f(ch(1))}</td><td class="hm">${f(ch(5))}</td><td class="hm">${f(ch(15))}</td><td>${f(dc)}${lastDay&&dc!=null?'<small>last day</small>':''}</td><td class="hm" style="width:90px">${L.length>1?minLine(L,90,26,L[L.length-1][1]>=L[0][1]?'var(--up)':'var(--dn)'):''}</td></tr>`}).join('');
+ el.innerHTML=`<p class="note" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">${st}</p>
+ ${P.length>1?`<div class="rwhy" style="margin:10px 0"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><b>Stocks &amp; ETFs today</b><span class="num ${pc(p1-p0)}">${esc(money(p1,0))} · ${esc(money(p1-p0,0))} since ${esc(new Date(P[0][0]*6e4).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}))}</span></div>${minLine(P,600,90,p1>=p0?'var(--up)':'var(--dn)')}</div>`:''}
+ <table class="tht mint"><thead><tr><th>Holding</th><th>Price</th><th>1 min</th><th class="hm">5 min</th><th class="hm">15 min</th><th>Today</th><th class="hm">Today's minutes</th></tr></thead><tbody>${rows}</tbody></table>
+ <p class="note">${se.s==='closed'?'Market closed: no new minutes until pre-market opens at 4:00 AM ET. ':''}Only real quotes are recorded here, one point per minute; the moving chart on a holding's page is simulated when no live feed is connected. Mutual funds price once a day after the close.</p>`}
+setInterval(()=>{try{minPV();minSave();if(!$('#s-portfolio').hidden)renderMin()}catch(e){}},15e3);
+
 // ---- price quotes feed (Claude version + hosted app without a Finnhub key) ----
 var quoteAt=null;
 function applyQuotes(d){if(!d||typeof d.q!=='object'||!d.q)return;let n=0;
  for(const a of S.assets){if(a.cls==='Cash'||a.feed==='-')continue;const q=d.q[a.feed||a.sym];if(!q||!(+q.p>0))continue;const t=Date.parse(q.t)||0;if(a.qt&&t<a.qt)continue;
-  a.price=+q.p;a.ref=+q.p;a.qt=t;a.qs=q.s==='close'?'close':q.s==='after'?'after':q.s==='pre'?'pre':'regular';a.qsrc=typeof q.src==='string'?q.src.slice(0,40):'';if(+q.pc>0)a.prev=+q.pc;if(Array.isArray(a.hist)&&a.hist.length)a.hist[a.hist.length-1]=a.price;n++}
+  a.price=+q.p;a.ref=+q.p;a.qt=t;if(q.s!=='close')minRec(a.feed||a.sym,+q.p,t);a.qs=q.s==='close'?'close':q.s==='after'?'after':q.s==='pre'?'pre':'regular';a.qsrc=typeof q.src==='string'?q.src.slice(0,40):'';if(+q.pc>0)a.prev=+q.pc;if(Array.isArray(a.hist)&&a.hist.length)a.hist[a.hist.length-1]=a.price;n++}
  quoteAt=d.updated||quoteAt;if(n){if(TK&&TK.sim){TK.ticks=[]}save();all();if(TK)startTicks()}}
 function quoteNote(a){if(!a||!a.qt||a.cls==='Cash')return'';const t=new Date(a.qt),tm=t.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}),dy=t.toLocaleDateString('en-US',{weekday:'short'}),today=t.toDateString()===new Date().toDateString();
- return(a.qs==='close'?`Last close (${dy})`:`Price as of ${today?'':dy+' '}${tm}`)+(a.qsrc?` · ${a.qsrc}`:'')+(live?'':' · ticks between updates are simulated')}
+ if(a.qs==='live')return`Live · Finnhub · ${tm}`;return(a.qs==='close'?`Last close (${dy})`:`Price as of ${today?'':dy+' '}${tm}`)+(a.qsrc?` · ${a.qsrc}`:'')+(live?'':' · ticks between updates are simulated')}
 async function pullQuotes(){if(live)return;try{if(location.protocol==='https:'&&!/claude|anthropic|usercontent/.test(location.hostname)){const r=await fetch('quotes.json?'+Date.now(),{cache:'no-store'});if(r.ok)applyQuotes(await r.json())}}catch(e){}}
 (async()=>{try{if(window.claude&&claude.use){const db=await claude.use('db');if(db){const d=db.doc('feed/quotes');try{const s=await d.get();if(s&&s.exists)applyQuotes(s.data())}catch(e){}try{d.onSnapshot(s=>{if(s&&s.exists)applyQuotes(s.data())},()=>{})}catch(e){}}}}catch(e){}})();
 const QSNAP={"updated": "2026-12-07T17:45:00Z", "q": {"NVDA": {"p": 129.92, "pc": 138.81, "t": "2026-12-07T17:40:00Z", "s": "regular", "src": "CNBC"}, "AMZN": {"p": 256.32, "pc": 254.52, "t": "2026-12-07T16:59:00Z", "s": "regular", "src": "Yahoo Finance"}, "VTI": {"p": 359.9, "pc": 364.87, "t": "2026-12-04T21:00:00Z", "s": "close", "src": "Vanguard"}, "VXUS": {"p": 80.25, "t": "2026-12-04T21:00:00Z", "s": "close", "src": "Robinhood"}, "GPRO": {"p": 0.56, "pc": 0.5102, "t": "2026-12-04T21:00:00Z", "s": "close", "src": "Yahoo Finance"}}};setTimeout(()=>applyQuotes(QSNAP),0);pullQuotes();setInterval(pullQuotes,5*6e4);
@@ -1357,7 +1382,7 @@ function route(){const h=location.hash.slice(1)||'home';let scr=['home','portfol
  if(h.startsWith('asset-')){const a=S.assets.find(x=>'asset-'+slug(x.id)===h);if(a){sel=a.id;scr='asset'}}
  const was=!$('#s-asset').hidden;for(const s of ['home','acct','portfolio','asset','news','agent','read'])$('#s-'+s).hidden=s!==scr;
  document.querySelectorAll('.tabs a').forEach(t=>{if(t.dataset.t===(scr==='asset'?'portfolio':scr==='acct'?'home':scr==='read'?'news':scr))t.setAttribute('aria-current','page');else t.removeAttribute('aria-current')});
- if(scr==='asset'){startTicks();renderDetail();renderNews()}else if(was){stopTicks();all()}if(scr==='home'||scr==='acct')renderHome();renderSec();if(scr==='portfolio'){renderTop();renderTax()}if(scr==='read')renderReader();if(scr==='asset')renderATax();
+ if(scr==='asset'){startTicks();renderDetail();renderNews()}else if(was){stopTicks();all()}if(scr==='home'||scr==='acct')renderHome();renderSec();if(scr==='portfolio'){renderTop();renderTax();renderMin()}if(scr==='read')renderReader();if(scr==='asset')renderATax();
  window.scrollTo(0,0)}
 addEventListener('hashchange',route);
 
@@ -1444,8 +1469,9 @@ setInterval(tick,2500);setInterval(mkt,30000);
 
 // ---- live feeds (work outside Claude's viewer) ----
 const fh=async p=>{const r=await fetch('https://finnhub.io/api/v1'+p+(p.includes('?')?'&':'?')+'token='+encodeURIComponent(S.keys.fh));if(!r.ok)throw new Error('HTTP '+r.status);return r.json()};
-async function quotes(){for(const a of S.assets){if(a.cls==='Cash'||a.feed==='-')continue;try{const q=await fh('/quote?symbol='+encodeURIComponent(a.feed||a.sym));
- if(q&&q.c){if(a.src==='sim'&&!a.anch){simHist(a,q.pc||q.c);a.anch=1}a.price=q.c;a.prev=q.pc||a.prev;a.hist[a.hist.length-1]=q.c;extAlert(a)}}catch(e){}}all()}
+let qBusy=false;const fhSym=a=>a.feed||(a.cls==='Crypto'?'BINANCE:'+a.sym.toUpperCase()+'USDT':a.sym);
+async function quotes(){if(qBusy)return;qBusy=true;let ok=0,bad=0;const done=new Map();for(const a of S.assets){if(a.cls==='Cash'||a.feed==='-')continue;const k=fhSym(a);if(done.has(k)){const p=done.get(k);if(p){a.price=p.c;a.prev=p.pc||a.prev;a.hist[a.hist.length-1]=p.c}continue}try{const q=await fh('/quote?symbol='+encodeURIComponent(k));done.set(k,q&&q.c?q:null);ok++;
+ if(q&&q.c){minRec(a.feed||a.sym,q.c,q.t?q.t*1000:Date.now());a.qt=Date.now();a.qs='live';a.qsrc='Finnhub';if(a.src==='sim'&&!a.anch){simHist(a,q.pc||q.c);a.anch=1}a.price=q.c;a.prev=q.pc||a.prev;a.hist[a.hist.length-1]=q.c;extAlert(a)}}catch(e){bad++}}qBusy=false;if(ok)lastLive=Date.now();liveErr=ok?0:liveErr+1;minPV();minSave();all();if(!$('#s-portfolio').hidden)renderMin()}
 const ago=t=>{const m=Math.round((Date.now()/1000-t)/60);return m<60?m+'m ago':m<1440?Math.round(m/60)+'h ago':Math.round(m/1440)+'d ago'};
 const IMPW=/\b(fed|fomc|rate|inflation|cpi|jobs|payroll|yield|treasury|recession|tariff|earnings|guidance|downgrade|upgrade|sec|lawsuit|merger|acquisition|bankrupt|default|oil|opec|war|sanction)\b/i;
 async function liveNews(){try{const g=await fh('/news?category=general');let co=[];const a=S.assets.find(x=>x.id===sel);
@@ -1453,9 +1479,13 @@ async function liveNews(){try{const g=await fh('/news?category=general');let co=
  const L=[...co,...g.slice(0,30)];if(!L.length)return;fhNews=L.filter(n=>n.headline).map(n=>({h:n.headline,s:n.source,u:n.url,dt:n.datetime,cat:/crypto|bitcoin|ether/i.test(n.headline)?'Crypto':String(n.category||'')==='company'||n.related?'Business':'Markets',sum:typeof n.summary==='string'&&n.summary.length>30?n.summary.slice(0,400):'',rel:String(n.related||'').split(',').filter(Boolean),imp:IMPW.test(n.headline)?'h':String(n.related||'')?'m':'l'}));newsLive=true;mergeNews();renderDetail()}catch(e){}}
 $('#opent').onclick=()=>{$('#kfh').value=S.keys.fh;$('#kav').value=S.keys.av;$('#fmsg').textContent='';$('#feeds').showModal()};
 $('#fconn').onclick=async e=>{e.preventDefault();S.keys={fh:$('#kfh').value.trim(),av:$('#kav').value.trim()};save();if(!S.keys.fh){$('#fmsg').textContent='Enter a Finnhub key.';return}
- $('#fmsg').textContent='Connecting…';try{await fh('/quote?symbol=SPY');live=true;$('#fdot').className='dot on';$('#feed').textContent='Live · Finnhub';$('#fmsg').textContent='Connected.';await quotes();await liveNews();setTimeout(()=>$('#feeds').close(),600)}
+ $('#fmsg').textContent='Connecting…';try{await fh('/quote?symbol=SPY');live=true;lastLive=Date.now();$('#fdot').className='dot on';$('#feed').textContent='Live · Finnhub';$('#fmsg').textContent='Connected.';await quotes();await liveNews();setTimeout(()=>$('#feeds').close(),600)}
  catch(err){$('#fmsg').textContent=err instanceof TypeError?'This viewer blocks outside data. Download the HTML file and open it in your browser to go live.':'Finnhub refused the key ('+err.message+').'}};
-setInterval(()=>{if(live)quotes()},20000);setInterval(()=>{if(live)liveNews()},300000);
+setInterval(()=>{if(live)quotes()},20000);
+async function autoLive(){if(live||IN_CLAUDE||!S.keys||!S.keys.fh)return;try{await fh('/quote?symbol=SPY');live=true;lastLive=Date.now();$('#fdot').className='dot on';$('#feed').textContent='Live · Finnhub';await quotes();liveNews();if(TK)startTicks()}catch(e){}}
+autoLive();setInterval(()=>{if(!live)autoLive();else if(liveErr>=3){live=false;liveErr=0;$('#fdot').className='dot';$('#feed').textContent='Reconnecting…';autoLive()}},60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){if(live)quotes();else autoLive()}});
+$('#minfeed').onclick=()=>$('#opent').click();setInterval(()=>{if(live)liveNews()},300000);
 $('#avload').onclick=async()=>{const a=S.assets.find(x=>x.id===sel);$('#avload').textContent='Loading…';try{const r=await(await fetch(`https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&outputsize=compact&symbol=${encodeURIComponent(a.sym)}&apikey=${encodeURIComponent(S.keys.av)}`)).json();
  const ts=r['Time Series (Daily)'];if(!ts)throw new Error(r.Note||r.Information||'No data');const k=Object.keys(ts).sort();a.dates=k.map(d=>new Date(d+'T12:00'));a.hist=k.map(d=>+ts[d]['4. close']);a.prev=a.hist[a.hist.length-2];
  if(a.price&&k[k.length-1]!==new Date().toISOString().slice(0,10)){a.dates.push(new Date());a.hist.push(a.price);a.prev=a.hist[a.hist.length-2]}a.src='av';a.price=a.hist[a.hist.length-1];all();$('#avload').textContent='Real history loaded (100 days)'}catch(e){$('#avload').textContent='Could not load: '+String(e.message).slice(0,60)}};
