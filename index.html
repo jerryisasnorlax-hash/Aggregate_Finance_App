@@ -48,9 +48,12 @@ input,select{min-height:44px;padding:0 12px;border-radius:10px;border:1px solid 
 .tape a{color:inherit;text-decoration:none;-webkit-user-drag:none;-webkit-touch-callout:none}.tape a:hover{background:rgba(143,211,255,.08)}.tape a:focus-visible{outline:2px solid var(--sky);outline-offset:-2px}
 .ti{padding:9px 18px;font-size:14px;border-right:1px solid var(--ln)}.ti b{font-weight:600;margin-right:8px}
 .nw{padding:8px 22px;font-size:14px;color:var(--mu)}.nw b{color:var(--pk);font-weight:600;margin-right:8px}
+.spotw{cursor:default}.spot{display:flex;align-items:center;gap:10px;padding:8px max(4vw,16px);font-size:14px;color:var(--ink);min-height:40px}.spot b{color:var(--pk);font-weight:600;flex:none}.spot span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.spot em{font-style:normal;color:var(--mu);font-size:12px;flex:none}.spotbar{height:2px;width:0;background:var(--sky);opacity:.55;transition:width 1s linear}
+.feat{display:block;margin:14px 0 4px;background:var(--pn);border:1px solid var(--ln);border-radius:14px;padding:14px 16px;color:var(--ink);text-decoration:none}.feat:hover{background:var(--pn2)}.feat small{display:block;color:var(--mu);font-size:12px}.feat b{display:block;font-size:19px;line-height:1.3;margin:4px 0;font-weight:600}.feat p{margin:6px 0 0;color:var(--mu);font-size:14px;line-height:1.5}
+.rmon{border-top:1px solid var(--ln)}.rmon>summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;gap:8px}.rmon>summary small{color:var(--mu);font-weight:400}.rep{border-top:1px solid var(--ln)}.rep>summary{cursor:pointer;display:grid;grid-template-columns:88px minmax(0,1fr);gap:16px;padding:12px 0;list-style:none}.rep>summary::-webkit-details-marker{display:none}.rep summary b{display:block;font-size:16px;font-weight:600}.rep summary small{display:block;color:var(--mu);font-size:13px;margin-top:2px}.repb{padding:0 0 16px;max-width:760px}@media(max-width:520px){.rep>summary{grid-template-columns:1fr;gap:6px}.rep .imp{justify-self:start;min-width:64px}}
 </style>
 <div class="tape" aria-label="Price ticker"><div class="track" id="tape"></div></div>
-<div class="tape" aria-label="Headline ticker"><div class="track news" id="ntape"></div></div>
+<div class="tape spotw" aria-label="Featured headline, changes every 10 minutes" aria-live="polite"><a class="spot" id="ntape" href="#news"></a><div class="spotbar" id="nbar"></div></div>
 <div class="sess" id="sess" hidden role="status"><span id="sesst"></span><button id="sessx" type="button" aria-label="Dismiss">Dismiss</button></div>
 
 <style>
@@ -373,8 +376,10 @@ h3{font-weight:600;font-size:16px;margin:18px 0 4px}
 <div class="screen" id="s-news" hidden>
 <section class="band" style="background:#071d34"><div class="wrap">
  <h2>News</h2><p class="note" id="nnote"></p>
+ <a class="feat" id="nfeat" href="#news" hidden></a>
  <div class="chips" id="ncat" role="radiogroup" aria-label="News topic" style="margin-top:10px"></div>
  <ul class="news" id="news"></ul>
+ <div id="nrep"></div>
 </div></section>
 </div>
 <div class="screen" id="s-read" hidden>
@@ -1163,7 +1168,7 @@ function makeTape(tape,track,base){let x=0,v=0,last=performance.now(),hover=fals
  tape.addEventListener('click',e=>{if(supp){e.preventDefault();e.stopPropagation();supp=false}},true);
  tape.addEventListener('dragstart',e=>e.preventDefault());
  tape.addEventListener('wheel',e=>{const d=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY;if(!d)return;e.preventDefault();x-=d*(e.deltaMode===1?24:1);v=0;wrap()},{passive:false})}
-makeTape($('#tape').parentElement,$('#tape'),42);makeTape($('#ntape').parentElement,$('#ntape'),34);
+makeTape($('#tape').parentElement,$('#tape'),42);
 
 // ---- router ----
 // ---- news feed + in-app reader ----
@@ -1171,12 +1176,31 @@ function nid(n){return n.id||('n'+[...(n.u||'')+(n.h||'')].reduce((h,c)=>(h*31+c
 function nTime(n){const t=n.ts?Date.parse(n.ts):n.dt?n.dt*1000:NaN;if(!isFinite(t))return n.t||'';const m=(Date.now()-t)/6e4;return m<60?Math.max(1,Math.round(m))+'m ago':m<1440?Math.round(m/60)+'h ago':new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric'})}
 function nTs(n){return n.ts?Date.parse(n.ts)||0:n.dt?n.dt*1000:0}
 var feedNews=SNAP.slice(),fhNews=[],feedAt=null,feedSrc='built-in',ncat='All';
-function mergeNews(){const seen=new Set(),out=[];for(const n of [...(feedNews||SNAP),...(fhNews||[])]){const k=(n.h||'').toLowerCase().replace(/\W+/g,' ').slice(0,60);if(!n.h||seen.has(k))continue;seen.add(k);out.push({...n,id:nid(n),cat:n.cat||'Markets',rel:Array.isArray(n.rel)?n.rel:[]})}news=out;renderNews();if(!$('#s-read').hidden)renderReader()}
+const NSTOP=new Set('the and for with from after over into its are says said amid more than this that week as us u.s. new'.split(' '));
+function nToks(h){return new Set(String(h||'').toLowerCase().replace(/[^a-z0-9$%]+/g,' ').split(' ').filter(w=>w.length>2&&!NSTOP.has(w)))}
+function nSame(a,b){let i=0;for(const w of a)if(b.has(w))i++;return i>=3&&i/Math.max(1,Math.min(a.size,b.size))>=.55}
+function nScore(n){return String(n.sum||'').length+(Array.isArray(n.pts)?n.pts.join(' ').length*.5:0)+(n.why?60:0)+(n.imp==='h'?20:0)}
+function mergeNews(){const out=[];for(const n0 of [...(feedNews||SNAP),...(fhNews||[])]){if(!n0||!n0.h)continue;const n={...n0,id:nid(n0),cat:n0.cat||'Markets',rel:Array.isArray(n0.rel)?n0.rel:[],_t:nToks(n0.h)};const j=out.findIndex(o=>o.id===n.id||nSame(o._t,n._t));if(j<0){out.push(n);continue}if(nScore(n)>nScore(out[j]))out[j]=n}news=out;renderNews();if(!$('#s-read').hidden)renderReader()}
+function renderSpot(){const R=6e5,L=rankedNews(),el=$('#ntape'),f=$('#nfeat');if(!el)return;if(!L.length){el.innerHTML='';if(f)f.hidden=true;return}
+ const now=Date.now(),slot=Math.floor(now/R),k=slot%L.length,n=L[k],left=Math.max(1,Math.ceil(((slot+1)*R-now)/6e4));
+ el.href='#read-'+n.id;el.innerHTML=`<b>${n.imp==='h'?'HIGH':esc(n.cat.toUpperCase())}</b><span>${esc(n.h)}</span><em>${k+1}/${L.length} · next in ${left}m</em>`;
+ const b=$('#nbar');if(b)b.style.width=(100*(now%R)/R).toFixed(1)+'%';
+ if(f){f.hidden=false;f.href=el.href;f.innerHTML=`<small>Featured now · story ${k+1} of ${L.length} · next one in ${left} min</small><b>${esc(n.h)}</b><small>${esc(n.cat)} · ${esc(n.s)} · ${esc(nTime(n))}</small>${n.sum?`<p>${esc(n.sum)}</p>`:''}`}}
+setInterval(()=>{try{renderSpot()}catch(e){}},3e4);
+let reps=null,repSrc='';
+async function pullReports(){try{if(window.claude&&claude.use){const db=await claude.use('db');if(db){const s=await db.doc('feed/reports').get();if(s&&s.exists){reps=s.data();repSrc='db';renderReps();return}}}}catch(e){}
+ try{if(location.protocol==='https:'&&!/claude|anthropic|usercontent/.test(location.hostname)){const r=await fetch('news-archive/index.json?'+Date.now(),{cache:'no-store'});if(r.ok){reps=await r.json();repSrc='file';renderReps()}}}catch(e){}}
+async function repBody(r){try{if(repSrc==='db'){const db=await claude.use('db');const s=await db.doc('reports/'+r.id).get();if(s&&s.exists)return String(s.data().md||'')}else if(r.path&&!/^[a-z]+:|\.\./i.test(r.path)){const x=await fetch(r.path+'?'+Date.now(),{cache:'no-store'});if(x.ok)return await x.text()}}catch(e){}return ''}
+function mdHtml(t){let h='',ul=false;for(const l of String(t).split('\n')){const e=esc(l).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');if(/^\s*[-*] /.test(l)){if(!ul){h+='<ul class="rpts">';ul=true}h+='<li>'+e.replace(/^\s*[-*] /,'')+'</li>';continue}if(ul){h+='</ul>';ul=false}if(/^# /.test(l))continue;if(/^## /.test(l))h+='<h3>'+e.slice(3)+'</h3>';else if(/^#{3,} /.test(l))h+='<h4 style="margin:12px 0 4px">'+e.replace(/^#+ /,'')+'</h4>';else if(l.trim())h+='<p style="margin:8px 0;line-height:1.55">'+e+'</p>'}return h+(ul?'</ul>':'')}
+function renderReps(){const el=$('#nrep');if(!el)return;const R=(reps&&Array.isArray(reps.reports)?reps.reports:[]).filter(r=>r&&typeof r.id==='string'&&r.title).sort((a,b)=>String(b.start||b.id).localeCompare(String(a.start||a.id)));if(!R.length){el.innerHTML='';return}
+ const KL={daily:'Daily',weekly:'Weekly',monthly:'Monthly',yearly:'Yearly'},g={};for(const r of R){const st=String(r.start||r.id);const k=r.type==='yearly'?st.slice(0,4):st.slice(0,7);(g[k]=g[k]||[]).push(r)}
+ el.innerHTML='<h2 style="margin-top:34px">Market reports</h2><p class="note">End-of-day wrap of stocks, tech, bonds, the Fed, gold, oil and crypto, filed by month. Older days get combined into weekly, then monthly reports to save space.</p>'+Object.keys(g).sort().reverse().map((k,i)=>{const lab=/^\d{4}-\d{2}$/.test(k)?new Date(k+'-15T12:00:00').toLocaleDateString('en-US',{month:'long',year:'numeric'}):k;return`<details class="rmon"${i?'':' open'}><summary>${esc(lab)} <small>${g[k].length} report${g[k].length>1?'s':''}</small></summary>${g[k].map(r=>`<details class="rep" data-id="${esc(r.id)}"><summary><span class="imp m">${esc(KL[r.type]||'Report')}</span><span><b>${esc(r.title)}</b>${r.headline?`<small>${esc(r.headline)}</small>`:''}</span></summary><div class="repb note">Loading…</div></details>`).join('')}</details>`}).join('');
+ el.querySelectorAll('details.rep').forEach(d=>d.addEventListener('toggle',async()=>{if(!d.open||d.dataset.ld)return;d.dataset.ld=1;const t=await repBody(R.find(x=>x.id===d.dataset.id)||{});const b=d.querySelector('.repb');b.className='repb';b.innerHTML=t?mdHtml(t):'<p class="note">This report could not be loaded.</p>'}))}
 function takeFeed(d,src){if(!d||!Array.isArray(d.items)||!d.items.length)return;const ok=d.items.filter(n=>n&&typeof n.h==='string'&&(!n.u||/^https:\/\//.test(n.u)));if(!ok.length)return;
  if(d.updated&&feedAt&&Date.parse(d.updated)<=Date.parse(feedAt))return;feedNews=ok.map(n=>({...n,pts:Array.isArray(n.pts)?n.pts.filter(x=>typeof x==='string'):[],rel:Array.isArray(n.rel)?n.rel.filter(x=>typeof x==='string'):[]}));feedAt=d.updated||new Date().toISOString();feedSrc=src;mergeNews()}
 async function pullFeed(){try{if(location.protocol==='https:'&&!/claude|anthropic|usercontent/.test(location.hostname)){const r=await fetch('news.json?'+Date.now(),{cache:'no-store'});if(r.ok)takeFeed(await r.json(),'feed')}}catch(e){}}
 (async()=>{try{if(window.claude&&claude.use){const db=await claude.use('db');if(db){const d=db.doc('feed/news');try{const s=await d.get();if(s&&s.exists)takeFeed(s.data(),'feed')}catch(e){}try{d.onSnapshot(s=>{if(s&&s.exists)takeFeed(s.data(),'feed')},()=>{})}catch(e){}}}}catch(e){}})();
-mergeNews();pullFeed();setInterval(pullFeed,15*6e4);setInterval(()=>{if(!$('#s-news').hidden)renderNews()},6e4);
+mergeNews();pullFeed();setInterval(pullFeed,15*6e4);pullReports();setInterval(pullReports,30*6e4);setInterval(()=>{if(!$('#s-news').hidden)renderNews()},6e4);
 function impL(i){return i==='h'?'High':i==='m'?'Medium':'Watch'}
 function newsLi(n,meta){return`<li><span class="imp ${n.imp}">${impL(n.imp)}</span><div><a href="#read-${esc(n.id)}">${esc(n.h)}</a><div class="meta">${esc(n.cat)} · ${esc(n.s)} · ${esc(nTime(n))}${meta?n.hit.map(s=>`<span class="chip">${esc(s)}</span>`).join(''):''}</div>${n.sum?`<div class="meta" style="color:var(--ink);opacity:.85;margin-top:6px;font-size:14px;line-height:1.45">${esc(n.sum.length>170?n.sum.slice(0,n.sum.lastIndexOf(' ',165))+'…':n.sum)}</div>`:''}</div></li>`}
 function rankedNews(){const A=S.assets,rk={h:0,m:1,l:2};return news.map(n=>({...n,hit:[...new Set(A.filter(a=>rel(n,a)).map(a=>a.sym))]})).sort((x,y)=>(rk[x.imp]-rk[y.imp])||(Math.floor(nTs(y)/864e5)-Math.floor(nTs(x)/864e5))||(y.hit.length-x.hit.length))}
@@ -1186,7 +1210,7 @@ function renderNews(){const L=rankedNews(),cats=['All','Your holdings',...[...ne
  $('#news').innerHTML=F.slice(0,24).map(n=>newsLi(n,1)).join('')||'<li class="note" style="display:block">No stories in this group right now.</li>';
  $('#nnote').textContent=`Major market and economic news, not only your holdings. ${(fhNews||[]).length?'Live headlines from Finnhub plus the ':'From the '}${feedSrc==='feed'?'news desk feed, updated '+nTime({ts:feedAt}):'built-in snapshot'}. Refreshes every 15 minutes. Tap a story to read it here.`;
  const sa=S.assets.find(x=>x.id===sel),AL=sa?L.filter(n=>n.hit.includes(sa.sym)):[];$('#anews').innerHTML=AL.length?AL.slice(0,6).map(n=>newsLi(n,0)).join(''):'<li style="display:block" class="note">No recent headlines tied to this holding.</li>';
- const nt=L.slice(0,10).map(n=>`<a class="nw" href="#read-${esc(n.id)}" draggable="false"><b>${n.imp==='h'?'HIGH':esc(n.cat.toUpperCase())}</b>${esc(n.h)} <span style="color:var(--sky)">›</span></a>`).join('');$('#ntape').innerHTML=nt+nt}
+ renderSpot()}
 $('#ncat').onchange=e=>{ncat=e.target.value;renderNews()};
 let readFrom='news';addEventListener('hashchange',e=>{const o=new URL(e.oldURL).hash.slice(1);if(location.hash.startsWith('#read-')&&!o.startsWith('read-'))readFrom=o||'news'});
 $('#rback').onclick=()=>{location.hash=readFrom||'news'};
