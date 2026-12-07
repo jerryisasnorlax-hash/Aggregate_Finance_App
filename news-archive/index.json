@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:10:00Z",
+ "updated": "2026-12-07T22:05:00Z",
  "policy": {
   "budgetBytes": 5242880,
   "keepDailyDays": 7,
@@ -29,6 +29,16 @@
  },
  "reports": [
   {
+   "id": "2026-12-07",
+   "type": "daily",
+   "start": "2026-12-07",
+   "end": "2026-12-07",
+   "title": "Monday, Dec 7, 2026",
+   "headline": "Tesla and Nvidia drag Nasdaq down 1.5% as markets brace for Fed hike",
+   "path": "news-archive/2026/12/2026-12-07.md",
+   "bytes": 4551
+  },
+  {
    "id": "2026-12-06",
    "type": "daily",
    "start": "2026-12-06",
@@ -41,16 +51,16 @@
  ],
  "log": [],
  "storage": {
-  "bytes": 3406,
+  "bytes": 7957,
   "budgetBytes": 5242880,
-  "ratio": 0.00065,
+  "ratio": 0.00152,
   "tier": "Relaxed",
   "byType": {
    "daily": {
-    "count": 1,
-    "bytes": 3406
+    "count": 2,
+    "bytes": 7957
    }
   },
-  "measured": "2026-12-07T01:54:14Z"
+  "measured": "2026-12-07T21:59:21Z"
  }
 }
