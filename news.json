@@ -1,50 +1,236 @@
-{"updated":"2026-12-06T18:00:00Z","items":[
-{"id":"fed-dec9-2026","h":"Fed's final meeting of 2026 decides Wednesday whether to raise rates again","s":"Reuters","u":"https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets","ts":"2026-12-04T22:00:00Z","imp":"h","cat":"Economy","rel":["VTI","FACGX","PRHCX","WAGA","VXUS"],
- "sum":"The Federal Reserve meets December 8–9 and announces its decision Wednesday afternoon. After lifting its benchmark rate in September for the first time in three years, it held at 3.75%–4% in October. Some forecasters expect another quarter-point hike to 4%–4.25%, though Friday's weak jobs data trimmed those bets.",
- "pts":["Decision Wednesday, December 9, followed by the chair's press conference","A hawkish outlook could bring back the swings stocks saw in recent weeks","Consumer price inflation (CPI) data follows on Thursday"],
- "why":"Higher rates usually weigh on bond funds and richly valued growth stocks, and push savings yields up."},
-{"id":"ai-selloff-dec4-2026","h":"AI stocks sink Friday and wipe out Wall Street's gains for the week","s":"AP","u":"https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/","ts":"2026-12-04T21:30:00Z","imp":"h","cat":"Markets","rel":["NVDA","VTI","FACGX","QQQ"],
- "sum":"Nvidia and other AI names fell hard on Friday. The S&P 500 lost 1.5% to 7,297, the Nasdaq dropped 2.4% to 24,187 and the Dow gave up 0.8% to 50,761. More S&P stocks rose than fell, so the damage was concentrated in big tech. Reuters linked Nvidia's slide to a report that the company is delaying its quarterly filing.",
- "pts":["Technology was the worst of the 11 S&P sectors, down about 3.8%","The VIX volatility gauge jumped about 17% to 21.7","The S&P 500 is still up about 6.6% for 2026"],
- "why":"Broad US stock funds hold large weights in the biggest AI companies, so they feel these drops even when most stocks are up."},
-{"id":"jobs-nov-2026","h":"US employers cut 6,000 jobs in November, far short of forecasts","s":"AP","u":"https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/","ts":"2026-12-04T13:30:00Z","imp":"h","cat":"Economy","rel":["PRHCX","WAGA"],
- "sum":"Payrolls shrank by 6,000 last month, while economists had expected a gain of about 90,000. Treasury yields eased after the report and traders pulled back on bets that the Fed will keep raising rates. Oil prices fell too.",
- "pts":["Weaker hiring lowers the odds of further rate hikes","Lower yields help bond prices"],
- "why":"A cooling job market can lead the Fed to pause, which tends to support bonds; it can also signal slower company earnings."},
-{"id":"week-ahead-dec7-2026","h":"Week ahead: Fed decision, CPI inflation, and Adobe, Broadcom and Costco earnings","s":"Finviz","u":"https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings","ts":"2026-12-06T15:00:00Z","imp":"m","cat":"Markets","rel":["AVGO","COST","ADBE"],
- "sum":"Monday brings consumer credit figures. Tuesday has small-business optimism, trade data and the start of the Fed meeting. Wednesday brings existing home sales and the rate decision, and Thursday has CPI and weekly jobless claims. Adobe reports Wednesday after the close; Broadcom and Costco report Thursday after the close.",
- "pts":["No major economic reports on Friday","Earnings also from MongoDB (Monday) and GameStop (Tuesday)"],
- "why":"Inflation data and the Fed decision on back-to-back days can move both stocks and bonds sharply."},
-{"id":"anthropic-ndx-2026","h":"Anthropic set to join the Nasdaq 100 in December reshuffle","s":"Bloomberg via Swissinfo","u":"https://www.swissinfo.ch/eng/stocks-fall%2c-bonds-climb-on-weak-jobs-data%3a-markets-wrap/92485213","ts":"2026-12-04T16:10:00Z","imp":"m","cat":"Tech","rel":["QQQ"],
- "sum":"Anthropic is poised to be added to the Nasdaq 100 in the index's regular December rebalance. Funds that track the index would then need to buy the shares, which can mean a large wave of passive buying.",
- "pts":["Index additions force tracking funds to buy","Other members' weights shrink slightly to make room"],
- "why":"If you own a Nasdaq 100 fund, its mix will shift a little toward the new member."},
-{"id":"oecd-2026","h":"OECD raises 2026 global growth forecast to 3.2%","s":"Asharq Al-Awsat","u":"https://english.aawsat.com/node/5349056","ts":"2026-12-03T12:00:00Z","imp":"l","cat":"World","rel":["VXUS"],
- "sum":"The OECD lifted its estimate of world economic growth for 2026 to 3.2%, even with the energy price shock weighing on many economies.",
- "pts":["Upgrade comes despite high energy prices"],
- "why":"A firmer global outlook generally supports international stock funds."},
-{"id":"commod-dec4-2026","h":"Gold rises 1.2% to about $3,817 while oil slips to $83","s":"StockMarketWatch","u":"https://stockmarketwatch.com/digest/2026-12-04","ts":"2026-12-04T22:00:00Z","imp":"l","cat":"Commodities","rel":[],
- "sum":"Gold gained about 1.2% on Friday as stocks fell, and West Texas crude dropped about 1.5% to near $83 a barrel after the weak jobs report.",
- "pts":["Gold often rises when investors seek safety","Oil had spiked earlier in the week on shipping attacks near Hormuz"],
- "why":"Lower oil eases inflation pressure, which matters for the Fed's next move."},
-{"id":"tesla-spacex-2026","h":"Tesla–SpaceX merger meant to boost Musk's AI and robotics plans","s":"RTTNews","u":"https://www.rttnews.com/content/business.aspx?id=56274","ts":"2026-12-01T21:49:00Z","imp":"m","cat":"Business","rel":["TSLA"],
- "sum":"A planned combination of Tesla and SpaceX is being pitched as a way to strengthen Elon Musk's artificial-intelligence and robotics ambitions.",
- "pts":["Deal details and approvals still to come"],
- "why":"Tesla is a large weight in many US stock funds, so big changes there ripple into index funds."},
-{"id":"btc-low-dec3-2026","h":"Bitcoin falls to a two-year low as crypto-linked shares slide","s":"Capp Notes","u":"https://cappnotes.substack.com/p/closing-look-thursday-december-3","ts":"2026-12-03T21:00:00Z","imp":"m","cat":"Crypto","rel":["BTC"],
- "sum":"Bitcoin dropped to its weakest level in roughly two years on Thursday after US agencies warned that AI-driven breakthroughs could weaken encryption in use today. Shares of crypto-related companies fell with it.",
- "pts":["The encryption warning hit crypto sentiment","Cybersecurity stocks rose on the same news"],
- "why":"Crypto prices trade around the clock, so moves can continue over the weekend."},
-{"id":"kalshi-ca-2026","h":"California sues Kalshi, alleging it enables illegal sports betting","s":"RTTNews","u":"https://www.rttnews.com/list/quick-facts.aspx?Id=1256319&SM=1","ts":"2026-12-03T21:28:00Z","imp":"l","cat":"Business","rel":[],
- "sum":"California's state government filed suit against prediction-market operator Kalshi, claiming its sports contracts amount to unlawful betting.",
- "pts":["Part of a wider fight over prediction markets"],
- "why":"Mostly a regulatory story; limited direct effect on broad funds."},
-{"id":"apple-optis-2026","h":"Apple wins UK Supreme Court appeal in $502 million Optis patent fight","s":"RTTNews","u":"https://www.rttnews.com/content/business.aspx?id=56274","ts":"2026-12-03T19:23:00Z","imp":"l","cat":"Tech","rel":["AAPL"],
- "sum":"The UK's top court sided with Apple in its appeal over a roughly $502 million award tied to Optis wireless patents.",
- "pts":["Removes a large potential payment for Apple"],
- "why":"Small for Apple's size, but a legal win for one of the biggest index weights."},
-{"id":"dg-q3-2026","h":"Dollar General raises its outlook, but shares fall 5%","s":"RTTNews","u":"https://www.rttnews.com/content/business.aspx?id=56274","ts":"2026-12-03T12:28:00Z","imp":"l","cat":"Business","rel":["DG"],
- "sum":"The discount retailer lifted its full-year 2026 forecast after higher third-quarter profit and sales, yet the stock still dropped about 5%.",
- "pts":["Investors had expected even more"],
- "why":"A read on how lower-income shoppers are spending heading into the holidays."}
-]}
+{
+ "updated": "2026-12-07T00:40:00Z",
+ "items": [
+  {
+   "id": "stocks-ai-selloff-dec4",
+   "h": "AI chip rout drags Nasdaq down 2.4% Friday, erasing much of the week's gains",
+   "s": "AP",
+   "u": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/",
+   "ts": "2026-12-04T21:15:00Z",
+   "imp": "h",
+   "cat": "Markets",
+   "rel": [
+    "VTI",
+    "NVDA",
+    "AVGO",
+    "AMD",
+    "FACGX"
+   ],
+   "sum": "US stocks slid Friday as chipmakers and other AI names sold off hard. The S&P 500 lost about 1.5% to near 7,297, the Dow shed roughly 400 points to about 50,761, and the Nasdaq fell 2.4% to around 24,187. The 10-year Treasury yield slipped to about 5.01% after a weak jobs report.",
+   "pts": [
+    "Nvidia, Broadcom and AMD each fell roughly 8%; CoreWeave lost about 12%",
+    "Most stocks outside tech actually rose",
+    "10-year yield eased from about 5.07% to 5.01%"
+   ],
+   "why": "Tech-heavy holdings like NVDA, VTI and growth funds took the brunt, while lower yields gave bond funds a lift."
+  },
+  {
+   "id": "jobs-nov-2026",
+   "h": "US payrolls unexpectedly shrink by 6,000 in November; jobless rate dips to 4.0%",
+   "s": "StockAnalysis",
+   "u": "https://stockanalysis.com/news/us-jobs-report-november-2026/",
+   "ts": "2026-12-04T13:30:00Z",
+   "imp": "h",
+   "cat": "Economy",
+   "rel": [
+    "VTI",
+    "BND",
+    "VXUS"
+   ],
+   "sum": "Employers cut a net 6,000 jobs in November, far below forecasts for a gain of roughly 86,000 to 90,000. The unemployment rate fell to 4.0% from 4.1%, but mainly because the labor force shrank. Wage growth cooled to 0.2% for the month and 3.0% over the year, and the prior two months were revised down by a combined 78,000.",
+   "pts": [
+    "September revised to +3K, October to +144K",
+    "Health care and manufacturing added jobs; transportation and warehousing cut",
+    "Softer wages ease some inflation pressure"
+   ],
+   "why": "A cooling job market could temper how far the Fed tightens, which matters for both bond yields and stock valuations."
+  },
+  {
+   "id": "openai-revenue-miss-report",
+   "h": "Report that OpenAI trails its sales goal sparks global AI stock selloff",
+   "s": "WinBuzzer",
+   "u": "https://winbuzzer.com/2026/12/04/ai-stocks-fall-as-openai-reportedly-trails-revenue-target-xcxwbn/",
+   "ts": "2026-12-04T12:00:00Z",
+   "imp": "h",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AVGO",
+    "AMD",
+    "ORCL",
+    "CRWV"
+   ],
+   "sum": "A Wall Street Journal report said OpenAI finished November at about a $50 billion annual revenue pace, close to 20% under its internal fourth-quarter goal. The news hit AI suppliers worldwide: SoftBank swung from a big gain to a 7% loss in Tokyo and Korea's Kospi fell about 5%. US chip and cloud names followed lower.",
+   "pts": [
+    "Samsung and SK Hynix dropped about 6%",
+    "Revived doubts about the payoff from huge AI spending",
+    "Nvidia has financial exposure to OpenAI data-center commitments"
+   ],
+   "why": "Questions about AI revenue directly threaten the spending that drives NVDA and AMZN's cloud business."
+  },
+  {
+   "id": "fed-dec9-hike-priced",
+   "h": "Markets fully price a quarter-point Fed hike at Wednesday's decision",
+   "s": "Newsquawk",
+   "u": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---4th-december-2026",
+   "ts": "2026-12-04T15:20:00Z",
+   "imp": "h",
+   "cat": "Economy",
+   "rel": [
+    "BND",
+    "VTI",
+    "VXUS"
+   ],
+   "sum": "The Fed's final meeting of the year runs December 8-9, with the decision due Wednesday at 2 p.m. ET. Futures traders fully expect a 25 basis point increase, while odds of a larger half-point move fell to about 5% after the weak jobs data. November CPI follows on Thursday.",
+   "pts": [
+    "Decision Wed Dec 9, 2:00 PM ET",
+    "Half-point hike odds dropped from about 12.5% to 5%",
+    "CPI report Thu Dec 10 at 8:30 AM ET"
+   ],
+   "why": "Another hike would keep yields elevated, pressuring bond fund prices and richly valued growth stocks."
+  },
+  {
+   "id": "gold-rebounds-jobs",
+   "h": "Gold rallies toward $3,800 as weak payrolls pull yields and the dollar lower",
+   "s": "Kitco",
+   "u": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
+   "ts": "2026-12-04T22:00:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "GLD",
+    "SLV"
+   ],
+   "sum": "Spot gold climbed about 1.6% to near $3,793 an ounce late Friday after briefly dipping below $3,650 earlier in the day. Silver rose about 1% to roughly $46. A softer jobs picture pushed down Treasury yields and the dollar, supporting precious metals.",
+   "pts": [
+    "Gold up roughly $61 on the day",
+    "Silver near $46.24",
+    "Falling yields reduce the cost of holding non-yielding metals"
+   ],
+   "why": "Gold's bounce signals investors hedging against slower growth and policy uncertainty."
+  },
+  {
+   "id": "bitcoin-slide-dec4",
+   "h": "Bitcoin drops near $51,000, down about a third in a month",
+   "s": "Fortune",
+   "u": "https://fortune.com/article/price-of-bitcoin-12-04-2026/",
+   "ts": "2026-12-04T11:15:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "ETH"
+   ],
+   "sum": "Bitcoin traded around $51,156 early Friday, down more than 3% in a day and about 34% from a month earlier. It is roughly 44% below its level a year ago, and its market value has shrunk to about $1.33 trillion. Ether was near $1,565.",
+   "pts": [
+    "Down about $1,700 from the prior day",
+    "Earlier in the week it hit a one-year low",
+    "Risk-off mood across AI and crypto assets"
+   ],
+   "why": "BTC holders face a deep drawdown as speculative assets sell off alongside AI stocks."
+  },
+  {
+   "id": "huang-senate-china-chips",
+   "h": "Nvidia's Huang tells Senate his chips are being smuggled into China",
+   "s": "NPR via OPB",
+   "u": "https://www.opb.org/article/2026/12/03/four-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony/",
+   "ts": "2026-12-03T22:00:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA"
+   ],
+   "sum": "Testifying before the Senate Banking Committee, Nvidia CEO Jensen Huang acknowledged he believes the company's chips are reaching China through smuggling, a shift from earlier denials. Senators pressed for subpoenas of Nvidia's board and the Commerce Secretary. Huang also addressed a personal conduct issue tied to his brief November resignation before reinstatement.",
+   "pts": [
+    "Justice Department subpoenas reported; Nvidia not seen as a target",
+    "Lawmakers question export-control enforcement",
+    "A separate report said Nvidia may delay its quarterly 10-Q filing"
+   ],
+   "why": "Regulatory and governance scrutiny adds headline risk for NVDA on top of AI demand worries."
+  },
+  {
+   "id": "hormuz-attacks-intensify",
+   "h": "Iran steps up attacks on Hormuz shipping as US-Iran deal unravels",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+   "ts": "2026-12-04T12:00:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "USO",
+    "XLE"
+   ],
+   "sum": "Iran has escalated strikes on vessels crossing the Strait of Hormuz without its permission, including a tanker hit by a mine and an LNG carrier struck by a projectile this week. Maritime authorities count at least 150 attacks on commercial ships during the conflict. Weekly crossings fell about 18% in late November as rival US and Iranian blockades persist.",
+   "pts": [
+    "Iran says the strait stays closed until its conditions are met",
+    "June US-Iran framework has collapsed",
+    "Shipping traffic through the chokepoint keeps falling"
+   ],
+   "why": "Disruption in a key oil corridor keeps an energy-price risk premium in global markets."
+  },
+  {
+   "id": "oil-us-output-record",
+   "h": "Oil slips as US crude production hits a sixth straight weekly record",
+   "s": "Nation Thailand",
+   "u": "https://www.nationthailand.com/news/world/40074244",
+   "ts": "2026-12-04T06:00:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "USO",
+    "XLE"
+   ],
+   "sum": "Brent fell 2.5% to about $92.94 on Wednesday and WTI dropped 3% to roughly $84.36 after US output reached a record 14.09 million barrels a day. US commercial stockpiles rose by 3.3 million barrels. Prices eased further Friday, with Brent settling near $91.63.",
+   "pts": [
+    "WTI settled near $83.15 Friday",
+    "Strategic Petroleum Reserve at its lowest since 1982",
+    "Record US supply offsets Middle East disruption"
+   ],
+   "why": "Softer oil helps the inflation outlook, though prices remain elevated by historical standards."
+  },
+  {
+   "id": "europe-ecb-hawkish-dec4",
+   "h": "European stocks edge higher as ECB officials keep the door open to more hikes",
+   "s": "Newsquawk",
+   "u": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---4th-december-2026",
+   "ts": "2026-12-04T16:40:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VXUS",
+    "FTSE",
+    "DAX"
+   ],
+   "sum": "Most European indexes closed modestly higher Friday, with the DAX up about 0.4% and the FTSE 100 up roughly 0.5%, while France's CAC 40 dipped. ECB policymakers signaled that inflation remains too high and another rate increase is possible. Chip names like ASML and Infineon lagged amid the AI selloff.",
+   "pts": [
+    "DAX near 25,917; FTSE 100 near 10,976",
+    "ECB's Nagel and Radev sound hawkish",
+    "Infineon fell about 3.6%"
+   ],
+   "why": "International funds like VXUS held up better than US tech, but rising eurozone rates are a headwind."
+  },
+  {
+   "id": "earnings-week-dec7",
+   "h": "Broadcom, Adobe and Costco headline a busy earnings week around the Fed",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026",
+   "ts": "2026-12-04T09:54:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "AVGO",
+    "ADBE",
+    "COST",
+    "SNPS",
+    "LULU"
+   ],
+   "sum": "About 30 large companies report next week. Broadcom and Adobe release results Wednesday after the close, the same day as the Fed decision, and Costco reports Thursday. Synopsys, Lululemon and AutoZone report Tuesday, and Toll Brothers kicks things off Monday.",
+   "pts": [
+    "Broadcom expected to post sharply higher profit on AI demand",
+    "Adobe reports under a new CEO",
+    "Costco's November sales grew about 12.7%"
+   ],
+   "why": "Broadcom's results will be a key read on AI chip demand right after the OpenAI scare."
+  }
+ ]
+}
