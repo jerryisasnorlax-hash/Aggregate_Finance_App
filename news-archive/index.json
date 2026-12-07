@@ -1,3 +1,56 @@
-{"updated":"2026-12-07T01:10:00Z","policy":"Daily reports kept 30 days, then merged into weekly; weekly kept 6 months, then merged into monthly; monthly kept 3 years, then merged into yearly. Merge earlier if news-archive exceeds 5 MB.","reports":[
-{"id":"2026-12-06","type":"daily","start":"2026-12-06","end":"2026-12-06","title":"Sunday, Dec 6, 2026 (weekend wrap)","headline":"AI selloff and a surprise jobs drop end the week; Fed decision Wednesday","path":"news-archive/2026/12/2026-12-06.md"}
-]}
+{
+ "updated": "2026-12-07T01:10:00Z",
+ "policy": {
+  "budgetBytes": 5242880,
+  "keepDailyDays": 7,
+  "tiers": [
+   {
+    "name": "Relaxed",
+    "upTo": 0.5,
+    "d2w": 30,
+    "w2m": 182,
+    "m2y": 1095
+   },
+   {
+    "name": "Tight",
+    "upTo": 0.8,
+    "d2w": 14,
+    "w2m": 91,
+    "m2y": 730
+   },
+   {
+    "name": "Urgent",
+    "upTo": 1000000000.0,
+    "d2w": 7,
+    "w2m": 31,
+    "m2y": 365
+   }
+  ]
+ },
+ "reports": [
+  {
+   "id": "2026-12-06",
+   "type": "daily",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "title": "Sunday, Dec 6, 2026 (weekend wrap)",
+   "headline": "AI selloff and a surprise jobs drop end the week; Fed decision Wednesday",
+   "path": "news-archive/2026/12/2026-12-06.md",
+   "bytes": 3406
+  }
+ ],
+ "log": [],
+ "storage": {
+  "bytes": 3406,
+  "budgetBytes": 5242880,
+  "ratio": 0.00065,
+  "tier": "Relaxed",
+  "byType": {
+   "daily": {
+    "count": 1,
+    "bytes": 3406
+   }
+  },
+  "measured": "2026-12-07T01:54:14Z"
+ }
+}
