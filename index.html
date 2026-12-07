@@ -568,7 +568,7 @@ function renderRows(){const HA=S.accounts.filter(isHold);if(HA.length&&hf!=='all
  return`<a class="hr" role="listitem" href="#asset-${slug(a.id)}"><span class="hn"><b>${esc(a.sym)}${extInfo(a)?`<span class="xh">${extInfo(a).se.s==='after'?'After hours':'Pre-market'}</span>`:a.cls==='Crypto'?'<span class="xh c">24/7</span>':''}</b><small>${S.accounts.filter(isHold).length>1&&hf==='all'?esc(S.accounts.find(z=>z.id===a.acct)?.name||'')+' · ':''}${extInfo(a)&&Math.abs(extInfo(a).ch)>=5e-5?`<span class="${pc(extInfo(a).ch)}">${esc(pct(extInfo(a).ch))}</span> ${extInfo(a).se.s==='after'?'since close':'pre-market'} · `:''}${esc(a.name||a.cls)}</small></span>${a.cls==='Cash'?'<span class="sp"></span>':spark(a)}<span class="hv"><b>${esc(px(a.price))}</b><small>${esc(money(a.price*a.q,0))} · <span class="${pc(pl)}">${esc(money(pl,0))}</span></small></span><span class="dp ${pc(ch)}">${esc(pct(ch))}</span></a>`}).join('')||'<p class="note">No assets yet — tap + Add asset.</p>'}
 const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-');
 $('#hacc').onchange=e=>{hf=e.target.value;renderRows()};
-function hdr(a){const ch=a.price-a.prev,el=$('#apx');el.textContent=px(a.price);{const x=extInfo(a),se=session(),ae=$('#aext');if(x){ae.hidden=false;ae.innerHTML=`<b>${x.se.s==='after'?'After-hours':'Pre-market'} trading</b> · ${x.se.s==='after'?'closed at':'prev close'} ${esc(px(x.base))} · now <span class="${pc(x.ch)}">${esc(pct(x.ch))}</span>`}else if((se.s==='after'||se.s==='pre')&&a.cls!=='Crypto'){ae.hidden=false;ae.textContent=`${a.cls==='Cash'?'Cash':a.cls+'s'} don’t trade outside regular hours`}else if(a.cls==='Crypto'){ae.hidden=false;ae.textContent='Crypto trades 24/7'}else ae.hidden=true}
+function hdr(a){const ch=a.price-a.prev,el=$('#apx');el.textContent=px(a.price);{const x=extInfo(a),se=session(),ae=$('#aext');if(x){ae.hidden=false;ae.innerHTML=`<b>${x.se.s==='after'?'After-hours':'Pre-market'} trading</b> · ${x.se.s==='after'?'closed at':'prev close'} ${esc(px(x.base))} · now <span class="${pc(x.ch)}">${esc(pct(x.ch))}</span>`}else if((se.s==='after'||se.s==='pre')&&a.cls!=='Crypto'){ae.hidden=false;ae.textContent=`${a.cls==='Cash'?'Cash':a.cls+'s'} don’t trade outside regular hours`}else if(a.cls==='Crypto'){ae.hidden=false;ae.textContent='Crypto trades 24/7'}else ae.hidden=true;const qn=typeof quoteNote==='function'?quoteNote(a):'';if(qn){if(ae.hidden){ae.hidden=false;ae.textContent=qn}else ae.append(' · '+qn)}}
  if(a._lp!=null&&a.price!==a._lp){el.classList.remove('fu','fd');void el.offsetWidth;el.classList.add(a.price>a._lp?'fu':'fd');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('fu','fd'),450)}a._lp=a.price;
  $('#achg').innerHTML=`<span class="${pc(ch)}">${ch>0?'+':''}${esc(money(ch,a.price<10?4:2))} (${esc(pct(a.prev?ch/a.prev:0))})</span> <span class="note">today</span>`;
  const pk=P||port(),val=a.q*a.price,day=a.q*ch,tot=a.q*(a.price-a.cost),c=(l,v,k)=>`<div><span>${l}</span><strong class="${k||''}">${esc(v)}</strong></div>`;
@@ -603,7 +603,7 @@ function lastRegularTs(){let t=Date.now();if(session(new Date(t)).s==='regular')
 let TK=null,tkT=null,ws=null,tkN=0;
 function pushTick(p,v,t,s){if(!TK||!(p>0))return;const a=TK.a,L=TK.ticks,prev=L.length?L[L.length-1].p:p,d=p>prev?1:p<prev?-1:0;s=s||tickSess(a,t);
  L.push({p,v,t,d,s});if(L.length>180)L.shift();
- a.price=p;a.hist[a.hist.length-1]=p;S.assets.forEach(x=>{if(x!==a&&x.sym===a.sym&&x.cls===a.cls){x.price=p;x.hist[x.hist.length-1]=p}});hdr(a);renderTick();extAlert(a);if(++tkN%6===0){renderDetail()}}
+ if(!TK.sim){a.price=p;a.hist[a.hist.length-1]=p;S.assets.forEach(x=>{if(x!==a&&x.sym===a.sym&&x.cls===a.cls){x.price=p;x.hist[x.hist.length-1]=p}})}hdr(a);renderTick();extAlert(a);if(++tkN%6===0){renderDetail()}}
 function bridge(p0,p1,n,step){const w=[0];for(let i=1;i<n;i++)w.push(w[i-1]+gauss(Math.random)*step);const end=Math.log(p1/p0),adj=end-w[n-1];return w.map((x,i)=>p0*Math.exp(x+adj*i/Math.max(1,n-1)))}
 function seedTicks(a,step){const now=Date.now(),se=session().s,vol=()=>Math.round(1+Math.random()*400);let out=[];
  const add=(ps,t0,dt,s,vf)=>ps.forEach((p,i)=>out.push({p,v:Math.max(1,Math.round(vol()*(vf||1))),t:t0+i*dt,s}));
@@ -618,7 +618,7 @@ function seedTicks(a,step){const now=Date.now(),se=session().s,vol=()=>Math.roun
 function startSim(){if(tkT||!TK)return;const a=TK.a,step=Math.max(par(a).sig,.004)/Math.sqrt(390*60)*2.5;
  if(!TK.ticks.length)TK.ticks=seedTicks(a,step);TK.sim=true;
  const go=()=>{const s=tickSess(a,Date.now());if(s==='closed'){TK.frozen=true;renderTick();tkT=setTimeout(go,60000);return}TK.frozen=false;
-  const L=TK.ticks,last=L[L.length-1].p;pushTick(last*Math.exp(gauss(Math.random)*step*(isX(s)?1.4:1)),Math.round((1+Math.random()*400)*(isX(s)?.3:1)),Date.now(),s);
+  const L=TK.ticks,last=L[L.length-1].p,ref=a.price||last,nx=last*Math.exp(gauss(Math.random)*step*(isX(s)?1.4:1));pushTick(Math.min(ref*1.003,Math.max(ref*.997,ref+(nx-ref)*.96)),Math.round((1+Math.random()*400)*(isX(s)?.3:1)),Date.now(),s);
   tkT=setTimeout(go,(600+Math.random()*900)*(isX(s)?2.5:1))};
  if(EXT(a)&&session().s==='closed'){TK.frozen=true;tkT=setTimeout(go,60000)}else tkT=setTimeout(go,700)}
 function startTicks(){stopTicks();const a=S.assets.find(x=>x.id===sel);if(!a)return;
@@ -1339,6 +1339,18 @@ function renderTax(){if(!$('#taxg'))return;const c=taxCfg(),R=realized(),base=fe
  const T=(S.trades||[]).slice(0,15);$('#trl').innerHTML=T.length?T.map(t=>`<li><span><b>${t.side==='buy'?'Bought':'Sold'} ${esc(String(+(+t.q).toFixed(6)))} ${esc(t.sym)}</b> @ ${esc(px(t.px))}</span><span class="num ${t.side==='sell'?pc(t.gain):''}">${t.side==='sell'?esc(money(t.gain,0)):esc(money(-t.amt,0))}</span><small>${esc(fmtDY(t.d))} · ${esc(S.accounts.find(z=>z.id===t.acct)?.name||'')}${t.side==='sell'?` · ${t.ret?'retirement account, no tax':(t.term==='L'?'long-term':'short-term')+' · est. tax '+money(t.tax||0,0)}`:''}${t.fee?` · fees ${money(t.fee,2)}`:''} · <button type="button" class="ed" data-trdel="${esc(t.id)}" title="Deletes this entry from the list; your holdings stay as they are" style="min-height:28px;padding:0 8px;font-size:12px">Delete entry</button></small></li>`).join(''):'<li class="note" style="display:block">No trades recorded yet. Open a holding and tap Buy or Sell.</li>'}
 $('#trl').onclick=e=>{const b=e.target.closest('[data-trdel]');if(!b)return;S.trades=(S.trades||[]).filter(t=>t.id!==b.dataset.trdel);save();renderTax()};
 
+
+// ---- price quotes feed (Claude version + hosted app without a Finnhub key) ----
+var quoteAt=null;
+function applyQuotes(d){if(!d||typeof d.q!=='object'||!d.q)return;let n=0;
+ for(const a of S.assets){if(a.cls==='Cash'||a.feed==='-')continue;const q=d.q[a.feed||a.sym];if(!q||!(+q.p>0))continue;const t=Date.parse(q.t)||0;if(a.qt&&t<a.qt)continue;
+  a.price=+q.p;a.ref=+q.p;a.qt=t;a.qs=q.s==='close'?'close':q.s==='after'?'after':q.s==='pre'?'pre':'regular';a.qsrc=typeof q.src==='string'?q.src.slice(0,40):'';if(+q.pc>0)a.prev=+q.pc;if(Array.isArray(a.hist)&&a.hist.length)a.hist[a.hist.length-1]=a.price;n++}
+ quoteAt=d.updated||quoteAt;if(n){if(TK&&TK.sim){TK.ticks=[]}save();all();if(TK)startTicks()}}
+function quoteNote(a){if(!a||!a.qt||a.cls==='Cash')return'';const t=new Date(a.qt),tm=t.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}),dy=t.toLocaleDateString('en-US',{weekday:'short'}),today=t.toDateString()===new Date().toDateString();
+ return(a.qs==='close'?`Last close (${dy})`:`Price as of ${today?'':dy+' '}${tm}`)+(a.qsrc?` · ${a.qsrc}`:'')+(live?'':' · ticks between updates are simulated')}
+async function pullQuotes(){if(live)return;try{if(location.protocol==='https:'&&!/claude|anthropic|usercontent/.test(location.hostname)){const r=await fetch('quotes.json?'+Date.now(),{cache:'no-store'});if(r.ok)applyQuotes(await r.json())}}catch(e){}}
+(async()=>{try{if(window.claude&&claude.use){const db=await claude.use('db');if(db){const d=db.doc('feed/quotes');try{const s=await d.get();if(s&&s.exists)applyQuotes(s.data())}catch(e){}try{d.onSnapshot(s=>{if(s&&s.exists)applyQuotes(s.data())},()=>{})}catch(e){}}}}catch(e){}})();
+const QSNAP={"updated": "2026-12-07T17:45:00Z", "q": {"NVDA": {"p": 129.92, "pc": 138.81, "t": "2026-12-07T17:40:00Z", "s": "regular", "src": "CNBC"}, "AMZN": {"p": 256.32, "pc": 254.52, "t": "2026-12-07T16:59:00Z", "s": "regular", "src": "Yahoo Finance"}, "VTI": {"p": 359.9, "pc": 364.87, "t": "2026-12-04T21:00:00Z", "s": "close", "src": "Vanguard"}, "VXUS": {"p": 80.25, "t": "2026-12-04T21:00:00Z", "s": "close", "src": "Robinhood"}, "GPRO": {"p": 0.56, "pc": 0.5102, "t": "2026-12-04T21:00:00Z", "s": "close", "src": "Yahoo Finance"}}};setTimeout(()=>applyQuotes(QSNAP),0);pullQuotes();setInterval(pullQuotes,5*6e4);
 function route(){const h=location.hash.slice(1)||'home';let scr=['home','portfolio','news','agent'].includes(h)?h:'home';
  if(h.startsWith('acct-')||h.startsWith('grp-')){const r=xResolve(h);if(r){XV=r;scr='acct';if(h.startsWith('grp-'))prevGrp='#'+h}}else prevGrp=null;
  if(h.startsWith('read-'))scr='read';
@@ -1427,7 +1439,7 @@ $('#csv').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const L=
  catch(err){$('#imsg').textContent='Import failed: '+err.message}e.target.value=''};
 
 let simOn=false;function tick(){if(live||!simOn)return;const m=gauss(Math.random)*MV*.08,sh={};
- S.assets.forEach(a=>{if(a.cls==='Cash')return;const {sig,b}=par(a);const k=sh[a.sym]??=Math.exp(b*m+gauss(Math.random)*sig*.06);a.price*=k;a.hist[a.hist.length-1]=a.price});all()}
+ S.assets.forEach(a=>{if(!INTRA(a))return;if(!a.ref||Math.abs(a.price/a.ref-1)>.012)a.ref=a.price;const {sig,b}=par(a);const k=sh[a.sym]??=Math.exp(b*m+gauss(Math.random)*sig*.06),r=a.ref,nx=r+(a.price*k-r)*.95;a.price=Math.min(r*1.003,Math.max(r*.997,nx));a.hist[a.hist.length-1]=a.price});all()}
 setInterval(tick,2500);setInterval(mkt,30000);
 
 // ---- live feeds (work outside Claude's viewer) ----
