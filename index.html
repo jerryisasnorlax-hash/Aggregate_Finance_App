@@ -1212,17 +1212,19 @@ function takeFeed(d,src){if(!d||!Array.isArray(d.items)||!d.items.length)return;
  feedNews=[...fresh,...(feedNews||[]).filter(n=>!ids.has(n.id)&&nTs(n)>keep)].slice(0,80);feedAt=d.updated||new Date().toISOString();feedSrc=src;
  try{localStorage.setItem('mdesk.feed',JSON.stringify({updated:feedAt,items:feedNews}))}catch(e){}mergeNews()}
 function rotLife(n){const age=(Date.now()-nTs(n))/36e5;return(n.imp==='h'?(age<12?35+Math.random()*10:20+Math.random()*5):n.imp==='m'?8+Math.random()*2:5+Math.random()*2)*6e4}
-function rotate(L){if(!ROT){try{ROT=JSON.parse(localStorage.getItem('mdesk.rot')||'null')}catch(e){}if(!ROT||!Array.isArray(ROT.on)||typeof ROT.seen!=='object'||!ROT.seen)ROT={on:[],seen:{}}}
+function rotate(L){if(!ROT)ROT={on:[],seen:{}};
  L=L||rankedNews();const by=new Map(L.map(n=>[n.id,n])),now=Date.now(),N=L.length>14?12:Math.max(1,Math.min(L.length,Math.max(6,L.length-4))),first=!ROT.on.length,before=ROT.on.map(s=>s.id).join();
  ROT.on=ROT.on.filter(s=>by.has(s.id)&&s.until>now).slice(0,N);const on=new Set(ROT.on.map(s=>s.id));
- const wait=L.map((n,i)=>({n,i})).filter(x=>!on.has(x.n.id)).sort((a,b)=>((ROT.seen[a.n.id]||0)-(ROT.seen[b.n.id]||0))||a.i-b.i);
- const add=(n,stagger)=>{const life=rotLife(n);ROT.on.push({id:n.id,since:now,until:now+(stagger?life*(.3+Math.random()*.7):life),fresh:!stagger});ROT.seen[n.id]=(ROT.seen[n.id]||0)+1};
- for(const x of wait.filter(x=>x.n.imp==='h'&&!ROT.seen[x.n.id])){if(ROT.on.length<N)continue;const v=ROT.on.filter(s=>by.get(s.id).imp!=='h').sort((a,b)=>a.until-b.until)[0];if(!v)break;ROT.on.splice(ROT.on.indexOf(v),1);add(x.n,false);wait.splice(wait.indexOf(x),1)}
- while(ROT.on.length<N&&wait.length)add(wait.shift().n,first);
- for(const k in ROT.seen)if(!by.has(k))delete ROT.seen[k];try{localStorage.setItem('mdesk.rot',JSON.stringify(ROT))}catch(e){}
+ const wait=L.filter(n=>!on.has(n.id)).sort((a,b)=>((ROT.seen[a.id]||0)-(ROT.seen[b.id]||0))||(nTs(b)-nTs(a)));
+ const add=(n,k)=>{let life=rotLife(n);if(k!=null&&n.imp!=='h')life=(5+5*k/Math.max(1,N-1))*6e4;ROT.on.push({id:n.id,since:now,until:now+life,fresh:k==null});ROT.seen[n.id]=(ROT.seen[n.id]||0)+1};
+ if(first){wait.slice(0,N).sort((a,b)=>nTs(b)-nTs(a)).forEach((n,k)=>add(n,k));wait.splice(0,N)}
+ for(const n of wait.filter(n=>!ROT.seen[n.id]&&(n.imp==='h'||now-nTs(n)<60*6e4))){if(ROT.on.length<N)break;const v=ROT.on.filter(s=>{const o=by.get(s.id);return o.imp!=='h'&&nTs(o)<nTs(n)}).sort((a,b)=>a.until-b.until)[0];if(!v)break;ROT.on.splice(ROT.on.indexOf(v),1);add(n);wait.splice(wait.indexOf(n),1)}
+ while(ROT.on.length<N&&wait.length)add(wait.shift());
+ for(const k in ROT.seen)if(!by.has(k))delete ROT.seen[k];
  return before!==ROT.on.map(s=>s.id).join()}
-function flowNews(L){L=L||rankedNews();rotate(L);const on=new Map(ROT.on.map(s=>[s.id,s]));return L.filter(n=>on.has(n.id)).map(n=>({...n,slot:on.get(n.id)}))}
+function flowNews(L){L=L||rankedNews();rotate(L);const on=new Map(ROT.on.map(s=>[s.id,s]));return L.filter(n=>on.has(n.id)).map(n=>({...n,slot:on.get(n.id)})).sort((a,b)=>nTs(b)-nTs(a))}
 setInterval(()=>{try{if(rotate()){renderNews()}}catch(e){}},2e4);
+try{localStorage.removeItem('mdesk.rot')}catch(e){}var hidAt=0;document.addEventListener('visibilitychange',()=>{if(document.hidden){hidAt=Date.now();return}if(hidAt&&Date.now()-hidAt>10*6e4){ROT=null;pullFeed();try{renderNews()}catch(e){}}hidAt=0});
 async function pullFeed(){try{if(location.protocol==='https:'&&!/claude|anthropic|usercontent/.test(location.hostname)){const r=await fetch('news.json?'+Date.now(),{cache:'no-store'});if(r.ok)takeFeed(await r.json(),'feed')}}catch(e){}}
 (async()=>{try{if(window.claude&&claude.use){const db=await claude.use('db');if(db){const d=db.doc('feed/news');try{const s=await d.get();if(s&&s.exists)takeFeed(s.data(),'feed')}catch(e){}try{d.onSnapshot(s=>{if(s&&s.exists)takeFeed(s.data(),'feed')},()=>{})}catch(e){}}}}catch(e){}})();
 mergeNews();pullFeed();setInterval(pullFeed,15*6e4);pullReports();setInterval(pullReports,30*6e4);setInterval(()=>{if(!$('#s-news').hidden)renderNews()},6e4);
@@ -1233,7 +1235,7 @@ function renderNews(){const L=rankedNews(),FL=flowNews(L),cats=['Live flow','All
  $('#ncat').innerHTML=cats.map(c=>`<label><input type="radio" name="ncat" value="${esc(c)}"${c===ncat?' checked':''}><span>${esc(c)}</span></label>`).join('');
  const F=ncat==='Live flow'?FL:ncat==='All stories'?L:ncat==='Your holdings'?L.filter(n=>n.hit.length):L.filter(n=>n.cat===ncat);
  $('#news').innerHTML=F.slice(0,40).map(n=>newsLi(n,1)).join('')||'<li class="note" style="display:block">No stories in this group right now.</li>';
- $('#nnote').textContent=`${ncat==='Live flow'?`Showing ${FL.length} of ${L.length} stories. Each stays 5–10 minutes before the next one takes its place; major stories stay 20–45 minutes. `:''}Major market and economic news, not only your holdings. ${(fhNews||[]).length?'Live headlines from Finnhub plus the ':'From the '}${feedSrc==='feed'?'news desk feed, updated '+nTime({ts:feedAt}):'built-in snapshot'}. Refreshes every 15 minutes. Tap a story to read it here.`;
+ $('#nnote').textContent=`${ncat==='Live flow'?`Showing ${FL.length} of ${L.length} stories. Newest first. From when you open the app, each story stays 5–10 minutes before the next one takes its place; major stories stay 20–45 minutes, and breaking news jumps in right away. `:''}Major market and economic news, not only your holdings. ${(fhNews||[]).length?'Live headlines from Finnhub plus the ':'From the '}${feedSrc==='feed'?'news desk feed, updated '+nTime({ts:feedAt}):'built-in snapshot'}. Refreshes every 15 minutes. Tap a story to read it here.`;
  const sa=S.assets.find(x=>x.id===sel),AL=sa?L.filter(n=>n.hit.includes(sa.sym)):[];$('#anews').innerHTML=AL.length?AL.slice(0,6).map(n=>newsLi(n,0)).join(''):'<li style="display:block" class="note">No recent headlines tied to this holding.</li>';
  const nt=FL.map(n=>`<a class="nw" href="#read-${esc(n.id)}" draggable="false"><b>${n.imp==='h'?'HIGH':esc(n.cat.toUpperCase())}</b>${esc(n.h)} <span style="color:var(--sky)">›</span></a>`).join('');$('#ntape').innerHTML=nt+nt}
 $('#ncat').onchange=e=>{ncat=e.target.value;renderNews()};
