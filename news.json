@@ -1,6 +1,111 @@
 {
- "updated": "2026-12-07T13:48:30Z",
+ "updated": "2026-12-07T17:45:00Z",
  "items": [
+  {
+   "id": "ig-bonds-top-agg",
+   "h": "Corporate bonds overtake mortgages in the US Aggregate index for first time since 1986",
+   "s": "The Private Banker",
+   "u": "https://leprivatebanker.com/2026/12/07/corporate-bonds-overtake-mortgage-securities-in-the-us-aggregate-index-for-the-first-time-since-1986-on-ai-borrowing",
+   "ts": "2026-12-07T17:05:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "BND",
+    "AGG",
+    "LQD"
+   ],
+   "sum": "Investment-grade corporate debt in the Bloomberg US Aggregate index grew to about $8.2 trillion last quarter, edging past mortgage-backed securities for the first time since 1986. Heavy borrowing by tech firms to fund AI data centers drove the shift. Meanwhile 30-year mortgage rates have climbed above 7%, up about a point since January.",
+   "pts": [
+    "Corporates ~$8.2T vs MBS ~$8.1T in the Agg",
+    "AI data-center borrowing is the main driver",
+    "30-year mortgage rate about 7.2%"
+   ],
+   "why": "Broad bond funds that track the Agg now carry more corporate credit risk tied to the AI build-out than a few years ago."
+  },
+  {
+   "id": "ovintiv-csv-midstream",
+   "h": "Ovintiv buys CSV Midstream for about $1.2B and trims shareholder payouts",
+   "s": "The FINANCIAL",
+   "u": "https://finchannel.com/ovintivs-1-2-billion-processing-deal-redirects-cash-from-shareholders/144403/american-business-trends/2026/12/",
+   "ts": "2026-12-07T16:41:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "OVV"
+   ],
+   "sum": "Ovintiv agreed to buy Canadian gas processor CSV Midstream Solutions for roughly $1.2 billion in cash, picking up five processing plants it already relies on for much of its volume. To fund it, the company lowered its 2026 shareholder return target to about half of free cash flow from more than 60%. Management expects the deal to add about $170 million a year in operating cash flow, with closing no earlier than January 2027.",
+   "pts": [
+    "About $1.2B cash for five gas plants",
+    "2026 payout cut to ~50% of free cash flow",
+    "Closing no earlier than Jan 4, 2027"
+   ],
+   "why": "A small energy deal; mainly a signal that producers are redirecting cash from buybacks to infrastructure."
+  },
+  {
+   "id": "us-midday-dec7",
+   "h": "Nasdaq slides 1.5% midday as Tesla, Nvidia and Micron lead a fresh tech rout",
+   "s": "AP via The Korea Times",
+   "u": "https://www.koreatimes.co.kr/world/20261208/market-turmoil-hits-tech-again-as-nasdaq-slides-15-and-tesla-tumbles-10",
+   "ts": "2026-12-07T16:28:00Z",
+   "imp": "h",
+   "cat": "Markets",
+   "rel": [
+    "QQQ",
+    "SPY",
+    "TSLA",
+    "NVDA",
+    "MU",
+    "AVGO"
+   ],
+   "sum": "Tech selling resumed Monday, with the Nasdaq down about 1.5% and the S&P 500 off roughly 1% by late morning in New York, while the Dow lost a milder 0.5%. Tesla slumped more than 10% after its SpaceX deal talks fell apart and Nvidia dropped about 5% as its delayed quarterly filing hangs over the stock. Micron sank about 8% and Broadcom also slipped, while industrial names such as Caterpillar and FedEx fell too. The 10-year Treasury yield sat near 5% ahead of Wednesday's Fed decision.",
+   "pts": [
+    "Nasdaq -1.5%, S&P 500 about -1%, Dow -0.5%",
+    "Tesla about -10.6%, Nvidia about -5%, Micron about -8%",
+    "10-year yield near 5.01% before the Fed"
+   ],
+   "why": "A second straight day of heavy tech losses hits VTI, FACGX and NVDA directly, since megacap tech dominates US index weights."
+  },
+  {
+   "id": "tsla-spacex-talks-end",
+   "h": "Tesla tumbles over 10% after merger talks with SpaceX collapse",
+   "s": "AP via The Korea Times",
+   "u": "https://www.koreatimes.co.kr/world/20261208/market-turmoil-hits-tech-again-as-nasdaq-slides-15-and-tesla-tumbles-10",
+   "ts": "2026-12-07T16:28:00Z",
+   "imp": "h",
+   "cat": "Business",
+   "rel": [
+    "TSLA",
+    "SPACEX"
+   ],
+   "sum": "Tesla shares fell about 10.6% in Monday trading after the company said its talks to combine with SpaceX had ended without agreement, with valuation a key sticking point. The board's special committee reviewing the deal was disbanded. SpaceX shares also slipped about 1%. The collapse came days after hopes of a deal before Christmas had lifted Tesla.",
+   "pts": [
+    "Tesla down about 10.6% intraday",
+    "Special committee dissolved",
+    "SpaceX shares about -1%"
+   ],
+   "why": "Tesla is a top-10 weight in VTI and growth funds like FACGX, so a double-digit drop drags on broad US equity returns."
+  },
+  {
+   "id": "verizon-fidium-array",
+   "h": "Verizon strikes two deals worth about $8B for Fidium fiber and Array spectrum",
+   "s": "Reuters via WSAU",
+   "u": "https://wsau.com/2026/12/07/verizon-to-acquire-fiber-optic-broadband-operator-fidium-in-6-5-billion-deal/",
+   "ts": "2026-12-07T14:02:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "VZ",
+    "T",
+    "TMUS"
+   ],
+   "sum": "Verizon agreed to buy fiber broadband provider Fidium for about $6.5 billion and, in a separate deal, mid-band wireless spectrum across 98 markets from Array Digital Infrastructure for about $1.5 billion. Fidium, formerly Consolidated Communications, adds roughly 2 million fiber passings across 13 states. The purchase builds on Verizon's Frontier takeover completed earlier this year as carriers race to bundle fiber and wireless. The Fidium deal is expected to close in early 2028.",
+   "pts": [
+    "Fidium about $6.5B; Array spectrum about $1.5B",
+    "Adds ~2M fiber passings, footprint to 39 states",
+    "Fidium closing targeted for early 2028"
+   ],
+   "why": "Telecom consolidation affects a defensive, dividend-heavy corner of VTI and the credit outlook for large bond issuers like Verizon."
+  },
   {
    "id": "accenture-americas-ceo",
    "h": "Accenture fires Americas chief over undisclosed workplace relationship",
@@ -39,6 +144,27 @@
     "Selling stockholders may also offload shares"
    ],
    "why": "Funding strain at AI cloud providers is a warning sign for Nvidia's demand pipeline."
+  },
+  {
+   "id": "treasuries-flat-dec7",
+   "h": "Treasury yields hold near 5% as the Fed hike and big auctions approach",
+   "s": "El Fondo",
+   "u": "https://www.el-fondo.com/en/news/treasury-yields-hold-steady-ahead-of-fed-interest-rate-call",
+   "ts": "2026-12-07T13:02:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "IEF",
+    "BND"
+   ],
+   "sum": "US government bond yields barely moved Monday, with the 10-year near 5.01%, the 2-year around 4.80% and the 30-year about 5.37%. Traders have fully priced a Fed hike on Wednesday and see two more increases next year. A modest flight to safety from the tech selloff helped cap yields, while sizable Treasury auctions this week are a test of demand.",
+   "pts": [
+    "10-year ~5.01%, 2-year ~4.80%, 30-year ~5.37%",
+    "One hike priced now, two more seen in 2027",
+    "Tech selloff adds mild safe-haven buying"
+   ],
+   "why": "Yields near 5% set the income and price outlook for bond funds and pressure stock valuations."
   },
   {
    "id": "nvda-analyst-cuts-dec7",
@@ -101,26 +227,6 @@
    "why": "Lilly is a top holding in health care funds like PRHCX and a large S&P 500 weight."
   },
   {
-   "id": "tsla-spacex-talks-end",
-   "h": "Tesla and SpaceX call off merger talks; Tesla sinks about 9% premarket",
-   "s": "Stockanalysis",
-   "u": "https://stockanalysis.com/news/tesla-spacex-end-merger-talks-valuation/",
-   "ts": "2026-12-07T12:05:00Z",
-   "imp": "h",
-   "cat": "Business",
-   "rel": [
-    "TSLA",
-    "SPACEX"
-   ],
-   "sum": "Tesla said in a Monday filing that its talks to combine with SpaceX have ended because the two sides could not settle on terms, valuation among them. The company disbanded the special board committee reviewing the deal and released its advisers. Tesla shares fell roughly 9% before the open while SpaceX stock rose a few percent. The collapse came only days after reports that both sides hoped to agree terms before Christmas.",
-   "pts": [
-    "Tesla down ~9% premarket, SpaceX up ~2-3%",
-    "Special committee dissolved, advisers dismissed",
-    "Valuation gap was the sticking point"
-   ],
-   "why": "Tesla is a top-10 weight in VTI and growth funds like FACGX, so a sharp drop drags on broad US equity returns."
-  },
-  {
    "id": "chips-micron-downgrade",
    "h": "Chip stocks fall premarket as Bernstein downgrades Micron",
    "s": "TipRanks",
@@ -141,6 +247,27 @@
     "AMD still up over 100% this year"
    ],
    "why": "Semiconductors are a large slice of US growth funds, so a sector-wide derating weighs on VTI and FACGX alongside NVDA."
+  },
+  {
+   "id": "encryption-fears-overblown",
+   "h": "Security experts say last week's encryption scare was overblown",
+   "s": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769",
+   "ts": "2026-12-07T11:45:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "BTC",
+    "CRWD",
+    "PANW"
+   ],
+   "sum": "Commentators at The Register argued the panic over AI models finding weaknesses in modern cryptography went too far, since the findings were theoretical and slower and costlier than existing attacks. UK and US security agencies likewise called the threat theoretical while urging a faster move to post-quantum encryption. Most computers still have not made that switch.",
+   "pts": [
+    "AI crypto findings described as theoretical",
+    "NSA and UK NCSC urge post-quantum migration",
+    "The scare had hit bitcoin hard last week"
+   ],
+   "why": "A calmer read on the encryption threat supports the BTC rebound but keeps cybersecurity spending in focus."
   },
   {
    "id": "brighthouse-deal-off",
@@ -200,6 +327,26 @@
     "Margins expected to expand on AWS and ads"
    ],
    "why": "A bullish call on AMZN supports a direct holding even as other AI-linked names come under pressure."
+  },
+  {
+   "id": "boc-second-hike",
+   "h": "Bank of Canada expected to raise rates for a second straight meeting",
+   "s": "BNN Bloomberg via CTV News",
+   "u": "https://ctvnews.ca/business/article/bank-of-canada-widely-expected-to-hike-key-rate-for-2nd-time-in-a-row-this-week",
+   "ts": "2026-12-07T10:48:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "EWC",
+    "FXC"
+   ],
+   "sum": "Economists widely expect the Bank of Canada to lift its key rate again on Wednesday, its second hike in a row. Recent data suggest the Canadian economy is holding up well enough to absorb tighter policy. Markets put the odds of a quarter-point move above 90%.",
+   "pts": [
+    "Second consecutive hike expected Wednesday",
+    "Data show the economy can absorb it",
+    "Same day as the Fed decision"
+   ],
+   "why": "Canada is a sizable piece of VXUS, and its policy shift adds to the global tightening backdrop."
   },
   {
    "id": "natgas-record-output",
@@ -279,6 +426,48 @@
     "Standard Chartered target cut to $60,000"
    ],
    "why": "BTC is a direct holding; the bounce is relief but volatility tied to quantum fears remains extreme."
+  },
+  {
+   "id": "europe-open-dec7",
+   "h": "European shares dip at the open as chip names slide ahead of Nvidia's filing",
+   "s": "Reuters via Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/european-shares-edge-lower-tech-082525154.html",
+   "ts": "2026-12-07T08:25:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "VGK",
+    "ASML",
+    "IFNNY"
+   ],
+   "sum": "The STOXX 600 slipped about 0.2% early Monday after two straight weekly gains, led lower by technology stocks. Infineon, ASML and Aixtron fell as investors waited on Nvidia's delayed quarterly report. Defense supplier RENK dropped after a JPMorgan downgrade, while Var Energi rose on an upgrade.",
+   "pts": [
+    "STOXX 600 about -0.2% early",
+    "Infineon -2%, ASML -0.8%",
+    "RENK -4.5% on downgrade"
+   ],
+   "why": "European chipmakers are a meaningful slice of VXUS and are tracking US AI sentiment closely."
+  },
+  {
+   "id": "earnings-week-avgo-adbe",
+   "h": "Broadcom, Adobe and GameStop report this week; Broadcom seen nearly doubling sales",
+   "s": "Yahoo Finance / Stocktwits",
+   "u": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-returns-washington-nvidia-080717039.html",
+   "ts": "2026-12-07T08:07:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "AVGO",
+    "ADBE",
+    "GME"
+   ],
+   "sum": "Broadcom reports on Wednesday with analysts looking for revenue up about 94% to nearly $35 billion on AI chip demand. Adobe, also Wednesday, is expected to grow sales about 10% to $6.8 billion. GameStop kicks things off Tuesday with revenue forecast to fall. Chip and software ETFs gained last week before Friday's AI selloff.",
+   "pts": [
+    "Broadcom revenue est. ~$34.9B, up ~94%",
+    "Adobe revenue est. ~$6.8B, up ~10%",
+    "GameStop reports Tuesday"
+   ],
+   "why": "Broadcom's results are a key read on AI spending after the Nvidia scare, with big weight in growth funds and VTI."
   },
   {
    "id": "oil-fujairah-dec7",
@@ -383,6 +572,25 @@
    "why": "China is a sizable part of VXUS, and policy support that fails to lift stocks signals weak sentiment."
   },
   {
+   "id": "nvda-critical-week",
+   "h": "Nvidia faces Wednesday filing deadline and Huang's Thursday House testimony",
+   "s": "Yahoo Finance / Stocktwits",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/nvda-slips-south-korean-cloud-070515900.html",
+   "ts": "2026-12-07T07:05:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA"
+   ],
+   "sum": "Nvidia enters a crowded week: it must file its delayed quarterly report by Wednesday after flagging material weaknesses in internal controls, and CEO Jensen Huang is due before a closed House Intelligence Committee session on Thursday. Separately, South Korea's NHN Cloud said hackers breached its Gwangju national AI data center by exploiting a flaw in Nvidia GPU drivers. The stock is down more than a quarter this year and slipped further overnight.",
+   "pts": [
+    "10-Q due Wednesday after controls warning",
+    "Huang in classified House session Thursday",
+    "Korean AI data center breach blamed on GPU driver flaw"
+   ],
+   "why": "Each of these events could swing NVDA sharply, and Nvidia's index weight means the moves spill into VTI and growth funds."
+  },
+  {
    "id": "nikkei-kioxia-dec7",
    "h": "Nikkei slips on chip weakness; Kioxia jumps on US listing plan",
    "s": "Trading Economics",
@@ -404,6 +612,26 @@
    "why": "Japanese chip stocks are a key VXUS component and closely tied to the NVDA supply chain."
   },
   {
+   "id": "china-exports-preview",
+   "h": "China's November exports seen up about 30% on AI hardware demand",
+   "s": "IUX24",
+   "u": "https://iux24.com/news/china-exports-forecast-to-grow-30-5-percent-in-november-driven-by-global-ai-demand-20261207",
+   "ts": "2026-12-07T06:51:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "FXI",
+    "MCHI"
+   ],
+   "sum": "A Reuters poll of economists forecasts China's exports grew about 30.5% from a year earlier in November, a touch slower than October, with imports expected up around 40%. The monthly trade surplus is seen widening to roughly $122 billion. Customs figures are due Tuesday, about a month before the US-China tariff truce expires.",
+   "pts": [
+    "Exports forecast +30.5% y/y",
+    "Surplus seen near $122B",
+    "US-China truce runs out January 10"
+   ],
+   "why": "Strong Chinese trade supports Asian holdings in VXUS but raises the odds of renewed tariff friction."
+  },
+  {
    "id": "koc-guntner-deal",
    "h": "Turkey's Koc Holding buys 75% of cooling maker Guntner in €1.7B deal",
    "s": "RTTNews",
@@ -421,6 +649,46 @@
     "Data center cooling is the main draw"
    ],
    "why": "Shows AI data center spending still drives deals abroad, relevant to international holdings in VXUS."
+  },
+  {
+   "id": "nhn-cloud-gpu-hack",
+   "h": "Korean AI data center breach traced to flaw in Nvidia GPU drivers",
+   "s": "Yahoo Finance / Stocktwits",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/nvda-slips-south-korean-cloud-070515900.html",
+   "ts": "2026-12-07T06:50:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "NVDA"
+   ],
+   "sum": "NHN Cloud said attackers got into South Korea's national AI data center in Gwangju by exploiting a weakness in Nvidia GPU drivers, with the first attempt in early November. In a separate incident, LG Energy Solution paused production at its global sites after a weekend cyberattack. The news added to a run of negative headlines for Nvidia.",
+   "pts": [
+    "Breach used an Nvidia GPU driver vulnerability",
+    "LG Energy Solution halted output after cyberattack",
+    "Adds to Nvidia's headline risk this week"
+   ],
+   "why": "Security questions are another overhang on NVDA at an already fragile moment."
+  },
+  {
+   "id": "central-banks-week-dec7",
+   "h": "Five central banks decide rates this week, with hikes expected in US and Canada",
+   "s": "Wisevoter",
+   "u": "https://wisevoter.com/world/2026/12/07/central-banks-rate-decisions-december-2026",
+   "ts": "2026-12-07T06:24:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "FXA",
+    "FXC",
+    "FXF"
+   ],
+   "sum": "A dense run of rate decisions lands this week. Australia's RBA is seen holding Tuesday, while New Zealand, Canada and the Fed are each expected to raise rates by a quarter point on Wednesday. The Swiss National Bank is expected to stay at zero on Thursday, the same day US CPI arrives.",
+   "pts": [
+    "RBA hold expected Tuesday",
+    "RBNZ, Bank of Canada and Fed seen hiking Wednesday",
+    "SNB likely on hold Thursday; US CPI same day"
+   ],
+   "why": "Synchronized tightening outside the US shapes currency moves that affect returns on international funds like VXUS."
   },
   {
    "id": "asia-open-dec7-2026",
@@ -481,6 +749,26 @@
     "Samsung, SK Hynix flat"
    ],
    "why": "Ongoing foreign outflows from Korea signal lingering pressure on Asian tech within VXUS."
+  },
+  {
+   "id": "aws-greenlight-ergo",
+   "h": "AWS launches Greenlight agent guardrails and low-cost open Ergo model",
+   "s": "Wisevoter",
+   "u": "https://wisevoter.com/world/us/2026/12/07/aws-greenlight-ai-agent-guardrail-software",
+   "ts": "2026-12-07T03:23:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "AMZN",
+    "MSFT"
+   ],
+   "sum": "Amazon Web Services unveiled Greenlight, software that reviews each action an AI agent tries to take before it runs. It also released Ergo, a free open-weights model Amazon says can handle some workloads at a fraction of the cost of top rival models. AWS is competing hard with Microsoft Azure, which has been growing faster in recent quarters.",
+   "pts": [
+    "Greenlight checks AI agent actions before execution",
+    "Ergo is a free open-weights model pitched on cost",
+    "Azure growth still outpacing AWS"
+   ],
+   "why": "AMZN is a direct holding; new AI products are key to reigniting AWS growth against Azure."
   },
   {
    "id": "china-nand-export-curbs",
@@ -809,45 +1097,6 @@
     "Shipping traffic through the strait has dropped sharply"
    ],
    "why": "Any major disruption here can push oil and inflation higher, which feeds into the Fed's rate decisions."
-  },
-  {
-   "id": "europe-ecb-hawkish-dec4",
-   "h": "European stocks edge higher as ECB officials keep the door open to more hikes",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---4th-december-2026",
-   "ts": "2026-12-04T16:40:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "VXUS",
-    "FTSE",
-    "DAX"
-   ],
-   "sum": "Most European indexes closed modestly higher Friday, with the DAX up about 0.4% and the FTSE 100 up roughly 0.5%, while France's CAC 40 dipped. ECB policymakers signaled that inflation remains too high and another rate increase is possible. Chip names like ASML and Infineon lagged amid the AI selloff.",
-   "pts": [
-    "DAX near 25,917; FTSE 100 near 10,976",
-    "ECB's Nagel and Radev sound hawkish",
-    "Infineon fell about 3.6%"
-   ],
-   "why": "International funds like VXUS held up better than US tech, but rising eurozone rates are a headwind."
-  },
-  {
-   "id": "anthropic-ndx-2026",
-   "h": "Anthropic set to join the Nasdaq 100 in December reshuffle",
-   "s": "Bloomberg via Swissinfo",
-   "u": "https://www.swissinfo.ch/eng/stocks-fall%2c-bonds-climb-on-weak-jobs-data%3a-markets-wrap/92485213",
-   "ts": "2026-12-04T16:10:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "QQQ"
-   ],
-   "sum": "Anthropic is poised to be added to the Nasdaq 100 in the index's regular December rebalance. Funds that track the index would then need to buy the shares, which can mean a large wave of passive buying.",
-   "pts": [
-    "Index additions force tracking funds to buy",
-    "Other members' weights shrink slightly to make room"
-   ],
-   "why": "If you own a Nasdaq 100 fund, its mix will shift a little toward the new member."
   }
  ]
 }
