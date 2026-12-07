@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-07T20:47:16Z",
+ "updated": "2026-12-07T23:40:24Z",
  "items": [
+  {
+   "id": "vix-jumps-dec7",
+   "h": "Wall Street's fear gauge rises 7% to about 23 as tech selloff deepens",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/dougs-daily-diary/2026-12-07",
+   "ts": "2026-12-07T21:35:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "VIX",
+    "SPY",
+    "QQQ"
+   ],
+   "sum": "The CBOE Volatility Index climbed about 7.3% to roughly 23.25 by Monday's close as Nvidia and Tesla led the market lower. Trading volume was lighter than the monthly average on both the NYSE and Nasdaq. Investors are bracing for the Fed decision, CPI and Nvidia's filing deadline in the same week.",
+   "pts": [
+    "VIX near 23.25 at close",
+    "Volumes below one-month average"
+   ],
+   "why": "Rising volatility ahead of the Fed and CPI suggests bumpier days for broad stock funds this week."
+  },
+  {
+   "id": "toll-brothers-q4",
+   "h": "Toll Brothers posts mixed quarter as buyer demand slows",
+   "s": "Benzinga",
+   "u": "https://benzinga.com/markets/earnings/26/12/63939689/toll-brothers-posts-mixed-q4-results-as-buyer-demand-slows",
+   "ts": "2026-12-07T21:30:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "TOL",
+    "ITB",
+    "XHB"
+   ],
+   "sum": "Luxury homebuilder Toll Brothers reported fiscal fourth-quarter results after the bell Monday that came in mixed against expectations. The company pointed to slowing buyer demand as mortgage rates stay high with Treasury yields near 5%. Options had priced a move of about 6% in either direction.",
+   "pts": [
+    "Results mixed versus estimates",
+    "Softer demand amid high mortgage rates"
+   ],
+   "why": "Homebuilder softness shows how high rates are cooling housing, a signal the Fed and bond investors watch closely."
+  },
+  {
+   "id": "rba-hold-expected",
+   "h": "Australia's central bank expected to pause at 4.85% after five hikes",
+   "s": "investingLive",
+   "u": "https://investinglive.com/central-banks/rba-set-to-pause-at-4-85-after-five-hikes-but-february-stays-live/",
+   "ts": "2026-12-07T21:24:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "EWA",
+    "AUDUSD",
+    "VXUS"
+   ],
+   "sum": "The Reserve Bank of Australia is widely expected to hold its cash rate at 4.85% on Tuesday afternoon Sydney time after raising rates five times this year. Markets price close to a 97% chance of no change after slower growth and rising unemployment. Economists still see February as a live meeting depending on January's inflation data.",
+   "pts": [
+    "Decision due 03:30 UTC Tuesday",
+    "About 97% chance of a hold priced"
+   ],
+   "why": "A pause from a hawkish central bank could signal the global tightening cycle is nearing a peak, relevant to international bond and stock funds."
+  },
   {
    "id": "us-midday-dec7",
    "h": "Nasdaq ends down about 1.7% as Tesla and Nvidia deepen Monday's tech selloff",
@@ -26,6 +86,27 @@
    "why": "A second straight heavy down day for megacap tech hits VTI, FACGX and NVDA directly, as those names dominate US index weights."
   },
   {
+   "id": "fed-50bp-tail-risk",
+   "h": "Fed seen hiking a quarter point Wednesday; small chance of a half-point move",
+   "s": "Investing.com",
+   "u": "https://ca.investing.com/news/stock-market-news/fed-decision-and-cpi-key-economic-events-for-the-week-of-dec-811-2026-93CH-4999997",
+   "ts": "2026-12-07T21:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "SPY",
+    "TLT",
+    "BND"
+   ],
+   "sum": "Futures price a 25 basis point Fed hike on Wednesday, with only a few percent odds of a 50 point move. Governor Waller has argued a larger hike may be needed, and the decision unusually lands a day before the November CPI report. A new dot plot and Chair Warsh's press conference will set expectations for 2027.",
+   "pts": [
+    "About 4% odds of a half-point hike",
+    "Fed decides before Thursday's CPI",
+    "New projections and dot plot due"
+   ],
+   "why": "A more hawkish dot plot would pressure both bond funds and richly valued growth stocks like NVDA and AMZN."
+  },
+  {
    "id": "tsla-spacex-talks-end",
    "h": "Tesla closes down about 10% after SpaceX merger talks end; Baird cuts rating",
    "s": "Daily Herald (AP)",
@@ -44,6 +125,27 @@
     "Baird downgrades Tesla to neutral"
    ],
    "why": "Tesla is a top-10 weight in VTI and growth funds like FACGX, so a double-digit drop drags on broad US equity returns."
+  },
+  {
+   "id": "oil-fujairah-dec7",
+   "h": "Oil settles nearly 2% lower as surplus outlook outweighs tanker attacks",
+   "s": "Reuters via Lufkin Daily News",
+   "u": "https://lufkindailynews.com/news_reuters/business/oil-settles-down-almost-2-on-mixed-supply-outlook/article_38fe19fa-b2eb-5081-b812-5ed00b08e25d.html",
+   "ts": "2026-12-07T20:19:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "CL=F",
+    "BZ=F",
+    "XLE"
+   ],
+   "sum": "Crude reversed an early climb and finished Monday lower, with Brent settling down about $1.74 near $89.89 and WTI down about $1.56 near $81.59. Traders weighed fresh tanker attacks around Hormuz and the UAE coast against forecasts that global supply will swing back into surplus this quarter. Saudi Aramco's deep cut to January prices for Asian buyers and OPEC+ keeping quotas steady into 2027 added to the softer tone.",
+   "pts": [
+    "Brent about $89.89, WTI about $81.59 at settle",
+    "Surplus outlook beat out attack-driven supply fears",
+    "Aramco cut Asia prices to multi-decade lows"
+   ],
+   "why": "Lower oil eases inflation pressure ahead of CPI and the Fed, a modest help for bond funds and broad stock funds."
   },
   {
    "id": "nebius-drop-dec7",
@@ -127,6 +229,27 @@
    "why": "A minor index reshuffle; total-market funds like VTI hold Whirlpool either way."
   },
   {
+   "id": "hormuz-mines-dec7",
+   "h": "Iran says four tankers caught fire after striking mines in Hormuz",
+   "s": "Khaleej Times",
+   "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-7-2026",
+   "ts": "2026-12-07T18:57:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "BZ=F",
+    "XLE",
+    "FRO"
+   ],
+   "sum": "Iranian authorities said four tankers were burning after hitting mines in the Strait of Hormuz on Monday, up from two reported earlier in the day. Maritime security monitors separately logged a tanker hit by an unidentified projectile inside the strait, and the US military said an F-16 went down near the waterway. The incidents keep shipping risk elevated even as crude prices eased into the close.",
+   "pts": [
+    "Mine strikes rose from two to four tankers through the day",
+    "Separate projectile strike reported by UKMTO",
+    "US says an F-16 was lost near Hormuz"
+   ],
+   "why": "Escalating shipping attacks keep a geopolitical risk premium under oil, which can feed inflation and hurt international stocks."
+  },
+  {
    "id": "coin-circle-rally",
    "h": "Coinbase jumps about 7% as crypto stocks bounce with bitcoin",
    "s": "Yahoo Finance",
@@ -146,6 +269,27 @@
     "Crypto names diverge from tech selloff"
    ],
    "why": "Crypto equities often lead BTC sentiment; a bounce hints that the selling may be easing for now."
+  },
+  {
+   "id": "treasury-3yr-auction-dec7",
+   "h": "Strong demand for $58B three-year Treasury sale kicks off auction week",
+   "s": "Helious",
+   "u": "https://helious.io/news/auc-91282CSB8-2026-12-07/3-year-note-auction-strong",
+   "ts": "2026-12-07T18:04:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "SHY",
+    "BND",
+    "TLT"
+   ],
+   "sum": "The Treasury sold $58 billion of three-year notes at a high yield of 4.819%, below where the market was trading before the deadline. The bid-to-cover ratio of 2.74 beat the recent average, and foreign and other indirect buyers took about 70% of the sale. Ten- and 30-year auctions follow later in the week around the Fed decision and CPI.",
+   "pts": [
+    "High yield 4.819%, stopped through by 0.8bp",
+    "Indirect bidders took about 70%",
+    "10-year sale Tuesday, 30-year Thursday"
+   ],
+   "why": "Solid auction demand helps cap yields near 5%, which supports bond fund prices heading into a likely Fed hike."
   },
   {
    "id": "btc-quantum-consortium",
@@ -229,6 +373,41 @@
     "Follows strong obesity drug data"
    ],
    "why": "Lilly is a top holding in health funds like PRHCX, and steady dividend growth signals confidence in its earnings."
+  },
+  {
+   "id": "wpp-ad-forecast-dec7",
+   "h": "WPP Media lifts 2026 global ad growth forecast to 11% on AI search",
+   "s": "The Neuron",
+   "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
+   "ts": "2026-12-07T17:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "GOOGL",
+    "META",
+    "AMZN"
+   ],
+   "sum": "WPP Media raised its estimate for global advertising growth this year to 11% from 8.9%, excluding US political ads, putting the market near $1.3 trillion. It expects ad revenue from generative AI search to more than double next year and top $120 billion by 2030. Digital platforms are taking the lion's share of the gains.",
+   "pts": [
+    "Forecast raised to 11% from 8.9%",
+    "AI search ads seen above $120B by 2030"
+   ],
+   "why": "Stronger ad spending supports Amazon's fast-growing ad business and other big index holdings."
+  },
+  {
+   "id": "datology-series-b",
+   "h": "DatologyAI raises $100M at a $1 billion valuation",
+   "s": "The Neuron",
+   "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
+   "ts": "2026-12-07T17:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [],
+   "sum": "Training data startup DatologyAI closed a $100 million Series B round valuing it at $1 billion. Bain Capital Ventures and New Enterprise Associates co-led the deal. Private AI funding continues even as public AI stocks sell off.",
+   "pts": [
+    "Unicorn valuation despite AI stock slump"
+   ],
+   "why": "Ongoing private AI funding hints that AI investment demand has not dried up, relevant to NVDA's customer base."
   },
   {
    "id": "ovintiv-csv-midstream",
@@ -347,6 +526,47 @@
    "why": "Defense contracts provide steady growth for a sector held across VTI, with minor portfolio impact."
   },
   {
+   "id": "openai-math-claim",
+   "h": "OpenAI says its model disproved a version of the Poincaré conjecture",
+   "s": "The Neuron",
+   "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/",
+   "ts": "2026-12-07T16:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "MSFT",
+    "NVDA"
+   ],
+   "sum": "OpenAI claimed one of its models found a counterexample to the smooth four-dimensional generalized Poincaré conjecture and released six manuscripts. The company acknowledged the result still needs independent verification by mathematicians. It comes as investors question OpenAI's revenue growth.",
+   "pts": [
+    "Six papers released",
+    "Awaiting outside verification"
+   ],
+   "why": "AI capability headlines can swing sentiment for AI-exposed holdings like NVDA."
+  },
+  {
+   "id": "memory-stocks-slide-dec7",
+   "h": "Sandisk drops about 10% as memory and storage stocks sell off",
+   "s": "GuruFocus",
+   "u": "https://www.gurufocus.com/news/9242546/sandisk-sndk-shares-slide-10-as-memory-stocks-sell-off",
+   "ts": "2026-12-07T15:58:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "SNDK",
+    "MU",
+    "STX",
+    "WDC"
+   ],
+   "sum": "Memory and storage names were hit hard Monday, with Sandisk down roughly 10% early and Micron, Seagate and Western Digital each losing about 6% to 8%. The slide followed a Bernstein call that memory pricing is nearing a peak, alongside broader worries about AI spending. Sandisk had rallied in the prior week but remains well below its levels of a month ago.",
+   "pts": [
+    "Sandisk fell about $10 to near $92",
+    "Micron, Seagate, WDC down 6–8%",
+    "Bernstein warns pricing is near a peak"
+   ],
+   "why": "Weakness in memory suppliers signals cooling AI hardware sentiment, a risk for NVDA and tech-heavy funds like VTI."
+  },
+  {
    "id": "eupraxia-plunge",
    "h": "Eupraxia plunges almost 60% despite trial meeting its main goal",
    "s": "Stock Titan",
@@ -384,6 +604,78 @@
     "Aims to make agents more useful to businesses"
    ],
    "why": "Shared standards could broaden AI adoption over time, supporting long-run demand for NVDA chips and cloud services like AWS."
+  },
+  {
+   "id": "amzn-chronos-3",
+   "h": "Amazon releases Chronos-3 forecasting models, citing sharper accuracy",
+   "s": "The Neuron",
+   "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/",
+   "ts": "2026-12-07T15:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "AMZN"
+   ],
+   "sum": "Amazon published Chronos-3, a family of time-series forecasting models. The company says adding text context cut forecast errors by about 30% on its own benchmark. The release adds to AWS's push of open and low-cost AI models this month.",
+   "pts": [
+    "About 30% lower error with text context, per Amazon"
+   ],
+   "why": "Shows AWS widening its AI toolset, part of the AMZN growth story."
+  },
+  {
+   "id": "youtube-ai-music-pay",
+   "h": "YouTube trims subscription payouts for fully AI-generated music",
+   "s": "The Neuron",
+   "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/",
+   "ts": "2026-12-07T15:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "GOOGL",
+    "SPOT"
+   ],
+   "sum": "YouTube said it will reduce payouts from subscription revenue for tracks made entirely by AI. It is not banning such music, and the change did not address ad revenue sharing. The move reflects pressure from labels and artists over AI content flooding streaming platforms.",
+   "pts": [
+    "No ban, just lower subscription payouts"
+   ],
+   "why": "Platform rules on AI content affect Alphabet and music streaming economics."
+  },
+  {
+   "id": "optical-stocks-openai",
+   "h": "Coherent and Lumentum slide again on reports of OpenAI revenue shortfall",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/dougs-daily-diary/2026-12-07",
+   "ts": "2026-12-07T14:05:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "COHR",
+    "LITE",
+    "CRWV"
+   ],
+   "sum": "Optical networking suppliers Coherent and Lumentum fell roughly 5% to 6% in early trading Monday. The moves extended last week's selloff tied to reports that OpenAI's revenue is falling short of plans, raising questions about data center spending. Power and cooling names such as Vertiv and Bloom Energy were also weaker.",
+   "pts": [
+    "COHR about -6%, LITE about -5% early",
+    "AI infrastructure suppliers broadly lower"
+   ],
+   "why": "Signs of slower AI buildout spending weigh on the supply chain that has driven NVDA and growth funds."
+  },
+  {
+   "id": "geovax-offering-plunge",
+   "h": "GeoVax sinks nearly 50% after upsized stock offering",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/dougs-daily-diary/2026-12-07",
+   "ts": "2026-12-07T14:05:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "GOVX"
+   ],
+   "sum": "Vaccine developer GeoVax lost about half its value early Monday after pricing a larger-than-planned equity offering. The sale dilutes existing holders significantly. Small-cap biotech stocks have been volatile amid the broader risk-off mood.",
+   "pts": [
+    "Shares down about 49% early"
+   ],
+   "why": "A minor small-cap move with little effect on diversified funds."
   },
   {
    "id": "verizon-fidium-array",
@@ -589,64 +881,22 @@
    "why": "Semiconductors are a large slice of US growth funds, so a sector-wide derating weighs on VTI and FACGX alongside NVDA."
   },
   {
-   "id": "bkv-sm-eagle-ford",
-   "h": "BKV buys SM Energy's Eagle Ford assets for $2B; BKV sinks about 30%",
-   "s": "Stock Titan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-7-2026",
-   "ts": "2026-12-07T12:00:00Z",
+   "id": "apple-agent-store",
+   "h": "Apple weighs an App Store for AI agents that Siri could tap",
+   "s": "MacRumors",
+   "u": "https://www.macrumors.com/2026/12/07/apple-ai-agent-app-store-considered/",
+   "ts": "2026-12-07T11:36:00Z",
    "imp": "l",
-   "cat": "Business",
+   "cat": "Tech",
    "rel": [
-    "BKV",
-    "SM"
+    "AAPL"
    ],
-   "sum": "Natural gas producer BKV agreed to acquire SM Energy's Eagle Ford oil and gas assets in South Texas for $2 billion, with closing expected in early 2027. BKV followed with a $475 million stock sale, and its shares dropped roughly 30%. SM Energy rose around 8% as it exits the region.",
+   "sum": "Apple has internally discussed creating a marketplace for AI agents, according to Bloomberg's Mark Gurman. One idea would install an app's agent automatically alongside the app so Siri could call on it. Gurman reports internal resistance to a deeper rebuild of iOS, and nothing has been announced.",
    "pts": [
-    "Deal valued at $2B",
-    "BKV down about 30% after share sale",
-    "SM Energy up about 8%"
+    "Report, not an announcement",
+    "Agents could ship bundled with apps"
    ],
-   "why": "Energy consolidation continues even as oil softens; impact on broad funds is small."
-  },
-  {
-   "id": "brighthouse-deal-off",
-   "h": "Brighthouse Financial's $4.1B buyout collapses; shares sink ~14%",
-   "s": "SEC filing (Brighthouse 8-K)",
-   "u": "https://www.sec.gov/Archives/edgar/data/0001685040/000162828026077530/exhibit991-brighthousepres.htm",
-   "ts": "2026-12-07T11:30:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "BHF"
-   ],
-   "sum": "Brighthouse ended its agreement to be taken private by an Aquarian Capital affiliate after the buyer failed to provide fully funded financing commitments by the deadline. The deal had valued the insurer at about $4.1 billion. Shares dropped roughly 14% premarket, though the company said its capital position remains within targets and it will keep exploring a sale.",
-   "pts": [
-    "Buyer missed Dec 6 financing deadline",
-    "Risk-based capital ratio ~415-435%",
-    "Company still open to a sale"
-   ],
-   "why": "A small-cap financial; limited direct impact beyond sentiment on private-capital deal financing."
-  },
-  {
-   "id": "silver-copper-slide",
-   "h": "Silver falls 2.5% and copper drops as AI selloff hits metals",
-   "s": "Trading Economics",
-   "u": "https://tradingeconomics.com/commodity/copper/news/607331",
-   "ts": "2026-12-07T11:00:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "SLV",
-    "FCX",
-    "BHP"
-   ],
-   "sum": "Silver dropped about 2.5% to near $45 an ounce, and copper slid around 1.5% to about $5.49 a pound as the tech and AI selloff spilled into metals tied to data center demand. A key Chinese copper import premium has also eased from record levels. Separately, BHP and Lundin Mining approved an $8.7 billion first phase of an Argentine copper project.",
-   "pts": [
-    "Silver ~$45, down 2.5%",
-    "Copper ~$5.49/lb, down ~1.5%",
-    "BHP-Lundin approve $8.7B Argentina phase"
-   ],
-   "why": "Metals weakness hurts mining stocks held in VXUS and signals cooling AI infrastructure sentiment."
+   "why": "Apple's AI strategy matters for one of the largest weights in broad US index funds like VTI."
   },
   {
    "id": "amzn-td-cowen-2027",
@@ -668,45 +918,6 @@
    "why": "A bullish call on AMZN supports a direct holding even as other AI-linked names come under pressure."
   },
   {
-   "id": "boc-second-hike",
-   "h": "Bank of Canada expected to raise rates for a second straight meeting",
-   "s": "BNN Bloomberg via CTV News",
-   "u": "https://ctvnews.ca/business/article/bank-of-canada-widely-expected-to-hike-key-rate-for-2nd-time-in-a-row-this-week",
-   "ts": "2026-12-07T10:48:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "EWC",
-    "FXC"
-   ],
-   "sum": "Economists widely expect the Bank of Canada to lift its key rate again on Wednesday, its second hike in a row. Recent data suggest the Canadian economy is holding up well enough to absorb tighter policy. Markets put the odds of a quarter-point move above 90%.",
-   "pts": [
-    "Second consecutive hike expected Wednesday",
-    "Data show the economy can absorb it",
-    "Same day as the Fed decision"
-   ],
-   "why": "Canada is a sizable piece of VXUS, and its policy shift adds to the global tightening backdrop."
-  },
-  {
-   "id": "natgas-record-output",
-   "h": "US natural gas slips below $3.50 on record output and mild weather",
-   "s": "Trading Economics",
-   "u": "https://tradingeconomics.com/commodity/natural-gas/news/607286",
-   "ts": "2026-12-07T10:00:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "UNG"
-   ],
-   "sum": "Henry Hub gas futures fell below $3.50 per MMBtu for a second session after hitting a 10-month high last week. Lower-48 production is running at a record pace in December, and storage has moved further above seasonal norms. Forecasts call for mostly mild weather through mid-December, limiting heating demand.",
-   "pts": [
-    "December output ~115.7 bcf/d, a record",
-    "Storage 4.5% above normal",
-    "LNG feedgas near record highs"
-   ],
-   "why": "Cheaper gas eases energy-cost pressure on inflation, which matters for bond funds ahead of CPI."
-  },
-  {
    "id": "dollar-near-105",
    "h": "Dollar index holds near 105 with a Fed hike about 95% priced",
    "s": "Trading Economics",
@@ -725,6 +936,26 @@
     "10-year yield near 5.0%"
    ],
    "why": "A strong dollar reduces returns on VXUS for US investors, and 5% yields pressure bond fund prices."
+  },
+  {
+   "id": "vestas-blade-plunge",
+   "h": "Vestas plunges about 15% after another offshore turbine blade breaks",
+   "s": "OilPrice.com",
+   "u": "https://oilprice.com/Latest-Energy-News/World-News/Vestas-Shares-Plunge-15-as-Another-V236-Blade-Breaks-at-Sea.html",
+   "ts": "2026-12-07T09:30:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VWS.CO",
+    "VWDRY",
+    "VXUS"
+   ],
+   "sum": "Shares of Danish wind turbine maker Vestas tumbled roughly 15% Monday after a blade broke on one of its flagship V236 offshore turbines at a Dutch wind farm. It was the second such failure on the model, reviving concerns about warranty costs and the reliability of its biggest product. The drop was among the largest in Europe and weighed on renewable energy shares.",
+   "pts": [
+    "Second V236 blade failure",
+    "Shares fell as much as about 17–18%"
+   ],
+   "why": "A large drop in a major European industrial is a drag on international funds like VXUS."
   },
   {
    "id": "gold-eases-pre-fed",
@@ -788,27 +1019,6 @@
    "why": "Taiwan's chipmakers are big weights in VXUS and emerging markets funds, so a 5% drop there trims international stock returns."
   },
   {
-   "id": "europe-open-dec7",
-   "h": "European shares dip at the open as chip names slide ahead of Nvidia's filing",
-   "s": "Reuters via Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/european-shares-edge-lower-tech-082525154.html",
-   "ts": "2026-12-07T08:25:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "VGK",
-    "ASML",
-    "IFNNY"
-   ],
-   "sum": "The STOXX 600 slipped about 0.2% early Monday after two straight weekly gains, led lower by technology stocks. Infineon, ASML and Aixtron fell as investors waited on Nvidia's delayed quarterly report. Defense supplier RENK dropped after a JPMorgan downgrade, while Var Energi rose on an upgrade.",
-   "pts": [
-    "STOXX 600 about -0.2% early",
-    "Infineon -2%, ASML -0.8%",
-    "RENK -4.5% on downgrade"
-   ],
-   "why": "European chipmakers are a meaningful slice of VXUS and are tracking US AI sentiment closely."
-  },
-  {
    "id": "earnings-week-avgo-adbe",
    "h": "Broadcom, Adobe and GameStop report this week; Broadcom seen nearly doubling sales",
    "s": "Yahoo Finance / Stocktwits",
@@ -828,27 +1038,6 @@
     "GameStop reports Tuesday"
    ],
    "why": "Broadcom's results are a key read on AI spending after the Nvidia scare, with big weight in growth funds and VTI."
-  },
-  {
-   "id": "oil-fujairah-dec7",
-   "h": "Brent nears $93 as tanker attacks persist and Saudi cuts Asia prices",
-   "s": "Trading Economics",
-   "u": "https://tradingeconomics.com/commodity/brent-crude-oil/news/607237",
-   "ts": "2026-12-07T08:00:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "BZ",
-    "CL",
-    "XOM"
-   ],
-   "sum": "Brent crude rose toward $93 a barrel on Monday, ending a two-day slide after tankers were struck near the UAE ports of Fujairah and Khor Fakkan. WTI climbed back above $84. Saudi Arabia is trimming January prices for Asian buyers for a third month, and Middle East exports have returned to pre-war levels, with major banks and the IEA still forecasting a surplus next year.",
-   "pts": [
-    "Brent ~$92-93, WTI ~$84",
-    "Saudi cuts Asia prices third month",
-    "Brent up ~48% over the year"
-   ],
-   "why": "Higher oil keeps inflation sticky ahead of Thursday's CPI, pressuring bond funds and rate-sensitive stocks."
   },
   {
    "id": "neocloud-capex-cut",
@@ -972,43 +1161,24 @@
    "why": "Stress in Oracle's debt is a warning sign on AI financing that can spill into corporate bond funds and AI-linked stocks like NVDA."
   },
   {
-   "id": "china-exports-preview",
-   "h": "China's November exports seen up about 30% on AI hardware demand",
-   "s": "IUX24",
-   "u": "https://iux24.com/news/china-exports-forecast-to-grow-30-5-percent-in-november-driven-by-global-ai-demand-20261207",
+   "id": "crypto-fear-extreme",
+   "h": "Crypto fear index sits near record low of 6 despite bitcoin rebound",
+   "s": "CryptoTicker",
+   "u": "https://cryptoticker.io/en/crypto-market-december-7-2026/",
    "ts": "2026-12-07T06:51:00Z",
    "imp": "l",
-   "cat": "World",
+   "cat": "Crypto",
    "rel": [
-    "FXI",
-    "MCHI"
+    "BTC",
+    "ETH"
    ],
-   "sum": "A Reuters poll of economists forecasts China's exports grew about 30.5% from a year earlier in November, a touch slower than October, with imports expected up around 40%. The monthly trade surplus is seen widening to roughly $122 billion. Customs figures are due Tuesday, about a month before the US-China tariff truce expires.",
+   "sum": "A widely followed crypto sentiment gauge read 6 out of 100 on Monday, deep in extreme fear, even as bitcoin bounced about 10% from its weekend low. Ether traded near $1,466 and remains down sharply over the past week. Spot bitcoin ETFs saw roughly $1.8 billion of outflows last week.",
    "pts": [
-    "Exports forecast +30.5% y/y",
-    "Surplus seen near $122B",
-    "US-China truce runs out January 10"
+    "Fear index at 6",
+    "Ether near $1,466",
+    "About $1.8B weekly ETF outflows"
    ],
-   "why": "Strong Chinese trade supports Asian holdings in VXUS but raises the odds of renewed tariff friction."
-  },
-  {
-   "id": "nhn-cloud-gpu-hack",
-   "h": "Korean AI data center breach traced to flaw in Nvidia GPU drivers",
-   "s": "Yahoo Finance / Stocktwits",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/nvda-slips-south-korean-cloud-070515900.html",
-   "ts": "2026-12-07T06:50:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "NVDA"
-   ],
-   "sum": "NHN Cloud said attackers got into South Korea's national AI data center in Gwangju by exploiting a weakness in Nvidia GPU drivers, with the first attempt in early November. In a separate incident, LG Energy Solution paused production at its global sites after a weekend cyberattack. The news added to a run of negative headlines for Nvidia.",
-   "pts": [
-    "Breach used an Nvidia GPU driver vulnerability",
-    "LG Energy Solution halted output after cyberattack",
-    "Adds to Nvidia's headline risk this week"
-   ],
-   "why": "Security questions are another overhang on NVDA at an already fragile moment."
+   "why": "Extreme fear readings often come near bottoms but also show how fragile BTC demand remains."
   },
   {
    "id": "central-banks-week-dec7",
@@ -1032,43 +1202,23 @@
    "why": "Synchronized tightening outside the US shapes currency moves that affect returns on international funds like VXUS."
   },
   {
-   "id": "hf-nvidia-deal-huang",
-   "h": "Hugging Face backs Nvidia's $13 billion takeover despite Huang controversy",
-   "s": "Political.org",
-   "u": "https://political.org/2026/12/06/hugging-face-ceo-clement-delangue-calls-nvidias-jensen-huang-scandal-trial-by-headlines-as-13-billion-deal-proceeds/",
-   "ts": "2026-12-07T03:53:00Z",
+   "id": "araghchi-hormuz-offer",
+   "h": "Iran offers to reopen Hormuz within two days if US meets its demands",
+   "s": "ANI via WebIndia123",
+   "u": "https://news.webindia123.com/news/Articles/World/20261207/4529307.html",
+   "ts": "2026-12-07T05:11:00Z",
    "imp": "l",
-   "cat": "Tech",
+   "cat": "World",
    "rel": [
-    "NVDA"
+    "BZ=F",
+    "XLE"
    ],
-   "sum": "Hugging Face's CEO said on Sunday television that his company still trusts Nvidia and that its $13 billion acquisition by the chipmaker is moving ahead. He dismissed much of the coverage of Jensen Huang as unfair. Huang told House committees last week that some Nvidia chips were diverted to China, and he faces a classified House Intelligence session on Thursday. Nvidia said Friday it could not yet file its quarterly report because of an independent investigation.",
+   "sum": "Iran's foreign minister said Tehran could reopen the Strait of Hormuz on the second day after Washington carries out a list of seven Iranian demands. He described shortening the proposed timetable from a week to two days as a goodwill gesture. US officials have instead signaled that the naval blockade will choke off Iranian oil exports by year-end.",
    "pts": [
-    "$13B Hugging Face deal still on track",
-    "Huang due before House Intelligence Thursday",
-    "10-Q delayed pending internal probe"
+    "Seven demands, reopening on day two",
+    "US has said it is not seeking a deal"
    ],
-   "why": "Keeps Nvidia's AI software expansion on course while governance questions remain a risk for NVDA shares."
-  },
-  {
-   "id": "kospi-foreign-selling-dec7",
-   "h": "Kospi bounces about 1% but foreigners keep dumping Korean stocks",
-   "s": "Finimize",
-   "u": "https://finimize.com/content/kospi-rebounded-as-ai-nerves-met-fed-caution",
-   "ts": "2026-12-07T03:48:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "EWY",
-    "VXUS"
-   ],
-   "sum": "South Korea's Kospi rose roughly 1% to around 5,300 Monday after plunging more than 5% in the prior session. Foreign investors were still net sellers of about 522 billion won of shares. Chip giants Samsung and SK Hynix barely moved, suggesting the bounce came from rotation rather than renewed faith in AI. The won firmed slightly against the dollar.",
-   "pts": [
-    "Kospi near 5,300 after 5% drop",
-    "Foreign net selling ~522B won",
-    "Samsung, SK Hynix flat"
-   ],
-   "why": "Ongoing foreign outflows from Korea signal lingering pressure on Asian tech within VXUS."
+   "why": "Any path to reopening Hormuz would likely pull oil prices down sharply, easing inflation worries for bond and stock investors."
   },
   {
    "id": "aws-greenlight-ergo",
@@ -1089,27 +1239,6 @@
     "Azure growth still outpacing AWS"
    ],
    "why": "AMZN is a direct holding; new AI products are key to reigniting AWS growth against Azure."
-  },
-  {
-   "id": "china-nand-export-curbs",
-   "h": "China moves to curb exports of 3D NAND chip bonding technology",
-   "s": "Finexus",
-   "u": "https://api.finexus.net/api/news/earnings/133587/html",
-   "ts": "2026-12-07T03:07:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "MU",
-    "WDC",
-    "VXUS"
-   ],
-   "sum": "China's Commerce Ministry is advancing export controls on bonding technology used to make 3D NAND memory chips, a field where its champion YMTC is a leader. The move adds to the tit-for-tat in chip trade restrictions between Beijing and Washington. It comes as Asian chip stocks are already under pressure from the AI selloff.",
-   "pts": [
-    "Targets 3D NAND bonding know-how",
-    "Protects YMTC's technology edge",
-    "Another step in US-China chip tensions"
-   ],
-   "why": "Escalating chip trade curbs add supply-chain risk for memory makers and Asian tech stocks held in VXUS."
   },
   {
    "id": "nasdaq-23hr-launch",
@@ -1275,70 +1404,6 @@
     "Comes days after a heavy midterm loss for his party"
    ],
    "why": "Renewed tariff threats weigh on Asian exporters in VXUS and could lift US goods prices and inflation."
-  },
-  {
-   "id": "nvda-nt10q-2026",
-   "h": "Nvidia delays its quarterly report and flags weaknesses in financial controls",
-   "s": "Stock Analysis",
-   "u": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses",
-   "ts": "2026-12-04T22:30:00Z",
-   "imp": "h",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "VTI",
-    "FACGX",
-    "QQQ"
-   ],
-   "sum": "After Friday's close, Nvidia told the SEC it can't file its third-quarter 10-Q on time and has found material weaknesses in its internal controls. It plans to file within the five-day extension, by Wednesday, December 9. The company and its audit committee also said earlier assurances about those controls, including PwC's opinion, should no longer be relied on.",
-   "pts": [
-    "First late quarterly filing from Nvidia since 2006",
-    "Tied to the board's investigation involving CEO Jensen Huang",
-    "Nvidia is also re-checking certain shipments of controlled chips in Taiwan"
-   ],
-   "why": "You own NVDA directly, and it's among the largest weights in broad US funds, so Monday's reaction matters twice for you."
-  },
-  {
-   "id": "gold-rebounds-jobs",
-   "h": "Gold rallies toward $3,800 as weak payrolls pull yields and the dollar lower",
-   "s": "Kitco",
-   "u": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
-   "ts": "2026-12-04T22:00:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "GLD",
-    "SLV"
-   ],
-   "sum": "Spot gold climbed about 1.6% to near $3,793 an ounce late Friday after briefly dipping below $3,650 earlier in the day. Silver rose about 1% to roughly $46. A softer jobs picture pushed down Treasury yields and the dollar, supporting precious metals.",
-   "pts": [
-    "Gold up roughly $61 on the day",
-    "Silver near $46.24",
-    "Falling yields reduce the cost of holding non-yielding metals"
-   ],
-   "why": "Gold's bounce signals investors hedging against slower growth and policy uncertainty."
-  },
-  {
-   "id": "ai-selloff-dec4-2026",
-   "h": "AI stocks sink Friday and wipe out Wall Street's gains for the week",
-   "s": "AP",
-   "u": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/",
-   "ts": "2026-12-04T21:30:00Z",
-   "imp": "h",
-   "cat": "Markets",
-   "rel": [
-    "NVDA",
-    "VTI",
-    "FACGX",
-    "QQQ"
-   ],
-   "sum": "Nvidia and other AI names fell hard on Friday. The S&P 500 lost 1.5% to 7,297, the Nasdaq dropped 2.4% to 24,187 and the Dow gave up 0.8% to 50,761. More S&P stocks rose than fell, so the damage was concentrated in big tech. Reuters linked Nvidia's slide to a report that the company is delaying its quarterly filing.",
-   "pts": [
-    "Technology was the worst of the 11 S&P sectors, down about 3.8%",
-    "The VIX volatility gauge jumped about 17% to 21.7",
-    "The S&P 500 is still up about 6.6% for 2026"
-   ],
-   "why": "Broad US stock funds hold large weights in the biggest AI companies, so they feel these drops even when most stocks are up."
   }
  ]
 }
