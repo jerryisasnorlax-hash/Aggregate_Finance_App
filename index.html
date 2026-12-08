@@ -591,7 +591,7 @@ function renderDetail(){const a=S.assets.find(x=>x.id===sel);if(!a||$('#s-asset'
  if(!agentBusy)$('#aread').textContent=notes(a,m);
  $('#avload').hidden=!(S.keys.av&&live&&a.cls!=='Cash'&&a.cls!=='Bond')}
 
-function all(){fixAccts();renderTop();renderRows();renderDetail();try{renderATax();renderTax()}catch(e){}if(!$('#s-home').hidden||!$('#s-acct').hidden)renderHome()}
+function all(){fixAccts();if(gwsOpen)syncSubs();renderTop();renderRows();renderDetail();try{renderATax();renderTax()}catch(e){}if(!$('#s-home').hidden||!$('#s-acct').hidden)renderHome()}
 
 const setP=k=>{pR=k;rngBtns($('#prng'),pR,setP);renderTop()};rngBtns($('#prng'),pR,setP);
 const setD=k=>{dR=k;rngBtns($('#drng'),dR,setD);renderDetail()};rngBtns($('#drng'),dR,setD);
@@ -629,10 +629,7 @@ function startSim(){if(tkT||!TK)return;const a=TK.a,step=Math.max(par(a).sig,.00
  if(EXT(a)&&session().s==='closed'){TK.frozen=true;tkT=setTimeout(go,60000)}else tkT=setTimeout(go,700)}
 function startTicks(){stopTicks();const a=S.assets.find(x=>x.id===sel);if(!a)return;
  TK={a,base:a.price,baseH:a.hist[a.hist.length-1],ticks:[],sim:false,ws:false,frozen:false};
- if(INTRA(a)){if(live&&S.keys.fh&&a.feed!=='-'){try{ws=new WebSocket('wss://ws.finnhub.io?token='+encodeURIComponent(S.keys.fh));const sym=a.feed||a.sym;
-  ws.onopen=()=>{ws.send(JSON.stringify({type:'subscribe',symbol:sym}));TK.ws=true;renderTick()};
-  ws.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch(_){return}if(m.type==='trade')for(const d of m.data||[])if(d.s===sym)pushTick(d.p,d.v,d.t)};
-  ws.onerror=()=>{if(TK){TK.ws=false;startSim()}}}catch(e){startSim()}}else startSim()}
+ if(INTRA(a)){if(live&&S.keys.fh&&a.feed!=='-'&&!IN_CLAUDE){TK.ws=gwsOpen;if(!gws)startStream();else syncSubs();const me=TK;setTimeout(()=>{if(TK===me&&!TK.ticks.length&&!TK.sim)startSim()},15000)}else startSim()}
  renderTick()}
 function stopTicks(){clearTimeout(tkT);tkT=null;if(ws){try{ws.close()}catch(e){}ws=null}
  if(TK&&TK.sim&&!live){for(const x of S.assets)if(x===TK.a||(x.sym===TK.a.sym&&x.cls===TK.a.cls)){x.price=TK.base;x.hist[x.hist.length-1]=TK.baseH;x._lp=null}}TK=null}
@@ -1361,7 +1358,7 @@ function minAt(L,m){for(let i=L.length-1;i>=0;i--)if(L[i][0]<=m)return L[i][1];r
 function minLine(P,w,h,col){if(!P||P.length<2)return'';const v=P.map(x=>x[1]),mn=Math.min(...v),mx=Math.max(...v),sp=mx-mn||1,t0=P[0][0],t1=P[P.length-1][0]||t0+1;
  return`<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" style="width:100%;height:${h}px;display:block" aria-hidden="true"><path d="${P.map((x,i)=>(i?'L':'M')+((x[0]-t0)/Math.max(1,t1-t0)*w).toFixed(1)+' '+(h-2-(x[1]-mn)/sp*(h-4)).toFixed(1)).join('')}" fill="none" stroke="${col}" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>`}
 function renderMin(){const el=$('#minb');if(!el)return;const now=Math.floor(Date.now()/6e4),se=session(),H=[...new Map(S.assets.filter(a=>a.cls!=='Cash'&&a.feed!=='-').map(a=>[a.feed||a.sym,a])).values()];
- const st=live?(Date.now()-lastLive<90e3?`<span class="dot on"></span> Live · Finnhub · updated ${Math.max(0,Math.round((Date.now()-lastLive)/1e3))}s ago`:`<span class="dot ext"></span> Live feed reconnecting…`):`<span class="dot"></span> Not live · prices update about hourly and can lag${IN_CLAUDE?'. For exact prices on time, open your Market Desk Home Screen app; this Claude version can’t reach price services.':''}`;const keyBox=IN_CLAUDE||live?'':'<div class="rwhy" style="margin:8px 0 14px"><b>Get exact prices every 20 seconds (free, about 2 minutes):</b><ol style="margin:8px 0 10px;padding-left:20px;line-height:1.6"><li>Sign up at Finnhub and copy your API key.</li><li>Tap <b>Paste key</b>, paste it and tap Connect. Do this once per device.</li></ol><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="rfull" href="https://finnhub.io/register" target="_blank" rel="noopener">Get free key ↗</a><button type="button" class="ed" id="minkey" style="min-height:44px">Paste key</button></div></div>';
+ const st=live?(Date.now()-lastLive<90e3?`<span class="dot on"></span> Live · ${gwsOpen?'streaming every trade':'Finnhub'} · last update ${Math.max(0,Math.round((Date.now()-lastLive)/1e3))}s ago`:`<span class="dot ext"></span> Live feed reconnecting…`):`<span class="dot"></span> Not live · prices update about hourly and can lag${IN_CLAUDE?'. For exact prices on time, open your Market Desk Home Screen app; this Claude version can’t reach price services.':''}`;const keyBox=IN_CLAUDE||live?'':'<div class="rwhy" style="margin:8px 0 14px"><b>Get exact prices every 20 seconds (free, about 2 minutes):</b><ol style="margin:8px 0 10px;padding-left:20px;line-height:1.6"><li>Sign up at Finnhub and copy your API key.</li><li>Tap <b>Paste key</b>, paste it and tap Connect. Do this once per device.</li></ol><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="rfull" href="https://finnhub.io/register" target="_blank" rel="noopener">Get free key ↗</a><button type="button" class="ed" id="minkey" style="min-height:44px">Paste key</button></div></div>';
  const P=MIN.d===etNow().ds?MIN.pv:[],p0=P.length?P[0][1]:0,p1=P.length?P[P.length-1][1]:0;
  const rows=H.map(a=>{const k=a.feed||a.sym,L=(MIN.d===etNow().ds&&MIN.r[k])||[],last=L.length?L[L.length-1]:null,lp=last?last[1]:a.price,ch=(n)=>{const b=minAt(L,(last?last[0]:now)-n);return b?lp/b-1:null},f=v=>v==null?'<span class="note">—</span>':`<span class="${pc(v)}">${esc(pct(v))}</span>`,dc=a.prev?lp/a.prev-1:null;const lastDay=!L.length&&(!INTRA(a)||a.qs==='close'||!a.qt);
   return`<tr><td><a href="#asset-${slug(a.id)}" style="color:var(--ink)"><b>${esc(a.sym)}</b></a><small>${last?esc(new Date(last[0]*6e4).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})):a.qt?esc(quoteNote(a).split(' · ')[0]):'no update today'}</small></td><td class="num">${esc(px(lp))}</td><td>${f(ch(1))}</td><td class="hm">${f(ch(5))}</td><td class="hm">${f(ch(15))}</td><td>${f(dc)}${lastDay&&dc!=null?'<small>last day</small>':''}</td><td class="hm" style="width:90px">${L.length>1?minLine(L,90,26,L[L.length-1][1]>=L[0][1]?'var(--up)':'var(--dn)'):''}</td></tr>`}).join('');
@@ -1370,6 +1367,23 @@ function renderMin(){const el=$('#minb');if(!el)return;const now=Math.floor(Date
  <table class="tht mint"><thead><tr><th>Holding</th><th>Price</th><th>1 min</th><th class="hm">5 min</th><th class="hm">15 min</th><th>Today</th><th class="hm">Today's minutes</th></tr></thead><tbody>${rows}</tbody></table>
  <p class="note">${se.s==='closed'?'Market closed: no new minutes until pre-market opens at 4:00 AM ET. ':''}Only real quotes are recorded here, one point per minute; the moving chart on a holding's page is simulated when no live feed is connected. Mutual funds price once a day after the close.</p>`}
 setInterval(()=>{try{minPV();minSave();if(!$('#s-portfolio').hidden)renderMin()}catch(e){}},15e3);
+
+// ---- live trade stream for every holding (Finnhub WebSocket) ----
+var gws=null,gwsOpen=false,gwsBack=1000,gwsPend=false,gwsLast=0,pxDirty=false;
+function streamSyms(){return[...new Set(S.assets.filter(a=>a.cls!=='Cash'&&a.feed!=='-'&&INTRA(a)).map(fhSym))].slice(0,50)}
+function startStream(){if(!live||IN_CLAUDE||!S.keys||!S.keys.fh||gws)return;try{gws=new WebSocket('wss://ws.finnhub.io?token='+encodeURIComponent(S.keys.fh))}catch(e){gws=null;return}gws._subs=new Set();
+ gws.onopen=()=>{gwsOpen=true;gwsBack=1000;syncSubs();if(TK&&!TK.sim){TK.ws=true;renderTick()}};
+ gws.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch(_){return}if(m&&m.type==='trade'&&Array.isArray(m.data))for(const d of m.data)if(d&&typeof d.s==='string')onTrade(d.s,+d.p,+d.v,+d.t)};
+ gws.onclose=()=>{gwsOpen=false;gws=null;if(TK)TK.ws=false;if(live&&!IN_CLAUDE)setTimeout(startStream,gwsBack);gwsBack=Math.min(gwsBack*2,60000)};
+ gws.onerror=()=>{try{gws&&gws.close()}catch(_){}}}
+function syncSubs(){if(!gwsOpen||!gws)return;const want=new Set(streamSyms());try{for(const s of want)if(!gws._subs.has(s)){gws.send(JSON.stringify({type:'subscribe',symbol:s}));gws._subs.add(s)}for(const s of[...gws._subs])if(!want.has(s)){gws.send(JSON.stringify({type:'unsubscribe',symbol:s}));gws._subs.delete(s)}}catch(e){}}
+function onTrade(sym,p,v,t){if(!(p>0))return;t=t||Date.now();let hit=false;const keys=new Set();
+ for(const a of S.assets){if(a.cls==='Cash'||fhSym(a)!==sym)continue;a.price=p;a.ref=p;if(Array.isArray(a.hist)&&a.hist.length)a.hist[a.hist.length-1]=p;a.qt=Date.now();a.qs='live';a.qsrc='Finnhub';keys.add(a.feed||a.sym);hit=true}
+ if(!hit)return;lastLive=gwsLast=Date.now();pxDirty=true;for(const k of keys)minRec(k,p,t);
+ if(TK&&!TK.sim&&fhSym(TK.a)===sym){TK.ws=true;pushTick(p,v,t)}
+ if(!gwsPend){gwsPend=true;setTimeout(()=>{gwsPend=false;try{all();for(const a of S.assets)if(fhSym(a)===sym)extAlert(a);if(!$('#s-portfolio').hidden)renderMin()}catch(e){}},1200)}}
+setInterval(()=>{if(pxDirty){pxDirty=false;minPV();minSave();save()}},30000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&live&&!gws)startStream()});
 
 // ---- price quotes feed (Claude version + hosted app without a Finnhub key) ----
 var quoteAt=null;
@@ -1488,10 +1502,10 @@ async function liveNews(){try{const g=await fh('/news?category=general');let co=
  const L=[...co,...g.slice(0,30)];if(!L.length)return;fhNews=L.filter(n=>n.headline).map(n=>({h:n.headline,s:n.source,u:n.url,dt:n.datetime,cat:/crypto|bitcoin|ether/i.test(n.headline)?'Crypto':String(n.category||'')==='company'||n.related?'Business':'Markets',sum:typeof n.summary==='string'&&n.summary.length>30?n.summary.slice(0,400):'',rel:String(n.related||'').split(',').filter(Boolean),imp:IMPW.test(n.headline)?'h':String(n.related||'')?'m':'l'}));newsLive=true;mergeNews();renderDetail()}catch(e){}}
 $('#opent').onclick=()=>{$('#kfh').value=S.keys.fh;$('#kav').value=S.keys.av;$('#fmsg').textContent='';$('#feeds').showModal()};
 $('#fconn').onclick=async e=>{e.preventDefault();S.keys={fh:$('#kfh').value.trim(),av:$('#kav').value.trim()};save();if(!S.keys.fh){$('#fmsg').textContent='Enter a Finnhub key.';return}
- $('#fmsg').textContent='Connecting…';try{await fh('/quote?symbol=SPY');live=true;lastLive=Date.now();$('#fdot').className='dot on';$('#feed').textContent='Live · Finnhub';$('#fmsg').textContent='Connected.';await quotes();await liveNews();setTimeout(()=>$('#feeds').close(),600)}
+ $('#fmsg').textContent='Connecting…';try{await fh('/quote?symbol=SPY');live=true;lastLive=Date.now();setTimeout(startStream,0);$('#fdot').className='dot on';$('#feed').textContent='Live · Finnhub';$('#fmsg').textContent='Connected.';await quotes();await liveNews();setTimeout(()=>$('#feeds').close(),600)}
  catch(err){$('#fmsg').textContent=err instanceof TypeError?'This viewer blocks outside data. Download the HTML file and open it in your browser to go live.':'Finnhub refused the key ('+err.message+').'}};
 setInterval(()=>{if(live)quotes()},20000);
-async function autoLive(){if(live||IN_CLAUDE||!S.keys||!S.keys.fh)return;try{await fh('/quote?symbol=SPY');live=true;lastLive=Date.now();$('#fdot').className='dot on';$('#feed').textContent='Live · Finnhub';await quotes();liveNews();if(TK)startTicks()}catch(e){}}
+async function autoLive(){if(live||IN_CLAUDE||!S.keys||!S.keys.fh)return;try{await fh('/quote?symbol=SPY');live=true;lastLive=Date.now();startStream();$('#fdot').className='dot on';$('#feed').textContent='Live · Finnhub';await quotes();liveNews();if(TK)startTicks()}catch(e){}}
 autoLive();setInterval(()=>{if(!live)autoLive();else if(liveErr>=3){live=false;liveErr=0;$('#fdot').className='dot';$('#feed').textContent='Reconnecting…';autoLive()}},60000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){if(live)quotes();else autoLive()}});
 $('#minfeed').onclick=()=>$('#opent').click();document.addEventListener('click',e=>{if(e.target.closest('#minkey'))$('#opent').click()});setInterval(()=>{if(live)liveNews()},300000);
