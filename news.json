@@ -1,6 +1,112 @@
 {
- "updated": "2026-12-08T13:39:50Z",
+ "updated": "2026-12-08T18:10:00Z",
  "items": [
+  {
+   "id": "btc-etf-inflows-dec8",
+   "h": "Bitcoin steadies near $47,000 as spot ETFs log biggest inflow since October",
+   "s": "Cointelegraph",
+   "u": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates",
+   "ts": "2026-12-08T17:01:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT",
+    "MSTR"
+   ],
+   "sum": "Bitcoin traded in a range of roughly $46,500 to $48,200 after hitting its lowest level since early 2024 over the weekend. US spot bitcoin ETFs took in about $214 million on Monday, their largest single-day inflow since late October. Analysts cautioned that bottoming takes time, and traders are focused on the Fed's tone Wednesday.",
+   "pts": [
+    "BTC range ~$46.5K-$48.2K",
+    "Spot ETFs +$214M Monday",
+    "Weekend low near $40,800"
+   ],
+   "why": "ETF inflows hint that buyers are returning to BTC, but the Fed decision could reset sentiment."
+  },
+  {
+   "id": "dax-thyssenkrupp-dec8",
+   "h": "DAX slips below 25,800; Thyssenkrupp drops 5% on cash-flow warning",
+   "s": "Trading Economics",
+   "u": "https://tradingeconomics.com/germany/stock-market",
+   "ts": "2026-12-08T15:30:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "EWG",
+    "VGK"
+   ],
+   "sum": "Germany's DAX gave up early gains and traded about 0.3% lower near 25,720 as investors waited for the Fed. Thyssenkrupp fell more than 5% after warning its free cash flow will be deeply negative. Rheinmetall also declined while Infineon rose nearly 2%.",
+   "pts": [
+    "DAX about -0.3%",
+    "Thyssenkrupp -5% on cash-flow warning",
+    "Infineon +2%"
+   ],
+   "why": "European stocks are treading water before the Fed, keeping VXUS flat."
+  },
+  {
+   "id": "treasuries-steady-dec8",
+   "h": "Treasury yields hold just under 5% ahead of Fed hike and $39B 10-year sale",
+   "s": "Trading Economics",
+   "u": "https://tradingeconomics.com/united-states/government-bond-yield/news/607932",
+   "ts": "2026-12-08T15:10:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "BND",
+    "IEF"
+   ],
+   "sum": "The 10-year Treasury yield hovered near 4.98%, edging lower for a third straight session. Traders put roughly 95% odds on a quarter-point Fed hike Wednesday, with the remainder on a half-point move. The Treasury sells $39 billion of 10-year notes today, and November CPI arrives Thursday. The 2-year yield sits around 4.81%.",
+   "pts": [
+    "10-year near 4.98%, third daily dip",
+    "~95% odds of a 25 bp hike",
+    "$39B 10-year auction today; CPI Thursday"
+   ],
+   "why": "Yields near 5% set the price of bond funds; a weak auction or hot CPI could push them higher."
+  },
+  {
+   "id": "us-futures-dec8",
+   "h": "Stocks open higher as AI shares recover; Nvidia up, Tesla extends slide",
+   "s": "Trading Economics",
+   "u": "https://tradingeconomics.com/united-states/stock-market/news/607929",
+   "ts": "2026-12-08T14:45:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "QQQ",
+    "VTI",
+    "NVDA",
+    "TSLA"
+   ],
+   "sum": "US stocks edged up after the opening bell on the first day of the Fed's two-day meeting. The S&P 500 gained about 0.3% and the Nasdaq about 0.6% as chip and AI names clawed back part of a four-session slide. Nvidia rose roughly 1% while Tesla fell more than 3% after its merger talks with SpaceX collapsed. Small caps lagged.",
+   "pts": [
+    "S&P 500 +0.3%, Nasdaq +0.6% early",
+    "Nvidia +1% after losing over 16% in four sessions",
+    "Tesla down another 3%+"
+   ],
+   "why": "A steadier open after Monday's tech rout helps VTI and NVDA, but the Fed decision Wednesday is the real test."
+  },
+  {
+   "id": "dow-open-dec8",
+   "h": "Dow opens about 160 points higher led by Cisco, Microsoft and UnitedHealth",
+   "s": "Trading Economics",
+   "u": "https://tradingeconomics.com/indu:ind/news/607928",
+   "ts": "2026-12-08T14:35:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "DIA",
+    "CSCO",
+    "MSFT",
+    "UNH"
+   ],
+   "sum": "The Dow Jones Industrial Average rose about 0.3% at the open. Cisco, Microsoft and UnitedHealth each gained more than 2% to lead the blue-chip index. Sherwin-Williams, Home Depot and Caterpillar were the weakest early names.",
+   "pts": [
+    "Dow +162 points at the open",
+    "Cisco +2.5%, Microsoft +2.5%, UnitedHealth +2.3%"
+   ],
+   "why": "Large-cap tech and health care leadership supports broad funds like VTI and health-focused PRHCX."
+  },
   {
    "id": "trade-deficit-oct-due",
    "h": "October US trade gap expected to widen sharply on AI-driven imports",
@@ -63,6 +169,45 @@
    "why": "J&J is a core holding in health care funds like PRHCX, so its long-term growth outlook shapes the sector's appeal."
   },
   {
+   "id": "gold-eases-pre-fed",
+   "h": "Gold holds near three-week high around $3,780 as Fed hike looms",
+   "s": "Trading Economics",
+   "u": "https://tradingeconomics.com/commodity/gold/news/607845",
+   "ts": "2026-12-08T12:30:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "GLD",
+    "GC=F"
+   ],
+   "sum": "Gold traded around $3,775 to $3,780 an ounce, just below a near three-week high. Markets see a quarter-point Fed hike Wednesday as nearly certain, and the dollar sits near a 21-month high, both of which limit gains. Central bank buying, including China's, continues to provide support. Gold is still down sharply over the past month.",
+   "pts": [
+    "Gold ~$3,780, slightly lower on day",
+    "Dollar near 21-month high",
+    "China extended gold buying streak"
+   ],
+   "why": "Gold is a diversifier; its stall reflects how strongly rising rates and a firm dollar weigh on safe havens."
+  },
+  {
+   "id": "btc-worst-q4",
+   "h": "Bitcoin on track for its worst fourth quarter since 2018, down about 43%",
+   "s": "CoinDesk",
+   "u": "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks",
+   "ts": "2026-12-08T12:15:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC"
+   ],
+   "sum": "Bitcoin has dropped about 43% since September, a sharp break from its usual strong fourth-quarter pattern. The dollar index, which is typically flat in Q4, has instead risen more than 3%. Options pricing implies a range of about $38,000 to $50,000 for this week's expiry.",
+   "pts": [
+    "BTC -43% since September",
+    "Dollar up 3%+ this quarter",
+    "Options imply $38K-$50K range"
+   ],
+   "why": "The seasonal tailwind BTC holders often count on has failed this year."
+  },
+  {
    "id": "azo-q1-fy27",
    "h": "AutoZone beats estimates with $37.51 EPS as same-store sales speed up",
    "s": "AutoZone via SEC",
@@ -80,6 +225,27 @@
     "Sales up 7.2% to $5.0B"
    ],
    "why": "Strong auto-parts demand points to consumers keeping older cars longer, a sign of cautious spending."
+  },
+  {
+   "id": "opec-quotas-2027",
+   "h": "OPEC+ set to keep output quotas into 2027 as surplus warnings mount",
+   "s": "Trading Economics",
+   "u": "https://tradingeconomics.com/commodity/crude-oil/news/607837",
+   "ts": "2026-12-08T11:30:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "CL=F",
+    "XOM",
+    "CVX"
+   ],
+   "sum": "OPEC+ plans to leave its production quotas unchanged into 2027 as several forecasters warn of an oil surplus next year. China's November crude imports came in around 12.2 million barrels a day. Meanwhile the US Strategic Petroleum Reserve fell to its lowest level since 1982.",
+   "pts": [
+    "Quotas held into 2027",
+    "China imports ~12.2M bpd in November",
+    "US SPR at lowest since 1982"
+   ],
+   "why": "A looser 2027 oil balance points to lower energy prices, a tailwind for consumers and inflation."
   },
   {
    "id": "asia-slump-dec8",
@@ -164,47 +330,43 @@
    "why": "Homebuilder weakness shows how high rates are cooling housing, a signal the Fed and bond investors watch closely."
   },
   {
-   "id": "us-futures-dec8",
-   "h": "Stock futures rebound as Nvidia steadies on first day of Fed meeting",
-   "s": "PiQ Markets",
-   "u": "https://piqmarkets.com/story/us-futures-edge-higher-as-nvidia-rebounds-before-fed-meeting",
-   "ts": "2026-12-08T11:02:00Z",
-   "imp": "m",
-   "cat": "Markets",
+   "id": "china-gold-25-months",
+   "h": "China adds gold for a 25th straight month as reserves keep climbing",
+   "s": "Trading Economics",
+   "u": "https://tradingeconomics.com/commodity/gold/news/607845",
+   "ts": "2026-12-08T11:00:00Z",
+   "imp": "l",
+   "cat": "Commodities",
    "rel": [
-    "SPY",
-    "QQQ",
-    "VTI",
-    "NVDA",
-    "TSLA"
+    "GLD"
    ],
-   "sum": "US stock futures pointed higher on Tuesday after two straight days of losses left the major indexes at their lowest since late November. S&P 500 futures rose about 0.3% to 0.4% and Nasdaq 100 futures about 0.4% to 0.6%. Nvidia gained around 1.4% premarket after a four-day slide of more than 16%, while Tesla slipped a further 1.8%. The Fed's two-day meeting began today with a rate hike expected Wednesday.",
+   "sum": "China's central bank kept adding gold in November, stretching its buying streak to 25 months. Its official holdings have grown to rank among the world's largest, reportedly passing Italy and France. Steady official demand is one reason gold has held up despite higher US rates.",
    "pts": [
-    "S&P futures up about 0.4%, Nasdaq futures up about 0.5%",
-    "Nvidia +1.4% premarket after a 16% four-day drop",
-    "Tesla down another 1.8% after the SpaceX talks collapsed"
+    "25-month buying streak",
+    "Holdings now rival top European reserves"
    ],
-   "why": "A bounce would relieve pressure on VTI and NVDA, but the Fed decision and Thursday CPI remain the bigger tests."
+   "why": "Persistent central bank demand supports gold prices even as the Fed tightens."
   },
   {
-   "id": "gold-eases-pre-fed",
-   "h": "Gold mixed near $3,775 as silver gains; metal heads for weakest year since 2013",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-mixed-ahead-federal-101829821.html",
-   "ts": "2026-12-08T10:18:00Z",
+   "id": "oil-deescalation-dec8",
+   "h": "Oil slips near $81 on US-Iran de-escalation hopes despite Hormuz mine blasts",
+   "s": "investingLive",
+   "u": "https://investinglive.com/commodities/crude-oil-falls-on-renewed-de-escalation-hopes-but-persistent-hormuz-tensions-keep-the-downside-limited/",
+   "ts": "2026-12-08T10:21:00Z",
    "imp": "m",
    "cat": "Commodities",
    "rel": [
-    "GLD",
-    "SLV"
+    "CL=F",
+    "XLE",
+    "USO"
    ],
-   "sum": "Spot gold dipped about 0.2% to roughly $3,775 an ounce on Tuesday while US futures edged up toward $3,800, as traders positioned for an expected Fed hike on Wednesday. Silver outperformed with a gain of about 1.2% to near $45.86. Gold is on track for its weakest annual showing since 2013, though China's central bank extended its buying streak to 25 months in November.",
+   "sum": "Crude eased as Iran's foreign minister said a peaceful nuclear deal is still possible and that Tehran is talking to Washington through mediators. US Vice President Vance reportedly said current risks did not justify major combat operations. WTI hovered near $81 to $82, near its lowest since late November, though tanker incidents near Hormuz keep a floor under prices.",
    "pts": [
-    "Spot gold about $3,775, futures near $3,800",
-    "Silver up 1.2%",
-    "PBOC has bought gold for 25 straight months"
+    "Iran signals openness to talks via mediators",
+    "WTI near two-week lows around $81-82",
+    "Hormuz incidents limit the downside"
    ],
-   "why": "Rising rates are a headwind for gold, limiting its value as a hedge against the current stock slide."
+   "why": "Cheaper oil eases inflation pressure, which matters for the Fed's rate path and bond funds."
   },
   {
    "id": "earnings-today-dec8",
@@ -327,22 +489,46 @@
    "why": "Policy-driven strength in China helps offset weakness elsewhere for international stock funds like VXUS."
   },
   {
-   "id": "moonpig-plunge",
-   "h": "Moonpig sinks as much as 18% on a weaker experiences outlook",
-   "s": "PiQ Markets",
-   "u": "https://piqmarkets.com/story/moonpig-shares-fall-as-much-as-18-on-weaker-experiences-outlook",
-   "ts": "2026-12-08T08:00:00Z",
-   "imp": "l",
-   "cat": "Business",
+   "id": "eu-china-supply-tool",
+   "h": "EU to unveil plan Wednesday to cut reliance on China for critical supplies",
+   "s": "investingLive",
+   "u": "https://investinglive.com/news/eu-china-trade-relations-may-be-headed-for-another-sticky-patch/",
+   "ts": "2026-12-08T07:44:00Z",
+   "imp": "m",
+   "cat": "World",
    "rel": [
+    "VXUS",
+    "VGK",
+    "FXI"
+   ],
+   "sum": "The European Commission is expected to present measures Wednesday to reduce the bloc's dependence on single suppliers, mostly China. Companies relying on one source for a large share of key inputs would be nudged to find alternatives, possibly with financial help. The Commission flagged about 200 strategic products with heavy single-supplier exposure, over half tied to China.",
+   "pts": [
+    "Diversification tool for critical inputs",
+    "~200 products flagged, over half China-linked",
+    "Rapid-response trade tool also planned"
+   ],
+   "why": "Rising EU-China trade friction is a risk for European and Chinese holdings inside VXUS."
+  },
+  {
+   "id": "german-output-oct",
+   "h": "German industrial output slumps 2.8% in October, led by autos",
+   "s": "investingLive",
+   "u": "https://investinglive.com/news/german-industry-struggles-to-turn-the-corner-as-output-slumps-in-october/",
+   "ts": "2026-12-08T07:02:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "EWG",
+    "VGK",
     "VXUS"
    ],
-   "sum": "UK online greeting card company Moonpig fell as much as 18% after its half-year update. The company signaled that revenue growth will not pick up in the second half, with its gift experiences unit dragging on its outlook.",
+   "sum": "Germany's industrial production fell 2.8% in October, a much sharper drop than hoped. Car manufacturing led the decline. The data adds to evidence that Europe's largest economy is struggling to recover even as the ECB leans toward raising rates.",
    "pts": [
-    "Shares down as much as 18%",
-    "No growth pickup expected in second half"
+    "Output -2.8% month on month",
+    "Autos the main drag",
+    "Complicates ECB hike plans"
    ],
-   "why": "A small-cap move, but it reflects soft UK consumer spending."
+   "why": "A weak German economy weighs on European stocks, a sizable part of international funds like VXUS."
   },
   {
    "id": "kospi-open-dec8",
@@ -385,84 +571,6 @@
    "why": "Japan is the largest country weight in VXUS, so its recovery cushions international stock fund returns."
   },
   {
-   "id": "oil-asia-dec8",
-   "h": "Oil falls a fourth day with Brent below $90 as surplus fears dominate",
-   "s": "HDFC Sky",
-   "u": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-8-2026-brent-slips-below-90-as-supply-glut-looms",
-   "ts": "2026-12-08T04:52:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "USO",
-    "XLE"
-   ],
-   "sum": "Crude prices slipped again in Asian trading, with Brent around $89.40 and US crude near $81, extending losses to four straight sessions. Traders are focused on forecasts that the oil market is returning to a surplus and on OPEC+ keeping its output quotas into 2027. Reports of new tanker attacks near the Strait of Hormuz have so far failed to lift prices.",
-   "pts": [
-    "Brent about -0.5% to $89.40; WTI about -0.6% to $81",
-    "IEA sees a surplus returning this quarter",
-    "Hormuz attacks largely ignored by traders"
-   ],
-   "why": "Lower oil eases inflation pressure, which could help bond funds if it feeds into softer price data."
-  },
-  {
-   "id": "aramco-osp-spr-low",
-   "h": "Aramco cuts Asia oil prices to multi-decade lows; US reserve at record low",
-   "s": "HDFC Sky",
-   "u": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-8-2026-brent-slips-below-90-as-supply-glut-looms",
-   "ts": "2026-12-08T04:50:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "USO",
-    "XLE"
-   ],
-   "sum": "Saudi Aramco reportedly lowered its January selling prices for Asian buyers to the cheapest levels in decades, a sign producers are competing for market share. Separately, US government data show the Strategic Petroleum Reserve fell by about 3.4 million barrels to roughly 267 million, the lowest since records began in 1982.",
-   "pts": [
-    "Aramco January Asia prices cut sharply",
-    "SPR near 267M barrels, a record low",
-    "Signals a well-supplied market"
-   ],
-   "why": "Price cuts by top exporters point to softer energy costs ahead, which helps inflation but weighs on energy stocks."
-  },
-  {
-   "id": "bullock-job-not-done",
-   "h": "RBA's Bullock says the inflation fight isn't over; Aussie dollar hits a one-year low",
-   "s": "investingLive",
-   "u": "https://investinglive.com/central-banks/bullock-says-rba-s-job-not-done-unsure-if-4-85-is-restrictive-enough/",
-   "ts": "2026-12-08T04:47:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "EWA",
-    "VXUS"
-   ],
-   "sum": "After the decision, Governor Michele Bullock said the board is not certain a 4.85% rate is tight enough, so more increases remain possible. She expects unemployment will probably need to rise, though a recession is not the central forecast. The board will weigh the December-quarter inflation figures due in late January before its February meeting. The Australian dollar fell to its weakest level in a year.",
-   "pts": [
-    "Further hikes not ruled out",
-    "Unemployment likely needs to rise",
-    "AUD at a one-year low"
-   ],
-   "why": "A weaker Australian dollar trims the dollar value of Australian holdings inside VXUS."
-  },
-  {
-   "id": "woolworths-cyber-2",
-   "h": "Woolworths shuts online shopping after a second cyber incident",
-   "s": "ABC News",
-   "u": "https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488",
-   "ts": "2026-12-08T04:11:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "Australian supermarket giant Woolworths suspended online shopping and its rewards program across several brands after detecting possible unauthorised activity in more systems. The move came days after it disclosed a breach affecting data on about 14 million customers. Stores remain open, and national cyber agencies are involved.",
-   "pts": [
-    "Online orders halted at Woolworths, BIG W and others",
-    "Follows a breach of 14 million customer records"
-   ],
-   "why": "Repeated cyberattacks on big retailers highlight a growing business risk for companies held in international funds."
-  },
-  {
    "id": "rba-hold-expected",
    "h": "RBA holds at 4.85% in a unanimous call, keeps door open to more hikes",
    "s": "ABC News",
@@ -498,69 +606,9 @@
    "pts": [
     "Exports +30.2% y/y, imports +41.8% y/y",
     "11-month surplus about $1.16 trillion",
-    "Data beat expectations"
+    "Exports to the US +40% y/y; Jan truce expiry next test"
    ],
    "why": "Robust Chinese trade supports emerging-market earnings in VXUS but may also feed US tariff tensions."
-  },
-  {
-   "id": "crypto-extreme-fear-dec8",
-   "h": "Crypto sentiment gauge sinks to 7 as Metaplanet trims bitcoin buying target",
-   "s": "KuCoin",
-   "u": "https://kucoin.com/news/articles/crypto-daily-market-report-december-8-2026",
-   "ts": "2026-12-08T02:22:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "COIN",
-    "MSTR"
-   ],
-   "sum": "A widely followed crypto fear-and-greed index fell to 7, deep in extreme-fear territory, even as bitcoin bounced about 2% to near $47,400 on Monday. Crypto-linked stocks did better than tech, with Coinbase up nearly 8%. Japan's Metaplanet cut its annual bitcoin accumulation goal, while Strategy used most of its latest stock sale to buy back preferred shares rather than more coins.",
-   "pts": [
-    "Fear & Greed index at 7",
-    "Coinbase up about 8%",
-    "Big corporate buyers slowing purchases"
-   ],
-   "why": "Fewer corporate buyers removes a key source of demand that has supported BTC prices."
-  },
-  {
-   "id": "ameriprise-2027-outlook",
-   "h": "Ameriprise gains 4% after hours on upbeat 2027 outlook",
-   "s": "Finexus",
-   "u": "https://api.finexus.net/api/news/earnings/134856/html",
-   "ts": "2026-12-08T02:06:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "AMP"
-   ],
-   "sum": "Ameriprise Financial rose about 4% in late trading Monday after presenting at a Goldman Sachs financial services conference. Management highlighted heavy spending on AI tools for its advisors and a large share buyback program running through 2028.",
-   "pts": [
-    "AMP up about 4% after hours",
-    "About $1B a year on AI and technology",
-    "$5.5B buyback authorization"
-   ],
-   "why": "Wealth managers are seen as beneficiaries of high rates and are a modest part of broad US funds."
-  },
-  {
-   "id": "btc-asia-dec8",
-   "h": "Bitcoin slips about 2% to near $46,800 as risk appetite fades",
-   "s": "Reuters via Investing.com",
-   "u": "https://www.investing.com/news/economy-news/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall-5072303",
-   "ts": "2026-12-08T01:45:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "COIN"
-   ],
-   "sum": "Bitcoin gave back part of Monday's bounce in Asian hours, trading around $46,800, down nearly 2%. The weaker mood across tech stocks and the coming Fed hike are weighing on speculative assets. The coin remains far below its levels of a month ago.",
-   "pts": [
-    "Down about 1.9% on the day",
-    "Weekend low was near $41,000",
-    "Fed hike expected Wednesday"
-   ],
-   "why": "BTC continues to trade like a high-risk tech asset during this selloff."
   },
   {
    "id": "australia-nab-slump",
@@ -623,6 +671,29 @@
    "why": "A weaker Japan complicates the Bank of Japan's hiking plans and the outlook for Japanese stocks, a large part of VXUS."
   },
   {
+   "id": "ms-wilson-correction-over",
+   "h": "Morgan Stanley's Wilson says the correction is over, sees 14% profit growth in 2027",
+   "s": "investingLive",
+   "u": "https://investinglive.com/stocks/morgan-stanley-s-wilson-calls-the-stock-correction-over-eyes-14-earnings-growth-in-2027/",
+   "ts": "2026-12-07T22:45:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "VTI",
+    "AVGO",
+    "TSM",
+    "GOOGL"
+   ],
+   "sum": "Morgan Stanley strategist Michael Wilson said the recent 10% to 20% pullback in major US indexes has likely run its course. He expects 14% earnings growth in 2027 and would buy dips, and he turned positive on semiconductors for the first time since June. Broadcom, TSMC, ASML and Alphabet were among names added to his buy list.",
+   "pts": [
+    "Calls the correction likely finished",
+    "Forecasts 14% EPS growth in 2027",
+    "Turns bullish on chips again"
+   ],
+   "why": "A prominent former bear turning constructive supports the case for staying invested in VTI and chip names like NVDA."
+  },
+  {
    "id": "fed-dots-preview",
    "h": "Fed set to lift rates to 4.00-4.25%; focus turns to 2027 rate path",
    "s": "Kiplinger",
@@ -642,26 +713,6 @@
     "October PCE inflation ran at 3.8%"
    ],
    "why": "The projected path matters more than the hike itself for bond funds and stock valuations."
-  },
-  {
-   "id": "vix-jumps-dec7",
-   "h": "Wall Street's fear gauge rises 7% to about 23 as tech selloff deepens",
-   "s": "TheStreet Pro",
-   "u": "https://pro.thestreet.com/dougs-daily-diary/2026-12-07",
-   "ts": "2026-12-07T21:35:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "VIX",
-    "SPY",
-    "QQQ"
-   ],
-   "sum": "The CBOE Volatility Index climbed about 7.3% to roughly 23.25 by Monday's close as Nvidia and Tesla led the market lower. Trading volume was lighter than the monthly average on both the NYSE and Nasdaq. Investors are bracing for the Fed decision, CPI and Nvidia's filing deadline in the same week.",
-   "pts": [
-    "VIX near 23.25 at close",
-    "Volumes below one-month average"
-   ],
-   "why": "Rising volatility ahead of the Fed and CPI suggests bumpier days for broad stock funds this week."
   },
   {
    "id": "us-midday-dec7",
@@ -829,27 +880,6 @@
     "10-year yield near 5.02%"
    ],
    "why": "The rate decision and guidance set the tone for bond fund returns and stock valuations, especially rate-sensitive growth funds like FACGX."
-  },
-  {
-   "id": "coin-circle-rally",
-   "h": "Coinbase jumps about 7% as crypto stocks bounce with bitcoin",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html",
-   "ts": "2026-12-07T18:30:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "COIN",
-    "CRCL",
-    "BTC"
-   ],
-   "sum": "Coinbase shares gained around 7% and stablecoin issuer Circle rose almost 3% on Monday as bitcoin stabilized after its weekend crash. Executives speaking at an industry conference said security upgrades to guard against future quantum attacks would be an ongoing effort. The moves bucked a broad tech selloff.",
-   "pts": [
-    "Coinbase about +7%",
-    "Circle about +3%",
-    "Crypto names diverge from tech selloff"
-   ],
-   "why": "Crypto equities often lead BTC sentiment; a bounce hints that the selling may be easing for now."
   },
   {
    "id": "bond-investors-fed-doubt",
@@ -1464,25 +1494,6 @@
     "Azure growth still outpacing AWS"
    ],
    "why": "AMZN is a direct holding; new AI products are key to reigniting AWS growth against Azure."
-  },
-  {
-   "id": "amazon-chronos-3",
-   "h": "Amazon releases Chronos-3 forecasting AI models",
-   "s": "The Neuron",
-   "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/",
-   "ts": "2026-12-07T03:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "AMZN"
-   ],
-   "sum": "Amazon published a new family of time-series forecasting models called Chronos-3. In its own tests, adding text context cut forecast errors by about 30%. The release adds to the AI tools AWS offers business customers.",
-   "pts": [
-    "New Chronos-3 forecasting models",
-    "About 30% lower error with text in Amazon tests",
-    "Expands AWS AI lineup"
-   ],
-   "why": "Steady AI product releases support the AWS growth story behind AMZN."
   },
   {
    "id": "nasdaq-23hr-launch",
