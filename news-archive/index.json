@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:05:00Z",
+ "updated": "2026-12-08T22:10:00Z",
  "policy": {
   "budgetBytes": 5242880,
   "keepDailyDays": 7,
@@ -29,6 +29,16 @@
  },
  "reports": [
   {
+   "id": "2026-12-08",
+   "type": "daily",
+   "start": "2026-12-08",
+   "end": "2026-12-08",
+   "title": "Tuesday, Dec 8, 2026",
+   "headline": "Software and cyber stocks lift Nasdaq 0.8% as Fed meeting opens; Nvidia slips",
+   "path": "news-archive/2026/12/2026-12-08.md",
+   "bytes": 4645
+  },
+  {
    "id": "2026-12-07",
    "type": "daily",
    "start": "2026-12-07",
@@ -51,16 +61,16 @@
  ],
  "log": [],
  "storage": {
-  "bytes": 7957,
+  "bytes": 12602,
   "budgetBytes": 5242880,
-  "ratio": 0.00152,
+  "ratio": 0.0024,
   "tier": "Relaxed",
   "byType": {
    "daily": {
-    "count": 2,
-    "bytes": 7957
+    "count": 3,
+    "bytes": 12602
    }
   },
-  "measured": "2026-12-07T21:59:21Z"
+  "measured": "2026-12-08T21:55:25Z"
  }
 }
