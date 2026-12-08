@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-08T20:45:00Z",
+ "updated": "2026-12-08T23:45:00Z",
  "items": [
+  {
+   "id": "earnings-dec9-avgo-adbe",
+   "h": "Broadcom and Adobe headline Wednesday earnings alongside the Fed decision",
+   "s": "Digrin",
+   "u": "https://www.digrin.com/stocks/earnings_calendar/2026-12-09",
+   "ts": "2026-12-08T21:30:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "AVGO",
+    "ADBE",
+    "CHWY",
+    "CPB",
+    "NVDA",
+    "VTI"
+   ],
+   "sum": "Wednesday brings results from Broadcom and Adobe after the close, with Chewy and Campbell's reporting before the open. Broadcom is expected to post about $35.6 billion in revenue, a key test of AI networking and custom-chip demand. The reports land on the same day as the Fed's rate decision, setting up a busy session.",
+   "pts": [
+    "Broadcom revenue estimate about $35.6B",
+    "Adobe seen near $7.0B in sales",
+    "Chewy and Campbell's report before the bell"
+   ],
+   "why": "Broadcom is a major AI chip bellwether, so its outlook can move NVDA and the tech-heavy part of VTI on Fed day."
+  },
+  {
+   "id": "synopsys-q4-fy26",
+   "h": "Synopsys tops $2.6B in quarterly sales and guides fiscal 2027 revenue to about $11.15B",
+   "s": "Synopsys (SEC filing)",
+   "u": "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526491035/d165275dex991.htm",
+   "ts": "2026-12-08T21:05:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "SNPS",
+    "NVDA",
+    "VTI"
+   ],
+   "sum": "Chip-design software maker Synopsys reported fiscal fourth-quarter revenue of about $2.61 billion, roughly 16% above a year earlier, with adjusted earnings of $4.42 a share. Full-year revenue rose about 39% to $9.77 billion, helped by the Ansys acquisition, and backlog climbed to around $14 billion. For fiscal 2027 the company is guiding to $11.10 billion to $11.20 billion in sales and adjusted EPS of roughly $19.04 to $19.12.",
+   "pts": [
+    "Q4 adjusted EPS $4.42 vs $2.90 a year ago",
+    "Backlog near $14B, up more than $3B in a quarter",
+    "FY27 revenue guide $11.10B-$11.20B"
+   ],
+   "why": "Strong chip-design demand is a read-through on AI semiconductor spending that drives NVDA and the tech weight in broad funds like VTI."
+  },
+  {
+   "id": "gme-q3-fy26",
+   "h": "GameStop posts record Q3 operating profit as sales fall 9% after store closures",
+   "s": "GameStop (SEC filing)",
+   "u": "https://www.sec.gov/Archives/edgar/data/0001326380/000132638026000074/a991-fy26q3earningsrelease.htm",
+   "ts": "2026-12-08T21:05:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "GME",
+    "EBAY",
+    "BTC"
+   ],
+   "sum": "GameStop said third-quarter net sales slipped about 9% to $746 million as it closed stores and exited France, but operating income jumped to a record $163.7 million. A large loss on a convertible-note exchange cut GAAP net income to $33.3 million, while adjusted EPS rose to $0.30. The company ended the quarter with about $5.2 billion in cash and securities plus a $5.3 billion eBay stake, and reported no bitcoin on its balance sheet.",
+   "pts": [
+    "Collectibles sales up 47% to about half of revenue",
+    "Holds 43.4M eBay shares worth about $5.3B",
+    "Digital asset holdings now zero vs $519M a year ago"
+   ],
+   "why": "Mostly a niche retail story, though GameStop's exit from bitcoin is a small sign of fading corporate crypto treasury demand."
+  },
   {
    "id": "us-futures-dec8",
    "h": "Stocks climb into Fed day: Nasdaq up about 0.8% as chip and software shares rebound",
@@ -14,11 +80,11 @@
     "NVDA",
     "AMZN"
    ],
-   "sum": "US stocks held gains through Tuesday afternoon as AI infrastructure and software names bounced after two days of heavy selling. The Nasdaq was up roughly 0.8%, the S&P 500 about 0.5% and the Dow around 0.6%, while small caps lagged slightly. The Fed began its final two-day meeting of the year with a quarter-point hike widely expected on Wednesday.",
+   "sum": "US stocks held gains through Tuesday afternoon as AI infrastructure and software names bounced after two days of heavy selling. The Nasdaq was up roughly 0.8%, the S&P 500 about 0.5% and the Dow around 0.6%, while small caps lagged slightly. The Fed began its final two-day meeting of the year with a quarter-point hike widely expected on Wednesday. Microsoft, Meta and Amazon were among the big gainers, while Tesla kept falling after SpaceX merger talks collapsed.",
    "pts": [
     "Nasdaq +0.84%, S&P 500 +0.49%, Dow +0.60% in late trade",
     "Russell 2000 slipped about 0.3%",
-    "Rebound follows a sharp two-day AI selloff"
+    "Microsoft up about 3% and Amazon near 2%; Tesla extends slide"
    ],
    "why": "A steadier tape before the Fed decision eases some pressure on broad US funds like VTI after Monday's 1% drop."
   },
@@ -657,9 +723,9 @@
   },
   {
    "id": "trump-shutdown-warning",
-   "h": "Trump warns a government shutdown is imminent",
-   "s": "Investing.com via Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-rise-falling-oil-084248994.html",
+   "h": "Shutdown risk builds: funding runs out Friday as Iran war limits stall a deal",
+   "s": "IBTimes UK",
+   "u": "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057",
    "ts": "2026-12-08T08:42:00Z",
    "imp": "m",
    "cat": "World",
@@ -667,12 +733,13 @@
     "VTI",
     "TLT"
    ],
-   "sum": "President Trump warned that a US government shutdown is close, saying a lapse in funding would halt money going to Ukraine, Japan and South Korea. The warning adds a political risk to a week already packed with a Fed decision and key inflation data.",
+   "sum": "President Trump warned that a government shutdown is close, and federal funding is set to expire on December 11 with none of the 12 annual spending bills enacted. Senate Democrats want new funding to bar offensive operations against Iran without congressional approval, while the White House is seeking extra defense money. A lapse would be the fourth shutdown of Trump's second term.",
    "pts": [
-    "Funding lapse said to be imminent",
-    "Would cut off payments to allies including Ukraine"
+    "Funding expires December 11",
+    "Dispute centers on Iran war funding limits",
+    "Trump warns a lapse is imminent"
    ],
-   "why": "A shutdown could delay economic data and add volatility to stocks and Treasuries during an already tense week."
+   "why": "A shutdown could delay economic data and add volatility to stocks and Treasuries during an already tense Fed and CPI week."
   },
   {
    "id": "bat-2027-outlook",
