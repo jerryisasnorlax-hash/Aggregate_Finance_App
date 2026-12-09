@@ -29,6 +29,16 @@
  },
  "reports": [
   {
+   "id": "2026-12-09",
+   "type": "daily",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "title": "Wednesday, Dec 9, 2026",
+   "headline": "Fed hikes to 4.00–4.25% and signals more in 2027; stocks slip, Broadcom pops late",
+   "path": "news-archive/2026/12/2026-12-09.md",
+   "bytes": 4448
+  },
+  {
    "id": "2026-12-08",
    "type": "daily",
    "start": "2026-12-08",
@@ -61,16 +71,16 @@
  ],
  "log": [],
  "storage": {
-  "bytes": 12602,
+  "bytes": 17050,
   "budgetBytes": 5242880,
-  "ratio": 0.0024,
+  "ratio": 0.00325,
   "tier": "Relaxed",
   "byType": {
    "daily": {
-    "count": 3,
-    "bytes": 12602
+    "count": 4,
+    "bytes": 17050
    }
   },
-  "measured": "2026-12-08T21:55:25Z"
+  "measured": "2026-12-09T21:59:08Z"
  }
 }
