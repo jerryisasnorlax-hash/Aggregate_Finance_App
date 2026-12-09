@@ -1,51 +1,167 @@
 {
-  "updated": "2026-12-09T17:44:45Z",
+  "updated": "2026-12-09T21:10:00Z",
   "items": [
     {
       "id": "us-futures-dec9",
-      "h": "Stocks claw back premarket losses and turn flat to higher before the Fed",
+      "h": "Stocks slip after Fed hike: S&P 500, Dow and Nasdaq each down about 0.6-0.9%",
       "s": "Yahoo Finance",
       "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
-      "ts": "2026-12-09T16:35:00Z",
-      "imp": "m",
+      "ts": "2026-12-09T20:00:00Z",
+      "imp": "h",
       "cat": "Markets",
       "rel": [
+        "VTI",
         "SPY",
-        "QQQ",
-        "DIA",
-        "IWM",
-        "VTI"
+        "QQQ"
       ],
-      "sum": "After a weak premarket in which Nasdaq futures fell about 1%, US stocks steadied once trading opened. By late morning the S&P 500 and Nasdaq were slightly positive, the Dow hovered near flat, and small caps outperformed with the Russell 2000 up about half a percent. The VIX volatility gauge eased to around 21. Investors are holding big bets until the Fed statement at 2 p.m. ET and Broadcom results after the bell.",
+      "sum": "Major US indexes turned lower after the Fed raised rates and signaled more tightening ahead, giving up a flat-to-higher morning. In mid-afternoon trade the S&P 500 was near 7,207, the Dow near 50,400 and the Nasdaq near 23,880, each down well under 1%. Volatility rose as the VIX gained nearly 5%, and the Dow was off as much as about 460 points at one point.",
       "pts": [
-        "Nasdaq recovered from a ~1% premarket drop",
-        "Russell 2000 up about 0.6%",
-        "VIX eased toward 21"
+        "Indexes reversed lower after the 2 p.m. ET decision",
+        "Dow fell as much as ~460 points",
+        "VIX up about 5%"
       ],
-      "why": "The quick recovery suggests buyers are still stepping in on AI-led dips, which matters for broad funds like VTI that are heavy in tech."
+      "why": "A broad dip on hawkish Fed guidance hits total-market funds like VTI and FACGX directly."
     },
     {
       "id": "btc-pre-fed-dec9",
-      "h": "Bitcoin jumps back above $50,000 as crypto stocks rally before the Fed",
+      "h": "Bitcoin holds near $50,000, up about 4% on the day despite the Fed hike",
       "s": "Yahoo Finance",
       "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
-      "ts": "2026-12-09T16:25:00Z",
+      "ts": "2026-12-09T20:00:00Z",
       "imp": "m",
       "cat": "Crypto",
       "rel": [
         "BTC",
-        "IBIT",
-        "MSTR",
         "COIN",
-        "HOOD"
+        "MSTR"
       ],
-      "sum": "Bitcoin rallied back above the $50,000 mark on Wednesday, its strongest day in weeks, after spot bitcoin ETFs reported sizable inflows earlier in the week. Strategy led the Nasdaq-100, while Coinbase, Robinhood and Circle each gained a few percent. The bounce comes after a brutal month in which bitcoin lost roughly a third of its value. Traders remain cautious ahead of a likely Fed rate hike.",
+      "sum": "Bitcoin traded around $49,600 to $50,000 after the Fed decision, still up roughly 4% for the day after reclaiming $50,000 in the morning. The rebound follows a sharp drop earlier this month tied to fears over cryptographic security. Crypto-linked stocks also rallied before the decision.",
       "pts": [
-        "Back above $50K, up high single digits on the day",
-        "Crypto-linked stocks up roughly 3-5%",
-        "Still down about a third over the past month"
+        "BTC near $50K after the hike",
+        "Up ~4% on the day"
       ],
-      "why": "A rebound helps a BTC holding, but sentiment gauges remain near extreme fear, so swings around the Fed could be large."
+      "why": "BTC holders see a partial recovery, though tighter Fed policy remains a headwind for risk assets."
+    },
+    {
+      "id": "earnings-dec9-avgo-adbe",
+      "h": "Broadcom reports after the bell with AI chip sales guided to $21.7B; options price an ~11% move",
+      "s": "FinanceFeeds",
+      "u": "https://financefeeds.com/broadcom-earnings-avgo-stock-ai-revenue-115-billion-target/",
+      "ts": "2026-12-09T20:00:00Z",
+      "imp": "m",
+      "cat": "Tech",
+      "rel": [
+        "AVGO",
+        "ADBE",
+        "NVDA"
+      ],
+      "sum": "Broadcom releases fiscal fourth-quarter results after the close, with its own guidance at about $34.8 billion of revenue and $21.7 billion from AI semiconductors. Analysts expect adjusted EPS near $3.83. Investors will focus on the next-quarter AI outlook against a roughly $115 billion AI revenue goal for fiscal 2027. Adobe also reports tonight.",
+      "pts": [
+        "Revenue guide ~$34.8B; AI ~$21.7B",
+        "Options imply ~10.8% move",
+        "Adobe also reports after the close"
+      ],
+      "why": "Broadcom is a bellwether for AI spending, which drives NVDA and much of the tech weight in VTI."
+    },
+    {
+      "id": "warsh-presser-dec9",
+      "h": "Warsh calls inflation an unfair burden as he defends the hike at his press conference",
+      "s": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html",
+      "ts": "2026-12-09T19:35:00Z",
+      "imp": "m",
+      "cat": "Economy",
+      "rel": [
+        "VTI",
+        "TLT"
+      ],
+      "sum": "Fed Chair Kevin Warsh used his post-meeting briefing to stress that inflation remains too high and weighs most heavily on lower-income households. He pointed to the Fed projection that headline PCE inflation falls from 3.7% this year to 2.4% next year. The White House had pressed officials for cuts in the run-up to the decision, which Warsh addressed as questions arose.",
+      "pts": [
+        "Warsh frames inflation as a regressive burden",
+        "Projections show inflation easing in 2027",
+        "Political pressure for cuts persists"
+      ],
+      "why": "A firmly hawkish chair lowers odds of relief for rate-sensitive stocks and longer-duration bond funds."
+    },
+    {
+      "id": "gold-pre-fed-dec9",
+      "h": "Gold falls about 1% to near $3,770 after the Fed signals more hikes",
+      "s": "Forbes",
+      "u": "https://forbes.com/sites/conormurray/2026/12/09/why-gold-could-rally-even-if-fed-hikes-interest-rates",
+      "ts": "2026-12-09T19:30:00Z",
+      "imp": "m",
+      "cat": "Commodities",
+      "rel": [
+        "GLD"
+      ],
+      "sum": "Gold gave up its morning gains and slipped roughly 1% after the Fed raised rates and projected further tightening next year. Prices had traded above $3,800 before the decision. Higher expected real rates reduce the appeal of non-yielding metals.",
+      "pts": [
+        "Gold reversed from above $3,800",
+        "Down about 0.7-1% after the decision"
+      ],
+      "why": "Gold often hedges stock and bond portfolios; a hawkish Fed weakens that hedge in the near term."
+    },
+    {
+      "id": "software-selloff-dec9",
+      "h": "Software names slide after the Fed: Adobe down ~5%, Salesforce and Microsoft lower",
+      "s": "Unbiased Headlines",
+      "u": "https://unbiasedheadlines.com/article/dow-down-about-460-points-after-feds-12-0-rate-hike-and-signal-of-two-more",
+      "ts": "2026-12-09T19:30:00Z",
+      "imp": "m",
+      "cat": "Tech",
+      "rel": [
+        "ADBE",
+        "CRM",
+        "NOW",
+        "MSFT"
+      ],
+      "sum": "Software stocks were among the weakest groups after the rate decision. Adobe fell close to 5% ahead of its results tonight, Salesforce lost about 3.4% and ServiceNow about 2%. Microsoft was down more than 3% on the day, while chipmakers such as Micron, AMD and Marvell held gains.",
+      "pts": [
+        "Adobe -4.9% before earnings",
+        "Salesforce -3.4%, ServiceNow -2.1%",
+        "Chips outperform software"
+      ],
+      "why": "Rotation away from software within tech matters for growth funds like FACGX and large-cap tech exposure in VTI."
+    },
+    {
+      "id": "regional-banks-dec9",
+      "h": "Regional bank stocks fall for an eighth straight session",
+      "s": "Unbiased Headlines",
+      "u": "https://unbiasedheadlines.com/article/dow-down-about-460-points-after-feds-12-0-rate-hike-and-signal-of-two-more",
+      "ts": "2026-12-09T19:30:00Z",
+      "imp": "m",
+      "cat": "Markets",
+      "rel": [
+        "KRE",
+        "KBE"
+      ],
+      "sum": "Regional bank ETFs dropped more than 1% on Wednesday, extending their losing streak to eight sessions. Rising policy rates and worries about funding costs and credit quality continue to weigh on smaller lenders. The slide adds to recent pressure on bank stocks broadly.",
+      "pts": [
+        "KRE and KBE down over 1%",
+        "Eighth consecutive losing session"
+      ],
+      "why": "Persistent bank weakness can signal credit stress that spreads to broader equity and bond markets."
+    },
+    {
+      "id": "fed-dec9-2026",
+      "h": "Fed raises rates a quarter point to 4.00-4.25% and signals two more hikes in 2027",
+      "s": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html",
+      "ts": "2026-12-09T19:00:00Z",
+      "imp": "h",
+      "cat": "Economy",
+      "rel": [
+        "VTI",
+        "BND",
+        "TLT"
+      ],
+      "sum": "The Federal Reserve lifted its benchmark rate by 25 basis points to a 4.00% to 4.25% range in a unanimous vote, its second increase of this tightening cycle. Updated projections put the median policy rate at about 4.6% by the end of 2027, implying roughly two further quarter-point hikes next year. Officials see headline PCE inflation at 3.7% this year, easing to 2.4% in 2027, while core inflation for next year was revised up.",
+      "pts": [
+        "Unanimous 25 bp hike to 4.00-4.25%",
+        "Median dot implies ~50 bp more tightening in 2027",
+        "2027 core PCE forecast raised to 2.7%"
+      ],
+      "why": "Higher-for-longer rates pressure bond prices and stock valuations, especially growth names like NVDA and AMZN."
     },
     {
       "id": "treasuries-dec9",
@@ -129,6 +245,25 @@
       "why": "A reminder that defense stocks priced for growth are vulnerable to execution problems."
     },
     {
+      "id": "trump-fed-pressure",
+      "h": "Trump calls current rates very unfair as an aide emails Fed officials urging cuts",
+      "s": "Time",
+      "u": "https://time.com/article/2026/12/09/trump-federal-reserve-rate-hike-kevin-warsh-inflation/",
+      "ts": "2026-12-09T16:00:00Z",
+      "imp": "m",
+      "cat": "Economy",
+      "rel": [
+        "VTI"
+      ],
+      "sum": "President Trump attacked the Fed on social media before the decision, calling interest rates ridiculous and unfair. A White House aide also emailed Fed board members urging lower rates, according to reports. The Fed went ahead with a unanimous hike regardless.",
+      "pts": [
+        "Trump posted against the expected hike",
+        "Aide contacted Fed officials directly",
+        "Fed vote was still 12-0"
+      ],
+      "why": "Open political pressure on the Fed can unsettle Treasury markets and raise doubts about policy independence."
+    },
+    {
       "id": "jpm-2027-expenses",
       "h": "JPMorgan guides 2027 expenses to $116-117B, above analyst estimates",
       "s": "Yahoo Finance",
@@ -170,6 +305,26 @@
       "why": "A bounce in memory stocks supports the broader AI chip group, including NVDA."
     },
     {
+      "id": "oil-asia-dec9",
+      "h": "Oil holds near $91 Brent as Hormuz shipping risk offsets US inventory builds",
+      "s": "BOE Report",
+      "u": "https://boereport.com/2026/12/09/oil-prices-inch-up-amid-shipping-risks-even-as-us-crude-stocks-rise/",
+      "ts": "2026-12-09T15:30:00Z",
+      "imp": "m",
+      "cat": "Commodities",
+      "rel": [
+        "USO",
+        "XLE"
+      ],
+      "sum": "Crude prices stayed firm with Brent around $91 and WTI around $82-83 as attacks on vessels near the Strait of Hormuz and new US sanctions on Iranian oil supported prices. Industry data showed a bigger-than-expected US crude build and large gains in gasoline and distillate stocks. Those supply cushions kept a lid on the rally.",
+      "pts": [
+        "Brent ~$91, WTI ~$82-83",
+        "API showed a 2.2M-barrel crude build",
+        "Gulf shipping risk supports prices"
+      ],
+      "why": "Elevated oil feeds inflation, which keeps the Fed hiking and weighs on bonds and stocks."
+    },
+    {
       "id": "eth-lags-btc-dec9",
       "h": "Ether slips about 2% even as bitcoin rallies; crypto fear gauge near record low",
       "s": "The Reader",
@@ -188,26 +343,6 @@
         "Fear index at 5 out of 100"
       ],
       "why": "Money is concentrating in bitcoin rather than the broader crypto market, a sign of defensive positioning even within crypto."
-    },
-    {
-      "id": "trump-fed-pressure",
-      "h": "Trump's team contacts Fed officials directly to push for lower rates on decision day",
-      "s": "Yahoo Finance",
-      "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
-      "ts": "2026-12-09T15:00:00Z",
-      "imp": "m",
-      "cat": "Economy",
-      "rel": [
-        "SPY",
-        "TLT"
-      ],
-      "sum": "Reports say President Trump and an aide reached out directly to Federal Reserve officials urging them to cut rates, even as the central bank is expected to hike today. The outreach follows days of public pressure from the White House. Markets have so far treated it as noise, with a quarter-point hike still priced. Questions about Fed independence could matter more if inflation stays high.",
-      "pts": [
-        "Direct outreach to Fed officials reported",
-        "Fed still expected to hike 25 bp",
-        "Raises Fed independence questions"
-      ],
-      "why": "Political pressure on the Fed can push up long-term yields and the risk premium on US bonds."
     },
     {
       "id": "existing-home-sales-nov",
@@ -232,6 +367,61 @@
       "why": "A housing slump is one channel through which Fed hikes slow the economy, which could eventually support bonds."
     },
     {
+      "id": "spacex-10gw-compute",
+      "h": "SpaceX CFO targets 10 gigawatts of new AI compute in 2027",
+      "s": "Journal Arta",
+      "u": "https://journalarta.com/en/2026/12/09/spacex-wells-fargo-tmt-summit-10-gigawatts-compute-2027/",
+      "ts": "2026-12-09T15:00:00Z",
+      "imp": "l",
+      "cat": "Tech",
+      "rel": [
+        "NVDA",
+        "TSLA"
+      ],
+      "sum": "Speaking at an investor conference, SpaceX finance chief laid out a goal of adding about 10 gigawatts of AI computing capacity next year. That would be one of the largest single buildouts announced. It signals continued heavy demand for AI chips and power.",
+      "pts": [
+        "10 GW compute goal for 2027",
+        "Signals strong AI chip demand"
+      ],
+      "why": "Huge AI buildouts support demand for NVDA chips."
+    },
+    {
+      "id": "mama-creations-q3",
+      "h": "Mama's Creations plunges about 30% as gross profit falls despite higher sales",
+      "s": "StockTitan",
+      "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
+      "ts": "2026-12-09T15:00:00Z",
+      "imp": "l",
+      "cat": "Business",
+      "rel": [
+        "MAMA"
+      ],
+      "sum": "The prepared-foods maker reported third-quarter revenue up 14% to about $54 million, but gross profit dropped roughly 27%. Management blamed labor and overhead costs tied to building out a new facility. Shares fell close to 30% in morning trade.",
+      "pts": [
+        "Revenue +14%",
+        "Gross profit -27%"
+      ],
+      "why": "A small-cap miss with little direct portfolio impact."
+    },
+    {
+      "id": "bned-q2-fy27",
+      "h": "Barnes & Noble Education jumps 12% as profit rises 22%",
+      "s": "StockTitan",
+      "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
+      "ts": "2026-12-09T15:00:00Z",
+      "imp": "l",
+      "cat": "Business",
+      "rel": [
+        "BNED"
+      ],
+      "sum": "Barnes & Noble Education posted fiscal second-quarter revenue up 3% to about $664 million and net income up 22% to roughly $31 million. The stock rose about 12% in early trading.",
+      "pts": [
+        "Revenue $664M, +3%",
+        "Net income +22%"
+      ],
+      "why": "Minor small-cap story with limited impact on broad funds."
+    },
+    {
       "id": "boc-decision-dec9",
       "h": "Bank of Canada hikes to 2.75%, says policy now sits in the neutral zone",
       "s": "BNN Bloomberg",
@@ -250,6 +440,61 @@
         "Inflation 3.1% vs 1-3% target"
       ],
       "why": "A peer central bank signaling it may be done tightening is a useful read-through for the Fed decision later today and for global bond funds."
+    },
+    {
+      "id": "nvda-10q-board-split",
+      "h": "Nvidia faces its 10-Q deadline today; shares edge up about 1%",
+      "s": "TradingView",
+      "u": "https://www.tradingview.com/news/gurufocus:f9f5e984f094b:0-nvidia-stocks-rise-1-25-as-delayed-10-q-deadline-arrives-with-controls-under-review/",
+      "ts": "2026-12-09T14:35:00Z",
+      "imp": "h",
+      "cat": "Tech",
+      "rel": [
+        "NVDA"
+      ],
+      "sum": "The grace period for Nvidia to file its delayed quarterly report ends today, after the company disclosed material weaknesses in internal controls tied to a board probe. Shares opened about 1.25% higher near $131 and held modest gains into the afternoon. Missing the deadline could trigger exchange compliance issues and keep a cloud over the stock.",
+      "pts": [
+        "Extended 10-Q deadline is Dec 9",
+        "Material weaknesses flagged; no restatement planned",
+        "Stock up ~1% at the open"
+      ],
+      "why": "NVDA is a large direct holding and a top weight in VTI and growth funds, so filing news can move the portfolio."
+    },
+    {
+      "id": "cboe-ondo-tokenized",
+      "h": "Cboe and Ondo sign pact to explore tokenized US stocks and ETFs for overseas investors",
+      "s": "Journal Arta",
+      "u": "https://journalarta.com/en/2026/12/09/cboe-and-ondo-sign-mou-to-explore-tokenized-stocks-and-etfs-for-overseas-investors/",
+      "ts": "2026-12-09T14:00:00Z",
+      "imp": "l",
+      "cat": "Crypto",
+      "rel": [
+        "CBOE"
+      ],
+      "sum": "Exchange operator Cboe signed a memorandum of understanding with Ondo Finance to study offering tokenized versions of US stocks and ETFs to investors outside the US. The deal is exploratory and sets no launch date. It adds to a push by traditional exchanges into blockchain-based trading.",
+      "pts": [
+        "Non-binding MOU",
+        "Targets overseas investors"
+      ],
+      "why": "Tokenization could widen access to US equities and blur lines between crypto and traditional markets."
+    },
+    {
+      "id": "solana-quantum-group",
+      "h": "Solana rebounds about 5% as its foundation forms a post-quantum security group",
+      "s": "crypto.news",
+      "u": "https://crypto.news/solana-price-rebound-december-9/",
+      "ts": "2026-12-09T14:00:00Z",
+      "imp": "l",
+      "cat": "Crypto",
+      "rel": [
+        "SOL"
+      ],
+      "sum": "Solana rose roughly 5% to about $62.60 after falling near $52 earlier in the month. The Solana Foundation set up a working group with Coinbase, Binance, Google Cloud, Mastercard and others to prepare for quantum-era cryptography. The token remains well below where it traded at the start of December.",
+      "pts": [
+        "SOL ~$62.60, +4.9%",
+        "Post-quantum working group launched"
+      ],
+      "why": "Crypto networks moving to address cryptography fears could steady sentiment around BTC."
     },
     {
       "id": "chewy-q3-fy26",
@@ -290,6 +535,24 @@
         "Shares down about 19% premarket"
       ],
       "why": "Shows pressure on store-based retailers as shoppers shift online."
+    },
+    {
+      "id": "ensign-cantex-deal",
+      "h": "Ensign Group to buy 38 Texas nursing facilities from Cantex for about $1.06B",
+      "s": "Seeking Alpha",
+      "u": "https://seekingalpha.com/news/4680752-the-ensign-group-announces-106b-deal-with-cantex-continuing-care-network?feed_item_type=news",
+      "ts": "2026-12-09T13:00:00Z",
+      "imp": "l",
+      "cat": "Business",
+      "rel": [
+        "ENSG"
+      ],
+      "sum": "Ensign Group agreed to acquire the real estate and operations of 38 skilled nursing facilities in Texas from Cantex Continuing Care Network for roughly $1.06 billion. The deal is expected to close around March 1, 2027. It expands Ensign's footprint in a key state.",
+      "pts": [
+        "$1.06B for 38 facilities",
+        "Close expected ~March 2027"
+      ],
+      "why": "Health care consolidation is relevant to health funds like PRHCX."
     },
     {
       "id": "avav-q2-fy27",
@@ -371,149 +634,6 @@
       "why": "Strong business travel software demand is a small positive sign for corporate spending."
     },
     {
-      "id": "photronics-q4-fy26",
-      "h": "Photronics drops about 19% as quarterly profit falls sharply",
-      "s": "Stock Titan",
-      "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
-      "ts": "2026-12-09T12:30:00Z",
-      "imp": "l",
-      "cat": "Tech",
-      "rel": [
-        "PLAB",
-        "SMH"
-      ],
-      "sum": "Photomask maker Photronics fell close to 19% after fiscal fourth-quarter earnings per share dropped to $0.33 from $1.07 a year earlier. Revenue grew only about 2% to roughly $220 million. The stock is a supplier to chipmakers, so its weak profits stand out amid the AI build-out. The drop came on a mixed day for semiconductor stocks.",
-      "pts": [
-        "EPS $0.33 vs $1.07 a year ago",
-        "Revenue up 2.1% to $220M",
-        "Shares down ~19% premarket"
-      ],
-      "why": "Not every chip supplier is benefiting from AI spending, a reminder of uneven gains across the sector."
-    },
-    {
-      "id": "stock-offerings-dec9",
-      "h": "Ormat, A10 Networks and Aspen Aerogels slide after pricing share sales",
-      "s": "Stock Titan",
-      "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
-      "ts": "2026-12-09T12:30:00Z",
-      "imp": "l",
-      "cat": "Markets",
-      "rel": [
-        "ORA",
-        "ATEN",
-        "ASPN"
-      ],
-      "sum": "Several companies raised money by selling new shares, and their stocks fell in response. Geothermal producer Ormat priced an upsized offering of about 7.1 million shares at $84.30. A10 Networks raised about $100 million and Aspen Aerogels about $45 million. Share sales dilute existing holders, which typically pressures the stock.",
-      "pts": [
-        "Ormat priced ~7.1M shares at $84.30",
-        "A10 raised about $100M",
-        "Aspen Aerogels raised about $45M"
-      ],
-      "why": "Companies tapping equity markets before year-end shows financing is still open despite volatility."
-    },
-    {
-      "id": "gold-pre-fed-dec9",
-      "h": "Gold hovers near $3,800 as traders await the Fed",
-      "s": "Yahoo Finance",
-      "u": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-9-2026-gold-prices-open-lower-ahead-of-widely-expected-fed-decision-122106230.html",
-      "ts": "2026-12-09T12:19:00Z",
-      "imp": "l",
-      "cat": "Commodities",
-      "rel": [
-        "GLD",
-        "GC=F"
-      ],
-      "sum": "Gold futures opened lower near $3,784 but recovered toward $3,800 by early New York trading. Most traders expect a quarter-point Fed hike, though a small group sees a bigger move. Gold is up about 4% over the past week but down about 7% over the past month. Higher rates raise the cost of holding the non-yielding metal.",
-      "pts": [
-        "Futures near $3,800",
-        "Up 4.2% on the week, down 7.1% on the month",
-        "Fed hike seen as headwind"
-      ],
-      "why": "Gold's swings are a useful read on real-rate expectations that also drive bond funds."
-    },
-    {
-      "id": "kospi-close-dec9",
-      "h": "Kospi falls 1.3% as foreigners dump chipmakers ahead of the Fed",
-      "s": "ad-hoc-news",
-      "u": "https://ad-hoc-news.de/boerse/news/marktberichte/kospi-closes-1-27-prozent-lower-at-5-260-88-as-chips-slide-ahead-of-fed/70660074",
-      "ts": "2026-12-09T12:10:00Z",
-      "imp": "l",
-      "cat": "Markets",
-      "rel": [
-        "EWY",
-        "VXUS"
-      ],
-      "sum": "South Korea's Kospi closed down 1.27% at about 5,261 as foreign investors sold roughly 923 billion won of shares, focused on chipmakers. SK hynix fell about 3.2% and Samsung Electronics about 2.5%. Samsung Biologics was a standout gainer, up nearly 5%. Samsung shares were also digesting its $14.5 billion Modexus deal.",
-      "pts": [
-        "Kospi -1.27% to 5,260.88",
-        "Foreign selling of about KRW 923B",
-        "SK hynix -3.2%, Samsung -2.5%"
-      ],
-      "why": "Memory chip weakness in Korea is a read-through for the AI hardware trade and VXUS."
-    },
-    {
-      "id": "fed-dec9-2026",
-      "h": "Fed decision today: quarter-point hike to 4.00-4.25% seen as near-certain; dot plot in focus",
-      "s": "Saxo",
-      "u": "https://www.home.saxo/content/articles/macro/market-quick-take--market-looking-for-fed-hike-late-today--9-december-2026-09122026",
-      "ts": "2026-12-09T10:30:00Z",
-      "imp": "h",
-      "cat": "Economy",
-      "rel": [
-        "VTI",
-        "SPY",
-        "BND",
-        "TLT"
-      ],
-      "sum": "The Fed announces its final decision of 2026 at 2 p.m. ET, and futures put the odds of a quarter-point hike at roughly 95%. Markets are also pricing about three hikes in total by June, counting today's. Chair Kevin Warsh's press conference and the new rate projections will set the tone for 2027. The White House has been publicly pushing for lower rates in the run-up.",
-      "pts": [
-        "CME FedWatch shows about 95% odds of a 25 bp hike",
-        "Markets price roughly three hikes by mid-2027",
-        "Projections and Warsh's press conference follow at 2:30 p.m. ET"
-      ],
-      "why": "A hawkish rate path would pressure both bond funds and richly valued growth stocks like NVDA and AMZN."
-    },
-    {
-      "id": "taiwan-stocks-dec9",
-      "h": "Taiwan stocks fall nearly 0.9% as foreign investors sell for a fourth day",
-      "s": "BigGo Finance",
-      "u": "https://finance.biggo.com/news/3cf69d35-dad6-4df6-9664-b97b8b807487",
-      "ts": "2026-12-09T10:25:00Z",
-      "imp": "l",
-      "cat": "Markets",
-      "rel": [
-        "TSM",
-        "VXUS"
-      ],
-      "sum": "Taiwan's Taiex dropped about 343 points to roughly 38,633 as foreign investors sold a net NT$35.7 billion, extending a four-day selling streak. TSMC slipped about 0.5% while MediaTek fell around 4.5%. Turnover was among the lowest of the year as traders waited on the Fed. Networking names bucked the trend, with Accton hitting its daily limit on record sales.",
-      "pts": [
-        "Taiex -0.88% to about 38,633",
-        "Foreign net selling of NT$35.7B",
-        "Accton limit-up on record November revenue"
-      ],
-      "why": "Foreign outflows from Taiwan chips signal cooling sentiment toward the AI supply chain behind NVDA."
-    },
-    {
-      "id": "nextdc-goodman-dlr",
-      "h": "Goodman and Digital Realty lift NextDC stake at an 18% premium, rule out bid for now",
-      "s": "Finimize",
-      "u": "https://finimize.com/content/goodman-and-digital-realty-aim-for-199-of-nextdc",
-      "ts": "2026-12-09T10:24:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "DLR",
-        "NXT.AX"
-      ],
-      "sum": "Australia's Goodman Group and US data center owner Digital Realty bought more NextDC shares at A$12.25, about 18% above the prior close. Their combined stake rises to 14.9%, and they are seeking approval to reach 19.9%. The pair said they do not currently plan a takeover bid but kept that option open. NextDC shares jumped on the news.",
-      "pts": [
-        "Stake rising to 14.9% from 9.9%",
-        "Purchase price A$12.25, an 18% premium",
-        "Approval sought to reach 19.9%"
-      ],
-      "why": "Data center consolidation reflects strong AI infrastructure demand that underpins NVDA and AMZN cloud growth."
-    },
-    {
       "id": "nexans-viakable",
       "h": "Nexans shares plunge as much as 21% on $4.4B deal for Mexico's ViaKable",
       "s": "Reuters via Euronext",
@@ -534,68 +654,6 @@
       "why": "Shows the scramble for grid and electrification assets tied to AI-driven power demand."
     },
     {
-      "id": "earnings-dec9-avgo-adbe",
-      "h": "Broadcom reports tonight: Street expects revenue near $34.9B, nearly double a year ago",
-      "s": "TipRanks",
-      "u": "https://www.tipranks.com/news/these-are-the-stocks-reporting-earnings-today-december-9-2026",
-      "ts": "2026-12-09T08:50:00Z",
-      "imp": "m",
-      "cat": "Tech",
-      "rel": [
-        "AVGO",
-        "NVDA",
-        "SMH",
-        "QQQ"
-      ],
-      "sum": "Broadcom reports fiscal fourth-quarter results after Wednesday's close, with analysts looking for adjusted earnings of about $3.83 per share on roughly $34.9 billion of revenue. The company had guided AI chip revenue to about $21.7 billion, around three-fifths of total sales. Margins and next-quarter AI guidance are expected to drive the stock, which has fallen about 21% over six months. The report lands just hours after the Fed decision.",
-      "pts": [
-        "EPS est. ~$3.83, revenue ~$34.9B",
-        "AI chip revenue guided near $21.7B",
-        "Shares down ~21% over six months"
-      ],
-      "why": "Broadcom is a bellwether for AI spending; its guidance will move NVDA and the broader Nasdaq."
-    },
-    {
-      "id": "adobe-q4-fy26-preview",
-      "h": "Adobe reports tonight in first quarter under new CEO Anil Chakravarthy",
-      "s": "TipRanks",
-      "u": "https://www.tipranks.com/news/these-are-the-stocks-reporting-earnings-today-december-9-2026",
-      "ts": "2026-12-09T08:50:00Z",
-      "imp": "l",
-      "cat": "Tech",
-      "rel": [
-        "ADBE",
-        "IGV"
-      ],
-      "sum": "Adobe also reports fiscal fourth-quarter results after the bell, with analysts expecting adjusted earnings of about $6.33 per share on $6.83 billion of revenue. It will be the first earnings call led by new CEO Anil Chakravarthy, who took over from Shantanu Narayen on December 1. Investors want evidence that AI products are adding meaningfully to recurring revenue. AI-first annual recurring revenue is still a small slice of the total.",
-      "pts": [
-        "EPS est. ~$6.33, revenue ~$6.83B",
-        "First call under new CEO",
-        "AI-first ARR over $650M"
-      ],
-      "why": "A test of whether software companies can monetize AI, a key question for growth funds like FACGX."
-    },
-    {
-      "id": "eth-tether-ethena",
-      "h": "Ethena's token jumps as Tether announces a strategic investment",
-      "s": "The Crypto Times",
-      "u": "https://www.cryptotimes.io/2026/12/09/ena-price-rallies-20-after-ethena-announces-tether-partnership/",
-      "ts": "2026-12-09T08:00:00Z",
-      "imp": "l",
-      "cat": "Crypto",
-      "rel": [
-        "ENA",
-        "USDT"
-      ],
-      "sum": "Stablecoin issuer Tether said it plans to invest in Ethena Labs, the team behind a synthetic dollar token. Ethena's ENA token rallied by double digits on the news, with reports of gains of 15% to over 20%. The tie-up aims to bring Tether's dollar and gold tokens deeper into decentralized finance. It stood out in an otherwise cautious crypto market.",
-      "pts": [
-        "ENA up roughly 15-27% depending on source",
-        "Tether to take a stake in Ethena",
-        "Push to bring stablecoins and tokenized gold into DeFi"
-      ],
-      "why": "Limited direct impact on BTC, but a sign of continued consolidation among major crypto players."
-    },
-    {
       "id": "vw-jobcuts-outlook",
       "h": "Volkswagen trims 2026 sales outlook and books EUR 3.5B for 15,000 job cuts",
       "s": "RTE",
@@ -614,26 +672,6 @@
         "Everllence stake sale to add about EUR 5B to operating result"
       ],
       "why": "Another sign of stress in European autos, a sizable weight in international funds like VXUS."
-    },
-    {
-      "id": "rio-utah-copper",
-      "h": "Rio Tinto plans $2.9B expansion of its Utah copper operation",
-      "s": "Newsquawk via StockNow",
-      "u": "https://stocknow.ai/en/breaking-news/yqq6tkpja7h5t7wbpb62my4m/newsquawk-daily-european-equity-opening-news-9th-december-2026",
-      "ts": "2026-12-09T06:56:00Z",
-      "imp": "l",
-      "cat": "Commodities",
-      "rel": [
-        "RIO",
-        "VXUS"
-      ],
-      "sum": "Rio Tinto plans to spend about $2.9 billion expanding its Kennecott copper operation in Utah. The move comes a day after it raised money by selling a silver stream on the same mine. Copper demand is rising with power grid and data center buildouts. The investment boosts US domestic copper supply.",
-      "pts": [
-        "About $2.9B planned spend",
-        "Follows Kennecott silver stream sale",
-        "Targets rising copper demand"
-      ],
-      "why": "Supports the long-term electrification theme tied to AI infrastructure."
     },
     {
       "id": "japan-us-investment-pushback",
@@ -698,27 +736,6 @@
       "why": "Ongoing pressure on chip suppliers signals investors are still trimming AI hardware exposure, which matters for NVDA holders."
     },
     {
-      "id": "oil-asia-dec9",
-      "h": "Oil steadies near $91 as Gulf shipping risks offset US stock builds",
-      "s": "IUX",
-      "u": "https://www.iux24.com/news/oil-prices-edge-higher-as-middle-east-shipping-risks-offset-us-crude-inventory-build-20261209/",
-      "ts": "2026-12-09T04:36:00Z",
-      "imp": "m",
-      "cat": "Commodities",
-      "rel": [
-        "BZ=F",
-        "CL=F",
-        "XLE"
-      ],
-      "sum": "Brent crude edged up to about $90.84 a barrel and US crude to about $82.35 in early Wednesday trade. Risks to shipping near Hormuz, fresh US sanctions on Iran and a drone strike on a Saudi gas site supported prices. Industry data showing rising US crude and fuel inventories kept gains small.",
-      "pts": [
-        "Brent about $90.8, WTI about $82.4",
-        "Gulf exports back above 80% of prewar levels",
-        "EIA inventory report due later Wednesday"
-      ],
-      "why": "Oil near $90 keeps inflation pressure alive, which shapes the Fed's path and bond returns."
-    },
-    {
       "id": "gme-bitcoin-exit",
       "h": "GameStop sold its entire bitcoin holding at a loss, filing shows",
       "s": "The Block",
@@ -778,29 +795,10 @@
       "why": "Another central bank tightening adds to the global trend of higher rates that weighs on bond funds and rate-sensitive stocks."
     },
     {
-      "id": "korea-gdp-q3-revised",
-      "h": "South Korea's third-quarter growth revised up to 1.1%",
-      "s": "investingLive",
-      "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-a-calibrated-rbnz-hike/",
-      "ts": "2026-12-08T23:00:00Z",
-      "imp": "l",
-      "cat": "Economy",
-      "rel": [
-        "EWY"
-      ],
-      "sum": "South Korea's economy grew 1.1% in the third quarter from the prior quarter, according to revised data, an upgrade from the first estimate. Chip exports tied to AI demand have been a key driver. The data came as the Kospi fell on chip-stock weakness.",
-      "pts": [
-        "Q3 GDP revised up to 1.1% q/q",
-        "Chip exports remain the engine",
-        "Kospi still fell about 1%"
-      ],
-      "why": "Solid Korean growth supports the Asian part of international funds, though chip-stock swings dominate."
-    },
-    {
       "id": "modexus-samsung-talks",
-      "h": "Samsung agrees to buy Modexus (ex-Modine) for $14.5B in cash; shares jump about 33%",
+      "h": "Samsung to buy Modexus (ex-Modine) for $14.5B in cash; shares up about 23%",
       "s": "The Inference",
-      "u": "https://theinference.org/article/samsung-signs-14-5-billion-cash-deal-for-modine-renamed-modexus-at-267-35-a-share",
+      "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
       "ts": "2026-12-08T23:00:00Z",
       "imp": "m",
       "cat": "Business",
@@ -837,25 +835,6 @@
         "Rule still needs a comment period and final vote"
       ],
       "why": "Easier broker custody could broaden access to bitcoin over time, a long-term positive for BTC holders."
-    },
-    {
-      "id": "casey-q2-fy27",
-      "h": "Casey's beats estimates and raises profit outlook, but shares dip on softer fuel view",
-      "s": "Investing.com",
-      "u": "https://www.investing.com/news/stock-market-news/why-is-caseys-general-stores-stock-sliding-today-93CH-5074973",
-      "ts": "2026-12-08T22:56:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "CASY"
-      ],
-      "sum": "Convenience chain Casey's posted quarterly earnings of $5.95 a share, up about 8%, with inside same-store sales rising 4%. It raised its full-year EBITDA growth target to 10-12% from 8-10%. However, it trimmed the top of its in-store sales range and now sees fuel volumes flat to down 2%, and the stock slipped in late trading.",
-      "pts": [
-        "EPS $5.95, EBITDA $435.7M",
-        "FY EBITDA growth target raised to 10-12%",
-        "Fuel gallon outlook lowered"
-      ],
-      "why": "A read on Midwest consumer spending and fuel demand; minor for broad funds."
     },
     {
       "id": "rio-franco-silver-stream",
@@ -897,46 +876,6 @@
         "Lands as Nvidia's 10-Q is overdue"
       ],
       "why": "More export-control headlines add to near-term headline risk for NVDA."
-    },
-    {
-      "id": "gme-q3-fy26",
-      "h": "GameStop misses on revenue as sales fall 9%; shares slip after hours",
-      "s": "GuruFocus",
-      "u": "https://www.gurufocus.com/news/9245756/gamestop-gme-q3-earnings-miss-estimates-as-shares-slip-after-hours",
-      "ts": "2026-12-08T21:55:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "GME",
-        "EBAY"
-      ],
-      "sum": "GameStop reported third-quarter revenue of about $746 million, down roughly 9% from a year earlier and below forecasts. Adjusted earnings of 30 cents a share also came in under expectations. The retailer holds about $5.2 billion in cash and securities plus a large eBay stake, and its shares fell around 3-4% in late trading.",
-      "pts": [
-        "Revenue $746M, down 9.1%",
-        "Adjusted EPS $0.30, below estimates",
-        "eBay stake valued near $5.3B"
-      ],
-      "why": "Mostly a single-stock story, but a sign of continued pressure on brick-and-mortar specialty retail."
-    },
-    {
-      "id": "api-crude-build-dec8",
-      "h": "Industry data shows larger-than-expected US fuel stock builds",
-      "s": "GuruFocus",
-      "u": "https://www.gurufocus.com/news/9246100/api-shows-crude-up-223m-barrels-gasoline-up-515m-what-it-means-for-uso",
-      "ts": "2026-12-08T21:30:00Z",
-      "imp": "l",
-      "cat": "Commodities",
-      "rel": [
-        "USO",
-        "CL=F"
-      ],
-      "sum": "The American Petroleum Institute estimated US crude inventories rose about 2.2 million barrels last week. Gasoline stocks jumped about 5.2 million barrels and distillates about 5.1 million. Official government figures follow Wednesday.",
-      "pts": [
-        "Crude +2.23M barrels",
-        "Gasoline +5.15M, distillates +5.06M",
-        "EIA data due Wednesday"
-      ],
-      "why": "Rising fuel stockpiles point to softer demand, which could cap oil prices and help ease inflation."
     },
     {
       "id": "lulu-q3-fy26",
@@ -981,25 +920,6 @@
       "why": "A tech-led bounce helps VTI and growth funds, but thin breadth and a likely Fed hike Wednesday leave the rebound fragile."
     },
     {
-      "id": "zeta-tealium-close",
-      "h": "Zeta Global completes Tealium purchase, adding about $170M in revenue",
-      "s": "Investing.com",
-      "u": "https://www.investing.com/news/company-news/zeta-global-completes-tealium-acquisition-adds-170m-revenue-93CH-5074628",
-      "ts": "2026-12-08T21:08:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "ZETA"
-      ],
-      "sum": "Marketing software firm Zeta Global closed its acquisition of customer-data company Tealium. The deal brings roughly $170 million of mostly recurring revenue. Zeta will also grant about $40 million in performance stock to Tealium staff, tied to profit targets through 2029.",
-      "pts": [
-        "Adds ~$170M recurring revenue",
-        "$40M in performance stock for Tealium staff",
-        "Terms disclosed earlier in December"
-      ],
-      "why": "A small software deal; shows continued consolidation in AI-driven marketing tools."
-    },
-    {
       "id": "synopsys-q4-fy26",
       "h": "Synopsys tops $2.6B in quarterly sales and guides fiscal 2027 revenue to about $11.15B",
       "s": "Synopsys (SEC filing)",
@@ -1016,7 +936,7 @@
       "pts": [
         "Q4 adjusted EPS $4.42 vs $2.90 a year ago",
         "Backlog near $14B, up more than $3B in a quarter",
-        "FY27 revenue guide $11.10B-$11.20B"
+        "Shares rose about 7% on Wednesday"
       ],
       "why": "Strong chip-design demand is a read-through on AI semiconductor spending that drives NVDA and the tech weight in broad funds like VTI."
     },
@@ -1220,26 +1140,6 @@
       "why": "A major media restructuring that could unlock value in a widely held large-cap stock."
     },
     {
-      "id": "goldfields-northern-star",
-      "h": "Gold Fields walks away from its sweetened Northern Star bid; Australian gold stocks slide",
-      "s": "MarketScreener",
-      "u": "https://www.marketscreener.com/news/gold-fields-withdraws-improved-bid-to-buy-northern-star-ce7850dada8bf020",
-      "ts": "2026-12-08T18:00:00Z",
-      "imp": "l",
-      "cat": "Commodities",
-      "rel": [
-        "GFI",
-        "NST.AX"
-      ],
-      "sum": "South Africa's Gold Fields withdrew its improved takeover proposal for Australia's Northern Star Resources after the target refused to engage. The approach had been valued at about $25.9 billion. Northern Star shares fell on the news, dragging other ASX-listed gold miners lower. The collapse ends what would have been one of the largest gold-mining deals in years.",
-      "pts": [
-        "Bid valued around $25.9B withdrawn",
-        "Northern Star had refused to engage",
-        "ASX gold miners fell in sympathy"
-      ],
-      "why": "A minor read-through for international and materials exposure in VXUS."
-    },
-    {
       "id": "btc-etf-inflows-dec8",
       "h": "Bitcoin steadies near $47,000 as spot ETFs log biggest inflow since October",
       "s": "Cointelegraph",
@@ -1298,27 +1198,6 @@
         "Trade data was a key drag"
       ],
       "why": "Slowing growth with rising rates raises recession risk, which tends to favor bonds over stocks."
-    },
-    {
-      "id": "wpp-ad-forecast-2026",
-      "h": "WPP Media lifts global ad growth forecast to 11% for 2026",
-      "s": "The Neuron",
-      "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
-      "ts": "2026-12-08T15:00:00Z",
-      "imp": "l",
-      "cat": "Tech",
-      "rel": [
-        "GOOGL",
-        "META",
-        "AMZN"
-      ],
-      "sum": "WPP Media raised its estimate for 2026 global advertising growth to 11% from about 9%, putting the market near $1.3 trillion excluding US political ads. It projects ad revenue from AI-powered search more than doubling next year. Digital platforms are taking most of the gains.",
-      "pts": [
-        "2026 ad growth now seen at 11%",
-        "Global ad market near $1.3T",
-        "AI-search ads seen at $22.9B in 2027"
-      ],
-      "why": "Strong ad spending supports earnings at Amazon, Alphabet and Meta, big weights in broad US funds."
     },
     {
       "id": "productivity-q3-revised",
@@ -1462,25 +1341,6 @@
         "Japan Q3 GDP revised down to a 0.8% annualized contraction"
       ],
       "why": "A broad Asian rebound eases fears that the US AI selloff is spreading globally, which supports VXUS."
-    },
-    {
-      "id": "nvda-10q-board-split",
-      "h": "Nvidia's late 10-Q is due Wednesday, but some directors reportedly want more time",
-      "s": "StockAnalysis",
-      "u": "https://stockanalysis.com/news/nvidia-directors-weigh-further-10-q-delay/",
-      "ts": "2026-12-08T07:48:00Z",
-      "imp": "h",
-      "cat": "Tech",
-      "rel": [
-        "NVDA"
-      ],
-      "sum": "Nvidia's finance team still aims to file its delayed quarterly report by the Wednesday deadline, but some board members would rather take extra time, according to a Semafor report. Open questions include whether revenue tied to Megaspeed, a Singapore firm blacklisted in November, should be reclassified. Missing the extended deadline would breach SEC rules and could limit Nvidia's ability to raise capital and buy back stock. The board is also reviewing CEO Jensen Huang's ties to a former Megaspeed executive.",
-      "pts": [
-        "Only one five-day extension is allowed; it ends Dec 9",
-        "Possible revenue reclassification tied to Megaspeed",
-        "About $227B remains in the buyback authorization"
-      ],
-      "why": "A filing miss on the same day as the Fed decision could hit NVDA and the AI-heavy share of VTI and growth funds hard."
     },
     {
       "id": "us-midday-dec7",
