@@ -1,12 +1,32 @@
 {
- "updated": "2026-12-10T03:10:00Z",
+ "updated": "2026-12-10T05:40:29Z",
  "items": [
   {
+   "id": "snb-decision-dec10",
+   "h": "Swiss National Bank decides today; hold at 0% expected as weak franc lifts inflation",
+   "s": "Swiss Financial Time",
+   "u": "https://www.swissfinancialtime.ch/2026/12/snb-expected-to-hold-rates-at-zero-on.html?m=1",
+   "ts": "2026-12-10T05:00:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "EWL",
+    "VXUS"
+   ],
+   "sum": "The Swiss National Bank announces its policy decision at 08:30 GMT Thursday and is widely expected to keep its rate at zero. November inflation of 1.4% is running above the bank's own projection, driven by energy, and the dollar recently hit a 20-month high against the franc. Markets price only a small chance of a hike now, with views split on whether one comes in March. Any hawkish tilt would mark a shift from the SNB's long zero-rate stance.",
+   "pts": [
+    "Decision at 08:30 GMT; hold expected",
+    "Swiss CPI 1.4%, above SNB forecast",
+    "Franc weakness is the main upside risk"
+   ],
+   "why": "A hawkish SNB surprise could move the franc and European bond yields that affect international funds."
+  },
+  {
    "id": "us-futures-dec10",
-   "h": "US stock futures slide in Asian hours: Nasdaq 100 contracts down about 1.8%",
-   "s": "Bloomberg via SWI swissinfo.ch",
-   "u": "https://www.swissinfo.ch/eng/us-stock-futures-decline,-treasuries-extend-gains:-markets-wrap/92516573",
-   "ts": "2026-12-10T02:30:00Z",
+   "h": "US stock futures pare some losses: Nasdaq 100 about -1%, S&P 500 about -0.7% before CPI",
+   "s": "investingLive",
+   "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/",
+   "ts": "2026-12-10T04:31:00Z",
    "imp": "h",
    "cat": "Markets",
    "rel": [
@@ -16,13 +36,52 @@
     "NVDA",
     "AMZN"
    ],
-   "sum": "US equity futures gave back early gains during the Asian session and turned sharply lower, with Nasdaq 100 contracts falling roughly 1.8% and S&P 500 futures down about 1.2%. Euro Stoxx 50 futures also dropped around 0.7%, and Asian shares trimmed their morning rally to a small gain. Coverage pointed to traders reassessing the Fed's signal of further hikes next year. The slide sets a shaky tone heading into Thursday's November CPI report.",
+   "sum": "US equity futures stayed lower through the Asian session but recovered part of an earlier slide, with Nasdaq 100 contracts down about 1% and S&P 500 futures around 0.7% lower by the Asian afternoon. Earlier, Nasdaq contracts had been off nearly 1.8%. Traders are digesting the Fed's signal of more hikes next year and new AI funding strains, including Nscale's paused data center build. November CPI at 8:30 a.m. ET is the next big test.",
    "pts": [
-    "Nasdaq 100 futures about -1.8%, S&P 500 futures about -1.2%",
-    "European futures also lower",
-    "CPI report due 8:30 a.m. ET Thursday"
+    "Nasdaq 100 futures about -1%, S&P about -0.7%",
+    "Earlier low near -1.8% for Nasdaq",
+    "CPI due 8:30 a.m. ET Thursday"
    ],
    "why": "A weak open would hit VTI and tech-heavy holdings like NVDA and AMZN first, and CPI could swing things either way."
+  },
+  {
+   "id": "ai-attacks-unemployment-17-states",
+   "h": "AI-driven attacks hit unemployment systems in at least 17 states; 7 take portals offline",
+   "s": "Associated Press via Local 3 News",
+   "u": "https://www.local3news.com/regional-national/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap/article_e991a53a-64e6-5b54-b7a1-e3017b065a45.html",
+   "ts": "2026-12-10T03:33:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "VTI"
+   ],
+   "sum": "A government official told AP that AI-assisted attacks have struck state unemployment systems in at least 17 states over about six days, and at least seven states shut their claims portals. Officials saw surges in claims filed in the names of dead people and suspicious changes to claimants' email and bank details. AP found portals down Wednesday in states including Texas, Pennsylvania, New Jersey and Wisconsin, though not every outage was confirmed as attack-related. The Labor Department was briefed by states on Wednesday.",
+   "pts": [
+    "At least 17 states hit, 7 portals offline",
+    "Fraudulent claims and account changes detected",
+    "Could distort weekly jobless claims data"
+   ],
+   "why": "Weekly jobless claims feed Fed expectations, so distorted data could add noise to bond and stock fund moves."
+  },
+  {
+   "id": "nscale-monarch-pause",
+   "h": "Nscale pauses Anthropic's West Virginia AI campus and drops $1.65B Anyscale deal",
+   "s": "investingLive",
+   "u": "https://investinglive.com/stock-market-update/nscale-pauses-monarch-build-drops-1-65bn-anyscale-deal-as-ai-cash-crunch-bites/",
+   "ts": "2026-12-10T02:30:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AMZN"
+   ],
+   "sum": "Nvidia-backed UK data center developer Nscale has begun winding down work at its Monarch campus in West Virginia, which is being built for Anthropic under a roughly $44.6 billion six-year contract, until financing closes, now expected in the first quarter of 2027. The company reportedly needs at least $30 billion in debt and equity to finish the site. It also scrapped its all-stock $1.65 billion purchase of Anyscale, paused hiring and pushed its IPO into 2027. A proposed Nvidia credit backstop for the project remains unresolved.",
+   "pts": [
+    "Build ramp-down until financing closes",
+    "Anyscale deal replaced by a joint service",
+    "IPO delayed; valuation talk below hopes"
+   ],
+   "why": "Signs of financing strain in AI data center buildouts are a risk to the AI spending story behind NVDA and big tech weights in VTI."
   },
   {
    "id": "btc-slips-dec10",
@@ -65,6 +124,26 @@
     "Global yields eased in sympathy"
    ],
    "why": "Lower yields lift bond fund prices and ease pressure on stock valuations."
+  },
+  {
+   "id": "korea-stabilization-fund-dec10",
+   "h": "South Korea readies stock stabilization fund as Kospi's post-Fed rally fades",
+   "s": "investingLive",
+   "u": "https://investinglive.com/stock-market-update/south-korea-readies-its-stock-market-backstop-as-the-kospi-s-post-fed-rally-fades/",
+   "ts": "2026-12-10T02:17:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "EWY",
+    "VXUS"
+   ],
+   "sum": "South Korea's finance minister said officials are watching markets closely and preparing the country's stock market stabilization fund after the Fed's hawkish hike. Financial firms agreed to a capital call on the roughly 10.76 trillion won already pledged, with an expansion toward 20 trillion won under discussion. The Kospi gave back much of an early surge, trading up about 1.5% near 5,340 in the afternoon after touching about 5,446. The Bank of Korea also held a monitoring meeting citing AI and chip-sector risks.",
+   "pts": [
+    "Fund capital call on about 10.76T won",
+    "Kospi gains shrink to about 1.5%",
+    "BoK flags chip-sector risks"
+   ],
+   "why": "Korea is a sizable chip-heavy piece of VXUS, and official backstops signal how stressed local markets have become."
   },
   {
    "id": "gold-slides-dec10",
@@ -151,6 +230,27 @@
    "why": "Higher Japanese rates can pull money home from global markets and move the yen, which affects VXUS returns."
   },
   {
+   "id": "fed-dot-plot-future",
+   "h": "Warsh hints the dot plot may be overhauled in 2027 as Fed reviews communications",
+   "s": "investingLive",
+   "u": "https://investinglive.com/central-banks/was-that-the-fed-s-last-dot-plot-3-ways-a-warsh-rethink-could-change-trading-in-2027/",
+   "ts": "2026-12-10T01:02:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "BND",
+    "VTI"
+   ],
+   "sum": "Fed Chair Kevin Warsh said changes to how the central bank communicates are expected next year, with task force updates beginning in January, raising the chance that Wednesday's dot plot was the last in its current form. Warsh again did not submit his own rate projection. Analysts at BNP Paribas warned that dropping the dots without a replacement could make markets jumpier around each data release, while Goldman Sachs doubted they would be scrapped outright or quickly. Any change would need the full committee's backing.",
+   "pts": [
+    "Communication task force updates from January",
+    "Warsh again skipped submitting a dot",
+    "Fewer signals could mean bigger data-day swings"
+   ],
+   "why": "Less forward guidance could make Treasury yields and bond funds more volatile around each economic report."
+  },
+  {
    "id": "nvda-10q-board-split",
    "h": "Nvidia rises about 2-3% after hours on delayed 10-Q; Huang's pay cut to $1, new subpoena revealed",
    "s": "investingLive",
@@ -211,6 +311,68 @@
     "Doubts over Copilot monetization"
    ],
    "why": "Microsoft is a top VTI weight, and the same EU rules also apply to AMZN's AWS."
+  },
+  {
+   "id": "japan-ppi-nov-2026",
+   "h": "Japan's wholesale inflation hits 7.7% in November, beating forecasts and backing a BoJ hike",
+   "s": "Reuters via Investing.com",
+   "u": "https://au.investing.com/news/economy-news/japans-wholesale-inflation-accelerates-cements-case-for-boj-rate-hike-4825141",
+   "ts": "2026-12-09T23:50:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "EWJ",
+    "VXUS",
+    "FXY"
+   ],
+   "sum": "Japan's corporate goods price index rose 7.7% from a year earlier in November, above the 7.2% economists expected and up from a revised 7.4% in October. Petroleum and coal product prices jumped about 20%, and yen-based import prices rose 28% as the weak currency amplified energy costs. The data strengthen expectations that the Bank of Japan will lift its policy rate to 1.5% at its December 18 meeting. Polled economists see rates reaching 2% before the end of 2027.",
+   "pts": [
+    "Wholesale prices +7.7% y/y vs 7.2% expected",
+    "Import prices +28% on weak yen and energy",
+    "BoJ hike to 1.5% widely expected Dec 18"
+   ],
+   "why": "A more hawkish BoJ could lift the yen and Japanese yields, affecting Japanese stocks in VXUS and global bond flows."
+  },
+  {
+   "id": "hkma-hike-dec10",
+   "h": "Hong Kong lifts its base rate to 4.50% in step with the Fed",
+   "s": "investingLive",
+   "u": "https://investinglive.com/central-banks/why-hong-kong-just-hiked-to-4-50-5-things-traders-need-to-know-about-the-hkd-peg/",
+   "ts": "2026-12-09T23:48:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "EWH",
+    "VXUS"
+   ],
+   "sum": "The Hong Kong Monetary Authority raised its base rate a quarter point to 4.50%, mirroring the Fed under its currency peg formula, which sets the rate 50 basis points above the low end of the US range. It is the city's second hike this year. Most new mortgages are priced off interbank HIBOR rates rather than the base rate, so banks' prime-rate decisions are the next thing to watch. Two more Fed hikes in 2027 would take Hong Kong's base rate to 5%.",
+   "pts": [
+    "Base rate 4.50%, second hike this year",
+    "Moves automatically with the Fed",
+    "Watch bank prime rates and HIBOR"
+   ],
+   "why": "Higher Hong Kong borrowing costs weigh on its property and bank stocks, part of the Asia exposure in VXUS."
+  },
+  {
+   "id": "barclays-fed-march-hike",
+   "h": "Barclays now sees Fed hikes in both January and March, then a long hold",
+   "s": "piQ Markets",
+   "u": "https://piqmarkets.com/story/barclays-expects-fed-to-raise-rates-again-in-january-and-march-2027",
+   "ts": "2026-12-09T23:30:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "BND",
+    "SHY"
+   ],
+   "sum": "After Wednesday's hike, Barclays added a March 2027 quarter-point increase to its earlier call for a January move, then expects the Fed to hold until inflation clearly heads back to 2%. The bank does not see the first rate cuts until late 2028. JPMorgan, Bank of America and Deutsche Bank also expect two more hikes, while Goldman Sachs and Morgan Stanley see only one. Eight of 18 Fed officials projected three more hikes next year.",
+   "pts": [
+    "Barclays: hikes in January and March",
+    "No cuts seen until late 2028",
+    "Big banks split between one and two more hikes"
+   ],
+   "why": "A longer hiking path keeps short-term yields high, pressuring bond fund prices but lifting their income."
   },
   {
    "id": "jpx-longer-hours",
@@ -346,7 +508,7 @@
     "VTI",
     "QQQ"
    ],
-   "sum": "Broadcom reported fiscal fourth-quarter revenue of about $35.4 billion, nearly double a year ago and ahead of forecasts, with adjusted EPS of $3.91. AI semiconductor sales reached $22.3 billion. The company guided first-quarter revenue to about $38.7 billion, well above consensus, with AI chip revenue expected near $26 billion. It also raised its dividend 11% and authorized up to $20 billion in buybacks; shares rose modestly after hours.",
+   "sum": "Broadcom reported fiscal fourth-quarter revenue of about $35.4 billion, nearly double a year ago and ahead of forecasts, with adjusted EPS of $3.91. AI semiconductor sales reached $22.3 billion. The company guided first-quarter revenue to about $38.7 billion, well above consensus, with AI chip revenue expected near $26 billion. It also raised its dividend 11% and authorized up to $20 billion in buybacks; shares climbed nearly 4% after hours.",
    "pts": [
     "Revenue $35.4B, EPS $3.91, both beats",
     "Q1 guide ~$38.7B vs ~$37B expected",
@@ -601,6 +763,26 @@
    "why": "Small direct impact; shows federal money flowing to utility grid spending."
   },
   {
+   "id": "warsh-trump-email",
+   "h": "Warsh says he never got the Trump aide's rate-cut email and isn't focused on stocks",
+   "s": "TIME",
+   "u": "https://time.com/article/2026/12/09/trump-federal-reserve-rate-hike-kevin-warsh-inflation/",
+   "ts": "2026-12-09T20:30:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "VTI",
+    "TLT"
+   ],
+   "sum": "At his press conference, Fed Chair Kevin Warsh said he did not receive the email a White House aide sent to Fed officials urging rate cuts, and the governors who did receive it still voted for the unanimous hike. Warsh also said he is not especially focused on the stock market when setting policy. The decision directly defied President Trump's public demands for lower rates. The episode highlights ongoing political pressure on the central bank.",
+   "pts": [
+    "Fed voted unanimously despite White House push",
+    "Warsh downplays stock-market reaction",
+    "Political pressure on the Fed persists"
+   ],
+   "why": "Signs the Fed stays independent support its inflation credibility, which matters for long-term bond yields."
+  },
+  {
    "id": "bofa-ib-q4",
    "h": "Bank of America CEO sees fourth-quarter investment banking fees down about 10%",
    "s": "StockNow (Newsquawk)",
@@ -799,6 +981,25 @@
    "why": "Open political pressure on the Fed can unsettle Treasury markets and raise doubts about policy independence."
   },
   {
+   "id": "amzn-td-cowen-cash-burn",
+   "h": "TD Cowen says Amazon could burn up to $152B on AI but keeps it as a top pick",
+   "s": "Benzinga",
+   "u": "https://benzinga.com/markets/prediction-markets/26/12/63994622/amazon-ai-cash-burn-td-cowen",
+   "ts": "2026-12-09T16:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "AMZN"
+   ],
+   "sum": "TD Cowen analysts estimated that Amazon's heavy AI and data center spending could lead to cash burn of as much as $152 billion, yet they kept the stock as their top pick. The view reflects confidence that AWS demand will eventually justify the outlay. Amazon shares are trading below their recent high amid broader worries about AI spending. The note follows AWS's annual re:Invent conference.",
+   "pts": [
+    "Cash burn estimate up to $152B",
+    "Still TD Cowen's top pick",
+    "Bet rests on AWS AI demand"
+   ],
+   "why": "Directly relevant to AMZN holders weighing heavy AI spending against long-term cloud growth."
+  },
+  {
    "id": "jpm-2027-expenses",
    "h": "JPMorgan guides 2027 expenses to $116-117B, above analyst estimates",
    "s": "Yahoo Finance",
@@ -883,6 +1084,26 @@
    "why": "Could gradually open a large new pool of demand for BTC and private-market managers."
   },
   {
+   "id": "google-quantum-btc-keys",
+   "h": "Google study models a 21-second quantum attack on bitcoin keys, using machines not yet built",
+   "s": "CoinDesk",
+   "u": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist",
+   "ts": "2026-12-09T13:13:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT"
+   ],
+   "sum": "Researchers from Google Quantum AI and Sweden's KTH estimate that about 13 linked superconducting quantum computers could recover a bitcoin private key in roughly 21 seconds, fast enough to hijack a transaction before the next block. The hardware does not exist and nothing has been demonstrated against a real key. Industry voices called the paper significant but said such machines are years away. Bitcoin developers are working on a quantum-resistant address type, with draft proposals targeted for late January.",
+   "pts": [
+    "13 networked quantum machines in theory",
+    "Hardware does not exist today",
+    "Developers drafting quantum-safe addresses"
+   ],
+   "why": "Adds to recent cryptography worries weighing on BTC sentiment, even though the threat is not practical yet."
+  },
+  {
    "id": "chewy-q3-fy26",
    "h": "Chewy soars about 20% after third-quarter results beat its own guidance",
    "s": "Stock Titan",
@@ -901,6 +1122,46 @@
     "Petco fell on weaker guidance"
    ],
    "why": "A strong online retailer quarter is a read-through for e-commerce spending, relevant to AMZN."
+  },
+  {
+   "id": "kimi-aisi-cyber-eval",
+   "h": "UK AI Security Institute finds open-weight Kimi model matches Claude Mythos 5 on cyber tests",
+   "s": "CASRAI",
+   "u": "https://casrai.org/news/aisi-kimi-k3-1-pro-cyber-evaluation-2026",
+   "ts": "2026-12-09T12:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AMZN"
+   ],
+   "sum": "Britain's AI Security Institute reported that Moonshot AI's open-weight Kimi K3.1 Pro performed on par with Anthropic's Claude Mythos 5 on new simulated offensive cyber ranges, at a low cost per solved task. The finding suggests advanced hacking capabilities are spreading to freely available Chinese models. It lands the same week AI-assisted attacks were reported against US state unemployment systems. Policymakers are likely to face renewed pressure on AI security rules.",
+   "pts": [
+    "Open-weight Chinese model rivals frontier US model",
+    "Tested on simulated cyberattack ranges",
+    "Raises AI security policy questions"
+   ],
+   "why": "Rising AI cyber risk could bring new regulation and security costs for cloud and AI firms like AMZN and NVDA."
+  },
+  {
+   "id": "hormuz-gulf-oman-attacks",
+   "h": "Near-daily Iranian attacks on ships around Hormuz raise Gulf of Oman threat level",
+   "s": "Bloomberg via Insurance Journal",
+   "u": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm",
+   "ts": "2026-12-09T11:10:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "USO",
+    "XLE"
+   ],
+   "sum": "Iran has been striking ships near the Strait of Hormuz almost daily, hitting six vessels in the Gulf of Oman over two weeks, and maritime monitors raised the area's threat level to substantial. One attack set a Qatari LNG tanker on fire, and Qatar's LNG shipments this month are running at about two-thirds of pre-war levels. Brent is near $90, well below the peak above $125 earlier in the conflict. The US says sanctions on Iran-linked shipping will intensify.",
+   "pts": [
+    "Six ships hit in two weeks",
+    "Qatari LNG flows about two-thirds of normal",
+    "Brent near $90 vs $125 peak"
+   ],
+   "why": "Shipping risk keeps an energy premium in oil and gas prices, feeding inflation worries for bond and stock funds."
   },
   {
    "id": "nexans-viakable",
@@ -963,6 +1224,26 @@
     "Everllence stake sale to add about EUR 5B to operating result"
    ],
    "why": "Another sign of stress in European autos, a sizable weight in international funds like VXUS."
+  },
+  {
+   "id": "germany-exports-oct-2026",
+   "h": "German exports drop 2.1% in October, shrinking the trade surplus to EUR 11.9B",
+   "s": "Destatis",
+   "u": "https://www.destatis.de/EN/Press/2026/12/PE26_427_51.html",
+   "ts": "2026-12-09T07:00:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "EWG",
+    "VXUS"
+   ],
+   "sum": "Germany's exports fell 2.1% in October from September to about EUR 138 billion, a much bigger drop than forecast, while imports edged up 0.4%. The trade surplus narrowed to EUR 11.9 billion from EUR 15.4 billion. Shipments to the UK and China declined, while exports to the US rose slightly. Imports from China climbed about 20% from a year earlier.",
+   "pts": [
+    "Exports -2.1% m/m vs small dip expected",
+    "Surplus narrows to EUR 11.9B",
+    "Imports from China up ~20% y/y"
+   ],
+   "why": "Weak German trade points to soft European growth, a drag on European stocks within VXUS."
   },
   {
    "id": "japan-us-investment-pushback",
@@ -1045,6 +1326,26 @@
     "No crypto left on the balance sheet"
    ],
    "why": "A high-profile corporate treasury abandoning bitcoin adds to selling-pressure worries for BTC holders."
+  },
+  {
+   "id": "ether-etf-outflows-dec",
+   "h": "Ether ETFs log 15 straight sessions of outflows as ETH struggles near $1,400",
+   "s": "BitcoinWorld",
+   "u": "https://bitcoinworld.co.in/ethereum-1400-rebound-etf-outflows/",
+   "ts": "2026-12-09T03:10:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "ETH",
+    "ETHA"
+   ],
+   "sum": "US spot ether ETFs posted their 15th consecutive day of net outflows, losing about $268 million in the first five December sessions after roughly $1.5 billion left in November. Ether traded near $1,417, down about 15% this month, after a rebound stalled below $1,500. The weakness contrasts with renewed inflows into bitcoin funds this week. Technical indicators show ether in oversold territory.",
+   "pts": [
+    "15 straight days of ETH ETF outflows",
+    "About $268M out in early December",
+    "ETH down ~15% month to date"
+   ],
+   "why": "Persistent selling in ether funds signals fragile crypto demand that can spill over to BTC."
   },
   {
    "id": "china-cpi-nov-2026",
@@ -1331,265 +1632,6 @@
     "Surplus outlook for 2027 still weighs"
    ],
    "why": "Oil near $90 keeps inflation pressure alive ahead of the Fed, which matters for bond funds and energy-sensitive stocks."
-  },
-  {
-   "id": "anthropic-crypto-ban",
-   "h": "Anthropic bars Claude from work on breaking cryptography; bitcoin bounces",
-   "s": "The Block",
-   "u": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
-   "ts": "2026-12-08T19:12:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "COIN",
-    "MSTR"
-   ],
-   "sum": "Anthropic updated its usage policy to forbid using its Claude models to develop new or better ways to break widely used cryptography, and added safeguards across its latest models. The move follows weekend concerns about AI-found weaknesses in encryption that rattled crypto markets. Bitcoin rose about $1,000 from its lows to near $47,500, and crypto-linked stocks pared losses.",
-   "pts": [
-    "New policy bans AI-assisted cryptography-breaking research",
-    "Routine encryption work remains allowed",
-    "Bitcoin climbed back toward $47,500"
-   ],
-   "why": "Eases one source of fear that has weighed on bitcoin and crypto stocks in recent days."
-  },
-  {
-   "id": "europe-close-dec8",
-   "h": "European stocks fall for a third day; Stellantis hits record low",
-   "s": "MarketScreener",
-   "u": "https://www.marketscreener.com/news/european-shares-end-lower-as-caution-sets-in-ahead-of-fed-decision-thyssenkrupp-falls-ce7850dadd8ff120",
-   "ts": "2026-12-08T18:20:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "The STOXX 600 closed down about 0.3% at 653.23, giving up early gains for a third straight loss as caution built ahead of the Fed. Carmakers were hit hard: Stellantis fell 5.6% to a record low and Renault slipped after a BofA downgrade, leaving the auto sector down about 20% this year. Tech shares edged higher.",
-   "pts": [
-    "STOXX 600 -0.3% to 653.23",
-    "Stellantis -5.6% to a record low; Renault downgraded",
-    "European autos down about 20% year to date"
-   ],
-   "why": "Weakness in European cyclicals is a drag on international funds such as VXUS."
-  },
-  {
-   "id": "treasuries-steady-dec8",
-   "h": "Treasury 10-year sale draws average demand; yield sits just under 5% before Fed",
-   "s": "Helious",
-   "u": "https://helious.io/news/auc-91282CRX1-2026-12-08/10-year-note-auction-in-line",
-   "ts": "2026-12-08T18:03:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT"
-   ],
-   "sum": "The Treasury sold $39 billion of 10-year notes at a high yield of 4.977%, slightly below the pre-sale level, with a bid-to-cover of 2.64 versus a 2.60 average. Foreign-linked indirect bidders took a smaller share than usual while direct bidders stepped up. The benchmark 10-year yield ended the day just below 5% as investors await Wednesday's Fed decision.",
-   "pts": [
-    "High yield 4.977%, stopped through by 0.9 bp",
-    "Bid-to-cover 2.64 vs 2.60 average",
-    "Indirect share 73.4%, below its 76.2% average"
-   ],
-   "why": "Solid but unremarkable auction demand keeps long-term yields pinned near 5%, which matters for bond fund prices and stock valuations."
-  },
-  {
-   "id": "comcast-split-plan",
-   "h": "Comcast jumps about 8% on plan to split off NBCUniversal and Sky",
-   "s": "Unusual Whales",
-   "u": "https://unusualwhales.com/news/comcast-stock-jumps-nbcuniversal-sky-split-plan-2026-12-08",
-   "ts": "2026-12-08T18:03:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "CMCSA"
-   ],
-   "sum": "Comcast shares rose more than 8% after its finance chief outlined a plan to separate NBCUniversal and Sky into two standalone public companies by mid-2027. The company also flagged more than $1 billion of fourth-quarter restructuring charges. Wolfe Research upgraded the stock to outperform.",
-   "pts": [
-    "Two-way split targeted by mid-2027",
-    "Over $1B in Q4 transformation charges",
-    "Wolfe Research upgrade to outperform"
-   ],
-   "why": "A major media restructuring that could unlock value in a widely held large-cap stock."
-  },
-  {
-   "id": "btc-etf-inflows-dec8",
-   "h": "Bitcoin steadies near $47,000 as spot ETFs log biggest inflow since October",
-   "s": "Cointelegraph",
-   "u": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates",
-   "ts": "2026-12-08T17:01:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "IBIT",
-    "MSTR"
-   ],
-   "sum": "Bitcoin traded in a range of roughly $46,500 to $48,200 after hitting its lowest level since early 2024 over the weekend. US spot bitcoin ETFs took in about $214 million on Monday, their largest single-day inflow since late October. Analysts cautioned that bottoming takes time, and traders are focused on the Fed's tone Wednesday.",
-   "pts": [
-    "BTC range ~$46.5K-$48.2K",
-    "Spot ETFs +$214M Monday",
-    "Weekend low near $40,800"
-   ],
-   "why": "ETF inflows hint that buyers are returning to BTC, but the Fed decision could reset sentiment."
-  },
-  {
-   "id": "eia-steo-dec2026",
-   "h": "EIA sees Brent averaging $85 next year as global stockpiles build",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
-   "ts": "2026-12-08T17:00:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "BZ=F",
-    "XLE"
-   ],
-   "sum": "The US Energy Information Administration's December outlook projects Brent will average about $85 a barrel in 2027. That compares with an expected $96 average for 2026. The agency expects growing global inventories to pull prices lower over time.",
-   "pts": [
-    "2027 Brent forecast about $85",
-    "2026 average about $96",
-    "Inventory builds drive the outlook"
-   ],
-   "why": "Lower expected oil prices would ease inflation and could eventually allow the Fed to stop hiking."
-  },
-  {
-   "id": "gdpnow-q4-cut",
-   "h": "Atlanta Fed GDPNow cuts Q4 growth estimate to 1.6% from over 3%",
-   "s": "CoinDesk",
-   "u": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
-   "ts": "2026-12-08T17:00:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "VTI"
-   ],
-   "sum": "The Atlanta Fed's real-time model now sees fourth-quarter US growth at about 1.6% annualized, down from above 3% only days ago. The drop follows weak trade figures showing a surge in imports. Slower growth alongside a planned Fed hike sharpens debate about whether tightening is still needed.",
-   "pts": [
-    "Q4 GDPNow estimate now about 1.6%",
-    "Was above 3% a few days earlier",
-    "Trade data was a key drag"
-   ],
-   "why": "Slowing growth with rising rates raises recession risk, which tends to favor bonds over stocks."
-  },
-  {
-   "id": "productivity-q3-revised",
-   "h": "US productivity growth revised up to a strong 4.9% pace in the third quarter",
-   "s": "Xinhua",
-   "u": "https://english.news.cn/northamerica/20261209/c5803a56b089484e9c82a023b947f2b4/c.html",
-   "ts": "2026-12-08T13:30:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "VTI",
-    "BND"
-   ],
-   "sum": "The Labor Department revised third-quarter nonfarm productivity growth up to a 4.9% annual rate. Faster productivity lets companies raise output without pushing up labor costs as much. That can ease inflation pressure even as the economy runs hot. The data came alongside a wider October trade deficit.",
-   "pts": [
-    "Q3 productivity revised to 4.9% annualized",
-    "Helps contain unit labor costs",
-    "Released alongside the October trade report"
-   ],
-   "why": "Strong productivity supports profit margins and could temper how far the Fed needs to hike."
-  },
-  {
-   "id": "trade-deficit-oct-due",
-   "h": "US trade deficit widens to $120.3B in October, a 19-month high on AI imports",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
-   "ts": "2026-12-08T13:30:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "VTI"
-   ],
-   "sum": "The US trade gap jumped to $120.3 billion in October, the widest in about 19 months, as imports of computers and chips for the AI buildout kept surging. A bigger deficit subtracts from GDP, and the Atlanta Fed's tracking estimate for fourth-quarter growth has dropped sharply. The data lands as the Fed prepares to raise rates.",
-   "pts": [
-    "October gap $120.3B, a 19-month high",
-    "AI-related capital goods imports drove the increase",
-    "Adds downside risk to Q4 GDP"
-   ],
-   "why": "A wider trade gap weighs on reported US growth, a consideration for both stock and bond holders ahead of the Fed."
-  },
-  {
-   "id": "btc-holders-underwater",
-   "h": "Average bitcoin holder now at a loss as large holders keep selling",
-   "s": "CryptoPotato",
-   "u": "https://cryptopotato.com/extreme-fear-hits-7-is-bitcoins-47k-bounce-the-bottom-or-just-a-liquidation-pause-before-the-fed/",
-   "ts": "2026-12-08T13:10:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "COIN",
-    "MSTR"
-   ],
-   "sum": "On-chain data from Glassnode show the typical bitcoin holder is now underwater, something not seen since the last bear market. Unrealized losses reached about $177 billion over the weekend, and wallets holding between 10 and 10,000 BTC sold more than $10 billion over five weeks. The sentiment index sits at 7, deep in extreme fear, ahead of Wednesday's Fed decision.",
-   "pts": [
-    "Average holder below cost basis",
-    "Big holders sold over $10B in five weeks",
-    "Fear index at 7"
-   ],
-   "why": "Heavy losses and whale selling suggest BTC may stay under pressure until rate fears ease."
-  },
-  {
-   "id": "jnj-2029-outlook",
-   "h": "J&J lifts long-term growth target to 7-9% but 2027 profit view trails estimates",
-   "s": "Reuters via BNN Bloomberg",
-   "u": "https://www.bnnbloomberg.ca/business/company-news/2026/12/08/jj-sees-growth-accelerating-in-2029-on-strength-of-recently-launched-drugs/",
-   "ts": "2026-12-08T13:04:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "JNJ",
-    "PRHCX",
-    "XLV"
-   ],
-   "sum": "Johnson & Johnson told investors it expects sales to grow about 7% to 9% a year through 2032, up from its prior 5% to 7% goal, with double-digit growth in 2029 powered by newer drugs. However, its 2027 adjusted profit forecast of $10.90 to $11.10 per share came in below the roughly $11.55 analysts expected, partly due to costs from recent biotech deals. The company sees free cash flow nearing $30 billion by 2029, and shares slipped about 1% premarket.",
-   "pts": [
-    "New target: 7-9% annual sales growth through 2032",
-    "2027 EPS guide $10.90-$11.10 vs about $11.55 expected",
-    "Free cash flow seen near $30B by 2029"
-   ],
-   "why": "J&J is a core holding in health care funds like PRHCX, so its long-term growth outlook shapes the sector's appeal."
-  },
-  {
-   "id": "eu-dma-cloud-aws-azure",
-   "h": "EU names AWS and Azure as gatekeepers under its Digital Markets Act",
-   "s": "European Commission",
-   "u": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
-   "ts": "2026-12-08T12:00:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "AMZN",
-    "MSFT"
-   ],
-   "sum": "The European Commission designated Amazon Web Services and Microsoft Azure as gatekeepers, its first such move for cloud computing. The two companies have six months to comply with the law's obligations on fair access and interoperability. A separate probe into whether the rules suit the cloud market is still underway.",
-   "pts": [
-    "First DMA gatekeeper designations for cloud",
-    "Six months to comply",
-    "Wider cloud-sector review continues"
-   ],
-   "why": "New EU rules could constrain how AWS, Amazon's main profit engine, bundles and prices services in Europe."
-  },
-  {
-   "id": "aramco-jan-osp-cut",
-   "h": "Saudi Aramco cuts January oil prices for Asia to lowest in decades",
-   "s": "JournalArta",
-   "u": "https://journalarta.com/en/2026/12/08/brent-crude-steady-89-barrel-oil-glut-fears-december-8/",
-   "ts": "2026-12-08T11:59:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "XOM",
-    "CVX"
-   ],
-   "sum": "Saudi Aramco lowered its January official selling prices for Asian buyers to their lowest level in decades to win market share. Brent held near $89.90 after three straight losing sessions, while WTI edged up to about $81.80. Forecasts of an oil glut in 2027 are outweighing worries about attacks on tankers near Hormuz.",
-   "pts": [
-    "Aramco's Asia prices cut to multi-decade lows",
-    "Brent near $89.90 after a three-day slide",
-    "Glut forecasts for 2027 dominate sentiment"
-   ],
-   "why": "Softer oil prices help ease inflation pressure, which is supportive for bonds and consumers."
   }
  ]
 }
