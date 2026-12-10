@@ -1,27 +1,288 @@
 {
- "updated": "2026-12-10T17:39:30Z",
+ "updated": "2026-12-10T20:39:15Z",
  "items": [
   {
+   "id": "vanda-bausch-bid",
+   "h": "Vanda jumps about 30% after rejecting a $7-per-share cash bid from Bausch Health",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
+   "ts": "2026-12-10T20:06:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "VNDA",
+    "BHC"
+   ],
+   "sum": "Bausch Health proposed buying Vanda Pharmaceuticals for $7 a share in cash, a 66% premium to its late-November price. Vanda's board unanimously turned the offer down and adopted a shareholder rights plan to fend off an unsolicited approach. Shares still surged on hopes of a higher bid.",
+   "pts": [
+    "Offer at a 66% premium",
+    "Board adopted a poison pill",
+    "Stock up roughly 27%-34% intraday"
+   ],
+   "why": "A small-cap deal story, but it shows bidders are still hunting biotech bargains despite the selloff."
+  },
+  {
+   "id": "alumis-cuts-staff",
+   "h": "Alumis falls about 21% as it narrows its pipeline and cuts a third of staff",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
+   "ts": "2026-12-10T20:06:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "ALMS"
+   ],
+   "sum": "Alumis submitted a US approval application for its psoriasis drug envudeucitinib but said it will pause work on other uses of the drug. The company is also cutting roughly one-third of its workforce to conserve cash. Investors sold the shares hard on the narrower outlook.",
+   "pts": [
+    "FDA filing submitted for psoriasis",
+    "Other indications paused",
+    "About one-third of jobs cut"
+   ],
+   "why": "A minor name, but a reminder of funding pressure on small biotechs as rates rise."
+  },
+  {
+   "id": "uec-production-miss",
+   "h": "Uranium Energy drops about 16% on lighter-than-hoped production",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
+   "ts": "2026-12-10T20:06:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "UEC",
+    "URA"
+   ],
+   "sum": "Uranium Energy reported quarterly production of about 80,400 pounds and guided to 110,000-125,000 pounds next quarter. The output disappointed investors who had expected a faster ramp. The stock was one of the day's biggest decliners.",
+   "pts": [
+    "Q1 output about 80,400 lb",
+    "Q2 guide 110k-125k lb",
+    "Shares about -16%"
+   ],
+   "why": "Shows how unforgiving markets are toward commodity producers missing ramp-up targets."
+  },
+  {
+   "id": "feim-results-jump",
+   "h": "Frequency Electronics soars about 26% on 35% revenue growth",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
+   "ts": "2026-12-10T20:06:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "FEIM"
+   ],
+   "sum": "Frequency Electronics reported fiscal second-quarter revenue of about $23.1 million, up 35%, with a 56% gross margin and $5.2 million in net income. The precision timing and defense electronics maker was one of few big gainers on a down day.",
+   "pts": [
+    "Revenue up 35% to $23.1M",
+    "Gross margin 56%",
+    "Net income $5.2M"
+   ],
+   "why": "A rare bright spot showing defense-tech demand holding up amid the broad selloff."
+  },
+  {
+   "id": "laes-ti-deal",
+   "h": "SEALSQ rises about 17% on Texas Instruments agreements worth up to $50M",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
+   "ts": "2026-12-10T20:06:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "LAES",
+    "TXN"
+   ],
+   "sum": "SEALSQ signed agreements with Texas Instruments worth up to about $50 million over seven years. The deals carry no minimum volume commitment, so the final value could be lower. The secure-chip maker's shares rallied on the news.",
+   "pts": [
+    "Up to ~$50M over seven years",
+    "No minimum volume",
+    "Shares about +17%"
+   ],
+   "why": "A small-cap tech move with little bearing on broad funds."
+  },
+  {
+   "id": "dakt-sales-dip",
+   "h": "Daktronics falls about 14% as quarterly sales decline despite stronger orders",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
+   "ts": "2026-12-10T20:06:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "DAKT"
+   ],
+   "sum": "Daktronics posted net sales of about $217 million, down from roughly $229 million a year earlier. Orders rose 27%, but investors focused on the revenue shortfall. The display maker's stock slid sharply.",
+   "pts": [
+    "Sales about $217M vs $229M",
+    "Orders up 27%",
+    "Shares about -14%"
+   ],
+   "why": "A minor earnings miss, but part of a pattern of harsh reactions to soft results."
+  },
+  {
+   "id": "capl-distribution-cut",
+   "h": "CrossAmerica Partners sinks about 18% after cutting its payout",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
+   "ts": "2026-12-10T20:06:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "CAPL"
+   ],
+   "sum": "CrossAmerica Partners, a fuel distribution partnership, said it will lower its quarterly distribution to $0.40 from $0.525 per unit. Income investors sold the units heavily on the roughly 24% payout reduction.",
+   "pts": [
+    "Distribution cut to $0.40 from $0.525",
+    "Units about -18%",
+    "About a 24% payout reduction"
+   ],
+   "why": "Higher rates are squeezing yield-focused businesses, a theme relevant to income investors."
+  },
+  {
    "id": "us-stocks-plunge-dec10",
-   "h": "Dow sinks over 1,100 points by midday as rate-hike fears and AI worries hit stocks",
-   "s": "CBS News",
-   "u": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
-   "ts": "2026-12-10T17:22:00Z",
+   "h": "Dow down about 1,440 points mid-afternoon; S&P 500 and Nasdaq off roughly 2.7%",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
+   "ts": "2026-12-10T19:50:00Z",
    "imp": "h",
    "cat": "Markets",
    "rel": [
     "VTI",
     "SPY",
     "QQQ",
+    "DIA",
+    "IWM"
+   ],
+   "sum": "The selloff deepened into the afternoon, with the Dow off about 2.8% near 49,300 and the S&P 500 down about 2.6% to around 7,066. The Nasdaq and Russell 2000 each lost more than 2.5%, and the VIX volatility gauge jumped above 25. A hot-enough CPI report that keeps a January Fed hike in play, combined with fresh worries about how AI data centers will be financed, drove broad losses across every sector.",
+   "pts": [
+    "Dow below 50,000, roughly -1,440 points",
+    "VIX up about 22% to around 25",
+    "All 11 S&P sectors lower at points in the day"
+   ],
+   "why": "A broad drawdown of this size hits VTI and other total-market funds directly and signals rising risk aversion heading into year-end."
+  },
+  {
+   "id": "treasuries-dollar-dec10",
+   "h": "Dollar index climbs to its highest since March 2025; 10-year yield near 4.92%",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
+   "ts": "2026-12-10T19:50:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "UUP",
+    "TLT",
+    "VXUS"
+   ],
+   "sum": "The dollar strengthened as much as about 0.9% against major currencies, reaching its strongest level since March 2025, as traders leaned toward a January Fed hike. Treasuries were steadier, with the 10-year yield easing slightly to roughly 4.92% as stocks fell. The euro slid to around $1.08.",
+   "pts": [
+    "Dollar index at a 21-month high",
+    "10-year yield about 4.92%",
+    "Euro down about 0.8%"
+   ],
+   "why": "A strong dollar reduces the US-dollar value of international stock funds like VXUS, while steady yields cushion bond fund holders."
+  },
+  {
+   "id": "commodities-dec10-pm",
+   "h": "Gold falls about 2% to near $3,720; oil edges lower with WTI around $81.65",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
+   "ts": "2026-12-10T19:50:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD",
+    "USO"
+   ],
+   "sum": "Gold extended its slide to roughly $3,720 an ounce, down about 2% on the day, as the dollar rallied and rate-hike bets firmed. Silver and platinum fell more sharply earlier in the session. Crude oil was little changed to slightly lower, with WTI near $81.65 amid expectations of a 2027 supply glut.",
+   "pts": [
+    "Gold about -2.1%",
+    "Stronger dollar weighs on metals",
+    "WTI crude about -0.4%"
+   ],
+   "why": "Falling gold shows even traditional havens are struggling against a rising dollar and higher rate expectations."
+  },
+  {
+   "id": "musk-ai-debt-neoclouds",
+   "h": "Musk says an AI debt crunch is already here; Nebius drops 10% and CoreWeave 6%",
+   "s": "The Motley Fool",
+   "u": "https://www.fool.com/investing/2026/12/10/elon-musk-just-warned-that-ai-data-center-money-is-running-out-are-nebius-and-coreweave-stocks-in-trouble/",
+   "ts": "2026-12-10T19:02:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "CRWV",
+    "NBIS",
+    "NVDA",
+    "META"
+   ],
+   "sum": "AI cloud providers sold off after Elon Musk posted that companies lacking investment-grade ratings or another big income source have little chance of borrowing for data centers. Nebius fell about 10% and CoreWeave about 6% as the Nscale project pause fed financing fears. CoreWeave carries roughly $47 billion of debt, with about $11 billion due in 2027.",
+   "pts": [
+    "Musk replied that an AI debt crisis has arrived",
+    "Nebius about -10%, CoreWeave about -6%",
+    "CoreWeave raised about $3B in stock and warrants this week"
+   ],
+   "why": "Stress among GPU cloud buyers is a demand risk for Nvidia and a key thread in the current tech selloff."
+  },
+  {
+   "id": "apld-meta-bonds-8pct",
+   "h": "Applied Digital sells $1.49B of data-center bonds at 8.5%, priced below par",
+   "s": "The Motley Fool",
+   "u": "https://www.fool.com/investing/2026/12/10/elon-musk-just-warned-that-ai-data-center-money-is-running-out-are-nebius-and-coreweave-stocks-in-trouble/",
+   "ts": "2026-12-10T19:02:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "APLD",
+    "META"
+   ],
+   "sum": "A subsidiary of Applied Digital priced about $1.49 billion of bonds to fund a data center leased to Meta, paying an 8.5% coupon at roughly 95.6 cents on the dollar. Fitch is expected to rate the debt in junk territory. The costly terms are being read as a sign that lenders want more compensation for AI infrastructure risk.",
+   "pts": [
+    "Coupon 8.5%, issued around 95.6",
+    "Expected junk rating from Fitch",
+    "Project leased to Meta"
+   ],
+   "why": "Higher borrowing costs for data centers could slow AI capex, which matters for chip and cloud stocks."
+  },
+  {
+   "id": "btc-below-48k-dec10",
+   "h": "Bitcoin slides about 6% toward $47,400 as over $500M in crypto bets are liquidated",
+   "s": "Bitcoin.com News",
+   "u": "https://news.bitcoin.com/market-updates/bitcoin-price-falls-below-48k-fed-rate-hike-cpi-weigh-markets/",
+   "ts": "2026-12-10T17:31:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "MSTR",
+    "COIN"
+   ],
+   "sum": "Bitcoin broke below $48,000 and later traded near $47,400, roughly 6% lower on the day, pushing its market value below $1 trillion. Forced selling wiped out more than $528 million in leveraged crypto positions, mostly longs. On-chain data put bitcoin about 61% below its record, and one strategist flagged $48,000 as support with room to fall toward the high $30,000s if it fails.",
+   "pts": [
+    "Liquidations topped $528M, mostly long bets",
+    "Market cap slipped under $1 trillion",
+    "Traders now price at least three Fed hikes in 2027"
+   ],
+   "why": "Rising rate expectations keep pressure on bitcoin, which is trading more like a high-beta risk asset than a hedge."
+  },
+  {
+   "id": "caterpillar-nscale-hit",
+   "h": "Caterpillar slides 6%-7% after Nscale pauses the AI campus it was powering",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-shares-slide-nearly-6-170900089.html",
+   "ts": "2026-12-10T17:09:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "CAT",
     "DIA"
    ],
-   "sum": "US stocks turned sharply lower after a brief rally at the open, with the Dow off about 2.2% near 49,600 shortly before noon Eastern. The S&P 500 fell about 1.8% and the Nasdaq about 1.7%. Investors are digesting a Fed that just hiked and signaled at least two more increases next year, while inflation remains stuck near 3.7%. The VIX volatility gauge jumped roughly 16% to around 24.",
+   "sum": "Caterpillar shares fell sharply after Nscale paused construction at its West Virginia data center campus because financing was not fully in place. Caterpillar had agreed to supply about 2 gigawatts of natural-gas generator sets to the site through August 2027. The stock was among the Dow's biggest drags and sits more than 50% below its June peak.",
    "pts": [
-    "Dow down ~1,100 points (-2.2%) before noon ET",
-    "S&P 500 -1.8%, Nasdaq -1.7%",
-    "S&P briefly turned positive in the first minutes before reversing"
+    "Down as much as about 7% intraday",
+    "2 GW generator order tied to the paused project",
+    "Stock near its 52-week low"
    ],
-   "why": "A broad 2% drop hits VTI and other US stock funds directly and signals rising sensitivity to the Fed path."
+   "why": "It shows the AI buildout's financing risk spreading beyond chipmakers to industrial suppliers held in broad index funds."
   },
   {
    "id": "ciena-slide-dec10",
@@ -40,27 +301,6 @@
     "Adds to weakness in AI infrastructure stocks"
    ],
    "why": "Another sign of investor impatience with AI hardware suppliers, a theme that touches NVDA and broad tech exposure."
-  },
-  {
-   "id": "treasuries-dollar-dec10",
-   "h": "Treasury yields swing after CPI; dollar rallies about 0.8%",
-   "s": "Newslooks",
-   "u": "https://www.newslooks.com/dow-drops-nearly-1000-points-as-inflation-fuels-fears-of-more-fed-hikes/",
-   "ts": "2026-12-10T16:58:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "TLT",
-    "BND",
-    "VXUS"
-   ],
-   "sum": "The 10-year Treasury yield briefly climbed to about 4.99% after the inflation report before easing back to around 4.93%, close to Wednesday's level. The dollar index strengthened roughly 0.8% to about 105.1. Traders are recalibrating how far the Fed will go, with odds of three or more hikes by late 2027 rising to about 38%.",
-   "pts": [
-    "10-year touched ~4.99%, back near 4.93%",
-    "Dollar index up ~0.8% to ~105.1",
-    "Odds of 3+ hikes by Nov 2027 up to ~38%"
-   ],
-   "why": "A stronger dollar trims returns on international funds like VXUS, while yield swings drive bond fund prices."
   },
   {
    "id": "homebuilders-slide-dec10",
@@ -102,27 +342,6 @@
    "why": "NVDA is a direct holding and a heavy weight in VTI, so legal and leadership risk can move both."
   },
   {
-   "id": "btc-below-48k-dec10",
-   "h": "Bitcoin drops about 6% to near $47,700 as risk assets slide; Strategy sinks",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html",
-   "ts": "2026-12-10T16:49:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "MSTR",
-    "COIN"
-   ],
-   "sum": "Bitcoin fell to around $47,700, down about 6% on the day, a sharp reversal after it topped $50,000 on Fed day. The drop came as stocks sold off and traders added to bets on further Fed hikes. Crypto-linked shares were hit hard, with Strategy down nearly 8% in midday trading.",
-   "pts": [
-    "BTC near $47,700, down about 6%",
-    "Gave back all of Wednesday's rally above $50,000",
-    "MSTR down nearly 8%"
-   ],
-   "why": "BTC is a direct holding and is trading as a high-beta risk asset tied to rate expectations."
-  },
-  {
    "id": "anthropic-lockup-dec15",
    "h": "Anthropic lockup ends Dec. 15, freeing about 303 million shares for sale",
    "s": "Yahoo Finance",
@@ -161,6 +380,46 @@
    "why": "Costco is a bellwether for US consumer spending, a key driver of the economy and of retail stocks in VTI."
   },
   {
+   "id": "prime-rate-725",
+   "h": "Big US banks lift the prime lending rate to 7.25% after the Fed hike",
+   "s": "Pomegra",
+   "u": "https://pomegra.io/news/stock-market-today-dow-falls-2-on-ai-funding-rate-fears",
+   "ts": "2026-12-10T16:47:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "JPM",
+    "XLF"
+   ],
+   "sum": "Major banks raised their prime rate to 7.25% following Wednesday's quarter-point Fed increase. The prime rate sets the cost of many credit cards, home equity lines and small-business loans. Traders are now pricing in three or more additional Fed hikes in 2027.",
+   "pts": [
+    "Prime rate now 7.25%",
+    "Feeds into card and HELOC rates",
+    "Markets price 3+ hikes in 2027"
+   ],
+   "why": "Higher consumer borrowing costs can slow spending and weigh on growth-sensitive stocks over time."
+  },
+  {
+   "id": "europe-stocks-dec10",
+   "h": "European stocks close down about 1.2%; SAP slides and NCC Group sinks 25%",
+   "s": "MLQ.ai",
+   "u": "https://mlq.ai/news/european-stocks-fall-12-at-the-close-as-sap-drops-and-ncc-sinks-25/",
+   "ts": "2026-12-10T16:45:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VXUS",
+    "SAP"
+   ],
+   "sum": "The STOXX 600 finished about 1.2% lower, with Germany's DAX and France's CAC 40 each down around 1.4% and the FTSE 100 off about 0.9%. Software names led the drop, with SAP, Capgemini and Dassault Systemes each losing more than 3%. Aker fell over 7% on its link to the paused Nscale project, and NCC Group plunged after weak North American revenue.",
+   "pts": [
+    "STOXX 600 about -1.2%, DAX -1.45%",
+    "European software hit hardest",
+    "Euro weakened about 0.8% versus the dollar"
+   ],
+   "why": "Losses in Europe weigh on international funds like VXUS, and a weaker euro trims dollar returns on European holdings."
+  },
+  {
    "id": "big-tech-slide-dec10",
    "h": "Alphabet, Apple and Amazon fall 2%-3% as megacaps join the downturn",
    "s": "Investing.com",
@@ -182,23 +441,43 @@
    "why": "AMZN is a direct holding and megacaps dominate VTI, so their moves drive portfolio returns."
   },
   {
-   "id": "commodities-dec10-pm",
-   "h": "Gold extends slide about 1.5% to near $3,745; Brent holds around $90",
-   "s": "Investing.com",
-   "u": "https://www.investing.com/news/economy-news/wall-st-opens-lower-after-inflation-data-fuels-ratehike-bets-5079736",
-   "ts": "2026-12-10T16:30:00Z",
+   "id": "bms-halia-deal",
+   "h": "Bristol Myers agrees to buy Halia Therapeutics for $1.8B in cash",
+   "s": "Quartz",
+   "u": "https://qz.com/bristol-myers-halia-therapeutics-acquisition-bone-marrow-121026",
+   "ts": "2026-12-10T15:42:00Z",
    "imp": "l",
-   "cat": "Commodities",
+   "cat": "Business",
    "rel": [
-    "GLD",
-    "USO"
+    "BMY",
+    "PRHCX"
    ],
-   "sum": "Gold fell roughly 1.5% to about $3,745 an ounce as the dollar firmed, extending its pullback from Fed-day gains. Oil was little changed, with Brent near $90 and WTI around $82 a barrel. Energy traders are balancing Middle East shipping risks against concerns about demand.",
+   "sum": "Bristol Myers Squibb will pay $1.8 billion upfront, plus a possible milestone payment, for Halia Therapeutics, a Utah biotech. Halia's lead drug is an oral pill aimed at lower-risk myelodysplastic syndromes, a group of bone marrow disorders. It is Bristol's first acquisition this year, and the deal still needs antitrust clearance.",
    "pts": [
-    "Gold ~$3,745, down ~1.5%",
-    "Brent ~$90, WTI ~$82"
+    "$1.8B cash plus contingent payment",
+    "Lead drug targets lower-risk MDS",
+    "Phase 2b trial planned"
    ],
-   "why": "Commodity swings feed into inflation expectations and energy-sector weights in broad funds."
+   "why": "Steady biotech dealmaking supports valuations across health care funds such as PRHCX."
+  },
+  {
+   "id": "tf1-m6-talks",
+   "h": "TF1 enters exclusive talks to buy rival French broadcaster M6 for about EUR 1.9B",
+   "s": "TheWrap",
+   "u": "https://www.thewrap.com/industry-news/deals-ma/tf1-m6-merger-talks/",
+   "ts": "2026-12-10T14:56:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "VXUS"
+   ],
+   "sum": "TF1 opened exclusive negotiations to acquire M6, which would combine France's two biggest private TV groups. The offer values M6 at a 36% premium and targets about EUR 300 million in cost savings within three years. A similar merger was dropped about four years ago over regulator objections, and closing is not expected until late 2028.",
+   "pts": [
+    "36% premium to M6 shares",
+    "Bouygues would control about 45% of TF1",
+    "EUR 300M in targeted synergies"
+   ],
+   "why": "European media consolidation is a small positive for international equity funds holding these names."
   },
   {
    "id": "bullard-jan-close-call",
@@ -256,6 +535,26 @@
     "Stock up while most chipmakers fell"
    ],
    "why": "Shows AI spending demand is still strong even as investors punish other AI names, relevant to NVDA and tech-heavy funds."
+  },
+  {
+   "id": "nvda-guarantee-exposure",
+   "h": "Nvidia filing shows up to $118B in guarantee exposure as BI cuts neocloud spend view 41%",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/trading-ideas/movers/26/12/64029136/why-is-coreweave-stock-falling-thursday",
+   "ts": "2026-12-10T13:56:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "CRWV"
+   ],
+   "sum": "Nvidia's delayed quarterly filing flagged financing risk among its smaller cloud customers and listed maximum potential exposure of about $118 billion under guarantees, though no payments have been made. Separately, Bloomberg Intelligence slashed its 2027-2030 neocloud and data-center spending forecast to about $755 billion from $1.27 trillion. Both points added to doubts about the pace of AI infrastructure demand.",
+   "pts": [
+    "Guarantee exposure about $118B, no payments made",
+    "BI cuts spending forecast by roughly 41%",
+    "CoreWeave fell premarket on the news"
+   ],
+   "why": "Nvidia is a large holding for investors in NVDA and VTI, so signs that its customers face funding strain matter for earnings expectations."
   },
   {
    "id": "cpi-nov-preview",
@@ -375,26 +674,6 @@
     "Ukraine-related funding still in limbo"
    ],
    "why": "Prolonged EU budget gridlock adds political uncertainty for European markets and the euro."
-  },
-  {
-   "id": "europe-stocks-dec10",
-   "h": "European stocks fall about 0.5% as tech slides on Nscale pause and hawkish Fed",
-   "s": "World Today Journal",
-   "u": "https://world-today-journal.com/european-shares-fall-0-5-on-thursday-after-fed-rate-increase-nscale-data-centre-pause",
-   "ts": "2026-12-10T11:48:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "VXUS",
-    "ASML"
-   ],
-   "sum": "The STOXX 600 slipped about 0.5% by midday, with technology shares leading the decline after Nscale halted work on a major AI data center. Investors were also digesting the Fed's hike and its signal of more to come. Banks and health care names also lost ground.",
-   "pts": [
-    "STOXX 600 down ~0.5%",
-    "Tech leads losses; ASML lower",
-    "Nscale data center pause weighs on AI names"
-   ],
-   "why": "European stocks make up a large part of VXUS, so their moves feed straight into international fund returns."
   },
   {
    "id": "crypto-quantum-pledge",
@@ -1335,293 +1614,6 @@
     "Eighth FTSE 100 bid situation of 2026"
    ],
    "why": "Private equity bids for UK companies highlight how cheap UK stocks look, which can lift international funds."
-  },
-  {
-   "id": "europe-close-dec9",
-   "h": "FTSE 100 ends just shy of 11,000 as Melrose bid lifts London; Europe steady before Fed",
-   "s": "BritBrief",
-   "u": "https://britbrief.co.uk/business/markets/ftse-100-up-as-melrose-surges-on-882bn-takeover-offer.html",
-   "ts": "2026-12-09T16:25:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "EWU",
-    "VGK",
-    "VXUS"
-   ],
-   "sum": "London's FTSE 100 rose about 0.2% to close at 10,978, while the mid-cap FTSE 250 gained 1%. Takeover activity drove gains, led by Melrose's jump on a private equity approach. Defense group Cohort fell 18% after a profit warning and Rentokil slipped on a downgrade. Brent crude traded near $90 and gold near $3,795 into the US session.",
-   "pts": [
-    "FTSE 100 +0.2% to 10,978",
-    "FTSE 250 +1%",
-    "Melrose up ~22%, Cohort down 18%"
-   ],
-   "why": "Steady European markets and active UK dealmaking support international funds like VXUS."
-  },
-  {
-   "id": "trump-fed-pressure",
-   "h": "Trump calls current rates very unfair as an aide emails Fed officials urging cuts",
-   "s": "Time",
-   "u": "https://time.com/article/2026/12/09/trump-federal-reserve-rate-hike-kevin-warsh-inflation/",
-   "ts": "2026-12-09T16:00:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "VTI"
-   ],
-   "sum": "President Trump attacked the Fed on social media before the decision, calling interest rates ridiculous and unfair. A White House aide also emailed Fed board members urging lower rates, according to reports. The Fed went ahead with a unanimous hike regardless.",
-   "pts": [
-    "Trump posted against the expected hike",
-    "Aide contacted Fed officials directly",
-    "Fed vote was still 12-0"
-   ],
-   "why": "Open political pressure on the Fed can unsettle Treasury markets and raise doubts about policy independence."
-  },
-  {
-   "id": "jpm-2027-expenses",
-   "h": "JPMorgan guides 2027 expenses to $116-117B, above analyst estimates",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
-   "ts": "2026-12-09T15:45:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "JPM",
-    "XLF"
-   ],
-   "sum": "JPMorgan's finance chief said the bank expects 2027 expenses of $116 billion to $117 billion, above the roughly $114 billion analysts had modeled. The bank continues to spend heavily on technology and AI. Shares nonetheless edged up slightly in morning trading. The outlook came at an industry conference ahead of year-end.",
-   "pts": [
-    "2027 expense view $116-117B",
-    "Street had about $114B",
-    "Shares up about 0.7%"
-   ],
-   "why": "The biggest US bank spending more on tech is a sign that AI investment is spreading beyond tech companies."
-  },
-  {
-   "id": "existing-home-sales-nov",
-   "h": "US existing home sales plunge to a 3.49M pace, lowest since 2010",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
-   "ts": "2026-12-09T15:00:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "XHB",
-    "ITB",
-    "Z",
-    "RKT"
-   ],
-   "sum": "Sales of previously owned US homes dropped sharply in November to an annualized pace of 3.49 million, the weakest since mid-2010. Sales were down nearly 15% from a year earlier as mortgage rates near multi-decade highs kept buyers on the sidelines. The figure adds to signs that higher borrowing costs are biting into the housing market. It lands hours before the Fed is expected to raise rates again.",
-   "pts": [
-    "3.49M annual rate",
-    "Down about 14.7% from a year ago",
-    "Lowest since July 2010"
-   ],
-   "why": "A housing slump is one channel through which Fed hikes slow the economy, which could eventually support bonds."
-  },
-  {
-   "id": "boc-decision-dec9",
-   "h": "Bank of Canada hikes to 2.75%, says policy now sits in the neutral zone",
-   "s": "BNN Bloomberg",
-   "u": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks/",
-   "ts": "2026-12-09T14:46:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "EWC",
-    "FXC"
-   ],
-   "sum": "Canada's central bank raised its policy rate by a quarter point to 2.75%, its second increase in a row after October's move to 2.5%. Governor Tiff Macklem said the rate is now in the middle of the neutral range and the bank feels well positioned for the risks ahead. The statement dropped earlier wording that more hikes might be needed, which markets read as a softer tilt. Inflation ran at 3.1% in October, above the top of the bank's target band.",
-   "pts": [
-    "Second straight 25 bp hike",
-    "Language about further hikes removed",
-    "Inflation 3.1% vs 1-3% target"
-   ],
-   "why": "A peer central bank signaling it may be done tightening is a useful read-through for the Fed decision later today and for global bond funds."
-  },
-  {
-   "id": "dol-401k-alt-rule",
-   "h": "Labor Department finalizes rule opening 401(k)s to crypto and private assets via managed funds",
-   "s": "Wisevoter",
-   "u": "https://wisevoter.com/world/us/2026/12/09/labor-department-401k-alternative-investments-crypto-rule",
-   "ts": "2026-12-09T13:22:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "COIN",
-    "BX",
-    "KKR"
-   ],
-   "sum": "The Labor Department issued a final rule that lets 401(k) plans offer alternative assets, including crypto, private equity and private credit, through actively managed funds. Participants cannot buy coins directly as a stand-alone option. The rule is slated for Federal Register publication Thursday and takes effect 65 days later. Alternatives currently make up only about 0.1% of the roughly $8.8 trillion in participant-directed plans.",
-   "pts": [
-    "Alternatives allowed only inside managed funds",
-    "Effective 65 days after publication",
-    "Targets an $8.8T retirement market"
-   ],
-   "why": "Could gradually open a large new pool of demand for BTC and private-market managers."
-  },
-  {
-   "id": "google-quantum-btc-keys",
-   "h": "Google study models a 21-second quantum attack on bitcoin keys, using machines not yet built",
-   "s": "CoinDesk",
-   "u": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist",
-   "ts": "2026-12-09T13:13:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "IBIT"
-   ],
-   "sum": "Researchers from Google Quantum AI and Sweden's KTH estimate that about 13 linked superconducting quantum computers could recover a bitcoin private key in roughly 21 seconds, fast enough to hijack a transaction before the next block. The hardware does not exist and nothing has been demonstrated against a real key. Industry voices called the paper significant but said such machines are years away. Bitcoin developers are working on a quantum-resistant address type, with draft proposals targeted for late January.",
-   "pts": [
-    "13 networked quantum machines in theory",
-    "Hardware does not exist today",
-    "Developers drafting quantum-safe addresses"
-   ],
-   "why": "Adds to recent cryptography worries weighing on BTC sentiment, even though the threat is not practical yet."
-  },
-  {
-   "id": "chewy-q3-fy26",
-   "h": "Chewy soars about 20% after third-quarter results beat its own guidance",
-   "s": "Stock Titan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
-   "ts": "2026-12-09T13:00:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "CHWY",
-    "WOOF"
-   ],
-   "sum": "Chewy shares jumped close to 20% in early trading after the online pet retailer reported fiscal third-quarter sales up 8% to about $3.38 billion. Profitability also came in above the top of its guidance range. Repeat Autoship orders remain the bulk of revenue. Rival Petco moved the other way after trimming its outlook.",
-   "pts": [
-    "Net sales up 8.3% to $3.38B",
-    "Adjusted EBITDA margin 6.8%",
-    "Petco fell on weaker guidance"
-   ],
-   "why": "A strong online retailer quarter is a read-through for e-commerce spending, relevant to AMZN."
-  },
-  {
-   "id": "hormuz-gulf-oman-attacks",
-   "h": "Near-daily Iranian attacks on ships around Hormuz raise Gulf of Oman threat level",
-   "s": "Bloomberg via Insurance Journal",
-   "u": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm",
-   "ts": "2026-12-09T11:10:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "USO",
-    "XLE"
-   ],
-   "sum": "Iran has been striking ships near the Strait of Hormuz almost daily, hitting six vessels in the Gulf of Oman over two weeks, and maritime monitors raised the area's threat level to substantial. One attack set a Qatari LNG tanker on fire, and Qatar's LNG shipments this month are running at about two-thirds of pre-war levels. Brent is near $90, well below the peak above $125 earlier in the conflict. The US says sanctions on Iran-linked shipping will intensify.",
-   "pts": [
-    "Six ships hit in two weeks",
-    "Qatari LNG flows about two-thirds of normal",
-    "Brent near $90 vs $125 peak"
-   ],
-   "why": "Shipping risk keeps an energy premium in oil and gas prices, feeding inflation worries for bond and stock funds."
-  },
-  {
-   "id": "nexans-viakable",
-   "h": "Nexans shares plunge as much as 21% on $4.4B deal for Mexico's ViaKable",
-   "s": "Reuters via Euronext",
-   "u": "https://live.euronext.com/en/financial-news/cable-maker-nexans-buy-mexicos-viakable-44-billion-shares-slump",
-   "ts": "2026-12-09T10:09:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "NEXNY",
-    "VXUS"
-   ],
-   "sum": "French cable maker Nexans agreed to buy ViaKable from Mexico's Xignux for $4.4 billion, its largest-ever deal. Investors balked at the funding plan, which includes a roughly EUR 2.1 billion rights issue plus about EUR 2 billion in new bonds, sending the stock down as much as 21%. The purchase would lift North America to about 43% of group sales. ViaKable earns most of its revenue in the US.",
-   "pts": [
-    "$4.4B cash deal, Nexans' biggest ever",
-    "Funded by a EUR 2.1B rights issue and new debt",
-    "North America rises to about 43% of sales"
-   ],
-   "why": "Shows the scramble for grid and electrification assets tied to AI-driven power demand."
-  },
-  {
-   "id": "china-remote-chip-access",
-   "h": "Report: about 13% of China's remote access to US AI chips runs through American data centers",
-   "s": "Fortune",
-   "u": "https://fortune.com/2026/12/09/us-lawmakers-crack-down-on-smuggled-chips-china-remote-access-loophole-american-data-centers/",
-   "ts": "2026-12-09T08:00:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "AMZN",
-    "MSFT",
-    "GOOGL"
-   ],
-   "sum": "A think-tank study estimates roughly 13% of China's remote use of advanced US AI chips comes from cloud data centers inside the United States, with ByteDance renting the equivalent of tens of thousands of Nvidia Blackwell chips. Current rules restrict foreign data centers from serving Chinese clients but do not cover US-based facilities. Lawmakers are pushing to tighten the gap, and the Commerce secretary is due to testify on Dec 17.",
-   "pts": [
-    "ByteDance estimated to rent about 60,000 Blackwell-equivalents",
-    "US-based clouds fall outside current remote-access rules",
-    "More export-control action possible"
-   ],
-   "why": "New limits could cut into cloud rental revenue at AMZN and demand for NVDA chips."
-  },
-  {
-   "id": "vw-jobcuts-outlook",
-   "h": "Volkswagen trims 2026 sales outlook and books EUR 3.5B for 15,000 job cuts",
-   "s": "RTE",
-   "u": "https://www.rte.ie/news/business/2026/1209/1602244-volkswagen-flags-3-5-billion-in-job-cut-costs/",
-   "ts": "2026-12-09T07:25:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "VWAGY",
-    "VXUS"
-   ],
-   "sum": "Volkswagen cut its 2026 revenue forecast to about EUR 310 billion from EUR 315 billion and lowered its margin target to 3.5% from 4%. It will book around EUR 3.5 billion in costs for cutting roughly 15,000 jobs at VW and Audi via severance and early retirement. The selling of a majority stake in its Everllence marine-engine unit to Bain should offset part of the hit. VW shares slipped about 1.8% late Tuesday.",
-   "pts": [
-    "Revenue outlook cut to about EUR 310B",
-    "About 15,000 jobs to go at VW and Audi",
-    "Everllence stake sale to add about EUR 5B to operating result"
-   ],
-   "why": "Another sign of stress in European autos, a sizable weight in international funds like VXUS."
-  },
-  {
-   "id": "japan-us-investment-pushback",
-   "h": "Japan formally objects to US demands on its $550B investment pledge",
-   "s": "Newsquawk via StockNow",
-   "u": "https://stocknow.ai/en/breaking-news/yqq6tkpja7h5t7wbpb62my4m/newsquawk-daily-european-equity-opening-news-9th-december-2026",
-   "ts": "2026-12-09T06:56:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "EWJ",
-    "VXUS"
-   ],
-   "sum": "Japan lodged a formal objection to US requests that it finance small nuclear reactors and critical minerals projects under its $550 billion investment commitment. The pledge was part of the trade arrangement with Washington. The dispute adds friction to US-Japan economic ties. It arrives as Japanese stocks are already under pressure from chip weakness.",
-   "pts": [
-    "Objection to financing SMRs and minerals projects",
-    "Tied to the $550B investment commitment",
-    "Adds strain to US-Japan trade ties"
-   ],
-   "why": "Trade friction with Japan is a risk for Japanese stocks, a large part of VXUS."
-  },
-  {
-   "id": "asia-open-dec9",
-   "h": "Asian stocks close lower as chipmakers slide; Nikkei ends below 60,000",
-   "s": "AP",
-   "u": "https://www.click2houston.com/business/2026/12/09/asian-stocks-mostly-fall-despite-a-rebound-in-technology-shares-on-wall-street/",
-   "ts": "2026-12-09T06:36:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "VXUS",
-    "EWJ",
-    "TSM"
-   ],
-   "sum": "Most Asian markets finished down Wednesday despite Wall Street's tech rebound overnight. Japan's Nikkei 225 fell 1.1% to about 59,355 as Tokyo Electron and Kioxia sold off, and South Korea's Kospi lost 1.3% on weakness in SK hynix and Samsung. Hong Kong slipped 0.5%, Shanghai edged down 0.1%, and Australia's ASX 200 fell 0.6%. India's Sensex was a rare gainer, up 0.3%.",
-   "pts": [
-    "Nikkei -1.1%, Kospi -1.3%, Hang Seng -0.5%",
-    "Chip stocks led the declines",
-    "India's Sensex rose 0.3%"
-   ],
-   "why": "Asian chip weakness weighs directly on VXUS and signals continued pressure on AI hardware names like NVDA."
   }
  ]
 }
