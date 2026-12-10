@@ -1,27 +1,282 @@
 {
- "updated": "2026-12-10T13:48:37Z",
+ "updated": "2026-12-10T17:39:30Z",
  "items": [
   {
+   "id": "us-stocks-plunge-dec10",
+   "h": "Dow sinks over 1,100 points by midday as rate-hike fears and AI worries hit stocks",
+   "s": "CBS News",
+   "u": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
+   "ts": "2026-12-10T17:22:00Z",
+   "imp": "h",
+   "cat": "Markets",
+   "rel": [
+    "VTI",
+    "SPY",
+    "QQQ",
+    "DIA"
+   ],
+   "sum": "US stocks turned sharply lower after a brief rally at the open, with the Dow off about 2.2% near 49,600 shortly before noon Eastern. The S&P 500 fell about 1.8% and the Nasdaq about 1.7%. Investors are digesting a Fed that just hiked and signaled at least two more increases next year, while inflation remains stuck near 3.7%. The VIX volatility gauge jumped roughly 16% to around 24.",
+   "pts": [
+    "Dow down ~1,100 points (-2.2%) before noon ET",
+    "S&P 500 -1.8%, Nasdaq -1.7%",
+    "S&P briefly turned positive in the first minutes before reversing"
+   ],
+   "why": "A broad 2% drop hits VTI and other US stock funds directly and signals rising sensitivity to the Fed path."
+  },
+  {
+   "id": "ciena-slide-dec10",
+   "h": "Ciena tumbles about 11% after quarterly profit falls short",
+   "s": "Newslooks",
+   "u": "https://www.newslooks.com/dow-drops-nearly-1000-points-as-inflation-fuels-fears-of-more-fed-hikes/",
+   "ts": "2026-12-10T16:58:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "CIEN"
+   ],
+   "sum": "Optical networking supplier Ciena dropped roughly 11% after reporting profit below analyst expectations. The stock had already been under pressure in recent weeks on worries about AI infrastructure spending and supply constraints. Its slide added to losses among AI hardware names on Thursday.",
+   "pts": [
+    "CIEN down ~11.3% on a profit miss",
+    "Adds to weakness in AI infrastructure stocks"
+   ],
+   "why": "Another sign of investor impatience with AI hardware suppliers, a theme that touches NVDA and broad tech exposure."
+  },
+  {
+   "id": "treasuries-dollar-dec10",
+   "h": "Treasury yields swing after CPI; dollar rallies about 0.8%",
+   "s": "Newslooks",
+   "u": "https://www.newslooks.com/dow-drops-nearly-1000-points-as-inflation-fuels-fears-of-more-fed-hikes/",
+   "ts": "2026-12-10T16:58:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "TLT",
+    "BND",
+    "VXUS"
+   ],
+   "sum": "The 10-year Treasury yield briefly climbed to about 4.99% after the inflation report before easing back to around 4.93%, close to Wednesday's level. The dollar index strengthened roughly 0.8% to about 105.1. Traders are recalibrating how far the Fed will go, with odds of three or more hikes by late 2027 rising to about 38%.",
+   "pts": [
+    "10-year touched ~4.99%, back near 4.93%",
+    "Dollar index up ~0.8% to ~105.1",
+    "Odds of 3+ hikes by Nov 2027 up to ~38%"
+   ],
+   "why": "A stronger dollar trims returns on international funds like VXUS, while yield swings drive bond fund prices."
+  },
+  {
+   "id": "homebuilders-slide-dec10",
+   "h": "Homebuilders drop as higher-for-longer rates weigh: Lennar and Builders FirstSource fall",
+   "s": "Newslooks",
+   "u": "https://www.newslooks.com/dow-drops-nearly-1000-points-as-inflation-fuels-fears-of-more-fed-hikes/",
+   "ts": "2026-12-10T16:58:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "LEN",
+    "BLDR",
+    "XHB"
+   ],
+   "sum": "Rate-sensitive housing stocks slid, with Builders FirstSource down about 5% and Lennar about 4%. The move follows data showing existing home sales at their weakest pace since 2010 and a Fed that plans more hikes. Higher mortgage rates continue to squeeze housing demand.",
+   "pts": [
+    "BLDR ~-4.9%, LEN ~-3.9%",
+    "Housing pressured by prospect of more Fed hikes"
+   ],
+   "why": "Housing weakness is a drag on US growth and on cyclical stocks within broad index funds."
+  },
+  {
+   "id": "nvda-slide-huang-hearing",
+   "h": "Nvidia falls about 4% as Huang heads to a closed House Intelligence hearing",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html",
+   "ts": "2026-12-10T16:49:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA"
+   ],
+   "sum": "Nvidia gave back its post-filing gains and traded down roughly 4% as the broader market slid. Its delayed quarterly filing flags the loss of Jensen Huang as CEO as a risk factor and says the company is likely to face sizable fines tied to chip-smuggling probes. Huang is scheduled to testify behind closed doors before the House Intelligence Committee at 2 p.m. Eastern.",
+   "pts": [
+    "NVDA down about 4% midday after rising early",
+    "Filing warns of likely large fines over smuggling cases",
+    "Classified House Intel hearing set for 2 p.m. ET"
+   ],
+   "why": "NVDA is a direct holding and a heavy weight in VTI, so legal and leadership risk can move both."
+  },
+  {
+   "id": "btc-below-48k-dec10",
+   "h": "Bitcoin drops about 6% to near $47,700 as risk assets slide; Strategy sinks",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html",
+   "ts": "2026-12-10T16:49:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "MSTR",
+    "COIN"
+   ],
+   "sum": "Bitcoin fell to around $47,700, down about 6% on the day, a sharp reversal after it topped $50,000 on Fed day. The drop came as stocks sold off and traders added to bets on further Fed hikes. Crypto-linked shares were hit hard, with Strategy down nearly 8% in midday trading.",
+   "pts": [
+    "BTC near $47,700, down about 6%",
+    "Gave back all of Wednesday's rally above $50,000",
+    "MSTR down nearly 8%"
+   ],
+   "why": "BTC is a direct holding and is trading as a high-beta risk asset tied to rate expectations."
+  },
+  {
+   "id": "anthropic-lockup-dec15",
+   "h": "Anthropic lockup ends Dec. 15, freeing about 303 million shares for sale",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html",
+   "ts": "2026-12-10T16:49:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "ANT",
+    "AMZN",
+    "GOOGL"
+   ],
+   "sum": "Roughly 303 million Anthropic shares become eligible for sale on December 15 as the first major post-IPO lockup expires. One analyst estimates that would expand the publicly tradable float by about 21%. Lockup expirations often weigh on newly listed stocks as early holders take profits.",
+   "pts": [
+    "About 303M shares unlock Dec. 15",
+    "Float could rise about 21%, per 22V Research"
+   ],
+   "why": "Amazon is a major Anthropic backer, so swings in the newly public stock can affect sentiment around AMZN."
+  },
+  {
+   "id": "costco-earnings-due",
+   "h": "Costco reports quarterly results after the bell Thursday",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html",
+   "ts": "2026-12-10T16:49:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "COST"
+   ],
+   "sum": "Costco is set to release fiscal first-quarter results after the market close. Investors will look at comparable sales, membership fee trends and any commentary on consumer spending heading into the holidays. The report lands on a weak day for the broader market.",
+   "pts": [
+    "Results due after the close",
+    "Focus on same-store sales and membership"
+   ],
+   "why": "Costco is a bellwether for US consumer spending, a key driver of the economy and of retail stocks in VTI."
+  },
+  {
+   "id": "big-tech-slide-dec10",
+   "h": "Alphabet, Apple and Amazon fall 2%-3% as megacaps join the downturn",
+   "s": "Investing.com",
+   "u": "https://www.investing.com/news/economy-news/wall-st-opens-lower-after-inflation-data-fuels-ratehike-bets-5079736",
+   "ts": "2026-12-10T16:30:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "AMZN",
+    "GOOGL",
+    "AAPL",
+    "VTI"
+   ],
+   "sum": "Megacap tech stocks fell alongside the broader market, with Alphabet down about 3% and Apple and Amazon each off around 2% in midday trading. Chip equipment maker Applied Materials and machinery giant Caterpillar both dropped more than 6%. The selling reflected both higher-rate worries and fading enthusiasm for AI-linked names.",
+   "pts": [
+    "GOOGL ~-3%, AMZN ~-2%, AAPL ~-2%",
+    "AMAT and CAT each down over 6%"
+   ],
+   "why": "AMZN is a direct holding and megacaps dominate VTI, so their moves drive portfolio returns."
+  },
+  {
+   "id": "commodities-dec10-pm",
+   "h": "Gold extends slide about 1.5% to near $3,745; Brent holds around $90",
+   "s": "Investing.com",
+   "u": "https://www.investing.com/news/economy-news/wall-st-opens-lower-after-inflation-data-fuels-ratehike-bets-5079736",
+   "ts": "2026-12-10T16:30:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD",
+    "USO"
+   ],
+   "sum": "Gold fell roughly 1.5% to about $3,745 an ounce as the dollar firmed, extending its pullback from Fed-day gains. Oil was little changed, with Brent near $90 and WTI around $82 a barrel. Energy traders are balancing Middle East shipping risks against concerns about demand.",
+   "pts": [
+    "Gold ~$3,745, down ~1.5%",
+    "Brent ~$90, WTI ~$82"
+   ],
+   "why": "Commodity swings feed into inflation expectations and energy-sector weights in broad funds."
+  },
+  {
+   "id": "bullard-jan-close-call",
+   "h": "Ex-Fed official Bullard calls a January hike a close call after November CPI",
+   "s": "Stocktwits via Yahoo Finance",
+   "u": "https://finance.yahoo.com/economy/policy/articles/us-cpi-falls-november-gas-144324576.html",
+   "ts": "2026-12-10T14:43:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT"
+   ],
+   "sum": "Former St. Louis Fed president James Bullard said the Fed got Wednesday's hike right and that Chair Warsh's camp wants to get tougher on inflation. He said markets pricing a 60% to 70% chance of a January hike is reasonable but called the decision a close call. He described the Fed's end-2027 core PCE projection of 2.7% as a modest goal.",
+   "pts": [
+    "Bullard: January hike decision a close call",
+    "Markets price roughly 60%-70% odds of another hike"
+   ],
+   "why": "The odds of a January hike drive short-term yields and bond fund returns."
+  },
+  {
+   "id": "jan-hike-odds-dec10",
+   "h": "January Fed hike odds climb to about 80% after the CPI report",
+   "s": "Finwire",
+   "u": "https://finwire.io/news/stock-markets-news/dow-jones-opens-lower-as-inflation-data-fuels-fed-rate-hike-bets-ai-stocks-retreat",
+   "ts": "2026-12-10T14:42:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "BND"
+   ],
+   "sum": "Futures pricing shows roughly an 80% chance the Fed raises rates again in late January, up from about 76% before the inflation report. Morgan Stanley and Barclays now forecast at least two more hikes next year. Fed Chair Warsh has said financial conditions are tighter but inflation remains too high.",
+   "pts": [
+    "CME FedWatch: ~80% odds of a January hike",
+    "Major banks see at least two more 2027 hikes"
+   ],
+   "why": "Higher short-term rate expectations weigh on bond fund prices and growth stocks."
+  },
+  {
+   "id": "broadcom-defies-selloff",
+   "h": "Broadcom rises against the selloff after lifting its fiscal 2027 AI chip outlook to $125B",
+   "s": "Finwire",
+   "u": "https://finwire.io/news/stock-markets-news/dow-jones-opens-lower-as-inflation-data-fuels-fed-rate-hike-bets-ai-stocks-retreat",
+   "ts": "2026-12-10T14:42:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "AVGO",
+    "NVDA"
+   ],
+   "sum": "Broadcom shares jumped as much as about 7% early and held gains even as the market sank, after the company raised its fiscal 2027 AI semiconductor revenue forecast to $125 billion from $115 billion. Its AI chip revenue rose 245% from a year ago to about $22 billion last quarter, and it expects roughly $26 billion next quarter.",
+   "pts": [
+    "FY2027 AI chip revenue forecast raised to $125B from $115B",
+    "AI chip sales up 245% year over year",
+    "Stock up while most chipmakers fell"
+   ],
+   "why": "Shows AI spending demand is still strong even as investors punish other AI names, relevant to NVDA and tech-heavy funds."
+  },
+  {
    "id": "cpi-nov-preview",
-   "h": "November CPI holds at 3.7% annual; prices dip 0.1% on the month and core matches forecasts",
-   "s": "GlobalEye24",
-   "u": "https://globaleye24.com/news/us-inflation-steady-at-3-7-pct-in-november-in-line-with-forecast-4793",
+   "h": "November CPI holds at 3.7%; prices dip 0.1% as gasoline drops 8.6%, core at 2.9%",
+   "s": "Stocktwits via Yahoo Finance",
+   "u": "https://finance.yahoo.com/economy/policy/articles/us-cpi-falls-november-gas-144324576.html",
    "ts": "2026-12-10T13:31:00Z",
    "imp": "h",
    "cat": "Economy",
    "rel": [
-    "SPY",
     "TLT",
     "VTI",
-    "BTC"
+    "BND"
    ],
-   "sum": "US consumer prices rose 3.7% from a year earlier in November, unchanged from the prior reading and in line with economists' expectations. On a monthly basis the headline index slipped 0.1% after a 0.4% jump the month before, helped by cheaper gasoline. Core inflation, which strips out food and energy, ran at 2.9% annually and rose 0.2% for the month, in line with or slightly softer than forecasts. The print lands a day after the Fed raised rates and signaled more hikes in 2027.",
+   "sum": "US consumer prices fell 0.1% in November, the first monthly decline in a while, as gasoline prices dropped 8.6%. Annual inflation stayed at 3.7%, matching forecasts. Core prices excluding food and energy rose 0.2% on the month and 2.9% from a year ago, while shelter rose 0.4% and food 0.5%. The report did little to change expectations for more Fed hikes.",
    "pts": [
-    "Headline CPI 3.7% y/y, -0.1% m/m",
-    "Core CPI 2.9% y/y, +0.2% m/m",
-    "No upside surprise for a Fed already leaning toward a January hike"
+    "Headline CPI -0.1% m/m, 3.7% y/y",
+    "Core CPI +0.2% m/m, 2.9% y/y",
+    "Gasoline -8.6%; food +0.5%; shelter +0.4%"
    ],
-   "why": "A cooler-than-feared core reading eases the risk of a faster Fed hiking path, which matters for bond funds and richly valued growth stocks."
+   "why": "Inflation stuck near 3.7% keeps the Fed hiking, pressuring both bond funds and stock valuations."
   },
   {
    "id": "cftc-margin-crypto",
@@ -43,6 +298,43 @@
     "Could tighten rules for retail crypto leverage"
    ],
    "why": "Tighter leverage rules could cool speculative crypto trading on US platforms like Coinbase and Robinhood."
+  },
+  {
+   "id": "jobless-claims-dec10",
+   "h": "Weekly jobless claims rise 12,000 to 193,000, still historically low",
+   "s": "Stocktwits via Yahoo Finance",
+   "u": "https://finance.yahoo.com/economy/policy/articles/us-cpi-falls-november-gas-144324576.html",
+   "ts": "2026-12-10T13:30:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "VTI"
+   ],
+   "sum": "First-time unemployment claims rose to 193,000 in the week ended December 5, up 12,000 and roughly in line with forecasts. Continuing claims fell by 51,000 to about 1.66 million. The data suggest layoffs remain limited, which gives the Fed little labor-market reason to stop hiking.",
+   "pts": [
+    "Initial claims 193,000, up 12,000",
+    "Continuing claims down 51,000 to 1.661 million"
+   ],
+   "why": "A firm job market keeps pressure on the Fed to keep raising rates, weighing on bond funds."
+  },
+  {
+   "id": "gdpnow-q4-cut",
+   "h": "Atlanta Fed GDPNow cuts Q4 growth estimate to 1.6% from 3.1%",
+   "s": "Charles Schwab",
+   "u": "https://www.schwab.com/learn/story/stock-market-update-open",
+   "ts": "2026-12-10T13:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "VTI",
+    "TLT"
+   ],
+   "sum": "The Atlanta Fed's real-time GDP tracker now points to 1.6% annualized growth in the fourth quarter, down from 3.1% earlier. The downgrade comes as the Fed keeps tightening, raising the risk that higher rates slow the economy more sharply. Weak housing data has been one drag on the estimate.",
+   "pts": [
+    "Q4 GDPNow 1.6%, down from 3.1%"
+   ],
+   "why": "Slowing growth plus rising rates is a tough mix for stock earnings and a potential support for bonds later."
   },
   {
    "id": "fed-hike-calls-dec10",
@@ -83,6 +375,26 @@
     "Ukraine-related funding still in limbo"
    ],
    "why": "Prolonged EU budget gridlock adds political uncertainty for European markets and the euro."
+  },
+  {
+   "id": "europe-stocks-dec10",
+   "h": "European stocks fall about 0.5% as tech slides on Nscale pause and hawkish Fed",
+   "s": "World Today Journal",
+   "u": "https://world-today-journal.com/european-shares-fall-0-5-on-thursday-after-fed-rate-increase-nscale-data-centre-pause",
+   "ts": "2026-12-10T11:48:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VXUS",
+    "ASML"
+   ],
+   "sum": "The STOXX 600 slipped about 0.5% by midday, with technology shares leading the decline after Nscale halted work on a major AI data center. Investors were also digesting the Fed's hike and its signal of more to come. Banks and health care names also lost ground.",
+   "pts": [
+    "STOXX 600 down ~0.5%",
+    "Tech leads losses; ASML lower",
+    "Nscale data center pause weighs on AI names"
+   ],
+   "why": "European stocks make up a large part of VXUS, so their moves feed straight into international fund returns."
   },
   {
    "id": "crypto-quantum-pledge",
@@ -145,25 +457,24 @@
    "why": "Local labor rules on last-mile delivery are a cost risk for Amazon's retail margins in its densest markets."
   },
   {
-   "id": "europe-stocks-dec10",
-   "h": "European stocks slip after hawkish Fed; SAP, Roche and ASML lead tech and health care lower",
-   "s": "Trading Economics",
-   "u": "https://tradingeconomics.com/euro-area/stock-market/news/608607",
-   "ts": "2026-12-10T10:00:00Z",
-   "imp": "m",
-   "cat": "Markets",
+   "id": "snb-decision-dec10",
+   "h": "Swiss National Bank holds at 0% but says broader inflation is emerging",
+   "s": "SWI swissinfo.ch",
+   "u": "https://www.swissinfo.ch/eng/snb-steps-up-inflation-vigilance-but-keeps-rate-at-zero-again/92518388",
+   "ts": "2026-12-10T09:46:00Z",
+   "imp": "l",
+   "cat": "World",
    "rel": [
     "VXUS",
-    "ASML",
-    "SAP"
+    "FXF"
    ],
-   "sum": "European shares fell on Thursday as investors digested the Fed's signal of two more rate hikes in 2027. The STOXX 600 dropped about 0.4% and the Euro STOXX 50 about 0.7%, with technology, banks and health care the weakest groups. SAP lost roughly 2.7% and Roche about 2%, while ASML fell around 1.1% after warning about a proposed US bill restricting chip-equipment sales to China. Lenders UniCredit and Santander also declined.",
+   "sum": "The SNB kept its policy rate at zero for a sixth straight meeting, though a few economists had expected a hike. President Martin Schlegel said the bank sees early signs of broader inflation and is ready to act if needed. It nudged its inflation forecasts for the next two years up to 0.9%, and the franc dipped slightly.",
    "pts": [
-    "STOXX 600 about -0.4%, Euro STOXX 50 about -0.7%",
-    "ASML flagged risk from a US bill on China tool sales",
-    "Banks and health care also lagged"
+    "Rate held at 0%",
+    "2027-28 inflation forecasts raised to 0.9%",
+    "Some economists now expect a hike in March"
    ],
-   "why": "European large caps are a big slice of VXUS, and the ASML warning points to more China export risk for the chip supply chain."
+   "why": "Swiss policy affects the franc and Swiss stocks, a notable slice of international funds like VXUS."
   },
   {
    "id": "tsmc-nov-sales",
@@ -186,6 +497,25 @@
     "Signals AI chip demand remains strong"
    ],
    "why": "TSMC's sales are a real-time read on AI hardware demand that underpins Nvidia's results and a large part of international and US tech funds."
+  },
+  {
+   "id": "asml-china-bill",
+   "h": "ASML warns a US bill tightening China chip-tool sales could backfire",
+   "s": "Reuters via KFGO",
+   "u": "https://kfgo.com/2026/12/10/european-shares-slip-as-fed-signals-more-hikes-tech-weighs/",
+   "ts": "2026-12-10T08:10:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "ASML",
+    "VXUS"
+   ],
+   "sum": "ASML cautioned that a bill in the US Congress that would further restrict its sales of chipmaking equipment to China could have unintended consequences. Its shares fell about 1% as European tech led sector declines. China remains a significant market for the Dutch company.",
+   "pts": [
+    "ASML shares down ~1.2%",
+    "Bill would add limits on China equipment sales"
+   ],
+   "why": "ASML is a top holding in many international funds, and export curbs affect the whole chip supply chain."
   },
   {
    "id": "house-cr-march-2027",
@@ -228,6 +558,25 @@
    "why": "Rules on how ETFs treat forks affect what bitcoin fund holders actually own during a chain split."
   },
   {
+   "id": "germany-cpi-nov",
+   "h": "German inflation eases to 2.7% in November",
+   "s": "Reuters via KFGO",
+   "u": "https://kfgo.com/2026/12/10/european-shares-slip-as-fed-signals-more-hikes-tech-weighs/",
+   "ts": "2026-12-10T07:00:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "VXUS",
+    "EWG"
+   ],
+   "sum": "Germany's annual inflation rate cooled to 2.7% in November, according to the national statistics office. The reading comes ahead of an ECB meeting next week where a rate hike is widely expected. Easing price pressure could temper how aggressively the ECB tightens.",
+   "pts": [
+    "German CPI 2.7% in November",
+    "ECB meets next week"
+   ],
+   "why": "European rate expectations affect euro-area stocks and bonds held in international funds like VXUS."
+  },
+  {
    "id": "us-imports-taiwan-china",
    "h": "US now buys more goods from Taiwan than from China, trade data show",
    "s": "GlobalEye24",
@@ -267,32 +616,12 @@
    "why": "Friendlier rules in Asian financial centers can broaden institutional demand for bitcoin over time."
   },
   {
-   "id": "snb-decision-dec10",
-   "h": "Swiss National Bank decides today; hold at 0% expected as weak franc lifts inflation",
-   "s": "Swiss Financial Time",
-   "u": "https://www.swissfinancialtime.ch/2026/12/snb-expected-to-hold-rates-at-zero-on.html?m=1",
-   "ts": "2026-12-10T05:00:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "EWL",
-    "VXUS"
-   ],
-   "sum": "The Swiss National Bank announces its policy decision at 08:30 GMT Thursday and is widely expected to keep its rate at zero. November inflation of 1.4% is running above the bank's own projection, driven by energy, and the dollar recently hit a 20-month high against the franc. Markets price only a small chance of a hike now, with views split on whether one comes in March. Any hawkish tilt would mark a shift from the SNB's long zero-rate stance.",
-   "pts": [
-    "Decision at 08:30 GMT; hold expected",
-    "Swiss CPI 1.4%, above SNB forecast",
-    "Franc weakness is the main upside risk"
-   ],
-   "why": "A hawkish SNB surprise could move the franc and European bond yields that affect international funds."
-  },
-  {
    "id": "us-futures-dec10",
    "h": "US stock futures pare some losses: Nasdaq 100 about -1%, S&P 500 about -0.7% before CPI",
    "s": "investingLive",
    "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/",
    "ts": "2026-12-10T04:31:00Z",
-   "imp": "h",
+   "imp": "m",
    "cat": "Markets",
    "rel": [
     "QQQ",
@@ -493,27 +822,6 @@
     "MSCI Asia ex-Japan up about 1% early"
    ],
    "why": "Asian chip markets are a large slice of VXUS, so their swings feed straight into international fund returns."
-  },
-  {
-   "id": "jan-hike-odds-dec10",
-   "h": "Traders now see about a 75% chance the Fed hikes again in late January",
-   "s": "Reuters via Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/world-indices/articles/asia-markets-stage-relief-rally-012629538.html",
-   "ts": "2026-12-10T01:20:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "BND",
-    "SPY"
-   ],
-   "sum": "After Wednesday's hike to 4.00-4.25%, futures pricing implies roughly a three-in-four chance of another quarter-point increase at the Fed's late-January meeting. Analysts noted the median official now sees the funds rate near 4.625% by the end of 2027, up from 4.125% in September's projections. Markets are pricing around 75 basis points of further tightening by mid-2027. Thursday's CPI data could shift those odds sharply.",
-   "pts": [
-    "About 75% odds of a January hike",
-    "Median 2027 rate view raised by half a point",
-    "CPI is the next big test"
-   ],
-   "why": "More expected hikes keep pressure on bond funds and on richly valued growth stocks."
   },
   {
    "id": "boj-poll-dec10",
@@ -1314,333 +1622,6 @@
     "India's Sensex rose 0.3%"
    ],
    "why": "Asian chip weakness weighs directly on VXUS and signals continued pressure on AI hardware names like NVDA."
-  },
-  {
-   "id": "tokyo-electron-slide-dec9",
-   "h": "Tokyo Electron sinks about 8% as Japanese chip stocks track US weakness",
-   "s": "Chip Dispatch",
-   "u": "https://chipdispatch.com/articles/tokyo-electron-drops-7-7-as-nikkei-slides-0-92-on-us-chip-weakness",
-   "ts": "2026-12-09T05:10:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "8035.T",
-    "NVDA",
-    "SOXX"
-   ],
-   "sum": "Chip-equipment maker Tokyo Electron fell close to 8% in Tokyo, with Advantest and Kioxia also sharply lower. The selling followed a dip in the Philadelphia semiconductor index overnight, even as broader US indexes rose. Game makers such as Nexon and Nintendo bucked the trend with solid gains.",
-   "pts": [
-    "Tokyo Electron down roughly 7.7-8.3%",
-    "Advantest about -4%, Kioxia about -6%",
-    "Nintendo and Nexon rallied"
-   ],
-   "why": "Ongoing pressure on chip suppliers signals investors are still trimming AI hardware exposure, which matters for NVDA holders."
-  },
-  {
-   "id": "gme-bitcoin-exit",
-   "h": "GameStop sold its entire bitcoin holding at a loss, filing shows",
-   "s": "The Block",
-   "u": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
-   "ts": "2026-12-09T04:13:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "GME",
-    "BTC"
-   ],
-   "sum": "GameStop disclosed that it sold roughly 3,858 bitcoin for about $329 million during the quarter, at an average near $85,200 per coin. That is well below the roughly $106,000 average it paid in 2025, and the company said it held no digital assets at the end of October. The exit comes with bitcoin trading near $47,000 after a steep slide.",
-   "pts": [
-    "About 3,858 BTC sold for ~$329M",
-    "Sale price nearly 20% under purchase cost",
-    "No crypto left on the balance sheet"
-   ],
-   "why": "A high-profile corporate treasury abandoning bitcoin adds to selling-pressure worries for BTC holders."
-  },
-  {
-   "id": "china-cpi-nov-2026",
-   "h": "China's inflation cools to 0.6% in November; factory prices still up 5.3%",
-   "s": "SMM",
-   "u": "https://news.metal.com/newscontent/RBKUETTKJRHNKO4DPFFZP2OJBHGZ4VZ53KMIHRY-nbs-november-cpi-up-06-yoy-ppi-up-53-yoy",
-   "ts": "2026-12-09T01:30:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "FXI",
-    "VXUS"
-   ],
-   "sum": "China's consumer prices rose 0.6% from a year earlier in November, a touch slower than October and in line with forecasts, and fell 0.2% from the prior month. Core inflation held at 0.8%. Producer prices climbed 5.3% year on year, easing from the prior month as oil-linked costs cooled slightly, and dipped 0.3% month on month. Consumer demand remains weak even as factory-gate prices stay elevated.",
-   "pts": [
-    "CPI +0.6% y/y, -0.2% m/m",
-    "PPI +5.3% y/y, down from October",
-    "Core CPI steady at 0.8%"
-   ],
-   "why": "Weak Chinese consumer prices alongside hot factory prices complicate Beijing's policy and matter for the China slice of VXUS."
-  },
-  {
-   "id": "rbnz-hike-dec2026",
-   "h": "New Zealand's central bank raises rates to 3% and signals more hikes ahead",
-   "s": "investingLive",
-   "u": "https://investinglive.com/central-banks/nzd-rbnz-raises-its-cash-rate-target-by-25bp-to-3-as-expected/",
-   "ts": "2026-12-09T01:00:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "NZD"
-   ],
-   "sum": "The Reserve Bank of New Zealand lifted its official cash rate by a quarter point to 3%, a unanimous move after a split hold in October. Its projected rate path now implies further increases sooner and a slightly higher peak than before. The bank expects inflation around 4.3% this quarter, returning to target by mid-2027, and said it is not considering currency intervention.",
-   "pts": [
-    "OCR up 25bp to 3.00%",
-    "More hikes likely; next decision Feb 10",
-    "Kiwi dollar edged up to about 0.543"
-   ],
-   "why": "Another central bank tightening adds to the global trend of higher rates that weighs on bond funds and rate-sensitive stocks."
-  },
-  {
-   "id": "modexus-samsung-talks",
-   "h": "Samsung to buy Modexus (ex-Modine) for $14.5B in cash; shares up about 23%",
-   "s": "The Inference",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
-   "ts": "2026-12-08T23:00:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "MOD",
-    "005930.KS"
-   ],
-   "sum": "Samsung signed a definitive deal Tuesday to acquire Modexus, the thermal-management company formerly called Modine, for $267.35 a share in cash, valuing its equity near $14.5 billion. Both boards backed the deal, which Samsung will fund from cash on hand, and it needs shareholder, antitrust and CFIUS approval with closing targeted for mid-2027. Modexus shares rose about a third after hours. The company's data-center cooling business has been growing rapidly on AI demand.",
-   "pts": [
-    "$267.35 per share, all cash, no financing condition",
-    "Needs a two-thirds shareholder vote plus HSR and CFIUS clearance",
-    "Expected to close around mid-2027"
-   ],
-   "why": "Shows how much buyers will pay for AI data-center infrastructure suppliers, supporting valuations across the AI hardware chain."
-  },
-  {
-   "id": "sec-broker-crypto-custody",
-   "h": "SEC proposes easing path for brokerages to hold crypto and tokenized assets",
-   "s": "The Motley Fool",
-   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/08/crypto-market-today-dec-8-bitcoin-holds-near-usd47-000-as-sec-unveils-major-crypto-proposal/",
-   "ts": "2026-12-08T22:58:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "IBIT",
-    "COIN",
-    "HOOD"
-   ],
-   "sum": "The SEC on Tuesday proposed changes that could make it simpler for traditional brokerages to hold crypto, stablecoins and tokenized securities for their customers. The final rules will determine how much changes in practice. Bitcoin stayed near $47,500 after the news, little changed on the day, while ether hovered around $1,430. Traders remain focused on Wednesday's Fed decision.",
-   "pts": [
-    "Proposal targets broker custody of digital assets",
-    "Bitcoin flat near $47,500",
-    "Rule still needs a comment period and final vote"
-   ],
-   "why": "Easier broker custody could broaden access to bitcoin over time, a long-term positive for BTC holders."
-  },
-  {
-   "id": "rio-franco-silver-stream",
-   "h": "Rio Tinto sells $2.75B silver stream on Kennecott mine to Franco-Nevada",
-   "s": "Rio Tinto",
-   "u": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-announces-2-75-billion-streaming-agreement-with-franco-nevada",
-   "ts": "2026-12-08T22:38:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "RIO",
-    "FNV",
-    "SLV"
-   ],
-   "sum": "Rio Tinto agreed to receive $2.75 billion upfront from Franco-Nevada in exchange for most of the future silver output from its Kennecott copper mine in Utah. Franco-Nevada will also pay a small ongoing price per ounce delivered. Rio keeps all copper, gold and molybdenum, and the deal is expected to close this month.",
-   "pts": [
-    "$2.75B upfront payment",
-    "95% of silver, stepping down after 95M oz",
-    "Part of Rio's $5-10B capital release plan"
-   ],
-   "why": "A sizable mining deal showing miners are tapping high precious-metal prices to raise cash."
-  },
-  {
-   "id": "nvda-smuggling-indictment",
-   "h": "US expands case over $2.5B of Nvidia servers allegedly diverted to China",
-   "s": "Daily AI Report",
-   "u": "https://dailyai.report/archive/2026-12-09",
-   "ts": "2026-12-08T22:00:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "SMCI"
-   ],
-   "sum": "Federal prosecutors unsealed a broader indictment in a case alleging that about $2.5 billion worth of Nvidia-powered servers were routed to China through a firm called Megaspeed. Super Micro co-founder Wally Liaw is among the defendants, and two others remain at large. Super Micro denies wrongdoing. The case adds to scrutiny of Nvidia as it deals with a delayed quarterly filing.",
-   "pts": [
-    "Alleged diversion worth about $2.5B",
-    "Super Micro co-founder among those charged",
-    "Lands as Nvidia's 10-Q is overdue"
-   ],
-   "why": "More export-control headlines add to near-term headline risk for NVDA."
-  },
-  {
-   "id": "lulu-q3-fy26",
-   "h": "Lululemon slides over 6% after hours on weak holiday guide and exit from footwear",
-   "s": "Pomegra",
-   "u": "https://pomegra.io/news/lululemon-lulu-cuts-2026-outlook-exits-footwear",
-   "ts": "2026-12-08T21:15:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "LULU"
-   ],
-   "sum": "Lululemon's third-quarter sales fell 9% to roughly $2.3 billion, with comparable sales down 13% and the Americas down 16%. Earnings of $1.74 a share beat forecasts, but only thanks to a sizeable tariff refund. The company now expects full-year revenue to shrink 7% to 8% and guided fourth-quarter sales well below Wall Street's estimate. It also said it will stop selling footwear in the first half of 2027.",
-   "pts": [
-    "Q4 revenue guide of $3.04B-$3.13B vs about $3.25B expected",
-    "Americas comparable sales fell 19%; China grew 12%",
-    "Footwear exit costs $30M-$35M this quarter"
-   ],
-   "why": "A sign that US discretionary spending on premium apparel stays soft into the holidays, a headwind for consumer names in broad funds."
-  },
-  {
-   "id": "us-futures-dec8",
-   "h": "Wall Street closes higher into Fed day: Nasdaq +0.8%, Dow +0.6% as tech rebounds",
-   "s": "Xinhua",
-   "u": "https://english.news.cn/northamerica/20261209/c5803a56b089484e9c82a023b947f2b4/c.html",
-   "ts": "2026-12-08T21:10:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "VTI",
-    "SPY",
-    "QQQ",
-    "MSFT",
-    "NVDA"
-   ],
-   "sum": "US stocks finished Tuesday in the green after two days of AI-driven selling, with the Nasdaq Composite up 0.84% to about 24,026, the S&P 500 up 0.48% to 7,257 and the Dow up 0.63% to 50,739. Technology was the strongest sector, gaining about 1.4%, while utilities and materials lagged and six of 11 sectors actually fell. Microsoft climbed about 4%, Charter jumped more than 11% and Comcast rose over 8%, while Nvidia stabilized after four losing sessions. Traders see roughly a 95% chance of a quarter-point Fed hike on Wednesday.",
-   "pts": [
-    "Tech led with about +1.4%; breadth was narrow",
-    "Charter +11.5% and Comcast +8.5% led the S&P 500",
-    "VIX eased about 6% to near 21.8"
-   ],
-   "why": "A tech-led bounce helps VTI and growth funds, but thin breadth and a likely Fed hike Wednesday leave the rebound fragile."
-  },
-  {
-   "id": "synopsys-q4-fy26",
-   "h": "Synopsys tops $2.6B in quarterly sales and guides fiscal 2027 revenue to about $11.15B",
-   "s": "Synopsys (SEC filing)",
-   "u": "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526491035/d165275dex991.htm",
-   "ts": "2026-12-08T21:05:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "SNPS",
-    "NVDA",
-    "VTI"
-   ],
-   "sum": "Chip-design software maker Synopsys reported fiscal fourth-quarter revenue of about $2.61 billion, roughly 16% above a year earlier, with adjusted earnings of $4.42 a share. Full-year revenue rose about 39% to $9.77 billion, helped by the Ansys acquisition, and backlog climbed to around $14 billion. For fiscal 2027 the company is guiding to $11.10 billion to $11.20 billion in sales and adjusted EPS of roughly $19.04 to $19.12.",
-   "pts": [
-    "Q4 adjusted EPS $4.42 vs $2.90 a year ago",
-    "Backlog near $14B, up more than $3B in a quarter",
-    "Shares rose about 7% on Wednesday"
-   ],
-   "why": "Strong chip-design demand is a read-through on AI semiconductor spending that drives NVDA and the tech weight in broad funds like VTI."
-  },
-  {
-   "id": "msft-rally-ai-policy",
-   "h": "Microsoft jumps about 4% on analyst upgrade as it urges tighter AI cloud rules",
-   "s": "MarketBeat",
-   "u": "https://www.marketbeat.com/instant-alerts/price-microsoft-nasdaq-msft-stock-jumps-4-on-analyst-upgrade-2026-12-08/",
-   "ts": "2026-12-08T21:00:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "MSFT",
-    "AMZN",
-    "GOOGL"
-   ],
-   "sum": "Microsoft shares rose about 4% Tuesday, leading the Nasdaq's rebound after an analyst upgrade and a higher price target. Separately, company president Brad Smith renewed calls in Washington for major US cloud providers to vet customers building AI applications and report suspicious use. The proposal aims to limit Chinese access to US computing power alongside chip export curbs. It would apply to Microsoft, Amazon and Google alike.",
-   "pts": [
-    "MSFT led megacap tech higher",
-    "Proposed 'know your customer' rules for AI cloud",
-    "Would also cover Amazon Web Services"
-   ],
-   "why": "New cloud vetting rules could raise compliance costs for AMZN's AWS while a MSFT rebound supports VTI."
-  },
-  {
-   "id": "iran-sanctions-100day",
-   "h": "US adds new Iran sanctions; Treasury says Iran has loaded no oil since August",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
-   "ts": "2026-12-08T20:00:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "BZ=F",
-    "XLE"
-   ],
-   "sum": "Washington sanctioned dozens more Iran-linked people, firms and vessels, bringing the campaign's total to over 280 targets. A Treasury review said Iran has not loaded any oil since late August. Attacks on Gulf shipping and Saudi targets continued, while Tehran said its peace proposal remains open.",
-   "pts": [
-    "More than 280 sanctions targets since August",
-    "Qatar blames Iran for tanker attack",
-    "Missiles aimed at Riyadh intercepted"
-   ],
-   "why": "The war keeps a risk premium in oil, feeding inflation worries that affect stocks and bonds alike."
-  },
-  {
-   "id": "gold-eases-pre-fed",
-   "h": "Gold slips about 0.7% to near $3,770 as traders brace for a Fed hike",
-   "s": "Kaohoon International",
-   "u": "https://www.kaohooninternational.com/markets/596223",
-   "ts": "2026-12-08T20:00:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "GC=F",
-    "GLD"
-   ],
-   "sum": "Gold futures eased about 0.7% to roughly $3,770 an ounce on Tuesday, pulling back from a three-week high. Traders are positioning for an expected quarter-point Fed rate hike on Wednesday and watching for signals about further increases in 2027. Higher rates raise the opportunity cost of holding non-yielding metals. Silver held up better, staying near $46.",
-   "pts": [
-    "Futures settled near $3,769.70",
-    "Pullback from a three-week high",
-    "Fed outlook for 2027 is the key driver"
-   ],
-   "why": "Gold's reaction to the Fed will signal how markets read the rate path that drives bond fund returns."
-  },
-  {
-   "id": "citi-consent-orders",
-   "h": "Citigroup falls about 3% as regulators reportedly keep consent orders in place",
-   "s": "MarketScreener",
-   "u": "https://www.marketscreener.com/news/us-regulators-keep-citi-under-consent-orders-ft-reports-ce7850dadd81f027",
-   "ts": "2026-12-08T19:35:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "C"
-   ],
-   "sum": "Bank regulators have told Citigroup it has not made enough progress to have its 2020 consent orders lifted by the end of 2026, according to a Financial Times report. Data reporting problems remain the main obstacle. Citi shares slid about 3% on the news, and neither the bank nor regulators commented.",
-   "pts": [
-    "Year-end target to exit consent orders missed",
-    "Data governance is the sticking point",
-    "Shares down roughly 3%"
-   ],
-   "why": "A setback for one of the largest US banks, which is a meaningful holding in broad US index funds."
-  },
-  {
-   "id": "oil-deescalation-dec8",
-   "h": "Oil snaps three-day slide, Brent settles near $90.75 on Saudi strike and Iran sanctions",
-   "s": "The Circuitry",
-   "u": "https://thecircuitry.to/article/oil-rises-as-wti-settles-at-8229-and-brent-at-9075-mxf7uxcc",
-   "ts": "2026-12-08T19:30:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "CL=F",
-    "BZ=F",
-    "XLE"
-   ],
-   "sum": "Crude prices reversed early losses to close about 1% higher on Tuesday, ending a three-session decline. US crude settled at $82.29 and Brent at $90.75 after a Houthi drone strike hit a Saudi gas facility and Washington added sanctions on an Iranian oil-shipping network. Both benchmarks had finished Monday at their lowest since late November. Worries about a supply surplus next year still cap gains.",
-   "pts": [
-    "WTI +$0.70 to $82.29; Brent +$0.86 to $90.75",
-    "Houthi strike on Saudi gas site and new Iran sanctions",
-    "Surplus outlook for 2027 still weighs"
-   ],
-   "why": "Oil near $90 keeps inflation pressure alive ahead of the Fed, which matters for bond funds and energy-sensitive stocks."
   }
  ]
 }
