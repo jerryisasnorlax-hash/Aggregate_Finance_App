@@ -1,6 +1,271 @@
 {
- "updated": "2026-12-10T05:40:29Z",
+ "updated": "2026-12-10T13:48:37Z",
  "items": [
+  {
+   "id": "cpi-nov-preview",
+   "h": "November CPI holds at 3.7% annual; prices dip 0.1% on the month and core matches forecasts",
+   "s": "GlobalEye24",
+   "u": "https://globaleye24.com/news/us-inflation-steady-at-3-7-pct-in-november-in-line-with-forecast-4793",
+   "ts": "2026-12-10T13:31:00Z",
+   "imp": "h",
+   "cat": "Economy",
+   "rel": [
+    "SPY",
+    "TLT",
+    "VTI",
+    "BTC"
+   ],
+   "sum": "US consumer prices rose 3.7% from a year earlier in November, unchanged from the prior reading and in line with economists' expectations. On a monthly basis the headline index slipped 0.1% after a 0.4% jump the month before, helped by cheaper gasoline. Core inflation, which strips out food and energy, ran at 2.9% annually and rose 0.2% for the month, in line with or slightly softer than forecasts. The print lands a day after the Fed raised rates and signaled more hikes in 2027.",
+   "pts": [
+    "Headline CPI 3.7% y/y, -0.1% m/m",
+    "Core CPI 2.9% y/y, +0.2% m/m",
+    "No upside surprise for a Fed already leaning toward a January hike"
+   ],
+   "why": "A cooler-than-feared core reading eases the risk of a faster Fed hiking path, which matters for bond funds and richly valued growth stocks."
+  },
+  {
+   "id": "cftc-margin-crypto",
+   "h": "CFTC seeks views on when crypto bought on margin counts as delivered to the buyer",
+   "s": "CryptoSlate",
+   "u": "https://cryptoslate.com/can-you-spend-bitcoin-you-bought-on-margin-the-cftc-is-asking/",
+   "ts": "2026-12-10T13:30:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "COIN",
+    "HOOD"
+   ],
+   "sum": "The CFTC issued an advance notice asking when leveraged retail crypto purchases meet the legal test for actual delivery within 28 days. Its preliminary view is that a simple credit on an exchange's ledger may not be enough and that real control could require access to keys. The answer determines whether margin crypto trading falls under the agency's stricter rules for leveraged retail commodities. Platforms such as Kraken already offer margin to eligible US clients.",
+   "pts": [
+    "Question: when is margin-bought crypto actually delivered?",
+    "Ledger credit alone may fall short",
+    "Could tighten rules for retail crypto leverage"
+   ],
+   "why": "Tighter leverage rules could cool speculative crypto trading on US platforms like Coinbase and Robinhood."
+  },
+  {
+   "id": "fed-hike-calls-dec10",
+   "h": "UBS and Morgan Stanley pull forward Fed hike calls, eyeing January after Wednesday's move",
+   "s": "GlobalEye24",
+   "u": "https://globaleye24.com/news/goldman-and-ubs-see-fed-hikes-coming-sooner-4680",
+   "ts": "2026-12-10T12:56:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "SPY",
+    "VTI"
+   ],
+   "sum": "Several big banks now expect the Fed to keep tightening early next year after it lifted rates to 4.00%-4.25% in a unanimous vote. UBS sees a substantially higher chance of a January hike and a second increase in the first half of 2027, while Morgan Stanley forecasts quarter-point moves in January and April. Fed officials' median projection now puts the policy rate at 4.6% at the end of 2027, up from 4.1% in September. Chair Warsh noted that more than half of the components of the PCE price index are rising faster than 3%.",
+   "pts": [
+    "UBS: higher odds of January hike, another in H1 2027",
+    "Morgan Stanley: hikes in January and April",
+    "Fed median sees 4.6% policy rate by end-2027"
+   ],
+   "why": "A longer hiking cycle keeps short-term yields elevated, which helps cash and short bond funds but pressures stock valuations."
+  },
+  {
+   "id": "eu-budget-delay",
+   "h": "EU postpones long-term budget talks to late January after leaders fail to converge",
+   "s": "GlobalEye24",
+   "u": "https://globaleye24.com/news/eu-leaders-chairman-delays-budget-talks-to-late-january-4791",
+   "ts": "2026-12-10T12:56:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "VXUS"
+   ],
+   "sum": "The chairman of EU leaders' summits pushed negotiations on the bloc's next long-term budget out of next week's December summit to a special meeting in the second half of January. Member states remain divided over the size and priorities of the spending plan. The delay also leaves related financing, including support for Ukraine, unsettled. EU ministers separately agreed a common position on rules for electricity network charges.",
+   "pts": [
+    "Budget talks moved to second half of January",
+    "Deep splits among member states persist",
+    "Ukraine-related funding still in limbo"
+   ],
+   "why": "Prolonged EU budget gridlock adds political uncertainty for European markets and the euro."
+  },
+  {
+   "id": "crypto-quantum-pledge",
+   "h": "Coinbase, PayPal and dozens of firms sign post-quantum pledge, but no compensation promise",
+   "s": "CryptoSlate",
+   "u": "https://cryptoslate.com/coinbase-and-paypal-sign-crypto-quantum-security-pledge-that-leaves-investor-compensation-open/",
+   "ts": "2026-12-10T11:30:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "COIN",
+    "PYPL",
+    "BTC"
+   ],
+   "sum": "More than 80 organizations, including Coinbase, PayPal, Block and Ripple, signed a Blockchain Association letter committing to prepare for quantum-computing threats to crypto security. The letter follows a December 2 warning from US agencies urging faster cryptographic upgrades. It sets no binding migration deadline, minimum insurance or guarantee to reimburse customers if coins are stolen. Existing custodian insurance policies cover only a small fraction of assets held.",
+   "pts": [
+    "80+ firms sign post-quantum readiness letter",
+    "No deadline, insurance floor or reimbursement pledge",
+    "Custodian insurance far below assets held"
+   ],
+   "why": "Quantum risk has become a live factor in bitcoin's selloff, and gaps in custody protection matter for anyone holding BTC."
+  },
+  {
+   "id": "birkenstock-fy27-guide",
+   "h": "Birkenstock sinks about 20% premarket as fiscal 2027 sales outlook falls far short",
+   "s": "GlobalEye24",
+   "u": "https://globaleye24.com/news/birkenstock-plunges-20-pct-premarket-on-weak-fy27-guidance-4782",
+   "ts": "2026-12-10T11:16:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "BIRK",
+    "XRT"
+   ],
+   "sum": "Birkenstock shares fell roughly 20% in premarket trading after the sandal maker guided to fiscal 2027 revenue growth of only 5% to 6%, well below the roughly 14% analysts had expected. Its earnings outlook also came in under forecasts. Management described the US footwear market as increasingly promotional and said the holiday season had started softer than planned. The warning follows a weak holiday guide from Lululemon earlier this week.",
+   "pts": [
+    "FY27 sales growth guided to 5-6% vs ~14% expected",
+    "EPS outlook also missed",
+    "CEO cites heavier US discounting and a slow holiday start"
+   ],
+   "why": "Another consumer brand flagging a soft, discount-heavy holiday adds to signs that US discretionary spending is cooling."
+  },
+  {
+   "id": "amzn-nyc-delivery-bill",
+   "h": "Amazon warns a New York City delivery bill could add up to $5 per order",
+   "s": "GlobalEye24",
+   "u": "https://globaleye24.com/news/amazon-warns-nyc-delivery-bill-could-raise-order-costs-by-up-to-5-4776",
+   "ts": "2026-12-10T10:16:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "AMZN"
+   ],
+   "sum": "Amazon says a New York City Council proposal that would limit its control over delivery contractors could raise costs by as much as $5 per order. The company also suggested it might shift some delivery operations outside the city if the bill passes. The council is scheduled to vote next week. The fight is part of a broader push by cities to regulate gig and last-mile delivery work.",
+   "pts": [
+    "Bill targets Amazon's oversight of delivery contractors",
+    "Amazon says costs could rise up to $5 an order",
+    "Council vote expected next week"
+   ],
+   "why": "Local labor rules on last-mile delivery are a cost risk for Amazon's retail margins in its densest markets."
+  },
+  {
+   "id": "europe-stocks-dec10",
+   "h": "European stocks slip after hawkish Fed; SAP, Roche and ASML lead tech and health care lower",
+   "s": "Trading Economics",
+   "u": "https://tradingeconomics.com/euro-area/stock-market/news/608607",
+   "ts": "2026-12-10T10:00:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "ASML",
+    "SAP"
+   ],
+   "sum": "European shares fell on Thursday as investors digested the Fed's signal of two more rate hikes in 2027. The STOXX 600 dropped about 0.4% and the Euro STOXX 50 about 0.7%, with technology, banks and health care the weakest groups. SAP lost roughly 2.7% and Roche about 2%, while ASML fell around 1.1% after warning about a proposed US bill restricting chip-equipment sales to China. Lenders UniCredit and Santander also declined.",
+   "pts": [
+    "STOXX 600 about -0.4%, Euro STOXX 50 about -0.7%",
+    "ASML flagged risk from a US bill on China tool sales",
+    "Banks and health care also lagged"
+   ],
+   "why": "European large caps are a big slice of VXUS, and the ASML warning points to more China export risk for the chip supply chain."
+  },
+  {
+   "id": "tsmc-nov-sales",
+   "h": "TSMC November revenue jumps about 64% from a year ago to roughly $17 billion",
+   "s": "GlobalEye24",
+   "u": "https://globaleye24.com/news/tsmc-november-revenue-jumps-63-5-pct-to-17b-4771",
+   "ts": "2026-12-10T09:16:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "TSM",
+    "NVDA",
+    "AMD",
+    "VXUS"
+   ],
+   "sum": "Taiwan Semiconductor reported November revenue of about $17 billion, up 63.5% from the same month last year. Sales dipped about 4.3% from October, a normal month-to-month swing for the chipmaker. The figure points to continued heavy demand for advanced chips used in AI data centers. TSMC manufactures the processors designed by Nvidia, AMD and many other chip companies.",
+   "pts": [
+    "November sales ~$17B, +63.5% y/y",
+    "Down 4.3% from October",
+    "Signals AI chip demand remains strong"
+   ],
+   "why": "TSMC's sales are a real-time read on AI hardware demand that underpins Nvidia's results and a large part of international and US tech funds."
+  },
+  {
+   "id": "house-cr-march-2027",
+   "h": "Senate fails to advance funding bill 45-50 as Saturday shutdown deadline nears",
+   "s": "GlobalEye24",
+   "u": "https://globaleye24.com/news/senate-fails-to-advance-funding-bill-as-shutdown-looms-4751",
+   "ts": "2026-12-10T07:17:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "SPY",
+    "TLT"
+   ],
+   "sum": "The Senate fell short in a 45-50 vote to advance its own government funding package, deepening a standoff ahead of the Saturday, December 12 deadline. The House had already passed a stopgap measure 344-74 that would keep agencies open through March 19, 2027. Disputes over surveillance law and Navy funding are among the sticking points. Without a deal, the government faces another partial shutdown.",
+   "pts": [
+    "Senate package fails 45-50",
+    "House stopgap runs to March 19, 2027",
+    "Funding expires Saturday, Dec 12"
+   ],
+   "why": "A shutdown could delay economic data releases and add short-term volatility to Treasuries and stocks."
+  },
+  {
+   "id": "lummis-hold-act",
+   "h": "Sen. Lummis proposes HOLD Act requiring bitcoin ETFs to keep forked coins for 180 days",
+   "s": "GlobalEye24",
+   "u": "https://globaleye24.com/news/lummis-introduces-hold-act-for-bitcoin-etfs-4758",
+   "ts": "2026-12-10T07:17:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT"
+   ],
+   "sum": "Senator Cynthia Lummis introduced a bill that would require bitcoin ETFs to hold any new coins created by a network fork for at least 180 days. Backers say it would stop funds such as BlackRock's IBIT from unilaterally abandoning forked assets on behalf of shareholders. The bill's chances in Congress are unclear. Bitcoin trades near $48,500, down about 37% over three months.",
+   "pts": [
+    "ETFs must keep forked coins for 180+ days",
+    "Aimed at funds like IBIT",
+    "Passage uncertain"
+   ],
+   "why": "Rules on how ETFs treat forks affect what bitcoin fund holders actually own during a chain split."
+  },
+  {
+   "id": "us-imports-taiwan-china",
+   "h": "US now buys more goods from Taiwan than from China, trade data show",
+   "s": "GlobalEye24",
+   "u": "https://globaleye24.com/news/us-now-imports-more-from-taiwan-than-china-4742",
+   "ts": "2026-12-10T05:16:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "TSM",
+    "FXI"
+   ],
+   "sum": "Over the past 12 months the US imported about $293 billion of goods from Taiwan, edging past the roughly $290 billion brought in from China. A decade ago, imports from China were nearly 12 times those from Taiwan. The shift reflects tariffs and supply-chain moves away from China as well as surging shipments of AI servers and chips from Taiwan. It underscores how concentrated US tech supply has become on the island.",
+   "pts": [
+    "Taiwan ~$293B vs China ~$290B over 12 months",
+    "China was ~12x Taiwan in 2015",
+    "AI hardware and tariffs drive the shift"
+   ],
+   "why": "Heavier reliance on Taiwan raises the stakes of any cross-strait tension for chip stocks and global equity funds."
+  },
+  {
+   "id": "hk-crypto-tax-exempt",
+   "h": "Hong Kong extends fund tax exemptions to crypto investment profits",
+   "s": "GlobalEye24",
+   "u": "https://globaleye24.com/news/hong-kong-extends-tax-exemptions-to-crypto-profits-4741",
+   "ts": "2026-12-10T05:16:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC"
+   ],
+   "sum": "Hong Kong's legislature passed a bill that extends existing tax breaks for private funds and family offices to qualifying profits from crypto investments. The change applies starting with the 2025/26 tax year. It is part of the city's push to attract digital-asset managers and compete with Singapore and Dubai. No revenue estimates were given.",
+   "pts": [
+    "Exemption covers qualifying crypto gains for funds",
+    "Applies from 2025/26 tax year",
+    "Part of Hong Kong's crypto-hub push"
+   ],
+   "why": "Friendlier rules in Asian financial centers can broaden institutional demand for bitcoin over time."
+  },
   {
    "id": "snb-decision-dec10",
    "h": "Swiss National Bank decides today; hold at 0% expected as weak franc lifts inflation",
@@ -62,6 +327,48 @@
     "Could distort weekly jobless claims data"
    ],
    "why": "Weekly jobless claims feed Fed expectations, so distorted data could add noise to bond and stock fund moves."
+  },
+  {
+   "id": "nvda-10q-board-split",
+   "h": "Nvidia's delayed 10-Q: no restatement, Huang's pay cut to $1, wider probes flagged; stock up ~3%",
+   "s": "GlobalEye24",
+   "u": "https://globaleye24.com/news/nvidia-10-q-shows-no-restatement-but-heavier-regulatory-exposure-4701",
+   "ts": "2026-12-10T03:17:00Z",
+   "imp": "h",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "SMH",
+    "VTI"
+   ],
+   "sum": "Nvidia filed its overdue quarterly report shortly before the deadline, leaving revenue of $115.8 billion and earnings of $2.70 a share unchanged and reporting no new control weaknesses. The filing shows the SEC, Justice Department and Commerce Department examining matters tied to Megaspeed, and about $32 billion in contingent commitments to neocloud partners. Jensen Huang's salary is cut to $1 through fiscal 2028 and he gave up roughly $189 million of unvested stock, while the CFO received pay for her brief stint as interim CEO. Shares rose about 3% after hours on relief that results were not restated.",
+   "pts": [
+    "No restatement; revenue and EPS unchanged",
+    "Megaspeed-related probes by SEC, DOJ and Commerce",
+    "Huang salary $1 through FY2028; ~$189M stock forfeited"
+   ],
+   "why": "Removing the restatement overhang supports Nvidia, a top holding in VTI, but the expanded regulatory exposure keeps headline risk high."
+  },
+  {
+   "id": "sinopec-china-oil-peak",
+   "h": "Sinopec researchers see China's oil demand falling 8% this year in a post-peak decline",
+   "s": "GlobalEye24",
+   "u": "https://globaleye24.com/news/sinopec-research-unit-forecasts-chinas-oil-use-in-post-peak-decline-4730",
+   "ts": "2026-12-10T03:17:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "USO",
+    "XLE",
+    "FXI"
+   ],
+   "sum": "A research arm of Sinopec forecasts China's oil consumption will drop about 8% in 2026 to around 716 million tonnes, with refined fuel use down about 9.5%. It expects demand to stabilize near 720 million tonnes in 2027. Natural gas use is projected to keep growing modestly, while LNG imports fall about 4% this year. Electric vehicles and weaker industrial activity are reshaping the world's largest crude importer.",
+   "pts": [
+    "China oil use seen -8% to ~716Mt in 2026",
+    "Refined product demand -9.5%",
+    "Gas demand still edging higher"
+   ],
+   "why": "Shrinking Chinese oil demand is a long-term drag on crude prices that offsets some of the Middle East supply risk."
   },
   {
    "id": "nscale-monarch-pause",
@@ -251,45 +558,23 @@
    "why": "Less forward guidance could make Treasury yields and bond funds more volatile around each economic report."
   },
   {
-   "id": "nvda-10q-board-split",
-   "h": "Nvidia rises about 2-3% after hours on delayed 10-Q; Huang's pay cut to $1, new subpoena revealed",
-   "s": "investingLive",
-   "u": "https://investinglive.com/stocks/nvidia-s-10-q-signals-the-huang-investigations-are-only-beginning-with-a-new-subpoena/",
-   "ts": "2026-12-10T00:45:00Z",
-   "imp": "h",
-   "cat": "Tech",
+   "id": "prince-group-btc-value",
+   "h": "US-seized Prince Group bitcoin now worth about $6.4B, down from a $15B valuation",
+   "s": "CryptoSlate",
+   "u": "https://cryptoslate.com/why-the-us-cannot-simply-sell-6-4-billion-in-seized-bitcoin-to-protect-scam-victims/",
+   "ts": "2026-12-10T00:40:00Z",
+   "imp": "l",
+   "cat": "Crypto",
    "rel": [
-    "NVDA",
-    "VTI",
-    "QQQ"
+    "BTC"
    ],
-   "sum": "Nvidia filed its overdue quarterly report less than an hour before the deadline, and shares rose roughly 2-3% in late trading after a brief dip. The filing says internal controls were not effective, discloses a previously unreported December 2025 grand jury subpoena tied to Singapore's Megaspeed, and lists probes by the SEC, Justice and Commerce departments and several states. Jensen Huang's salary is cut to $1, he gives up about $189 million in unvested stock and skips cash incentives through fiscal 2028; the company says no reported numbers were misstated. Possible export-control fines are described as reasonably possible and potentially material.",
+   "sum": "The 127,271 bitcoin seized by US prosecutors in the Prince Group fraud case are worth roughly $6.4 billion at current prices, about $8.6 billion below the Justice Department's valuation in October 2025. Every $1,000 move in bitcoin changes the stash's value by about $127 million. Federal practice generally keeps seized crypto in kind until forfeiture is final, and appeals are still pending. That means the government cannot quickly sell to lock in value for scam victims.",
    "pts": [
-    "Shares about +2-3% after hours, still ~40% below October high",
-    "Undisclosed DOJ subpoena and multiple probes",
-    "No restatement; Huang forfeits ~$189M in stock"
+    "127,271 BTC worth ~$6.4B",
+    "~$8.6B below the 2025 DOJ valuation",
+    "Coins held in kind pending forfeiture appeals"
    ],
-   "why": "Removes the filing-deadline risk for NVDA, but legal and export-fine overhangs remain for holders."
-  },
-  {
-   "id": "house-cr-march-2027",
-   "h": "House passes stopgap 344-74 to fund government to March 19; Senate's rival package stalls",
-   "s": "The Fiscal Times via Yahoo Finance",
-   "u": "https://finance.yahoo.com/economy/policy/articles/house-passes-bill-avert-shutdown-003833080.html",
-   "ts": "2026-12-10T00:38:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "VTI"
-   ],
-   "sum": "The House approved a short-term spending bill by a wide bipartisan margin, extending current funding through March 19 and fully funding a few agencies including veterans programs. In the Senate, a broader package bundling the stopgap with the defense bill and farm bill failed a procedural vote 45-50. The Senate now needs to pass the House bill before funding lapses at the end of Friday to avoid a shutdown.",
-   "pts": [
-    "House vote 344-74",
-    "Senate megabill failed 45-50",
-    "Funding deadline end of Friday, Dec 11"
-   ],
-   "why": "A shutdown would delay economic data and add uncertainty for stocks and Treasuries."
+   "why": "Large government-held bitcoin stockpiles are a potential future supply overhang if they are eventually sold."
   },
   {
    "id": "msft-drops-dec9",
@@ -375,64 +660,44 @@
    "why": "A longer hiking path keeps short-term yields high, pressuring bond fund prices but lifting their income."
   },
   {
-   "id": "jpx-longer-hours",
-   "h": "Japan Exchange Group weighs longer Tokyo trading hours",
-   "s": "Saxo",
-   "u": "https://home.saxo/en-sg/content/articles/macro/asia-market-quick-take-10-december-2026-10122026",
-   "ts": "2026-12-09T23:00:00Z",
+   "id": "digital-euro-deal",
+   "h": "EU lawmakers and governments agree legal framework for a digital euro",
+   "s": "GlobalEye24",
+   "u": "https://globaleye24.com/news/eu-agrees-legal-framework-for-the-digital-euro-4706",
+   "ts": "2026-12-09T23:16:00Z",
    "imp": "l",
    "cat": "World",
    "rel": [
-    "EWJ"
-   ],
-   "sum": "The operator of the Tokyo Stock Exchange is reportedly studying a further extension of trading hours, with a working group expected to start in 2027. Longer sessions could draw more global participation in Japanese shares. No timetable for any change has been set.",
-   "pts": [
-    "Working group expected in 2027",
-    "Follows earlier extension of the afternoon session"
-   ],
-   "why": "Minor structural change for Japan, a big weight in VXUS."
-  },
-  {
-   "id": "brazil-selic-hold-dec",
-   "h": "Brazil holds its Selic rate at 13.75% for a second meeting",
-   "s": "The Rio Times",
-   "u": "https://www.riotimesonline.com/brazil-holds-selic-rate-13-75-december-2026",
-   "ts": "2026-12-09T22:32:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "EWZ",
     "VXUS"
    ],
-   "sum": "Brazil's central bank left its benchmark rate at 13.75% in a unanimous decision, hours after the Fed hiked. Policymakers nudged up their longer-range inflation forecast, with 12-month inflation running above the 4.5% ceiling. No timing for further cuts was given.",
+   "sum": "The European Parliament and EU member states reached a deal on the legal framework for a digital euro, covering holding limits, privacy safeguards and protections for cash. A pilot is expected in 2027, and the European Central Bank will decide whether and when to issue it. Reports differ on the per-person holding cap, with a figure of 3,000 euros mentioned but not confirmed. Merchants would have about 18 months to start accepting it.",
    "pts": [
-    "Selic unchanged at 13.75%",
-    "Inflation ~4.6%, above target ceiling",
-    "Minutes due Dec 15"
+    "Framework sets holding limits and cash safeguards",
+    "Pilot expected in 2027; ECB decides on issuance",
+    "Holding cap still to be finalized"
    ],
-   "why": "Steady high rates in Brazil matter for the emerging-market slice of VXUS."
+   "why": "A central-bank digital currency could reshape European payments and bank deposits over time, a slow-moving factor for European bank stocks."
   },
   {
-   "id": "cpi-nov-preview",
-   "h": "November CPI due Thursday: forecasts near 3.7% annual, core about 0.2-0.3% monthly",
-   "s": "Babypips",
-   "u": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09",
-   "ts": "2026-12-09T22:21:00Z",
-   "imp": "h",
-   "cat": "Economy",
+   "id": "china-car-ban-house",
+   "h": "House unanimously passes bill barring Chinese-linked cars from the US until at least 2042",
+   "s": "GlobalEye24",
+   "u": "https://globaleye24.com/news/us-house-passes-bill-banning-chinese-cars-until-at-least-2042-4696",
+   "ts": "2026-12-09T23:16:00Z",
+   "imp": "m",
+   "cat": "World",
    "rel": [
-    "VTI",
-    "BND",
-    "TLT",
-    "BTC"
+    "TSLA",
+    "GM",
+    "F"
    ],
-   "sum": "The November consumer price report comes out Thursday at 8:30 a.m. Eastern, one day after the Fed's hike. Economists expect headline inflation around 3.7% from a year earlier, with core prices rising about 0.2% to 0.3% on the month. A hot reading would reinforce the Fed's signal of more hikes in 2027, while a soft one could cool rate fears.",
+   "sum": "The US House unanimously approved legislation to keep Chinese-linked vehicles out of the American market until at least 2042. The measure covers importing, selling and building such vehicles in the US. It now heads to the Senate. The bill would lock in protection for US and allied automakers against low-cost Chinese electric vehicles.",
    "pts": [
-    "Release Thu Dec 10, 8:30 a.m. ET",
-    "Headline seen ~3.7% y/y",
-    "Core seen +0.2-0.3% m/m"
+    "Unanimous House vote",
+    "Ban covers import, sale and US production",
+    "Runs through at least 2042; Senate next"
    ],
-   "why": "CPI is the next big catalyst for yields, which drive both bond funds and stock valuations."
+   "why": "Long-term shielding from Chinese EV competition supports US automakers but deepens US-China trade friction."
   },
   {
    "id": "yen-161-dec9",
@@ -453,26 +718,6 @@
     "Dollar index ~104.6"
    ],
    "why": "Currency swings affect returns on Japanese stocks held in VXUS for US-dollar investors."
-  },
-  {
-   "id": "ecb-snb-week",
-   "h": "ECB seen hiking on Dec 17; Swiss National Bank decides Thursday",
-   "s": "Babypips",
-   "u": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09",
-   "ts": "2026-12-09T22:21:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "VXUS",
-    "VGK"
-   ],
-   "sum": "After hikes this week from the Fed, the Bank of Canada and New Zealand, markets expect the European Central Bank to raise rates by a quarter point at its December 17 meeting. The Swiss National Bank announces its decision Thursday morning European time. Global tightening is broadening as inflation stays sticky.",
-   "pts": [
-    "ECB hike priced for Dec 17",
-    "SNB decision Thu Dec 10",
-    "Fed, BoC, RBNZ all hiked this week"
-   ],
-   "why": "Rising rates abroad can weigh on European stocks held in VXUS and on global bond funds."
   },
   {
    "id": "adbe-q4-fy26",
@@ -536,46 +781,6 @@
    "why": "Gold strength often signals hedging demand; it can offset bond weakness in diversified portfolios."
   },
   {
-   "id": "crypto-stocks-dec9",
-   "h": "Coinbase jumps about 9% and Strategy 8% as bitcoin reclaims $50,000",
-   "s": "Vista Partners",
-   "u": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/",
-   "ts": "2026-12-09T21:40:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "COIN",
-    "MSTR",
-    "CRCL",
-    "BTC"
-   ],
-   "sum": "Crypto-linked stocks rallied with bitcoin's rebound. Coinbase gained around 9%, Strategy about 8% and Circle about 5%. The moves were helped by Washington steps toward broker crypto custody and retirement-plan access.",
-   "pts": [
-    "COIN ~+9%",
-    "MSTR ~+8%",
-    "CRCL ~+5%"
-   ],
-   "why": "Crypto equities tend to amplify bitcoin's moves, a signal for BTC sentiment."
-  },
-  {
-   "id": "oxford-ind-q3-fy26",
-   "h": "Oxford Industries sinks about 14% after hours on disappointing quarter",
-   "s": "EverHint",
-   "u": "https://www.everhint.com/stock-market-news-december-09-2026-after-hours-last-8-hours-pacific-time/",
-   "ts": "2026-12-09T21:30:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "OXM"
-   ],
-   "sum": "The owner of Tommy Bahama and Lilly Pulitzer fell roughly 14% in extended trading to about $18.71 after its third-quarter report disappointed investors. The company had already cut its full-year outlook twice this year as shoppers chase discounts. Management has promised a company-wide review of operating margins.",
-   "pts": [
-    "Shares near $18.71 after hours",
-    "Full-year outlook cut twice already"
-   ],
-   "why": "Another sign of pressure on mid-tier apparel spending heading into the holidays."
-  },
-  {
    "id": "oil-asia-dec9",
    "h": "Oil eases: Brent settles near $89.70, WTI at $82 as fuel stocks build",
    "s": "Rigzone (Bloomberg)",
@@ -594,26 +799,6 @@
     "Strategic reserve at a record low"
    ],
    "why": "Steady oil near $90 keeps inflation pressure in play, which matters for Fed policy and bond funds."
-  },
-  {
-   "id": "spr-record-low",
-   "h": "US strategic oil reserve falls to record low; diesel stocks post biggest jump since early 2025",
-   "s": "Rigzone (Bloomberg)",
-   "u": "https://www.rigzone.com/news/wire/oil_steadies_in_light_trading-09-dec-2026-185277-article/",
-   "ts": "2026-12-09T21:24:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "USO",
-    "XLE"
-   ],
-   "sum": "Weekly government data showed a 3.4 million barrel withdrawal from the Strategic Petroleum Reserve, leaving it at the lowest level in records back to 1982. Commercial crude rose about 2.4 million barrels and diesel inventories climbed 5.9 million barrels. Analysts still see oversupply into next year but flag upside risk from the Iran conflict.",
-   "pts": [
-    "SPR at record low",
-    "Crude +2.4M bbl",
-    "Diesel +5.9M bbl"
-   ],
-   "why": "A thinner emergency buffer leaves less cushion if Middle East supply is disrupted."
   },
   {
    "id": "treasuries-dec9",
@@ -702,28 +887,6 @@
    "why": "The late recovery suggests investors had largely priced in the hike, a calmer backdrop for broad funds like VTI."
   },
   {
-   "id": "chip-etf-dec9",
-   "h": "Chip stocks rally on Fed day: semiconductor ETF up 3%, AMD and SanDisk gain about 3%",
-   "s": "Stock Titan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
-   "ts": "2026-12-09T21:05:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "SMH",
-    "AMD",
-    "SNDK",
-    "NVDA",
-    "MU"
-   ],
-   "sum": "Semiconductor shares outperformed Wednesday, with the VanEck chip ETF up about 3% even as the broader market finished flat. Micron's double-digit jump led the group, while AMD, SanDisk and Coherent each rose roughly 3-5%. Bitcoin miner MARA also surged about 13% as crypto rebounded.",
-   "pts": [
-    "SMH +3% vs S&P 500 flat",
-    "Memory names led"
-   ],
-   "why": "Chip strength supports NVDA and tech-heavy index funds, though futures reversed overnight."
-  },
-  {
    "id": "micron-buyback-dec9",
    "h": "Micron closes up 11% as CHIPS Act buyback limit expires and board lifts buyback to $35B+",
    "s": "Vista Partners",
@@ -745,24 +908,6 @@
    "why": "A strong day for chips supports NVDA and the tech-heavy part of VTI and growth funds."
   },
   {
-   "id": "hawaiian-elec-doe-loan",
-   "h": "Energy Department offers Hawaiian Electric a $3B conditional loan",
-   "s": "EverHint",
-   "u": "https://www.everhint.com/stock-market-news-december-09-2026-after-hours-last-8-hours-pacific-time/",
-   "ts": "2026-12-09T21:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "HE"
-   ],
-   "sum": "The US Department of Energy has made a conditional commitment of about $3 billion in loans to Hawaiian Electric to support grid investment. The financing would ease funding pressure on the utility as it rebuilds and hardens its network. Final terms still need to be completed.",
-   "pts": [
-    "About $3B conditional loan",
-    "Supports grid upgrades"
-   ],
-   "why": "Small direct impact; shows federal money flowing to utility grid spending."
-  },
-  {
    "id": "warsh-trump-email",
    "h": "Warsh says he never got the Trump aide's rate-cut email and isn't focused on stocks",
    "s": "TIME",
@@ -781,44 +926,6 @@
     "Political pressure on the Fed persists"
    ],
    "why": "Signs the Fed stays independent support its inflation credibility, which matters for long-term bond yields."
-  },
-  {
-   "id": "bofa-ib-q4",
-   "h": "Bank of America CEO sees fourth-quarter investment banking fees down about 10%",
-   "s": "StockNow (Newsquawk)",
-   "u": "https://stocknow.ai/en/breaking-news/dgpgpj60p0l8gr1alj187gdk/us-market-wrap-markets-chop-to-hawkish-fed-dot-plots-ahead-of-nvda-10-q-and-cpi",
-   "ts": "2026-12-09T20:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "BAC",
-    "XLF"
-   ],
-   "sum": "Bank of America's chief executive said investment banking revenue is tracking roughly 10% lower in the fourth quarter. The comment came the same day JPMorgan guided 2027 expenses above estimates. Bank stocks have been under pressure amid higher rates and a slowing deal pipeline.",
-   "pts": [
-    "Q4 IB fees seen down ~10%",
-    "Follows JPMorgan expense guide",
-    "Banks under pressure this month"
-   ],
-   "why": "Weaker bank earnings could weigh on the financial sector, a large part of VTI."
-  },
-  {
-   "id": "jbs-usda-probe",
-   "h": "JBS falls about 4% as USDA opens a broad antitrust probe",
-   "s": "EverHint",
-   "u": "https://www.everhint.com/stock-market-news-december-09-2026-after-hours-last-8-hours-pacific-time/",
-   "ts": "2026-12-09T20:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "JBS"
-   ],
-   "sum": "Shares of meatpacker JBS dropped roughly 3.7% after the US Agriculture Department launched a wide-ranging antitrust investigation. The probe adds to political scrutiny of meat prices and industry concentration. Other protein producers could face similar questions.",
-   "pts": [
-    "Stock down about 3.7%",
-    "Wider meatpacking scrutiny"
-   ],
-   "why": "Food-price politics can spill over to consumer staples holdings."
   },
   {
    "id": "warsh-presser-dec9",
@@ -903,25 +1010,6 @@
    "why": "Higher-for-longer rates pressure bond prices and stock valuations, especially growth names like NVDA and AMZN."
   },
   {
-   "id": "uber-lyft-arete",
-   "h": "Uber and Lyft cut to Sell at Arete",
-   "s": "StockNow (Newsquawk)",
-   "u": "https://stocknow.ai/en/breaking-news/dgpgpj60p0l8gr1alj187gdk/us-market-wrap-markets-chop-to-hawkish-fed-dot-plots-ahead-of-nvda-10-q-and-cpi",
-   "ts": "2026-12-09T17:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "UBER",
-    "LYFT"
-   ],
-   "sum": "Research firm Arete downgraded both Uber and Lyft to Sell. The calls added to pressure on consumer-facing tech names during a choppy session dominated by the Fed.",
-   "pts": [
-    "Both downgraded to Sell",
-    "Arete research call"
-   ],
-   "why": "A minor analyst move; relevant mainly to consumer-tech holdings in growth funds."
-  },
-  {
    "id": "melrose-advent-bain",
    "h": "Melrose soars 22% after confirming an £8.8B takeover approach from Advent and Bain",
    "s": "BritBrief",
@@ -979,25 +1067,6 @@
     "Fed vote was still 12-0"
    ],
    "why": "Open political pressure on the Fed can unsettle Treasury markets and raise doubts about policy independence."
-  },
-  {
-   "id": "amzn-td-cowen-cash-burn",
-   "h": "TD Cowen says Amazon could burn up to $152B on AI but keeps it as a top pick",
-   "s": "Benzinga",
-   "u": "https://benzinga.com/markets/prediction-markets/26/12/63994622/amazon-ai-cash-burn-td-cowen",
-   "ts": "2026-12-09T16:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "AMZN"
-   ],
-   "sum": "TD Cowen analysts estimated that Amazon's heavy AI and data center spending could lead to cash burn of as much as $152 billion, yet they kept the stock as their top pick. The view reflects confidence that AWS demand will eventually justify the outlay. Amazon shares are trading below their recent high amid broader worries about AI spending. The note follows AWS's annual re:Invent conference.",
-   "pts": [
-    "Cash burn estimate up to $152B",
-    "Still TD Cowen's top pick",
-    "Bet rests on AWS AI demand"
-   ],
-   "why": "Directly relevant to AMZN holders weighing heavy AI spending against long-term cloud growth."
   },
   {
    "id": "jpm-2027-expenses",
@@ -1124,26 +1193,6 @@
    "why": "A strong online retailer quarter is a read-through for e-commerce spending, relevant to AMZN."
   },
   {
-   "id": "kimi-aisi-cyber-eval",
-   "h": "UK AI Security Institute finds open-weight Kimi model matches Claude Mythos 5 on cyber tests",
-   "s": "CASRAI",
-   "u": "https://casrai.org/news/aisi-kimi-k3-1-pro-cyber-evaluation-2026",
-   "ts": "2026-12-09T12:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "AMZN"
-   ],
-   "sum": "Britain's AI Security Institute reported that Moonshot AI's open-weight Kimi K3.1 Pro performed on par with Anthropic's Claude Mythos 5 on new simulated offensive cyber ranges, at a low cost per solved task. The finding suggests advanced hacking capabilities are spreading to freely available Chinese models. It lands the same week AI-assisted attacks were reported against US state unemployment systems. Policymakers are likely to face renewed pressure on AI security rules.",
-   "pts": [
-    "Open-weight Chinese model rivals frontier US model",
-    "Tested on simulated cyberattack ranges",
-    "Raises AI security policy questions"
-   ],
-   "why": "Rising AI cyber risk could bring new regulation and security costs for cloud and AI firms like AMZN and NVDA."
-  },
-  {
    "id": "hormuz-gulf-oman-attacks",
    "h": "Near-daily Iranian attacks on ships around Hormuz raise Gulf of Oman threat level",
    "s": "Bloomberg via Insurance Journal",
@@ -1226,26 +1275,6 @@
    "why": "Another sign of stress in European autos, a sizable weight in international funds like VXUS."
   },
   {
-   "id": "germany-exports-oct-2026",
-   "h": "German exports drop 2.1% in October, shrinking the trade surplus to EUR 11.9B",
-   "s": "Destatis",
-   "u": "https://www.destatis.de/EN/Press/2026/12/PE26_427_51.html",
-   "ts": "2026-12-09T07:00:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "EWG",
-    "VXUS"
-   ],
-   "sum": "Germany's exports fell 2.1% in October from September to about EUR 138 billion, a much bigger drop than forecast, while imports edged up 0.4%. The trade surplus narrowed to EUR 11.9 billion from EUR 15.4 billion. Shipments to the UK and China declined, while exports to the US rose slightly. Imports from China climbed about 20% from a year earlier.",
-   "pts": [
-    "Exports -2.1% m/m vs small dip expected",
-    "Surplus narrows to EUR 11.9B",
-    "Imports from China up ~20% y/y"
-   ],
-   "why": "Weak German trade points to soft European growth, a drag on European stocks within VXUS."
-  },
-  {
    "id": "japan-us-investment-pushback",
    "h": "Japan formally objects to US demands on its $550B investment pledge",
    "s": "Newsquawk via StockNow",
@@ -1326,26 +1355,6 @@
     "No crypto left on the balance sheet"
    ],
    "why": "A high-profile corporate treasury abandoning bitcoin adds to selling-pressure worries for BTC holders."
-  },
-  {
-   "id": "ether-etf-outflows-dec",
-   "h": "Ether ETFs log 15 straight sessions of outflows as ETH struggles near $1,400",
-   "s": "BitcoinWorld",
-   "u": "https://bitcoinworld.co.in/ethereum-1400-rebound-etf-outflows/",
-   "ts": "2026-12-09T03:10:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "ETH",
-    "ETHA"
-   ],
-   "sum": "US spot ether ETFs posted their 15th consecutive day of net outflows, losing about $268 million in the first five December sessions after roughly $1.5 billion left in November. Ether traded near $1,417, down about 15% this month, after a rebound stalled below $1,500. The weakness contrasts with renewed inflows into bitcoin funds this week. Technical indicators show ether in oversold territory.",
-   "pts": [
-    "15 straight days of ETH ETF outflows",
-    "About $268M out in early December",
-    "ETH down ~15% month to date"
-   ],
-   "why": "Persistent selling in ether funds signals fragile crypto demand that can spill over to BTC."
   },
   {
    "id": "china-cpi-nov-2026",
