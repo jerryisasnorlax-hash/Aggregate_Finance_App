@@ -327,6 +327,7 @@ h3{font-weight:600;font-size:16px;margin:18px 0 4px}
 .tl li{display:grid;grid-template-columns:96px minmax(0,1fr) 40px 24px 52px;white-space:nowrap;gap:8px;padding:7px 2px;border-top:1px solid var(--ln);font-size:14px;font-variant-numeric:tabular-nums}
 .tl li .num{text-align:right}.tl .ar{text-align:center;font-weight:700}
 .daily{color:var(--mu);padding:28px 8px;text-align:center}
+.agg{border:1px solid var(--ln);border-radius:12px;margin:8px 0;background:var(--pn)}.agg summary{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 14px;cursor:pointer;list-style:none;min-height:44px}.agg summary::-webkit-details-marker{display:none}.agg summary small{display:block;color:var(--mu);font-size:12.5px;font-weight:400}.agg summary .num{text-align:right;flex:none}.agg summary .num small{color:var(--up)}.agg[open] summary{border-bottom:1px solid var(--ln)}.aggb{padding:4px 14px 12px}.aggb h4,.aggh{margin:14px 0 6px;font-size:13px;color:var(--mu);font-weight:600;text-transform:uppercase;letter-spacing:.04em}.agr{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(40px,1fr) auto 38px;gap:10px;align-items:center;font-size:14px;padding:4px 0}.agr span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.agr .ub{height:8px}.agr small{color:var(--mu);text-align:right}
 .taxb{background:var(--pn);border:1px solid var(--ln);border-radius:14px;padding:12px 14px;margin:-8px 0 20px;font-size:15px;line-height:1.5}.taxb b{font-variant-numeric:tabular-nums}.taxb:empty{display:none}
 .trl{list-style:none;padding:0;margin:8px 0 14px}.trl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:10px 0;border-top:1px solid var(--ln);font-size:15px}.trl small{color:var(--mu);font-size:13px;grid-column:1/-1}
 .tht{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 18px;font-variant-numeric:tabular-nums}.mint td:first-child,.mint th:first-child{background:transparent!important;position:static!important}.mint td small{display:block;color:var(--mu);font-size:12px;font-weight:400}.mint td{vertical-align:middle}.tht th{color:var(--mu);font-weight:500;text-align:right;padding:6px 4px}.tht th:first-child,.tht td:first-child{text-align:left}.tht td{text-align:right;padding:8px 4px;border-top:1px solid var(--ln)}
@@ -831,7 +832,7 @@ function renderX(){if(!XV||$('#s-acct').hidden)return;XV=xResolve(location.hash.
  if(kind==='hold'&&H_LINK())body=`<div class="tools" style="margin-top:20px"><a class="btnl" href="#portfolio">Live portfolio, ticks &amp; analysis ›</a></div>`+body;
  if(one&&!isHold(one)){const L=DIRL[kindOf(one)];body=`<div class="tools" style="margin-top:20px"><button class="pri" type="button" data-mv="${esc(one.id)}" data-sign="${kindOf(one)==='asset'?1:-1}">${esc(kindOf(one)==='asset'?'+ '+L[0]:L[1])}</button><button type="button" data-mv="${esc(one.id)}" data-sign="${kindOf(one)==='asset'?-1:1}">${esc(kindOf(one)==='asset'?'− '+L[1]:L[0])}</button></div>`+body;
   const T=txFor(one.id).sort((a,b)=>(b.d+b.id).localeCompare(a.d+a.id));const C={};T.forEach(t=>{const k=(AT[one.type].liab?(t.f<0?'Added':'Paid down'):(t.f>0?'In':'Out'))+' · '+t.cat;C[k]=(C[k]||0)+Math.abs(t.f)});
-  body+=`<div class="xb"><h3>Activity</h3>${T.length?`<ul class="hist">${T.slice(0,40).map(t=>txRow(t,one.id)).join('')}</ul>`:'<p class="note">Nothing recorded yet. Use the buttons above to log money in or out with a category.</p>'}</div>`;
+  body+=`<div class="xb"><h3>Activity</h3>${T.length?(['Checking','Savings','Credit card'].includes(one.type)?tierHist(one,T):`<ul class="hist">${T.slice(0,40).map(t=>txRow(t,one.id)).join('')}</ul>`):'<p class="note">Nothing recorded yet. Use the buttons above to log money in or out with a category.</p>'}</div>`;
   if(T.length){const Oc={},Ic={},lb=AT[one.type].liab;T.forEach(t=>{const tgt=t.f<0?Oc:Ic;tgt[t.cat]=(tgt[t.cat]||0)+Math.abs(t.f)});const L1=one.type==='Credit card'?'Charges by category':one.type==='Loan'?'Borrowed':'Money out by category',L2=lb?'Payments & credits':'Money in by category';
   body+=`<div class="xb"><div class="dd" style="gap:24px"><div><h3>${L1}</h3>${donut(Oc,DPALO,'all time')}</div><div><h3>${L2}</h3>${donut(Ic,DPAL,'all time')}</div></div></div>`}
   const SC=S.sched.filter(s=>s.acct===one.id||s.to===one.id);if(SC.length)body+=`<div class="xb"><h3>Scheduled &amp; recurring</h3><ul class="hist">${SC.map(s=>`<li><span><b>${esc(s.cat)}</b>${s.rec?`<span class="xh" style="background:#b9a6ff">${esc(REPS[s.rec])}</span>`:'<span class="xh">Scheduled</span>'}<small class="note" style="display:block">next ${esc(new Date(s.date+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}))} · ${esc(schedLabel(s))}</small></span><span class="num">${esc(money(Math.abs(s.flow),2))}</span></li>`).join('')}</ul></div>`}
@@ -877,10 +878,10 @@ function mkt(){try{runSched()}catch(e){}const se=session(),key=se.ds+':'+se.s,ex
  $('#mdot').className='dot'+(se.s==='regular'?' on':se.s==='closed'?'':' ext');$('#mkt').textContent=se.label;
  if(se.s==='after')S.assets.forEach(a=>{if(EXT(a)&&a.closeD!==se.ds){a.close=a.price;a.closeD=se.ds}});
  if(se.s==='pre'||se.s==='closed')S.assets.forEach(a=>{if(EXT(a)&&!a.close){a.close=a.price;a.closeD=se.ds}});
- const bn=$('#sess');if((se.s==='after'||se.s==='pre')&&S.sessHide!==key&&ex.length){bn.hidden=false;$('#sesst').innerHTML=`<b>${se.s==='after'?'After-hours':'Pre-market'} trading is on</b> until ${se.s==='after'?(EARLY.has(se.ds)?'5:00':'8:00')+' PM':'9:30 AM'} ET for ${esc(ex.map(a=>a.sym).join(', '))}. Volume is thinner, so prices can jump. Mutual funds and notes don’t trade until the next close.`}else bn.hidden=true;
+ const bn=$('#sess');if((se.s==='after'||se.s==='pre')&&S.sessHide!==key&&ex.length){bn.hidden=false;$('#sesst').innerHTML=`<b>${se.s==='after'?'After-hours':'Pre-market'} trading is on</b> until ${se.s==='after'?(EARLY.has(se.ds)?'5:00':'8:00')+' PM':'9:30 AM'} ET for ${esc([...new Set(ex.map(a=>a.sym))].join(', '))}. Volume is thinner, so prices can jump. Mutual funds and notes don’t trade until the next close.`}else bn.hidden=true;
  if(S.lastSess!==key){const prev=S.lastSess;S.lastSess=key;
-  if(se.s==='after'&&ex.length)notify('After-hours trading is open',`${ex.map(a=>a.sym).join(', ')} can trade until ${EARLY.has(se.ds)?'5:00':'8:00'} PM ET. Regular-session closing prices are locked in.`);
-  else if(se.s==='pre'&&ex.length)notify('Pre-market trading is open',`${ex.map(a=>a.sym).join(', ')} can trade before the 9:30 AM ET open.`);
+  if(se.s==='after'&&ex.length)notify('After-hours trading is open',`${[...new Set(ex.map(a=>a.sym))].join(', ')} can trade until ${EARLY.has(se.ds)?'5:00':'8:00'} PM ET. Regular-session closing prices are locked in.`);
+  else if(se.s==='pre'&&ex.length)notify('Pre-market trading is open',`${[...new Set(ex.map(a=>a.sym))].join(', ')} can trade before the 9:30 AM ET open.`);
   else if(se.s==='regular'&&prev)notify('Market is open','Regular trading runs until '+(EARLY.has(se.ds)?'1:00':'4:00')+' PM ET.');
   else if(se.s==='closed'&&prev&&/:after$/.test(prev))notify('After-hours session ended','Prices hold until pre-market opens at 4:00 AM ET on the next trading day.');
   else save();
@@ -934,6 +935,25 @@ $('#mvf').onsubmit=e=>{e.preventDefault();const v=fv('#mva');if(!v||v<=0){$('#mv
  const A=mvA;ts.querySelector('button').onclick=()=>{A.bal=before.a;if(o)o.bal=before.o;S.tx=S.tx.filter(x=>x!==t);save();renderHome();ts.remove()};setTimeout(()=>ts.remove(),6000)};
 // signed flow of a tx from one account's point of view
 const txFor=id=>S.tx.filter(t=>t.acct===id||t.link===id).map(t=>({...t,f:t.acct===id?t.flow:-t.flow,other:t.acct===id?t.link:t.acct}));
+
+// ---- activity history: daily for 30 days, then weekly, then monthly after a year ----
+function ldate(x){return`${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`}
+function tierHist(one,T){const lb=!!AT[one.type].liab,now=new Date(),back=n=>{const x=new Date(now);x.setDate(x.getDate()-n);return ldate(x)},d30=back(30),d365=back(365);
+ const recent=T.filter(t=>t.d>=d30),mid=T.filter(t=>t.d<d30&&t.d>=d365),old=T.filter(t=>t.d<d365);
+ const wk=d=>{const x=new Date(d+'T12:00');x.setDate(x.getDate()-((x.getDay()+6)%7));return ldate(x)};
+ const grp=(L,kf)=>{const m=new Map();for(const t of L){const k=kf(t.d);if(!m.has(k))m.set(k,[]);m.get(k).push(t)}return[...m.entries()].sort((a,b)=>b[0].localeCompare(a[0]))};
+ const fd=(d,o)=>new Date(d+'T12:00').toLocaleDateString('en-US',o);
+ const wkT=k=>{const e=new Date(k+'T12:00');e.setDate(e.getDate()+6);const ek=ldate(e),sm=k.slice(0,7)===ek.slice(0,7);return`Week of ${fd(k,{month:'short',day:'numeric'})} – ${sm?fd(ek,{day:'numeric'}):fd(ek,{month:'short',day:'numeric'})}, ${ek.slice(0,4)}`};
+ const LO=lb?'Charged':'Spent',LI=lb?'Paid':'In';
+ const bars=(o,tot,col)=>Object.entries(o).sort((a,b)=>b[1]-a[1]).map(([c,v])=>`<div class="agr"><span>${esc(c)}</span><span class="ub"><i style="width:${Math.max(2,v/tot*100).toFixed(1)}%;background:${col}"></i></span><b class="num">${esc(money(v,2))}</b><small class="num">${Math.round(v/tot*100)}%</small></div>`).join('');
+ const card=(title,L)=>{const out={},inn={};let so=0,si=0;for(const t of L){const v=Math.abs(t.f);if(t.f<0){out[t.cat]=(out[t.cat]||0)+v;so+=v}else{inn[t.cat]=(inn[t.cat]||0)+v;si+=v}}
+  return`<details class="agg"><summary><span><b>${esc(title)}</b><small>${L.length} transaction${L.length===1?'':'s'}</small></span><span class="num"><b class="${so?'dn':''}">${LO} ${esc(money(so,0))}</b>${si?`<small class="up">${LI} ${esc(money(si,0))}</small>`:''}</span></summary><div class="aggb">${so?`<h4>${LO} by category</h4>${bars(out,so,'var(--dn)')}`:''}${si?`<h4>${LI} by category</h4>${bars(inn,si,'var(--up)')}`:''}<h4>Transactions</h4><ul class="hist">${L.map(t=>txRow(t,one.id)).join('')}</ul></div></details>`};
+ let h='';
+ if(recent.length){const R=recent.slice(0,60);h+=`<h4 class="aggh">Last 30 days</h4><ul class="hist">${R.map(t=>txRow(t,one.id)).join('')}</ul>${recent.length>60?`<p class="note">${recent.length-60} more in the last 30 days are included in the totals below.</p>`:''}`}
+ if(recent.length>60)h+=card('Rest of the last 30 days',recent.slice(60));
+ if(mid.length)h+=`<h4 class="aggh">1 to 12 months ago · by week</h4>`+grp(mid,wk).map(([k,L])=>card(wkT(k),L)).join('');
+ if(old.length)h+=`<h4 class="aggh">Over a year ago · by month</h4>`+grp(old,d=>d.slice(0,7)).map(([k,L])=>card(fd(k+'-15',{month:'long',year:'numeric'}),L)).join('');
+ return h+`<p class="note" style="margin-top:12px">Transactions older than a month are grouped by week, and older than a year by month. Tap a week or month for its category breakdown and every transaction. Nothing is deleted.</p>`}
 function txRow(t,id){if(t.acct!==id&&/^Transfer (in|out)$/.test(t.cat))t={...t,cat:t.cat==='Transfer out'?'Transfer in':'Transfer out'};const a=S.accounts.find(x=>x.id===id),liab=a&&AT[a.type].liab,o=S.accounts.find(x=>x.id===t.other);const up=liab?t.f<0:t.f>0;
  return`<li><span><b>${esc(t.cat)}</b><small class="note" style="display:block">${esc(new Date(t.d+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}))}${o?' · '+(t.f>0?'from ':'to ')+esc(o.name):''}${t.note?' · '+esc(t.note):''}</small></span><span class="num ${liab?(up?'dn':'up'):(up?'up':'dn')}">${up?'+':'−'}${esc(money(Math.abs(t.f),2))}${liab?(up?' owed':' paid'):''}</span></li>`}
 // month summary for the hub
@@ -1229,8 +1249,9 @@ function rotate(L){if(!ROT)ROT={on:[],seen:{}};
  while(ROT.on.length<N&&wait.length)add(wait.shift());
  for(const k in ROT.seen)if(!by.has(k))delete ROT.seen[k];
  return before!==ROT.on.map(s=>s.id).join()}
-function flowNews(L){L=L||rankedNews();rotate(L);const on=new Map(ROT.on.map(s=>[s.id,s]));return L.filter(n=>on.has(n.id)).map(n=>({...n,slot:on.get(n.id)})).sort((a,b)=>nTs(b)-nTs(a))}
-setInterval(()=>{try{if(rotate()){renderNews()}}catch(e){}},2e4);
+function hasSum(n){return!!(n&&typeof n.sum==='string'&&n.sum.length>40)}
+function flowNews(L){L=(L||rankedNews()).filter(hasSum);rotate(L);const on=new Map(ROT.on.map(s=>[s.id,s]));return L.filter(n=>on.has(n.id)).map(n=>({...n,slot:on.get(n.id)})).sort((a,b)=>nTs(b)-nTs(a))}
+setInterval(()=>{try{if(rotate(rankedNews().filter(hasSum))){renderNews()}}catch(e){}},2e4);
 try{localStorage.removeItem('mdesk.rot')}catch(e){}var hidAt=0;document.addEventListener('visibilitychange',()=>{if(document.hidden){hidAt=Date.now();return}if(hidAt&&Date.now()-hidAt>10*6e4){ROT=null;pullFeed();try{renderNews()}catch(e){}}hidAt=0});
 async function pullFeed(){try{if(location.protocol==='https:'&&!/claude|anthropic|usercontent/.test(location.hostname)){const r=await fetch('news.json?'+Date.now(),{cache:'no-store'});if(r.ok)takeFeed(await r.json(),'feed')}}catch(e){}}
 (async()=>{try{if(window.claude&&claude.use){const db=await claude.use('db');if(db){const d=db.doc('feed/news');try{const s=await d.get();if(s&&s.exists)takeFeed(s.data(),'feed')}catch(e){}try{d.onSnapshot(s=>{if(s&&s.exists)takeFeed(s.data(),'feed')},()=>{})}catch(e){}}}}catch(e){}})();
@@ -1253,7 +1274,7 @@ function renderReader(){const id=location.hash.slice(6),L=rankedNews(),n=L.find(
  const imp=H.length?`<h3>Your holdings in this story</h3><div class="rimp">${H.map(a=>{const ch=a.prev?a.price/a.prev-1:0;return`<a href="#asset-${slug(a.id)}"><span><b>${esc(a.sym)}</b><small>${esc(S.accounts.find(z=>z.id===a.acct)?.name||'')} · ${esc(money(a.q*a.price,0))}</small></span>${a.cls==='Cash'?'<span></span>':spark(a)}<span class="num"><b>${esc(px(a.price))}</b><small class="${pc(ch)}">${esc(pct(ch))} today</small></span></a>`}).join('')}</div>`:'';
  const more=L.filter(x=>x.id!==n.id&&(x.cat===n.cat||x.hit.some(s=>n.hit.includes(s)))).slice(0,4);
  $('#rbody').innerHTML=`<div class="rcat"><span class="imp ${n.imp}">${impL(n.imp)}</span><span class="note">${esc(n.cat)} · ${esc(n.s)} · ${esc(nTime(n))}</span></div><h1 class="rh">${esc(n.h)}</h1>
- ${n.sum?`<p class="rsum">${esc(n.sum)}</p>`:`<p class="rsum note">No summary yet for this headline. Live headlines arrive without one; the news desk adds summaries when it next updates.</p>`}
+ ${n.sum?`${n.dt&&!n.pts?.length?`<p class="note" style="margin:14px 0 -8px">Publisher's summary, via Finnhub</p>`:''}<p class="rsum">${esc(n.sum)}</p>`:(()=>{const m=L.find(x=>x.id!==n.id&&hasSum(x)&&nSame(nToks(x.h),nToks(n.h)));return m?`<p class="rsum">${esc(m.sum)}</p><p class="note">Summary from the matching news-desk story: <a href="#read-${esc(m.id)}" style="color:var(--sky)">${esc(m.h)}</a></p>`:`<div class="rwhy"><b>No summary for this one yet.</b> It's a breaking headline from the live wire, which sends only the headline. The news desk writes plain-language summaries for new stories every few hours. Until then, use the full-story link below or the related stories.</div>`})()}
  ${n.pts&&n.pts.length?`<h3>Key points</h3><ul class="rpts">${n.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}
  ${n.why?`<div class="rwhy"><b>Why it matters:</b> ${esc(n.why)}</div>`:''}${imp}
  ${ok?`<p><a class="rfull" href="${esc(n.u)}" target="_blank" rel="noopener">Full story at ${esc(n.s)} ↗</a></p>`:''}
