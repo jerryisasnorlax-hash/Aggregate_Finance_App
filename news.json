@@ -1,6 +1,189 @@
 {
- "updated": "2026-12-10T20:39:15Z",
+ "updated": "2026-12-10T23:45:00Z",
  "items": [
+  {
+   "id": "planet-labs-q3",
+   "h": "Planet Labs drops about 17% after hours despite a 32% revenue jump",
+   "s": "Investing.com",
+   "u": "https://www.investing.com/news/transcripts/earnings-call-transcript-planet-labs-beats-q3-2027-estimates-shares-slide-after-hours-93CH-5080689",
+   "ts": "2026-12-10T23:15:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "PL"
+   ],
+   "sum": "Satellite imaging firm Planet Labs beat forecasts with revenue of about $107 million, up 32%, and a small adjusted profit. However, it trimmed the top end of its full-year sales range on timing of backlog conversion. The stock slid nearly 17% in after-hours trading.",
+   "pts": [
+    "Backlog of about $778M",
+    "FY27 revenue seen $430M-$435M",
+    "Swung to adjusted profit"
+   ],
+   "why": "Shows investors are punishing even small guidance trims in high-growth names."
+  },
+  {
+   "id": "rh-q3-miss",
+   "h": "RH sinks about 13% after hours on earnings miss and margin warning",
+   "s": "GuruFocus",
+   "u": "https://www.gurufocus.com/news/9251221/rh-shares-plunge-127-after-q3-miss-and-margin-warning-rh",
+   "ts": "2026-12-10T22:02:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "RH"
+   ],
+   "sum": "Luxury furniture retailer RH missed expectations for its third quarter on both sales and profit. It guided full-year revenue growth to only about 3% and said international expansion costs are trimming margins by several percentage points. The stock fell roughly 13% in extended trading, close to a 52-week low.",
+   "pts": [
+    "FY revenue growth seen at 2.7%-3.2%",
+    "Expansion costs cut margins ~370 bps",
+    "Shares down over 50% this year"
+   ],
+   "why": "Weak high-end housing-linked spending shows how higher mortgage rates are squeezing parts of the consumer economy."
+  },
+  {
+   "id": "house-cr-march-2027",
+   "h": "Senate pivots to House-passed stopgap as Friday shutdown deadline closes in",
+   "s": "Political.org",
+   "u": "https://political.org/2026/12/10/house-passes-stopgap-344-74-as-senate-blocks-rival-package-leaving-congress-days-from-a-shutdown/",
+   "ts": "2026-12-10T22:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "VTI"
+   ],
+   "sum": "After Senate leaders' broader spending package failed 45-50, Majority Leader Thune began moving the stopgap the House passed 344-74, which would fund agencies through March 19. Senate Democratic leader Schumer has signaled support for the House bill, improving odds of avoiding a lapse. Funding runs out at midnight Friday, so the Senate must act quickly to avert a shutdown starting Saturday.",
+   "pts": [
+    "House bill keeps most budgets flat through March 19",
+    "Senate needs 60 votes",
+    "Shutdown would begin Dec. 12 without passage"
+   ],
+   "why": "A shutdown would delay economic data and add uncertainty to an already shaky market."
+  },
+  {
+   "id": "btc-below-48k-dec10",
+   "h": "Bitcoin ends the day down about 5% near $47,400 after heavy liquidations",
+   "s": "Vista Partners",
+   "u": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
+   "ts": "2026-12-10T21:48:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "COIN",
+    "MSTR"
+   ],
+   "sum": "Bitcoin finished Thursday down roughly 5% around $47,360, tracking the selloff in stocks. Leveraged long positions worth more than half a billion dollars were wiped out during the day. The token remains far below its record as encryption-risk worries from earlier in the month and a hawkish Fed weigh on sentiment.",
+   "pts": [
+    "About 5.3% daily loss",
+    "Moved in step with tech stocks",
+    "Still near multi-year lows set last week"
+   ],
+   "why": "Bitcoin continues to trade like a high-beta risk asset, adding to portfolio swings during equity selloffs."
+  },
+  {
+   "id": "costco-earnings-due",
+   "h": "Costco beats with 11% comparable sales growth; shares edge up after hours",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/markets/earnings/26/12/64062205/costco-posts-q1-double-beat-as-comparable-sales-jump-11",
+   "ts": "2026-12-10T21:35:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "COST",
+    "VTI"
+   ],
+   "sum": "Costco topped forecasts for its fiscal first quarter, earning $5.66 a share against estimates near $4.94, helped partly by about 26 cents from tariff refunds. Revenue reached about $75.8 billion, up roughly 12.7% from a year earlier, and total comparable sales rose 11%. Membership fee income grew to about $1.41 billion. Shares gained close to 1% in after-hours trading.",
+   "pts": [
+    "US comparable sales up 12.2%",
+    "Tariff refunds boosted EPS by about $0.26",
+    "951 warehouses worldwide"
+   ],
+   "why": "Strong Costco sales suggest consumer spending is holding up despite higher rates."
+  },
+  {
+   "id": "commodities-dec10-pm",
+   "h": "Gold ends down more than 2% near $3,713 as dollar and rate fears bite; oil slips",
+   "s": "ROIC AI",
+   "u": "https://www.roic.ai/news/gold-tumbles-over-3-as-hawkish-fed-strong-dollar-weigh-12-10-2026",
+   "ts": "2026-12-10T21:30:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "GLD",
+    "USO"
+   ],
+   "sum": "Gold suffered one of its worst sessions in months, with spot prices briefly down more than 3% near $3,715 and futures finishing around $3,713. A firmer dollar and expectations of further Fed tightening into 2027 reduced the appeal of non-yielding metals. Crude oil also eased, with the January WTI contract ending near $81.40 as rising US inventories offset Middle East supply risks.",
+   "pts": [
+    "Gold had hit a three-week high earlier in the week",
+    "Silver and platinum also fell sharply",
+    "WTI down about 0.7%"
+   ],
+   "why": "Falling gold and oil show the dollar and rate outlook are pressuring real assets, not just stocks."
+  },
+  {
+   "id": "us-stocks-plunge-dec10",
+   "h": "Dow sinks 1,587 points and S&P 500 drops 2.9% in broad Thursday rout",
+   "s": "AP",
+   "u": "https://vinnews.com/2026/12/10/the-sp-500-sinks-2-9-and-the-dow-drops-1500-in-a-wipeout-on-wall-street-as-inflation-stays-high/",
+   "ts": "2026-12-10T21:18:00Z",
+   "imp": "h",
+   "cat": "Markets",
+   "rel": [
+    "VTI",
+    "SPY",
+    "QQQ",
+    "IWM"
+   ],
+   "sum": "US stocks closed at their lows of the day after a sweeping selloff that hit nearly every corner of the market. The Dow lost about 3.1% to roughly 49,149, the S&P 500 fell 2.9% to about 7,047 and the Nasdaq Composite dropped 3%. Sticky inflation, the Fed's signal of more hikes and fresh doubts about AI data-center financing combined to drive the decline. The S&P 500 now sits just under 10% below its record, on the edge of a correction.",
+   "pts": [
+    "Roughly 94% of S&P 500 members fell",
+    "Russell 2000 also lost about 3%",
+    "S&P 500 about 9.9% off its all-time high"
+   ],
+   "why": "A broad 3% one-day drop hits total-market funds like VTI directly and raises the odds of a formal correction."
+  },
+  {
+   "id": "vix-spike-dec10",
+   "h": "Wall Street fear gauge jumps about 27% to above 26",
+   "s": "Vista Partners",
+   "u": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
+   "ts": "2026-12-10T21:15:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VIX",
+    "VTI"
+   ],
+   "sum": "The VIX volatility index surged roughly 5.5 points to about 26.2 on Thursday, one of its largest one-day jumps this year. The spike reflects rising demand for downside protection as stocks sold off broadly. Readings above 25 typically signal elevated stress among investors.",
+   "pts": [
+    "VIX up about 26.5% on the day",
+    "Highest stress readings in weeks",
+    "Coincided with a near-3% S&P 500 drop"
+   ],
+   "why": "Higher volatility often means bigger daily swings in stock funds over the coming weeks."
+  },
+  {
+   "id": "big-tech-slide-dec10",
+   "h": "Nvidia, Apple and Alphabet each lose over $100B in value as megacaps slump",
+   "s": "Vista Partners",
+   "u": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
+   "ts": "2026-12-10T21:00:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AAPL",
+    "GOOGL",
+    "AMZN",
+    "VTI"
+   ],
+   "sum": "The biggest US tech companies led the market lower, with Nvidia, Apple and Alphabet each shedding more than $100 billion of market value during Thursday's session. Amazon also fell with the group. The S&P 500 lost over $1 trillion in value at one point as investors pulled back from AI-linked names.",
+   "pts": [
+    "Alphabet down roughly 3.7%",
+    "Nvidia under pressure on probes and Huang's testimony",
+    "Megacaps dominate index fund weightings"
+   ],
+   "why": "Megacap tech makes up a large share of VTI and growth funds, so their declines drive overall portfolio losses."
+  },
   {
    "id": "vanda-bausch-bid",
    "h": "Vanda jumps about 30% after rejecting a $7-per-share cash bid from Bausch Health",
@@ -138,27 +321,24 @@
    "why": "Higher rates are squeezing yield-focused businesses, a theme relevant to income investors."
   },
   {
-   "id": "us-stocks-plunge-dec10",
-   "h": "Dow down about 1,440 points mid-afternoon; S&P 500 and Nasdaq off roughly 2.7%",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
-   "ts": "2026-12-10T19:50:00Z",
-   "imp": "h",
-   "cat": "Markets",
+   "id": "trump-fed-insane",
+   "h": "Trump blasts Fed's rate hike as 'insane' on social media",
+   "s": "Vista Partners",
+   "u": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
+   "ts": "2026-12-10T20:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
    "rel": [
-    "VTI",
-    "SPY",
-    "QQQ",
-    "DIA",
-    "IWM"
+    "TLT",
+    "VTI"
    ],
-   "sum": "The selloff deepened into the afternoon, with the Dow off about 2.8% near 49,300 and the S&P 500 down about 2.6% to around 7,066. The Nasdaq and Russell 2000 each lost more than 2.5%, and the VIX volatility gauge jumped above 25. A hot-enough CPI report that keeps a January Fed hike in play, combined with fresh worries about how AI data centers will be financed, drove broad losses across every sector.",
+   "sum": "President Trump criticized the Federal Reserve's latest rate increase in a social media post, calling the policy insane. The attack comes a day after the Fed lifted rates a quarter point and signaled more hikes ahead. Political pressure on the central bank adds another layer of uncertainty for rate markets.",
    "pts": [
-    "Dow below 50,000, roughly -1,440 points",
-    "VIX up about 22% to around 25",
-    "All 11 S&P sectors lower at points in the day"
+    "Follows Wednesday's quarter-point hike",
+    "Fed still signals at least two 2027 hikes",
+    "Raises Fed independence questions"
    ],
-   "why": "A broad drawdown of this size hits VTI and other total-market funds directly and signals rising risk aversion heading into year-end."
+   "why": "Pressure on Fed independence can unsettle bond markets and the dollar."
   },
   {
    "id": "treasuries-dollar-dec10",
@@ -182,24 +362,24 @@
    "why": "A strong dollar reduces the US-dollar value of international stock funds like VXUS, while steady yields cushion bond fund holders."
   },
   {
-   "id": "commodities-dec10-pm",
-   "h": "Gold falls about 2% to near $3,720; oil edges lower with WTI around $81.65",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
-   "ts": "2026-12-10T19:50:00Z",
-   "imp": "l",
-   "cat": "Commodities",
+   "id": "oracle-cds-junk",
+   "h": "Cost to insure Oracle debt now exceeds average junk bond spread",
+   "s": "Vista Partners",
+   "u": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
+   "ts": "2026-12-10T19:30:00Z",
+   "imp": "m",
+   "cat": "Tech",
    "rel": [
-    "GLD",
-    "USO"
+    "ORCL",
+    "NVDA"
    ],
-   "sum": "Gold extended its slide to roughly $3,720 an ounce, down about 2% on the day, as the dollar rallied and rate-hike bets firmed. Silver and platinum fell more sharply earlier in the session. Crude oil was little changed to slightly lower, with WTI near $81.65 amid expectations of a 2027 supply glut.",
+   "sum": "Credit default swaps protecting against an Oracle default now cost more than the extra yield investors demand on the average high-yield bond, per Bloomberg data cited in market reports. The move highlights growing worry about how heavily borrowed AI infrastructure builders will finance their plans. It adds to the strain seen in neocloud and data-center debt this week.",
    "pts": [
-    "Gold about -2.1%",
-    "Stronger dollar weighs on metals",
-    "WTI crude about -0.4%"
+    "Investment-grade issuer priced riskier than average junk",
+    "Tied to heavy AI data-center spending",
+    "Part of wider AI-credit stress"
    ],
-   "why": "Falling gold shows even traditional havens are struggling against a rising dollar and higher rate expectations."
+   "why": "Stress in AI-related credit could slow data-center spending that supports Nvidia and Amazon growth."
   },
   {
    "id": "musk-ai-debt-neoclouds",
@@ -244,25 +424,63 @@
    "why": "Higher borrowing costs for data centers could slow AI capex, which matters for chip and cloud stocks."
   },
   {
-   "id": "btc-below-48k-dec10",
-   "h": "Bitcoin slides about 6% toward $47,400 as over $500M in crypto bets are liquidated",
-   "s": "Bitcoin.com News",
-   "u": "https://news.bitcoin.com/market-updates/bitcoin-price-falls-below-48k-fed-rate-hike-cpi-weigh-markets/",
-   "ts": "2026-12-10T17:31:00Z",
-   "imp": "m",
-   "cat": "Crypto",
+   "id": "deficit-fy27-start",
+   "h": "US deficit hits $587B in first two months of fiscal 2027, up 28%",
+   "s": "Vista Partners",
+   "u": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
+   "ts": "2026-12-10T19:00:00Z",
+   "imp": "l",
+   "cat": "Economy",
    "rel": [
-    "BTC",
-    "MSTR",
-    "COIN"
+    "TLT",
+    "BND"
    ],
-   "sum": "Bitcoin broke below $48,000 and later traded near $47,400, roughly 6% lower on the day, pushing its market value below $1 trillion. Forced selling wiped out more than $528 million in leveraged crypto positions, mostly longs. On-chain data put bitcoin about 61% below its record, and one strategist flagged $48,000 as support with room to fall toward the high $30,000s if it fails.",
+   "sum": "The federal government ran a deficit of about $587 billion in October and November, roughly 28% wider than a year earlier, according to Treasury figures. Interest costs on the debt climbed about 22%. Rising borrowing needs add to the supply of Treasuries the market must absorb.",
    "pts": [
-    "Liquidations topped $528M, mostly long bets",
-    "Market cap slipped under $1 trillion",
-    "Traders now price at least three Fed hikes in 2027"
+    "Interest costs up about 22%",
+    "Deficit widening despite strong economy",
+    "Adds to Treasury supply pressure"
    ],
-   "why": "Rising rate expectations keep pressure on bitcoin, which is trading more like a high-beta risk asset than a hedge."
+   "why": "Larger deficits can keep long-term yields elevated, weighing on bond funds."
+  },
+  {
+   "id": "bond-30y-auction-dec10",
+   "h": "30-year Treasury auction tails, clearing at 5.30% yield",
+   "s": "TheStreet",
+   "u": "https://pro.thestreet.com/stock-market-today/2026-12-10",
+   "ts": "2026-12-10T18:05:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "BND"
+   ],
+   "sum": "The Treasury sold $22 billion of 30-year bonds at a high yield of 5.300%, about one basis point above where the market expected. Demand measures were mixed: the bid-to-cover ratio improved from November while foreign and other indirect buyers took about 71%. Long-term yields remain near multi-year highs.",
+   "pts": [
+    "Tail of about 1.1 basis points",
+    "Bid-to-cover 2.57",
+    "Long bond yields above 5%"
+   ],
+   "why": "Weak demand at long-bond auctions can push yields higher, hurting bond fund prices."
+  },
+  {
+   "id": "psky-lightstorm",
+   "h": "Paramount Skydance jumps about 8% on James Cameron Lightstorm partnership",
+   "s": "Vista Partners",
+   "u": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
+   "ts": "2026-12-10T18:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "PSKY"
+   ],
+   "sum": "Paramount Skydance shares rose roughly 8% after it signed an exclusive partnership with James Cameron's Lightstorm Entertainment. The tie-up gives the newly combined media group, which absorbed Warner Bros. Discovery, access to a top blockbuster franchise maker. The stock bucked a sharply lower market.",
+   "pts": [
+    "Exclusive deal with Lightstorm",
+    "Rose against a falling market",
+    "Follows Warner Bros. Discovery combination"
+   ],
+   "why": "Shows media consolidation is creating new content alliances, a small factor for broad funds."
   },
   {
    "id": "caterpillar-nscale-hit",
@@ -283,6 +501,46 @@
     "Stock near its 52-week low"
    ],
    "why": "It shows the AI buildout's financing risk spreading beyond chipmakers to industrial suppliers held in broad index funds."
+  },
+  {
+   "id": "amzn-relativity-leo",
+   "h": "Amazon orders 28 more Relativity Space launches for its Leo satellites",
+   "s": "Vista Partners",
+   "u": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
+   "ts": "2026-12-10T17:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "AMZN"
+   ],
+   "sum": "Amazon has booked 28 additional launches from Relativity Space, bringing its order to at least 70 flights for its Leo satellite internet network. About 400 Leo satellites are now in orbit, with another batch scheduled on a SpaceX rocket on December 19. The deal secures launch capacity as Amazon races to compete with Starlink.",
+   "pts": [
+    "At least 70 Relativity launches booked",
+    "Roughly 400 satellites in orbit",
+    "Next batch flies Dec. 19"
+   ],
+   "why": "Leo is a major capital project for Amazon, and launch capacity is key to turning it into revenue."
+  },
+  {
+   "id": "meta-muse-integrations",
+   "h": "Meta's Muse agent adds Adobe, HubSpot, Xero and other business apps",
+   "s": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+   "ts": "2026-12-10T17:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "META",
+    "ADBE",
+    "HUBS"
+   ],
+   "sum": "Meta expanded its Muse AI agent to connect with business tools including Adobe, HubSpot, Airtable, Gusto, Hootsuite, Xero and Zendesk. The move pushes Meta further into workplace AI, competing with Google, Microsoft and OpenAI agents. Integrations let the assistant act across common small-business software.",
+   "pts": [
+    "Seven new business integrations",
+    "Targets workplace and small-business users",
+    "Agent race among Big Tech intensifies"
+   ],
+   "why": "Shows Big Tech's AI spending is aimed at new revenue streams, a key test for valuations."
   },
   {
    "id": "ciena-slide-dec10",
@@ -362,24 +620,6 @@
    "why": "Amazon is a major Anthropic backer, so swings in the newly public stock can affect sentiment around AMZN."
   },
   {
-   "id": "costco-earnings-due",
-   "h": "Costco reports quarterly results after the bell Thursday",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html",
-   "ts": "2026-12-10T16:49:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "COST"
-   ],
-   "sum": "Costco is set to release fiscal first-quarter results after the market close. Investors will look at comparable sales, membership fee trends and any commentary on consumer spending heading into the holidays. The report lands on a weak day for the broader market.",
-   "pts": [
-    "Results due after the close",
-    "Focus on same-store sales and membership"
-   ],
-   "why": "Costco is a bellwether for US consumer spending, a key driver of the economy and of retail stocks in VTI."
-  },
-  {
    "id": "prime-rate-725",
    "h": "Big US banks lift the prime lending rate to 7.25% after the Fed hike",
    "s": "Pomegra",
@@ -420,25 +660,65 @@
    "why": "Losses in Europe weigh on international funds like VXUS, and a weaker euro trims dollar returns on European holdings."
   },
   {
-   "id": "big-tech-slide-dec10",
-   "h": "Alphabet, Apple and Amazon fall 2%-3% as megacaps join the downturn",
-   "s": "Investing.com",
-   "u": "https://www.investing.com/news/economy-news/wall-st-opens-lower-after-inflation-data-fuels-ratehike-bets-5079736",
+   "id": "bank-etf-bear-dec10",
+   "h": "Bank stocks extend slide; KBW bank ETF nears bear market territory",
+   "s": "TheStreet",
+   "u": "https://pro.thestreet.com/stock-market-today/2026-12-10",
    "ts": "2026-12-10T16:30:00Z",
    "imp": "m",
-   "cat": "Tech",
+   "cat": "Markets",
    "rel": [
-    "AMZN",
-    "GOOGL",
-    "AAPL",
+    "KRE",
+    "KBWB",
     "VTI"
    ],
-   "sum": "Megacap tech stocks fell alongside the broader market, with Alphabet down about 3% and Apple and Amazon each off around 2% in midday trading. Chip equipment maker Applied Materials and machinery giant Caterpillar both dropped more than 6%. The selling reflected both higher-rate worries and fading enthusiasm for AI-linked names.",
+   "sum": "Regional bank shares headed for a ninth straight daily loss, and a widely followed bank ETF moved toward a bear-market close. Higher-for-longer rates raise funding costs and pressure loan books, especially in commercial real estate. The weakness spread across financials during Thursday's selloff.",
    "pts": [
-    "GOOGL ~-3%, AMZN ~-2%, AAPL ~-2%",
-    "AMAT and CAT each down over 6%"
+    "Regional bank ETF on longest losing run in months",
+    "Banks hurt by rising rate outlook",
+    "Financials a large share of value funds"
    ],
-   "why": "AMZN is a direct holding and megacaps dominate VTI, so their moves drive portfolio returns."
+   "why": "Persistent bank weakness can signal credit stress that spreads to the broader economy."
+  },
+  {
+   "id": "conduct-raises-100m",
+   "h": "Palantir alumni's startup Conduct hits $1.35B valuation in $100M round",
+   "s": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "ts": "2026-12-10T16:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "SAP",
+    "ORCL"
+   ],
+   "sum": "Conduct, founded by former Palantir employees, raised $100 million led by Iconiq at a $1.35 billion valuation. The company uses AI to modernize aging enterprise systems such as SAP and Oracle software. Venture money keeps flowing to enterprise AI despite public-market jitters.",
+   "pts": [
+    "$100M round led by Iconiq",
+    "Targets legacy SAP and Oracle setups",
+    "Valuation $1.35B"
+   ],
+   "why": "Private AI funding stays strong even as public AI stocks sell off."
+  },
+  {
+   "id": "cyber-threat-davies",
+   "h": "Cyber director nominee tells Senate threat levels are the highest ever",
+   "s": "Vista Partners",
+   "u": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
+   "ts": "2026-12-10T16:00:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "CRWD",
+    "PANW"
+   ],
+   "sum": "The nominee for national cyber director, Kirsten Davies, told senators that cyber threat levels are at a historic high, pointing to attacks powered by AI. Her remarks follow reports this week of AI-driven attacks that forced several states to take unemployment portals offline.",
+   "pts": [
+    "AI-driven attacks cited",
+    "Follows state unemployment system breaches",
+    "Cybersecurity spending in focus"
+   ],
+   "why": "Rising cyber threats can support cybersecurity stocks while posing risks to companies broadly."
   },
   {
    "id": "bms-halia-deal",
@@ -459,6 +739,23 @@
     "Phase 2b trial planned"
    ],
    "why": "Steady biotech dealmaking supports valuations across health care funds such as PRHCX."
+  },
+  {
+   "id": "black-forest-mimic",
+   "h": "Black Forest Labs buys robotics startup Mimic in nine-figure deal",
+   "s": "SiliconANGLE",
+   "u": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+   "ts": "2026-12-10T15:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [],
+   "sum": "German AI image-model maker Black Forest Labs agreed to acquire Zurich-based Mimic Robotics for an undisclosed sum reported in the hundreds of millions. It is described as the largest acquisition of a European robotics startup so far. The move extends Black Forest beyond generative imagery into physical AI.",
+   "pts": [
+    "Price undisclosed, nine figures",
+    "Follows a $300M funding round",
+    "Push into robotics learning systems"
+   ],
+   "why": "Signals continued heavy private investment in AI and robotics, supporting demand for AI chips."
   },
   {
    "id": "tf1-m6-talks",
@@ -578,44 +875,23 @@
    "why": "Inflation stuck near 3.7% keeps the Fed hiking, pressuring both bond funds and stock valuations."
   },
   {
-   "id": "cftc-margin-crypto",
-   "h": "CFTC seeks views on when crypto bought on margin counts as delivered to the buyer",
-   "s": "CryptoSlate",
-   "u": "https://cryptoslate.com/can-you-spend-bitcoin-you-bought-on-margin-the-cftc-is-asking/",
-   "ts": "2026-12-10T13:30:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "COIN",
-    "HOOD"
-   ],
-   "sum": "The CFTC issued an advance notice asking when leveraged retail crypto purchases meet the legal test for actual delivery within 28 days. Its preliminary view is that a simple credit on an exchange's ledger may not be enough and that real control could require access to keys. The answer determines whether margin crypto trading falls under the agency's stricter rules for leveraged retail commodities. Platforms such as Kraken already offer margin to eligible US clients.",
-   "pts": [
-    "Question: when is margin-bought crypto actually delivered?",
-    "Ledger credit alone may fall short",
-    "Could tighten rules for retail crypto leverage"
-   ],
-   "why": "Tighter leverage rules could cool speculative crypto trading on US platforms like Coinbase and Robinhood."
-  },
-  {
    "id": "jobless-claims-dec10",
-   "h": "Weekly jobless claims rise 12,000 to 193,000, still historically low",
-   "s": "Stocktwits via Yahoo Finance",
-   "u": "https://finance.yahoo.com/economy/policy/articles/us-cpi-falls-november-gas-144324576.html",
+   "h": "Jobless claims rise to 193,000, but four-week average is the lowest since 1969",
+   "s": "TheStreet",
+   "u": "https://pro.thestreet.com/stock-market-today/2026-12-10",
    "ts": "2026-12-10T13:30:00Z",
    "imp": "m",
    "cat": "Economy",
    "rel": [
-    "TLT",
-    "VTI"
+    "TLT"
    ],
-   "sum": "First-time unemployment claims rose to 193,000 in the week ended December 5, up 12,000 and roughly in line with forecasts. Continuing claims fell by 51,000 to about 1.66 million. The data suggest layoffs remain limited, which gives the Fed little labor-market reason to stop hiking.",
+   "sum": "Initial unemployment claims climbed by about 12,000 to 193,000 last week, roughly in line with forecasts. The four-week average fell to around 191,750, the lowest reading since mid-1969. Continuing claims also dropped to about 1.66 million, the fewest since early 2023.",
    "pts": [
-    "Initial claims 193,000, up 12,000",
-    "Continuing claims down 51,000 to 1.661 million"
+    "Initial claims 193K vs. ~194K expected",
+    "Continuing claims at lowest since Feb 2023",
+    "Tight labor market supports more Fed hikes"
    ],
-   "why": "A firm job market keeps pressure on the Fed to keep raising rates, weighing on bond funds."
+   "why": "A very tight job market gives the Fed room to keep raising rates, which weighs on bonds and richly valued stocks."
   },
   {
    "id": "gdpnow-q4-cut",
@@ -657,46 +933,6 @@
    "why": "A longer hiking cycle keeps short-term yields elevated, which helps cash and short bond funds but pressures stock valuations."
   },
   {
-   "id": "eu-budget-delay",
-   "h": "EU postpones long-term budget talks to late January after leaders fail to converge",
-   "s": "GlobalEye24",
-   "u": "https://globaleye24.com/news/eu-leaders-chairman-delays-budget-talks-to-late-january-4791",
-   "ts": "2026-12-10T12:56:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "The chairman of EU leaders' summits pushed negotiations on the bloc's next long-term budget out of next week's December summit to a special meeting in the second half of January. Member states remain divided over the size and priorities of the spending plan. The delay also leaves related financing, including support for Ukraine, unsettled. EU ministers separately agreed a common position on rules for electricity network charges.",
-   "pts": [
-    "Budget talks moved to second half of January",
-    "Deep splits among member states persist",
-    "Ukraine-related funding still in limbo"
-   ],
-   "why": "Prolonged EU budget gridlock adds political uncertainty for European markets and the euro."
-  },
-  {
-   "id": "crypto-quantum-pledge",
-   "h": "Coinbase, PayPal and dozens of firms sign post-quantum pledge, but no compensation promise",
-   "s": "CryptoSlate",
-   "u": "https://cryptoslate.com/coinbase-and-paypal-sign-crypto-quantum-security-pledge-that-leaves-investor-compensation-open/",
-   "ts": "2026-12-10T11:30:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "COIN",
-    "PYPL",
-    "BTC"
-   ],
-   "sum": "More than 80 organizations, including Coinbase, PayPal, Block and Ripple, signed a Blockchain Association letter committing to prepare for quantum-computing threats to crypto security. The letter follows a December 2 warning from US agencies urging faster cryptographic upgrades. It sets no binding migration deadline, minimum insurance or guarantee to reimburse customers if coins are stolen. Existing custodian insurance policies cover only a small fraction of assets held.",
-   "pts": [
-    "80+ firms sign post-quantum readiness letter",
-    "No deadline, insurance floor or reimbursement pledge",
-    "Custodian insurance far below assets held"
-   ],
-   "why": "Quantum risk has become a live factor in bitcoin's selloff, and gaps in custody protection matter for anyone holding BTC."
-  },
-  {
    "id": "birkenstock-fy27-guide",
    "h": "Birkenstock sinks about 20% premarket as fiscal 2027 sales outlook falls far short",
    "s": "GlobalEye24",
@@ -715,45 +951,6 @@
     "CEO cites heavier US discounting and a slow holiday start"
    ],
    "why": "Another consumer brand flagging a soft, discount-heavy holiday adds to signs that US discretionary spending is cooling."
-  },
-  {
-   "id": "amzn-nyc-delivery-bill",
-   "h": "Amazon warns a New York City delivery bill could add up to $5 per order",
-   "s": "GlobalEye24",
-   "u": "https://globaleye24.com/news/amazon-warns-nyc-delivery-bill-could-raise-order-costs-by-up-to-5-4776",
-   "ts": "2026-12-10T10:16:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "AMZN"
-   ],
-   "sum": "Amazon says a New York City Council proposal that would limit its control over delivery contractors could raise costs by as much as $5 per order. The company also suggested it might shift some delivery operations outside the city if the bill passes. The council is scheduled to vote next week. The fight is part of a broader push by cities to regulate gig and last-mile delivery work.",
-   "pts": [
-    "Bill targets Amazon's oversight of delivery contractors",
-    "Amazon says costs could rise up to $5 an order",
-    "Council vote expected next week"
-   ],
-   "why": "Local labor rules on last-mile delivery are a cost risk for Amazon's retail margins in its densest markets."
-  },
-  {
-   "id": "snb-decision-dec10",
-   "h": "Swiss National Bank holds at 0% but says broader inflation is emerging",
-   "s": "SWI swissinfo.ch",
-   "u": "https://www.swissinfo.ch/eng/snb-steps-up-inflation-vigilance-but-keeps-rate-at-zero-again/92518388",
-   "ts": "2026-12-10T09:46:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "VXUS",
-    "FXF"
-   ],
-   "sum": "The SNB kept its policy rate at zero for a sixth straight meeting, though a few economists had expected a hike. President Martin Schlegel said the bank sees early signs of broader inflation and is ready to act if needed. It nudged its inflation forecasts for the next two years up to 0.9%, and the franc dipped slightly.",
-   "pts": [
-    "Rate held at 0%",
-    "2027-28 inflation forecasts raised to 0.9%",
-    "Some economists now expect a hike in March"
-   ],
-   "why": "Swiss policy affects the franc and Swiss stocks, a notable slice of international funds like VXUS."
   },
   {
    "id": "tsmc-nov-sales",
@@ -776,123 +973,6 @@
     "Signals AI chip demand remains strong"
    ],
    "why": "TSMC's sales are a real-time read on AI hardware demand that underpins Nvidia's results and a large part of international and US tech funds."
-  },
-  {
-   "id": "asml-china-bill",
-   "h": "ASML warns a US bill tightening China chip-tool sales could backfire",
-   "s": "Reuters via KFGO",
-   "u": "https://kfgo.com/2026/12/10/european-shares-slip-as-fed-signals-more-hikes-tech-weighs/",
-   "ts": "2026-12-10T08:10:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "ASML",
-    "VXUS"
-   ],
-   "sum": "ASML cautioned that a bill in the US Congress that would further restrict its sales of chipmaking equipment to China could have unintended consequences. Its shares fell about 1% as European tech led sector declines. China remains a significant market for the Dutch company.",
-   "pts": [
-    "ASML shares down ~1.2%",
-    "Bill would add limits on China equipment sales"
-   ],
-   "why": "ASML is a top holding in many international funds, and export curbs affect the whole chip supply chain."
-  },
-  {
-   "id": "house-cr-march-2027",
-   "h": "Senate fails to advance funding bill 45-50 as Saturday shutdown deadline nears",
-   "s": "GlobalEye24",
-   "u": "https://globaleye24.com/news/senate-fails-to-advance-funding-bill-as-shutdown-looms-4751",
-   "ts": "2026-12-10T07:17:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "SPY",
-    "TLT"
-   ],
-   "sum": "The Senate fell short in a 45-50 vote to advance its own government funding package, deepening a standoff ahead of the Saturday, December 12 deadline. The House had already passed a stopgap measure 344-74 that would keep agencies open through March 19, 2027. Disputes over surveillance law and Navy funding are among the sticking points. Without a deal, the government faces another partial shutdown.",
-   "pts": [
-    "Senate package fails 45-50",
-    "House stopgap runs to March 19, 2027",
-    "Funding expires Saturday, Dec 12"
-   ],
-   "why": "A shutdown could delay economic data releases and add short-term volatility to Treasuries and stocks."
-  },
-  {
-   "id": "lummis-hold-act",
-   "h": "Sen. Lummis proposes HOLD Act requiring bitcoin ETFs to keep forked coins for 180 days",
-   "s": "GlobalEye24",
-   "u": "https://globaleye24.com/news/lummis-introduces-hold-act-for-bitcoin-etfs-4758",
-   "ts": "2026-12-10T07:17:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "IBIT"
-   ],
-   "sum": "Senator Cynthia Lummis introduced a bill that would require bitcoin ETFs to hold any new coins created by a network fork for at least 180 days. Backers say it would stop funds such as BlackRock's IBIT from unilaterally abandoning forked assets on behalf of shareholders. The bill's chances in Congress are unclear. Bitcoin trades near $48,500, down about 37% over three months.",
-   "pts": [
-    "ETFs must keep forked coins for 180+ days",
-    "Aimed at funds like IBIT",
-    "Passage uncertain"
-   ],
-   "why": "Rules on how ETFs treat forks affect what bitcoin fund holders actually own during a chain split."
-  },
-  {
-   "id": "germany-cpi-nov",
-   "h": "German inflation eases to 2.7% in November",
-   "s": "Reuters via KFGO",
-   "u": "https://kfgo.com/2026/12/10/european-shares-slip-as-fed-signals-more-hikes-tech-weighs/",
-   "ts": "2026-12-10T07:00:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "VXUS",
-    "EWG"
-   ],
-   "sum": "Germany's annual inflation rate cooled to 2.7% in November, according to the national statistics office. The reading comes ahead of an ECB meeting next week where a rate hike is widely expected. Easing price pressure could temper how aggressively the ECB tightens.",
-   "pts": [
-    "German CPI 2.7% in November",
-    "ECB meets next week"
-   ],
-   "why": "European rate expectations affect euro-area stocks and bonds held in international funds like VXUS."
-  },
-  {
-   "id": "us-imports-taiwan-china",
-   "h": "US now buys more goods from Taiwan than from China, trade data show",
-   "s": "GlobalEye24",
-   "u": "https://globaleye24.com/news/us-now-imports-more-from-taiwan-than-china-4742",
-   "ts": "2026-12-10T05:16:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "TSM",
-    "FXI"
-   ],
-   "sum": "Over the past 12 months the US imported about $293 billion of goods from Taiwan, edging past the roughly $290 billion brought in from China. A decade ago, imports from China were nearly 12 times those from Taiwan. The shift reflects tariffs and supply-chain moves away from China as well as surging shipments of AI servers and chips from Taiwan. It underscores how concentrated US tech supply has become on the island.",
-   "pts": [
-    "Taiwan ~$293B vs China ~$290B over 12 months",
-    "China was ~12x Taiwan in 2015",
-    "AI hardware and tariffs drive the shift"
-   ],
-   "why": "Heavier reliance on Taiwan raises the stakes of any cross-strait tension for chip stocks and global equity funds."
-  },
-  {
-   "id": "hk-crypto-tax-exempt",
-   "h": "Hong Kong extends fund tax exemptions to crypto investment profits",
-   "s": "GlobalEye24",
-   "u": "https://globaleye24.com/news/hong-kong-extends-tax-exemptions-to-crypto-profits-4741",
-   "ts": "2026-12-10T05:16:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC"
-   ],
-   "sum": "Hong Kong's legislature passed a bill that extends existing tax breaks for private funds and family offices to qualifying profits from crypto investments. The change applies starting with the 2025/26 tax year. It is part of the city's push to attract digital-asset managers and compete with Singapore and Dubai. No revenue estimates were given.",
-   "pts": [
-    "Exemption covers qualifying crypto gains for funds",
-    "Applies from 2025/26 tax year",
-    "Part of Hong Kong's crypto-hub push"
-   ],
-   "why": "Friendlier rules in Asian financial centers can broaden institutional demand for bitcoin over time."
   },
   {
    "id": "us-futures-dec10",
@@ -1021,26 +1101,6 @@
    "why": "Direct hit to the BTC position, and a sign risk appetite is still fragile."
   },
   {
-   "id": "treasuries-dec10",
-   "h": "Treasuries extend gains in Asia: 10-year yield slips to about 4.93%",
-   "s": "Bloomberg via SWI swissinfo.ch",
-   "u": "https://www.swissinfo.ch/eng/us-stock-futures-decline,-treasuries-extend-gains:-markets-wrap/92516573",
-   "ts": "2026-12-10T02:20:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "TLT",
-    "BND",
-    "IEF"
-   ],
-   "sum": "US government bonds kept rallying in Asian trading, with the 10-year yield down another 2 basis points to around 4.93% after a 7-point drop on Wednesday. Japanese and Australian 10-year yields also eased. The move reflects some relief that the Fed's outlook was not more aggressive, though the CPI report could reverse it quickly.",
-   "pts": [
-    "10-year near 4.93%, down about 9bp in two sessions",
-    "Global yields eased in sympathy"
-   ],
-   "why": "Lower yields lift bond fund prices and ease pressure on stock valuations."
-  },
-  {
    "id": "korea-stabilization-fund-dec10",
    "h": "South Korea readies stock stabilization fund as Kospi's post-Fed rally fades",
    "s": "investingLive",
@@ -1145,25 +1205,6 @@
    "why": "Less forward guidance could make Treasury yields and bond funds more volatile around each economic report."
   },
   {
-   "id": "prince-group-btc-value",
-   "h": "US-seized Prince Group bitcoin now worth about $6.4B, down from a $15B valuation",
-   "s": "CryptoSlate",
-   "u": "https://cryptoslate.com/why-the-us-cannot-simply-sell-6-4-billion-in-seized-bitcoin-to-protect-scam-victims/",
-   "ts": "2026-12-10T00:40:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC"
-   ],
-   "sum": "The 127,271 bitcoin seized by US prosecutors in the Prince Group fraud case are worth roughly $6.4 billion at current prices, about $8.6 billion below the Justice Department's valuation in October 2025. Every $1,000 move in bitcoin changes the stash's value by about $127 million. Federal practice generally keeps seized crypto in kind until forfeiture is final, and appeals are still pending. That means the government cannot quickly sell to lock in value for scam victims.",
-   "pts": [
-    "127,271 BTC worth ~$6.4B",
-    "~$8.6B below the 2025 DOJ valuation",
-    "Coins held in kind pending forfeiture appeals"
-   ],
-   "why": "Large government-held bitcoin stockpiles are a potential future supply overhang if they are eventually sold."
-  },
-  {
    "id": "msft-drops-dec9",
    "h": "Microsoft closes down about 4.7%, erasing roughly $135B in value on EU cloud rules and AI doubts",
    "s": "Financial News",
@@ -1206,26 +1247,6 @@
    "why": "A more hawkish BoJ could lift the yen and Japanese yields, affecting Japanese stocks in VXUS and global bond flows."
   },
   {
-   "id": "hkma-hike-dec10",
-   "h": "Hong Kong lifts its base rate to 4.50% in step with the Fed",
-   "s": "investingLive",
-   "u": "https://investinglive.com/central-banks/why-hong-kong-just-hiked-to-4-50-5-things-traders-need-to-know-about-the-hkd-peg/",
-   "ts": "2026-12-09T23:48:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "EWH",
-    "VXUS"
-   ],
-   "sum": "The Hong Kong Monetary Authority raised its base rate a quarter point to 4.50%, mirroring the Fed under its currency peg formula, which sets the rate 50 basis points above the low end of the US range. It is the city's second hike this year. Most new mortgages are priced off interbank HIBOR rates rather than the base rate, so banks' prime-rate decisions are the next thing to watch. Two more Fed hikes in 2027 would take Hong Kong's base rate to 5%.",
-   "pts": [
-    "Base rate 4.50%, second hike this year",
-    "Moves automatically with the Fed",
-    "Watch bank prime rates and HIBOR"
-   ],
-   "why": "Higher Hong Kong borrowing costs weigh on its property and bank stocks, part of the Asia exposure in VXUS."
-  },
-  {
    "id": "barclays-fed-march-hike",
    "h": "Barclays now sees Fed hikes in both January and March, then a long hold",
    "s": "piQ Markets",
@@ -1245,25 +1266,6 @@
     "Big banks split between one and two more hikes"
    ],
    "why": "A longer hiking path keeps short-term yields high, pressuring bond fund prices but lifting their income."
-  },
-  {
-   "id": "digital-euro-deal",
-   "h": "EU lawmakers and governments agree legal framework for a digital euro",
-   "s": "GlobalEye24",
-   "u": "https://globaleye24.com/news/eu-agrees-legal-framework-for-the-digital-euro-4706",
-   "ts": "2026-12-09T23:16:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "The European Parliament and EU member states reached a deal on the legal framework for a digital euro, covering holding limits, privacy safeguards and protections for cash. A pilot is expected in 2027, and the European Central Bank will decide whether and when to issue it. Reports differ on the per-person holding cap, with a figure of 3,000 euros mentioned but not confirmed. Merchants would have about 18 months to start accepting it.",
-   "pts": [
-    "Framework sets holding limits and cash safeguards",
-    "Pilot expected in 2027; ECB decides on issuance",
-    "Holding cap still to be finalized"
-   ],
-   "why": "A central-bank digital currency could reshape European payments and bank deposits over time, a slow-moving factor for European bank stocks."
   },
   {
    "id": "china-car-ban-house",
