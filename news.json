@@ -1,35 +1,57 @@
 {
- "updated": "2026-12-11T20:43:32Z",
+ "updated": "2026-12-11T23:39:37Z",
  "items": [
   {
-   "id": "us-stocks-midday-dec11",
-   "h": "Stocks rebound Friday: Nasdaq up about 1.1%, S&P 500 near 7,100 as oil slump helps",
-   "s": "Reuters via Korea Times",
-   "u": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery",
-   "ts": "2026-12-11T17:34:00Z",
+   "id": "weekly-loss-dec11",
+   "h": "Rough week: S&P 500 falls 3.2%, Dow 3.5% and Nasdaq 2.5% despite Friday bounce",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
+   "ts": "2026-12-11T21:13:00Z",
    "imp": "m",
    "cat": "Markets",
    "rel": [
-    "VTI",
-    "QQQ",
     "SPY",
-    "NVDA",
-    "AMZN"
+    "QQQ",
+    "DIA",
+    "VTI"
    ],
-   "sum": "US stocks bounced back by late morning Friday after Thursday's roughly 3% drop across the major indexes. Around noon New York time the S&P 500 was up about 0.7% near 7,098, the Nasdaq Composite gained about 1.1% and the Dow rose roughly half a percent. A sharp fall in crude prices eased inflation worries and lifted travel stocks and chipmakers, while energy shares lagged. The three indexes were still on track for a weekly loss of more than 3% heading into the session.",
+   "sum": "Even with Friday's chip-led rebound, all three major US indexes posted sizable weekly losses. The S&P 500 lost about 3.2% for the week, the Dow about 3.5% and the Nasdaq about 2.5%. The selling was driven by the Fed's rate hike and signals of more to come, sticky inflation data and growing doubts about financing for AI data centers.",
    "pts": [
-    "S&P 500 about +0.7%, Nasdaq about +1.1% near midday",
-    "Cheaper oil seen as a plus for the economy",
-    "Indexes still down over 3% on the week before Friday"
+    "S&P 500 down about 3.2% on the week",
+    "Dow -3.5%, Nasdaq -2.5%",
+    "Hawkish Fed and AI-financing fears drove losses"
    ],
-   "why": "A partial rebound after a steep rout helps broad funds like VTI, but the week remains sharply negative and volatility is high."
+   "why": "A 3% weekly drop is a meaningful hit to US stock funds and shows how rate-hike fears and AI doubts are now driving the market together."
+  },
+  {
+   "id": "chip-rebound-dec11",
+   "h": "Chips lead rebound: Broadcom jumps 8.7%, Micron 6.6%, semiconductor index up 4.2%",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
+   "ts": "2026-12-11T21:10:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "AVGO",
+    "MU",
+    "AMD",
+    "NVDA",
+    "SOXX"
+   ],
+   "sum": "Semiconductor stocks led Friday's recovery after Thursday's steep selloff. Broadcom closed up about 8.7% and Micron about 6.6%, and the chip index rose roughly 4.2%. Nvidia gained about 1.9% and Meta nearly 6%, though AI-cloud names like CoreWeave fell about 7%.",
+   "pts": [
+    "AVGO +8.7%, MU +6.6%",
+    "Semiconductor index +4.2%",
+    "NVDA +1.9%, CRWV -7.2%"
+   ],
+   "why": "NVDA holders saw little of the chip rebound, a sign investors are separating chipmakers from AI-infrastructure credit worries."
   },
   {
    "id": "airlines-rally-dec11",
-   "h": "United and Southwest jump over 10%, Delta up 8% as jet fuel costs tumble",
-   "s": "Reuters via Korea Times",
-   "u": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery",
-   "ts": "2026-12-11T17:34:00Z",
+   "h": "Airlines soar as jet fuel tumbles: United, Alaska and American up 9%-12%",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
+   "ts": "2026-12-11T21:08:00Z",
    "imp": "l",
    "cat": "Business",
    "rel": [
@@ -38,13 +60,327 @@
     "DAL",
     "CCL"
    ],
-   "sum": "Airline stocks were among Friday's biggest gainers as crude oil dropped to its lowest level since August. United Airlines and Southwest each climbed more than 10% and Delta rose around 8%, while cruise operators also moved higher. Fuel is one of the largest costs for carriers, so a falling oil price can quickly improve their profit outlook.",
+   "sum": "US airline stocks posted big gains as oil fell to its lowest since August. United closed up about 10.8%, Alaska Air about 11.5% and American about 9.3%, with Delta and Southwest also sharply higher. Fuel is one of the largest costs for carriers, so lower crude quickly improves earnings expectations.",
    "pts": [
-    "UAL and LUV up more than 10%",
-    "Delta about +8%; cruise lines also higher",
-    "Oil at lowest since August"
+    "UAL +10.8%, ALK +11.5%, AAL +9.3%",
+    "Driven by oil's slide to a four-month low"
    ],
    "why": "Lower fuel costs shift profits from energy producers to transport and consumer names held across broad index funds."
+  },
+  {
+   "id": "energy-stocks-slide-dec11",
+   "h": "Energy sector sinks 4.9%; APA and Halliburton fall about 8%",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
+   "ts": "2026-12-11T21:07:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "XOM",
+    "CVX",
+    "COP",
+    "XLE"
+   ],
+   "sum": "Energy was the worst S&P 500 sector Friday, falling about 4.9% as crude plunged. APA dropped about 8.3% and Halliburton about 8%, while Exxon and Chevron also lost around 5%. Easing Middle East risk after Israel's leadership change and a House vote limiting the Iran campaign drained the oil risk premium.",
+   "pts": [
+    "Energy sector -4.9%",
+    "APA -8.3%, HAL -8%",
+    "XOM and CVX down about 5%"
+   ],
+   "why": "Energy is a meaningful slice of VTI and VXUS, so a sector-wide drop weighs on broad index returns even as cheaper fuel helps consumers."
+  },
+  {
+   "id": "dell-nvidia-server-shift",
+   "h": "Dell closes down about 9% on Nvidia AI-server shift; CoreWeave falls 7%",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
+   "ts": "2026-12-11T21:06:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "DELL",
+    "NVDA",
+    "CRWV",
+    "NBIS",
+    "IREN"
+   ],
+   "sum": "Dell shares fell 7% to 8% on reports that Nvidia plans to overhaul how it supplies AI servers to regional cloud providers, potentially cutting out middlemen. AI cloud operators CoreWeave, Nebius and IREN each lost around 5% to 6% amid ongoing worries about AI financing. Nvidia itself was higher on the day.",
+   "pts": [
+    "Dell down about 7%-8%",
+    "CoreWeave, Nebius and IREN down roughly 5%-6%",
+    "Nvidia shares rose"
+   ],
+   "why": "Suggests Nvidia is tightening control of its AI supply chain, a plus for NVDA holders but a risk for server makers and AI infrastructure lenders."
+  },
+  {
+   "id": "us-stocks-close-dec11",
+   "h": "Nasdaq closes up 1.1% as chips rebound; S&P 500 ends up 0.3% at 7,066, Dow dips 0.3%",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
+   "ts": "2026-12-11T21:05:00Z",
+   "imp": "h",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "QQQ",
+    "DIA",
+    "VTI",
+    "NVDA",
+    "AVGO"
+   ],
+   "sum": "Stocks finished Friday mixed after giving back much of a stronger midday advance. The Nasdaq gained about 1.1% to near 23,588 and the S&P 500 added 0.3% to about 7,066, while the Dow slipped 0.3% to roughly 48,994. Chipmakers and airlines led on a sharp drop in crude, but energy shares and AI-infrastructure lenders and builders lagged.",
+   "pts": [
+    "S&P 500 rose about 0.3% to 7,066",
+    "Nasdaq +1.1%; Dow -0.3% to about 48,994",
+    "Semiconductor index climbed about 4.2%"
+   ],
+   "why": "A partial bounce after Thursday's near-3% drop keeps broad funds like VTI just shy of correction territory heading into next week."
+  },
+  {
+   "id": "gme-atm-600m",
+   "h": "GameStop plunges about 18% after plan to sell up to 600 million shares",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
+   "ts": "2026-12-11T21:04:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "GME",
+    "EBAY"
+   ],
+   "sum": "GameStop shares fell roughly 9% to 12% Friday after the company filed to sell up to 600 million new shares through an at-the-market program. That is more than its roughly 505 million shares outstanding. Proceeds may partly fund its eBay deal.",
+   "pts": [
+    "Up to 600 million new shares via Jefferies",
+    "Exceeds current share count",
+    "Funding tied partly to eBay deal"
+   ],
+   "why": "Massive dilution is a direct hit for GME holders; limited broad-market impact."
+  },
+  {
+   "id": "pfg-outage-401k",
+   "h": "Principal Financial falls about 9% as cyber outage disrupting 401(k)s drags on",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
+   "ts": "2026-12-11T21:03:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "PFG",
+    "AXP"
+   ],
+   "sum": "Principal Financial's web outage stretched into a ninth day, and several employers including American Express declared blackout periods for their 401(k) plans. Principal shares fell about 5%.",
+   "pts": [
+    "Outage in its ninth day",
+    "Employers declaring 401(k) blackouts",
+    "Shares down about 5%"
+   ],
+   "why": "If you hold a 401(k) administered by Principal, trades and changes may be temporarily frozen."
+  },
+  {
+   "id": "vix-eases-dec11",
+   "h": "VIX fear gauge closes down 11% near 23 as stocks steady",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
+   "ts": "2026-12-11T21:02:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "VIX",
+    "SPY"
+   ],
+   "sum": "Wall Street's volatility index eased about 11% to around 23.4 by midday Friday, after jumping above 26 during Thursday's selloff. Nine of the 11 S&P 500 sectors were higher, with communication services and consumer discretionary leading and energy the clear laggard.",
+   "pts": [
+    "VIX near 23.4, down about 11%",
+    "Nine of 11 sectors up at midday",
+    "Energy sector down about 4%"
+   ],
+   "why": "Calmer volatility helps, but a VIX above 20 still signals elevated risk for stock funds."
+  },
+  {
+   "id": "oil-falls-dec11",
+   "h": "Oil plunges about 6%: WTI settles near $77, Brent near $85, lowest since August",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
+   "ts": "2026-12-11T20:30:00Z",
+   "imp": "h",
+   "cat": "Commodities",
+   "rel": [
+    "CL=F",
+    "BZ=F",
+    "XLE"
+   ],
+   "sum": "Crude prices fell sharply Friday, with US benchmark WTI down about 6% to near $77 a barrel and Brent around $85. That is the lowest level since August. Traders cut the war risk premium after Israel installed a new prime minister and the US House voted to restrict military action against Iran.",
+   "pts": [
+    "WTI about -6% to near $77",
+    "Brent near $85",
+    "Iran war risk premium fading"
+   ],
+   "why": "Sharply lower oil eases inflation pressure that has pushed the Fed to hike, which helps bond funds, but hurts energy holdings inside broad stock funds."
+  },
+  {
+   "id": "lululemon-tariff-refund",
+   "h": "Lululemon beats on profit, but much of it came from tariff refunds and its outlook disappoints",
+   "s": "Yahoo Finance (Investing.com)",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/week-earnings-ai-infrastructure-wins-210615811.html",
+   "ts": "2026-12-11T20:30:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "LULU"
+   ],
+   "sum": "Lululemon reported quarterly earnings of $1.74 a share, well above the roughly $1.00 Wall Street expected. However, about $0.56 of that came from one-time tariff refunds. Its fourth-quarter profit guidance of $3.26 to $3.48 a share fell well short of the roughly $4.13 analysts had modeled.",
+   "pts": [
+    "EPS $1.74 vs about $1.00 expected",
+    "About $0.56 from tariff refunds",
+    "Q4 EPS guide far below consensus"
+   ],
+   "why": "Weak holiday-quarter guidance from a big consumer brand adds to signs that discretionary spending is cooling."
+  },
+  {
+   "id": "adobe-fy27-outlook",
+   "h": "Adobe slides about 5% this week after fiscal 2027 outlook comes in below estimates",
+   "s": "Yahoo Finance (Investing.com)",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/week-earnings-ai-infrastructure-wins-210615811.html",
+   "ts": "2026-12-11T20:25:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "ADBE"
+   ],
+   "sum": "Adobe's forecast for fiscal 2027 landed roughly 4% below what analysts expected, adding to worries that AI tools are pressuring traditional software businesses. The shares fell about 5.4% over the week. Software was one of several groups where guidance disappointed this earnings week, while AI hardware suppliers mostly beat.",
+   "pts": [
+    "FY27 outlook about 4% below consensus",
+    "Stock down about 5.4% for the week"
+   ],
+   "why": "Soft software guidance shows AI is splitting tech into winners and losers, which matters for growth funds like FACGX."
+  },
+  {
+   "id": "synopsys-beat",
+   "h": "Synopsys tops profit forecasts with $4.42 a share on $2.61 billion in revenue",
+   "s": "Yahoo Finance (Investing.com)",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/week-earnings-ai-infrastructure-wins-210615811.html",
+   "ts": "2026-12-11T20:20:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "SNPS",
+    "NVDA"
+   ],
+   "sum": "Chip-design software maker Synopsys reported quarterly earnings of $4.42 per share, ahead of the roughly $4.12 analysts expected. Revenue came to about $2.61 billion. The results fit a broader pattern this week of AI-infrastructure suppliers beating expectations.",
+   "pts": [
+    "EPS $4.42 vs about $4.12 expected",
+    "Revenue about $2.61B"
+   ],
+   "why": "Steady demand for chip-design tools suggests the AI chip pipeline behind Nvidia and Broadcom remains busy."
+  },
+  {
+   "id": "ledger-taproot-warning",
+   "h": "Ledger urges some bitcoin users to move funds sent from Taproot addresses on older app versions",
+   "s": "The Crypto Basic",
+   "u": "https://thecryptobasic.com/2026/12/11/tcb-daily-edition-what-happened-in-crypto-on-december-11-2026/",
+   "ts": "2026-12-11T18:36:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC"
+   ],
+   "sum": "Hardware wallet maker Ledger advised users who sent bitcoin from Taproot addresses using older versions of its Bitcoin app to move their funds. It said fixes are also rolling out for seven other apps. The warning adds to a month of security and cryptography worries in crypto.",
+   "pts": [
+    "Affects Bitcoin app versions below 2.6.0",
+    "Fixes coming for seven more apps"
+   ],
+   "why": "Security scares can weigh on crypto sentiment and on bitcoin prices."
+  },
+  {
+   "id": "eth-dormant-premine",
+   "h": "Dormant 2015 Ethereum pre-mine wallet moves 3,000 ETH",
+   "s": "The Crypto Basic",
+   "u": "https://thecryptobasic.com/2026/12/11/tcb-daily-edition-what-happened-in-crypto-on-december-11-2026/",
+   "ts": "2026-12-11T18:30:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "ETH"
+   ],
+   "sum": "An Ethereum address from the 2015 pre-mine that had long been inactive moved 3,000 ETH across seven transactions early Friday. The owner is unknown. Moves by old wallets are watched closely because they can signal potential selling.",
+   "pts": [
+    "3,000 ETH moved in seven transfers",
+    "Wallet dates to 2015 pre-mine"
+   ],
+   "why": "Large coins from early holders reaching the market can add pressure to already weak crypto prices."
+  },
+  {
+   "id": "zcash-nu8-testnet",
+   "h": "Zcash activates NU8 upgrade on its public testnet",
+   "s": "The Crypto Basic",
+   "u": "https://thecryptobasic.com/2026/12/11/tcb-daily-edition-what-happened-in-crypto-on-december-11-2026/",
+   "ts": "2026-12-11T18:20:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "ZEC"
+   ],
+   "sum": "Zcash activated its NU8 network upgrade on the public testnet at block 4,726,000. A date for the mainnet launch has not yet been set. Testnet activation is a standard step before a live network change.",
+   "pts": [
+    "NU8 live on testnet",
+    "Mainnet date not set"
+   ],
+   "why": "A minor crypto item with little direct impact on bitcoin or broad funds."
+  },
+  {
+   "id": "coinbase-mog-delist",
+   "h": "Coinbase to end trading of the MOG token on Jan. 11",
+   "s": "The Crypto Basic",
+   "u": "https://thecryptobasic.com/2026/12/11/tcb-daily-edition-what-happened-in-crypto-on-december-11-2026/",
+   "ts": "2026-12-11T18:10:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "COIN"
+   ],
+   "sum": "Coinbase plans to halt trading in the MOG memecoin around 2 p.m. ET on January 11, 2027. Delistings typically pressure a token's price and liquidity. The move is part of routine reviews of listed assets.",
+   "pts": [
+    "MOG trading ends Jan. 11, 2027"
+   ],
+   "why": "A small crypto story that mainly matters for memecoin holders."
+  },
+  {
+   "id": "senate-cr-test-vote",
+   "h": "Senate advances House stopgap 85-14, setting up vote to fund government to March 19",
+   "s": "ABC News",
+   "u": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
+   "ts": "2026-12-11T18:09:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [],
+   "sum": "The Senate cleared a key procedural hurdle on the House-passed stopgap spending bill by an 85-14 margin, well above the 60 votes needed. The measure would keep the government funded through March 19 after Senate leaders dropped a plan to attach the defense policy bill, a farm bill and other items. Timing of final passage was still being negotiated against Friday's midnight deadline, with a short lapse possible if the vote slipped to Saturday.",
+   "pts": [
+    "Test vote passed 85-14",
+    "Funds government through March 19",
+    "Final vote timing tied to midnight deadline"
+   ],
+   "why": "Avoiding another shutdown removes a source of data delays and economic drag that would have weighed on stocks and complicated the Fed's outlook."
+  },
+  {
+   "id": "btc-below-47k-dec11",
+   "h": "Bitcoin dips below $46,000 as week's losses top 8% after Fed hike",
+   "s": "Bitcoin.com News",
+   "u": "https://news.bitcoin.com/market-updates/bitcoin-price-drops-below-46k-analysts-warn-another-move-lower/",
+   "ts": "2026-12-11T17:57:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "ETH",
+    "MSTR"
+   ],
+   "sum": "Bitcoin slipped under $46,000 on Friday, touching about $45,620, and was down more than 8% over seven days following the Fed's rate hike and a sticky inflation report. Liquidations of bitcoin positions reached roughly $155 million in a day, mostly longs. Analysts said the price needs to recover about $47,000 to ease selling pressure.",
+   "pts": [
+    "Intraday low near $45,620",
+    "Down more than 8% in a week",
+    "About $155M of BTC liquidations in 24h"
+   ],
+   "why": "BTC holders face continued pressure as higher rates and risk-off sentiment weigh on crypto."
   },
   {
    "id": "amazon-gains-dec11",
@@ -67,24 +403,44 @@
    "why": "A modest recovery for AMZN holders after this week's AI-related tech selloff."
   },
   {
-   "id": "vix-eases-dec11",
-   "h": "Fear gauge VIX falls about 11% to near 23 as stocks recover",
-   "s": "TheStreet Pro",
-   "u": "https://pro.thestreet.com/stock-market-today/2026-12-11",
-   "ts": "2026-12-11T17:29:00Z",
-   "imp": "l",
-   "cat": "Markets",
+   "id": "europe-stocks-dec11",
+   "h": "European stocks close down 0.6% and lose 2% on the week as energy sinks",
+   "s": "Reuters via AOL",
+   "u": "https://www.aol.com/articles/european-shares-head-weekly-loss-083043000.html",
+   "ts": "2026-12-11T17:21:00Z",
+   "imp": "m",
+   "cat": "World",
    "rel": [
-    "VIX",
-    "SPY"
+    "VGK",
+    "ASML",
+    "VXUS"
    ],
-   "sum": "Wall Street's volatility index eased about 11% to around 23.4 by midday Friday, after jumping above 26 during Thursday's selloff. Nine of the 11 S&P 500 sectors were higher, with communication services and consumer discretionary leading and energy the clear laggard.",
+   "sum": "The STOXX 600 ended Friday down about 0.6% near 643.7 after being off more than 2% early, and lost roughly 2% for the week. Energy fell over 4% as oil hit a four-month low, while banks dropped about 2%. Germany's DAX lost about 1.3% and the FTSE 100 about 0.8%.",
    "pts": [
-    "VIX near 23.4, down about 11%",
-    "Nine of 11 sectors up at midday",
-    "Energy sector down about 4%"
+    "STOXX 600 -0.6%, -2% for week",
+    "Energy -4.3%, banks -2.1%",
+    "DAX -1.3%, FTSE 100 -0.8%"
    ],
-   "why": "Calmer volatility helps, but a VIX above 20 still signals elevated risk for stock funds."
+   "why": "European weakness weighs on international funds like VXUS."
+  },
+  {
+   "id": "ecb-hike-expected",
+   "h": "ECB expected to raise rates a quarter point next week as Fed hawkishness spreads",
+   "s": "Reuters via AOL",
+   "u": "https://www.aol.com/articles/european-shares-head-weekly-loss-083043000.html",
+   "ts": "2026-12-11T17:21:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "VXUS",
+    "FEZ"
+   ],
+   "sum": "Markets expect the European Central Bank to lift rates by 25 basis points at its meeting next week. The expectation adds to a global tightening trend after the Fed's hike this week. Higher rates in Europe were among the factors behind this week's 2% drop in European shares.",
+   "pts": [
+    "ECB seen hiking 25 basis points next week",
+    "Follows the Fed's Dec. 9 hike"
+   ],
+   "why": "A European hike would affect international funds like VXUS and global bond returns."
   },
   {
    "id": "alphabet-piper-trim",
@@ -107,27 +463,60 @@
    "why": "Alphabet is a top holding in VTI and growth funds, so its lag trims the broader tech recovery."
   },
   {
-   "id": "chip-rebound-dec11",
-   "h": "Chip stocks lead rebound: Broadcom and Micron climb over 6%, semiconductor index up about 3.5%",
-   "s": "Reuters via Korea Times",
-   "u": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery",
-   "ts": "2026-12-11T17:00:00Z",
-   "imp": "m",
-   "cat": "Tech",
+   "id": "europe-banks-slide-dec11",
+   "h": "European bank stocks drop 2.1%; Eurobank and Standard Chartered lead losses",
+   "s": "Reuters via AOL",
+   "u": "https://www.aol.com/articles/european-shares-head-weekly-loss-083043000.html",
+   "ts": "2026-12-11T16:45:00Z",
+   "imp": "l",
+   "cat": "Markets",
    "rel": [
-    "AVGO",
-    "MU",
-    "AMD",
-    "NVDA",
-    "SOXX"
+    "VXUS",
+    "EUFN"
    ],
-   "sum": "Semiconductor shares bounced Friday after Thursday's AI-driven selloff. Broadcom and Micron each gained more than 6%, AMD added close to 3% and the Philadelphia semiconductor index rose roughly 3.5% to 4% by midday. Nvidia lagged with only a small gain after its steep drop a day earlier, while AI cloud providers such as CoreWeave, IREN and Nebius kept falling.",
+   "sum": "Europe's banking index fell about 2.1% on Friday as worries about rate hikes and AI-related lending risks hit financials. Eurobank dropped around 4.2% and Standard Chartered about 3.1%. Banks were the second-worst sector after energy.",
    "pts": [
-    "AVGO and MU up over 6%",
-    "Chip index up roughly 3.5%-4%",
-    "Nvidia barely higher; neoclouds still down 6%-9%"
+    "Bank index -2.1%",
+    "Eurobank -4.2%, StanChart -3.1%"
    ],
-   "why": "NVDA holders saw little of the chip rebound, a sign investors are separating chipmakers from AI-infrastructure credit worries."
+   "why": "Banks are a large weight in European indexes, so their weakness drags on international funds like VXUS."
+  },
+  {
+   "id": "europe-airlines-rally-dec11",
+   "h": "European airlines take off on cheaper oil: Lufthansa up 7%, Wizz Air and Air France-KLM up about 7-8%",
+   "s": "MLQ.ai",
+   "u": "https://mlq.ai/news/european-stocks-fall-07-and-post-a-2-weekly-loss-as-bp-and-shell-sink/",
+   "ts": "2026-12-11T16:40:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "VXUS"
+   ],
+   "sum": "Airlines were Europe's standout winners Friday as crude fell to its lowest since August. Lufthansa gained about 7.3% and Ryanair about 4.5%, while Wizz Air and Air France-KLM rose roughly 7-8%. Lower jet fuel costs directly improve airline profit outlooks.",
+   "pts": [
+    "Lufthansa +7.3%, Ryanair +4.5%",
+    "Wizz Air about +7.9%, Air France-KLM +7%"
+   ],
+   "why": "The oil slump creates clear winners and losers inside international stock funds."
+  },
+  {
+   "id": "uk-gilts-ease-dec11",
+   "h": "UK 10-year gilt yield eases to about 5.03% as UK economy stalls",
+   "s": "MLQ.ai",
+   "u": "https://mlq.ai/news/european-stocks-fall-07-and-post-a-2-weekly-loss-as-bp-and-shell-sink/",
+   "ts": "2026-12-11T16:35:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "BND",
+    "BNDX"
+   ],
+   "sum": "The UK 10-year gilt yield fell about 7 basis points to roughly 5.03% after data showed zero growth in October. Germany's 10-year Bund yield sat near 3.12%. The FTSE 100 lost close to 0.9%.",
+   "pts": [
+    "Gilt yield down about 7 bp to 5.03%",
+    "Bund 10-year near 3.12%"
+   ],
+   "why": "Easing European yields help international bond funds, though UK growth is clearly weakening."
   },
   {
    "id": "meta-micron-lead-tech",
@@ -191,26 +580,6 @@
    "why": "Shows how high-growth stocks are being punished on any guidance wobble in a risk-off market."
   },
   {
-   "id": "gme-atm-600m",
-   "h": "GameStop drops about 10% after plan to sell up to 600 million shares",
-   "s": "SEC filing",
-   "u": "https://www.sec.gov/Archives/edgar/data/1326380/000119312526493260/d86160d8k.htm",
-   "ts": "2026-12-11T16:02:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "GME",
-    "EBAY"
-   ],
-   "sum": "GameStop shares fell roughly 9% to 12% Friday after the company filed to sell up to 600 million new shares through an at-the-market program. That is more than its roughly 505 million shares outstanding. Proceeds may partly fund its eBay deal.",
-   "pts": [
-    "Up to 600 million new shares via Jefferies",
-    "Exceeds current share count",
-    "Funding tied partly to eBay deal"
-   ],
-   "why": "Massive dilution is a direct hit for GME holders; limited broad-market impact."
-  },
-  {
    "id": "rh-q3-miss",
    "h": "RH falls about 14% after earnings miss, trimmed outlook and downgrades",
    "s": "StockTitan",
@@ -246,49 +615,6 @@
     "Shares up roughly 10%"
    ],
    "why": "Minor for diversified health funds like PRHCX, though it reflects ongoing FDA timeline shifts."
-  },
-  {
-   "id": "oil-falls-dec11",
-   "h": "Oil sinks about 6% to lowest since August as Iran war risk premium fades",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026",
-   "ts": "2026-12-11T15:52:00Z",
-   "imp": "h",
-   "cat": "Commodities",
-   "rel": [
-    "CL=F",
-    "BZ=F",
-    "XLE"
-   ],
-   "sum": "Crude extended its slide through US morning trading, with Brent down roughly 6% near $85 a barrel and WTI down close to 7% near $76. Traders cited the House vote to curb the Iran campaign and Israel's leadership change as reasons the war premium is draining out. US crude is at its lowest level since August.",
-   "pts": [
-    "Brent about $84.8, WTI about $76 mid-morning",
-    "Lowest US crude price since early August",
-    "Energy is the worst S&P sector on the day"
-   ],
-   "why": "Sharply lower oil eases inflation pressure that has pushed the Fed to hike, which helps bond funds, but hurts energy holdings inside broad stock funds."
-  },
-  {
-   "id": "energy-stocks-slide-dec11",
-   "h": "Energy stocks lead losses: Exxon, Chevron and ConocoPhillips fall about 5%",
-   "s": "EverHint",
-   "u": "https://www.everhint.com/stock-market-news-december-11-2026-morning-update-last-9-hours-pacific-time/",
-   "ts": "2026-12-11T15:30:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "XOM",
-    "CVX",
-    "COP",
-    "XLE"
-   ],
-   "sum": "The energy sector fund fell about 4.5% as crude tumbled, making it the weakest group in the S&P 500. Exxon Mobil dropped close to 5%, Chevron about 4.5% and ConocoPhillips about 5%. Oilfield service names and refiners also lost ground.",
-   "pts": [
-    "Energy sector fund down roughly 4.5%",
-    "Majors and drillers both hit",
-    "Refiners also lower"
-   ],
-   "why": "Energy is a meaningful slice of VTI and VXUS, so a sector-wide drop weighs on broad index returns even as cheaper fuel helps consumers."
   },
   {
    "id": "cta-selling-wells",
@@ -365,29 +691,6 @@
     "TRV cut to Underweight"
    ],
    "why": "A minor rating change for a large-cap insurer in US index funds."
-  },
-  {
-   "id": "dell-nvidia-server-shift",
-   "h": "Dell slides 7%-8% on Nvidia AI-server shift; neoclouds drop about 6%",
-   "s": "Investrade",
-   "u": "https://investrade.com/mid-morning-look-december-11-2026/",
-   "ts": "2026-12-11T15:15:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "DELL",
-    "NVDA",
-    "CRWV",
-    "NBIS",
-    "IREN"
-   ],
-   "sum": "Dell shares fell 7% to 8% on reports that Nvidia plans to overhaul how it supplies AI servers to regional cloud providers, potentially cutting out middlemen. AI cloud operators CoreWeave, Nebius and IREN each lost around 5% to 6% amid ongoing worries about AI financing. Nvidia itself was higher on the day.",
-   "pts": [
-    "Dell down about 7%-8%",
-    "CoreWeave, Nebius and IREN down roughly 5%-6%",
-    "Nvidia shares rose"
-   ],
-   "why": "Suggests Nvidia is tightening control of its AI supply chain, a plus for NVDA holders but a risk for server makers and AI infrastructure lenders."
   },
   {
    "id": "huntington-breach-claim",
@@ -488,47 +791,6 @@
     "Adds to data-center slowdown worries"
    ],
    "why": "Grid limits could slow AI infrastructure spending that drives NVDA demand and cloud growth at AMZN."
-  },
-  {
-   "id": "btc-below-47k-dec11",
-   "h": "Bitcoin slips toward $46,000 as AI stock rout weighs; ether near $1,450",
-   "s": "The Company Chronicle",
-   "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026",
-   "ts": "2026-12-11T14:00:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "ETH",
-    "MSTR"
-   ],
-   "sum": "Bitcoin traded around $46,000-$46,600 Friday, extending its slide since the Fed hike, while ether hovered near $1,450. Crypto has failed to join the modest stock rebound. Strategy (MicroStrategy) shares fell more than 3%.",
-   "pts": [
-    "Bitcoin near $46,000-$46,600",
-    "Ether near $1,450",
-    "MicroStrategy down over 3%"
-   ],
-   "why": "BTC holders face continued pressure as higher rates and risk-off sentiment weigh on crypto."
-  },
-  {
-   "id": "pfg-outage-401k",
-   "h": "Principal Financial outage hits ninth day, forcing 401(k) blackouts",
-   "s": "EverHint",
-   "u": "https://www.everhint.com/stock-market-news-december-11-2026-morning-update-last-9-hours-pacific-time/",
-   "ts": "2026-12-11T14:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "PFG",
-    "AXP"
-   ],
-   "sum": "Principal Financial's web outage stretched into a ninth day, and several employers including American Express declared blackout periods for their 401(k) plans. Principal shares fell about 5%.",
-   "pts": [
-    "Outage in its ninth day",
-    "Employers declaring 401(k) blackouts",
-    "Shares down about 5%"
-   ],
-   "why": "If you hold a 401(k) administered by Principal, trades and changes may be temporarily frozen."
   },
   {
    "id": "anthropic-ftse-russell",
@@ -674,27 +936,6 @@
    "why": "The usual year-end seasonal tailwind has reversed, a reminder that broad index funds like VTI can see sharp drawdowns even in historically strong months."
   },
   {
-   "id": "europe-stocks-dec11",
-   "h": "European stocks fall about 1.2%; chipmakers and energy lead declines",
-   "s": "EverHint",
-   "u": "https://www.everhint.com/stock-market-news-december-11-2026-morning-update-last-9-hours-pacific-time/",
-   "ts": "2026-12-11T12:00:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "VGK",
-    "ASML",
-    "VXUS"
-   ],
-   "sum": "Europe's Stoxx 600 lost about 1.2% and London's FTSE 100 about 1.1% as chip and energy stocks slid. ASML fell about 3%, Infineon about 4.6% and STMicro about 4%. BofA also downgraded German equities to Underweight.",
-   "pts": [
-    "Stoxx 600 down about 1.2%",
-    "European chipmakers down 3%-5%",
-    "BofA cut Germany to Underweight"
-   ],
-   "why": "European weakness weighs on international funds like VXUS."
-  },
-  {
    "id": "uber-lyft-robotaxi-downgrade",
    "h": "Wells Fargo cuts Uber and Lyft on robotaxi threat, starts Tesla at Equal Weight",
    "s": "EverHint",
@@ -715,6 +956,25 @@
     "Tesla initiated at Equal Weight"
    ],
    "why": "Highlights autonomous driving as a disruption risk for widely held ride-hailing stocks."
+  },
+  {
+   "id": "btc-etf-inflows-week",
+   "h": "Spot bitcoin ETFs draw about $768M this week, on track to end a six-week outflow streak",
+   "s": "FXStreet",
+   "u": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-algo-bitcoin-crypto-european-wrap-11-december-202612111114",
+   "ts": "2026-12-11T11:14:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT"
+   ],
+   "sum": "US spot bitcoin ETFs took in roughly $768 million in net inflows through Thursday. That puts them on course for their first weekly inflow in about six weeks, even as bitcoin itself trades in the mid-$46,000s. Ether hovered just under $1,450.",
+   "pts": [
+    "About $768M net inflows through Thursday",
+    "Would snap a six-week outflow run"
+   ],
+   "why": "Fresh ETF buying is a sign some institutional demand is returning to bitcoin despite weak prices."
   },
   {
    "id": "gold-rebound-dec11",
@@ -1305,203 +1565,6 @@
    "why": "Weak demand at long-bond auctions can push yields higher, hurting bond fund prices."
   },
   {
-   "id": "caterpillar-nscale-hit",
-   "h": "Caterpillar slides 6%-7% after Nscale pauses the AI campus it was powering",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-shares-slide-nearly-6-170900089.html",
-   "ts": "2026-12-10T17:09:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "CAT",
-    "DIA"
-   ],
-   "sum": "Caterpillar shares fell sharply after Nscale paused construction at its West Virginia data center campus because financing was not fully in place. Caterpillar had agreed to supply about 2 gigawatts of natural-gas generator sets to the site through August 2027. The stock was among the Dow's biggest drags and sits more than 50% below its June peak.",
-   "pts": [
-    "Down as much as about 7% intraday",
-    "2 GW generator order tied to the paused project",
-    "Stock near its 52-week low"
-   ],
-   "why": "It shows the AI buildout's financing risk spreading beyond chipmakers to industrial suppliers held in broad index funds."
-  },
-  {
-   "id": "ciena-slide-dec10",
-   "h": "Ciena tumbles about 11% after quarterly profit falls short",
-   "s": "Newslooks",
-   "u": "https://www.newslooks.com/dow-drops-nearly-1000-points-as-inflation-fuels-fears-of-more-fed-hikes/",
-   "ts": "2026-12-10T16:58:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "CIEN"
-   ],
-   "sum": "Optical networking supplier Ciena dropped roughly 11% after reporting profit below analyst expectations. The stock had already been under pressure in recent weeks on worries about AI infrastructure spending and supply constraints. Its slide added to losses among AI hardware names on Thursday.",
-   "pts": [
-    "CIEN down ~11.3% on a profit miss",
-    "Adds to weakness in AI infrastructure stocks"
-   ],
-   "why": "Another sign of investor impatience with AI hardware suppliers, a theme that touches NVDA and broad tech exposure."
-  },
-  {
-   "id": "nvda-slide-huang-hearing",
-   "h": "Nvidia falls about 4% as Huang heads to a closed House Intelligence hearing",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html",
-   "ts": "2026-12-10T16:49:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA"
-   ],
-   "sum": "Nvidia gave back its post-filing gains and traded down roughly 4% as the broader market slid. Its delayed quarterly filing flags the loss of Jensen Huang as CEO as a risk factor and says the company is likely to face sizable fines tied to chip-smuggling probes. Huang is scheduled to testify behind closed doors before the House Intelligence Committee at 2 p.m. Eastern.",
-   "pts": [
-    "NVDA down about 4% midday after rising early",
-    "Filing warns of likely large fines over smuggling cases",
-    "Classified House Intel hearing set for 2 p.m. ET"
-   ],
-   "why": "NVDA is a direct holding and a heavy weight in VTI, so legal and leadership risk can move both."
-  },
-  {
-   "id": "anthropic-lockup-dec15",
-   "h": "Anthropic lockup ends Dec. 15, freeing about 303 million shares for sale",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html",
-   "ts": "2026-12-10T16:49:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "ANT",
-    "AMZN",
-    "GOOGL"
-   ],
-   "sum": "Roughly 303 million Anthropic shares become eligible for sale on December 15 as the first major post-IPO lockup expires. One analyst estimates that would expand the publicly tradable float by about 21%. Lockup expirations often weigh on newly listed stocks as early holders take profits.",
-   "pts": [
-    "About 303M shares unlock Dec. 15",
-    "Float could rise about 21%, per 22V Research"
-   ],
-   "why": "Amazon is a major Anthropic backer, so swings in the newly public stock can affect sentiment around AMZN."
-  },
-  {
-   "id": "europe-stocks-dec10",
-   "h": "European stocks close down about 1.2%; SAP slides and NCC Group sinks 25%",
-   "s": "MLQ.ai",
-   "u": "https://mlq.ai/news/european-stocks-fall-12-at-the-close-as-sap-drops-and-ncc-sinks-25/",
-   "ts": "2026-12-10T16:45:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "VXUS",
-    "SAP"
-   ],
-   "sum": "The STOXX 600 finished about 1.2% lower, with Germany's DAX and France's CAC 40 each down around 1.4% and the FTSE 100 off about 0.9%. Software names led the drop, with SAP, Capgemini and Dassault Systemes each losing more than 3%. Aker fell over 7% on its link to the paused Nscale project, and NCC Group plunged after weak North American revenue.",
-   "pts": [
-    "STOXX 600 about -1.2%, DAX -1.45%",
-    "European software hit hardest",
-    "Euro weakened about 0.8% versus the dollar"
-   ],
-   "why": "Losses in Europe weigh on international funds like VXUS, and a weaker euro trims dollar returns on European holdings."
-  },
-  {
-   "id": "bank-etf-bear-dec10",
-   "h": "Bank stocks extend slide; KBW bank ETF nears bear market territory",
-   "s": "TheStreet",
-   "u": "https://pro.thestreet.com/stock-market-today/2026-12-10",
-   "ts": "2026-12-10T16:30:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "KRE",
-    "KBWB",
-    "VTI"
-   ],
-   "sum": "Regional bank shares headed for a ninth straight daily loss, and a widely followed bank ETF moved toward a bear-market close. Higher-for-longer rates raise funding costs and pressure loan books, especially in commercial real estate. The weakness spread across financials during Thursday's selloff.",
-   "pts": [
-    "Regional bank ETF on longest losing run in months",
-    "Banks hurt by rising rate outlook",
-    "Financials a large share of value funds"
-   ],
-   "why": "Persistent bank weakness can signal credit stress that spreads to the broader economy."
-  },
-  {
-   "id": "us-china-truce-extended",
-   "h": "Trump says the US-China trade truce will be extended ahead of a meeting with Xi",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/economy/policy/articles/trump-says-extend-china-trade-153025983.html",
-   "ts": "2026-12-10T15:30:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "VXUS",
-    "VTI"
-   ],
-   "sum": "President Trump said the trade truce with China, due to lapse on January 10, will be extended as he prepares to meet Xi Jinping. Decisions on rare-earth export controls and tariffs are being pushed back until after that meeting, and Trump said China will buy more US soybeans. Beijing separately objected to China-related provisions in the US defense bill and threatened countermeasures.",
-   "pts": [
-    "Truce that was set to expire Jan. 10 to be extended",
-    "Tariff and rare-earth decisions delayed until a Trump-Xi meeting",
-    "China to step up soybean purchases"
-   ],
-   "why": "Avoiding a lapse in the truce removes one tail risk for global stocks at a time when markets are already fragile."
-  },
-  {
-   "id": "jan-hike-odds-dec10",
-   "h": "January Fed hike odds climb to about 80% after the CPI report",
-   "s": "Finwire",
-   "u": "https://finwire.io/news/stock-markets-news/dow-jones-opens-lower-as-inflation-data-fuels-fed-rate-hike-bets-ai-stocks-retreat",
-   "ts": "2026-12-10T14:42:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "BND"
-   ],
-   "sum": "Futures pricing shows roughly an 80% chance the Fed raises rates again in late January, up from about 76% before the inflation report. Morgan Stanley and Barclays now forecast at least two more hikes next year. Fed Chair Warsh has said financial conditions are tighter but inflation remains too high.",
-   "pts": [
-    "CME FedWatch: ~80% odds of a January hike",
-    "Major banks see at least two more 2027 hikes"
-   ],
-   "why": "Higher short-term rate expectations weigh on bond fund prices and growth stocks."
-  },
-  {
-   "id": "broadcom-defies-selloff",
-   "h": "Broadcom rises against the selloff after lifting its fiscal 2027 AI chip outlook to $125B",
-   "s": "Finwire",
-   "u": "https://finwire.io/news/stock-markets-news/dow-jones-opens-lower-as-inflation-data-fuels-fed-rate-hike-bets-ai-stocks-retreat",
-   "ts": "2026-12-10T14:42:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "AVGO",
-    "NVDA"
-   ],
-   "sum": "Broadcom shares jumped as much as about 7% early and held gains even as the market sank, after the company raised its fiscal 2027 AI semiconductor revenue forecast to $125 billion from $115 billion. Its AI chip revenue rose 245% from a year ago to about $22 billion last quarter, and it expects roughly $26 billion next quarter.",
-   "pts": [
-    "FY2027 AI chip revenue forecast raised to $125B from $115B",
-    "AI chip sales up 245% year over year",
-    "Stock up while most chipmakers fell"
-   ],
-   "why": "Shows AI spending demand is still strong even as investors punish other AI names, relevant to NVDA and tech-heavy funds."
-  },
-  {
-   "id": "nvda-guarantee-exposure",
-   "h": "Nvidia filing shows up to $118B in guarantee exposure as BI cuts neocloud spend view 41%",
-   "s": "Benzinga",
-   "u": "https://www.benzinga.com/trading-ideas/movers/26/12/64029136/why-is-coreweave-stock-falling-thursday",
-   "ts": "2026-12-10T13:56:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "CRWV"
-   ],
-   "sum": "Nvidia's delayed quarterly filing flagged financing risk among its smaller cloud customers and listed maximum potential exposure of about $118 billion under guarantees, though no payments have been made. Separately, Bloomberg Intelligence slashed its 2027-2030 neocloud and data-center spending forecast to about $755 billion from $1.27 trillion. Both points added to doubts about the pace of AI infrastructure demand.",
-   "pts": [
-    "Guarantee exposure about $118B, no payments made",
-    "BI cuts spending forecast by roughly 41%",
-    "CoreWeave fell premarket on the news"
-   ],
-   "why": "Nvidia is a large holding for investors in NVDA and VTI, so signs that its customers face funding strain matter for earnings expectations."
-  },
-  {
    "id": "cpi-nov-preview",
    "h": "November CPI holds at 3.7%; prices dip 0.1% as gasoline drops 8.6%, core at 2.9%",
    "s": "Stocktwits via Yahoo Finance",
@@ -1521,85 +1584,6 @@
     "Gasoline -8.6%; food +0.5%; shelter +0.4%"
    ],
    "why": "Inflation stuck near 3.7% keeps the Fed hiking, pressuring both bond funds and stock valuations."
-  },
-  {
-   "id": "jobless-claims-dec10",
-   "h": "Jobless claims rise to 193,000, but four-week average is the lowest since 1969",
-   "s": "TheStreet",
-   "u": "https://pro.thestreet.com/stock-market-today/2026-12-10",
-   "ts": "2026-12-10T13:30:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT"
-   ],
-   "sum": "Initial unemployment claims climbed by about 12,000 to 193,000 last week, roughly in line with forecasts. The four-week average fell to around 191,750, the lowest reading since mid-1969. Continuing claims also dropped to about 1.66 million, the fewest since early 2023.",
-   "pts": [
-    "Initial claims 193K vs. ~194K expected",
-    "Continuing claims at lowest since Feb 2023",
-    "Tight labor market supports more Fed hikes"
-   ],
-   "why": "A very tight job market gives the Fed room to keep raising rates, which weighs on bonds and richly valued stocks."
-  },
-  {
-   "id": "gdpnow-q4-cut",
-   "h": "Atlanta Fed GDPNow cuts Q4 growth estimate to 1.6% from 3.1%",
-   "s": "Charles Schwab",
-   "u": "https://www.schwab.com/learn/story/stock-market-update-open",
-   "ts": "2026-12-10T13:00:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "VTI",
-    "TLT"
-   ],
-   "sum": "The Atlanta Fed's real-time GDP tracker now points to 1.6% annualized growth in the fourth quarter, down from 3.1% earlier. The downgrade comes as the Fed keeps tightening, raising the risk that higher rates slow the economy more sharply. Weak housing data has been one drag on the estimate.",
-   "pts": [
-    "Q4 GDPNow 1.6%, down from 3.1%"
-   ],
-   "why": "Slowing growth plus rising rates is a tough mix for stock earnings and a potential support for bonds later."
-  },
-  {
-   "id": "fed-hike-calls-dec10",
-   "h": "UBS and Morgan Stanley pull forward Fed hike calls, eyeing January after Wednesday's move",
-   "s": "GlobalEye24",
-   "u": "https://globaleye24.com/news/goldman-and-ubs-see-fed-hikes-coming-sooner-4680",
-   "ts": "2026-12-10T12:56:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "SPY",
-    "VTI"
-   ],
-   "sum": "Several big banks now expect the Fed to keep tightening early next year after it lifted rates to 4.00%-4.25% in a unanimous vote. UBS sees a substantially higher chance of a January hike and a second increase in the first half of 2027, while Morgan Stanley forecasts quarter-point moves in January and April. Fed officials' median projection now puts the policy rate at 4.6% at the end of 2027, up from 4.1% in September. Chair Warsh noted that more than half of the components of the PCE price index are rising faster than 3%.",
-   "pts": [
-    "UBS: higher odds of January hike, another in H1 2027",
-    "Morgan Stanley: hikes in January and April",
-    "Fed median sees 4.6% policy rate by end-2027"
-   ],
-   "why": "A longer hiking cycle keeps short-term yields elevated, which helps cash and short bond funds but pressures stock valuations."
-  },
-  {
-   "id": "deepseek-ipo-250b",
-   "h": "DeepSeek reportedly targets a $250B valuation in a Shanghai IPO filing by February",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/technology/ai/articles/deepseek-reportedly-targets-250b-valuation-120213782.html",
-   "ts": "2026-12-10T12:02:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "BABA",
-    "KWEB"
-   ],
-   "sum": "Chinese AI developer DeepSeek is weighing a valuation of about $250 billion for an initial public offering on Shanghai's tech board, according to a Reuters report cited by several outlets. That would be close to triple the value it reportedly carried in October. The company is said to be aiming to file by early February despite US limits on advanced chip exports. A listing of that size would be one of the biggest AI IPOs anywhere.",
-   "pts": [
-    "Target near 3x October valuation",
-    "Filing could come by early February",
-    "Planned listing is in Shanghai, not the US"
-   ],
-   "why": "A richly valued Chinese AI champion adds competition for US AI leaders like Nvidia and is a test of global AI valuations."
   },
   {
    "id": "fed-dec9-2026",
