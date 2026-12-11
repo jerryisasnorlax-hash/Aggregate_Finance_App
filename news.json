@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-10T23:45:00Z",
+ "updated": "2026-12-11T02:38:26Z",
  "items": [
+  {
+   "id": "us-futures-dec11",
+   "h": "US stock futures edge lower again in Asian hours after Thursday's 3% drop",
+   "s": "Global Eye 24",
+   "u": "https://globaleye24.com/news/asian-stocks-slide-as-wall-street-selloff-spreads-erasing-over-500b-4808",
+   "ts": "2026-12-11T02:30:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "QQQ",
+    "VTI"
+   ],
+   "sum": "Index futures slipped early Friday after Thursday's steep losses, with Nasdaq contracts down about half a percent and S&P 500 futures off around 0.3%. Thursday's session left only a few dozen S&P 500 stocks higher, with chip-equipment names like Applied Materials falling close to 9%. Nvidia touched a 52-week low during the selloff. Traders are watching whether dip buyers return before the weekend or whether selling extends into a correction.",
+   "pts": [
+    "Nasdaq futures ~-0.5%, S&P futures ~-0.3%",
+    "Only about 29 S&P 500 members rose Thursday",
+    "Nvidia hit a 52-week low"
+   ],
+   "why": "Another down day would push the S&P 500 into correction territory, directly affecting VTI and growth-heavy funds."
+  },
+  {
+   "id": "asia-rout-dec11",
+   "h": "Asia tumbles Friday after Wall Street rout: Taiwan down ~4.7%, Kospi ~3.6%, Nikkei ~3%",
+   "s": "MLQ.ai",
+   "u": "https://mlq.ai/news/kospi-sinks-nearly-4-and-nikkei-27-as-wall-streets-rout-hits-asia/",
+   "ts": "2026-12-11T00:30:00Z",
+   "imp": "h",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "EWJ",
+    "EWY",
+    "EWT",
+    "TSM"
+   ],
+   "sum": "Asian markets opened sharply lower Friday as Thursday's US selloff spread overseas. South Korea's Kospi dropped close to 4% at the open, Japan's Nikkei 225 lost around 2.7% to 3%, and Taiwan's main index fell more than 4%, with Hong Kong and Australia also in the red. Regional reports estimate more than $500 billion in Asian market value was wiped out, on top of roughly $2.2 trillion lost in the US on Thursday. Chip-heavy markets took the worst hit as AI-spending worries and the Fed's hawkish turn weighed.",
+   "pts": [
+    "Kospi touched about 5,109 early Friday",
+    "Nikkei near 58,190; Topix down ~2.2%",
+    "Hang Seng off about 2.2%; ASX 200 down ~1.7%"
+   ],
+   "why": "A synchronized global drop hits international funds like VXUS alongside US holdings, limiting diversification benefits this week."
+  },
   {
    "id": "planet-labs-q3",
    "h": "Planet Labs drops about 17% after hours despite a 32% revenue jump",
@@ -19,6 +63,45 @@
     "Swung to adjusted profit"
    ],
    "why": "Shows investors are punishing even small guidance trims in high-growth names."
+  },
+  {
+   "id": "gme-atm-600m",
+   "h": "GameStop slides about 13% after hours on plan to sell up to 600 million shares",
+   "s": "Tickeron",
+   "u": "https://tickeron.com/blogs/gamestop-gme-a-600-million-share-dilution-filing-a-13-4-after-hours-slide-and-the-road-to-33-60646/",
+   "ts": "2026-12-10T22:30:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "GME"
+   ],
+   "sum": "GameStop filed to sell as many as 600 million Class A shares through an at-the-market program run by Jefferies, more than its roughly 505 million shares outstanding. The stock, which closed near $25.23, fell to about $22 in extended trading on dilution fears. The filing follows a third quarter in which sales fell about 9% but operating income hit a record and collectibles revenue jumped. The company already holds around $5.2 billion in cash.",
+   "pts": [
+    "Offering could more than double share count",
+    "Q3 sales down 9.1% to $746M",
+    "Collectibles revenue up 47%"
+   ],
+   "why": "Mostly a single-stock story, but it shows companies tapping equity markets even as stocks fall."
+  },
+  {
+   "id": "trump-warsh-easy-road",
+   "h": "Trump turns on Warsh, says the Fed chair is 'taking the easy road' with rate hikes",
+   "s": "Seoul Economic Daily",
+   "u": "https://en.sedaily.com/world/2026/12/11/trump-says-feds-warsh-taking-the-easy-road-after-rate-hike",
+   "ts": "2026-12-10T22:16:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "VTI"
+   ],
+   "sum": "President Trump criticized Fed Chair Kevin Warsh by name for the first time, saying he was disappointed and that Warsh was choosing the comfortable path by raising rates. Trump said he had not spoken with Warsh since the unanimous quarter-point hike to 4.00%-4.25%. He also blamed the Fed board for Thursday's stock slide and argued lower rates would save the government hundreds of billions in interest. The public rift raises questions about Fed independence as officials signal more hikes.",
+   "pts": [
+    "First direct Trump criticism of Warsh",
+    "Trump blames Fed for $2.3T stock loss",
+    "Fed vote to hike was unanimous"
+   ],
+   "why": "Political pressure on the Fed can push long-term yields and inflation expectations around, affecting bond funds and stock valuations."
   },
   {
    "id": "rh-q3-miss",
@@ -120,6 +203,26 @@
    "why": "Falling gold and oil show the dollar and rate outlook are pressuring real assets, not just stocks."
   },
   {
+   "id": "intermex-wu-tro",
+   "h": "Intermex jumps after hours as court bars Western Union from walking away from merger",
+   "s": "Unusual Whales",
+   "u": "https://unusualwhales.com/news/intermex-restraining-order-western-union-merger-stock-2026-12-10",
+   "ts": "2026-12-10T21:30:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "IMXI",
+    "WU"
+   ],
+   "sum": "A Delaware Chancery Court judge granted Intermex a temporary restraining order that stops Western Union from terminating their merger agreement for now. Intermex shares rose roughly 11% to 12% in extended trading on the ruling. The case will decide whether Western Union can exit the deal it agreed to earlier. The fight highlights buyers trying to back out of agreed takeovers as markets turn rougher.",
+   "pts": [
+    "Temporary order blocks termination",
+    "IMXI up ~12% after hours",
+    "Litigation continues in Delaware"
+   ],
+   "why": "Merger disputes like this are a sign of deal stress, but direct impact on broad funds is small."
+  },
+  {
    "id": "us-stocks-plunge-dec10",
    "h": "Dow sinks 1,587 points and S&P 500 drops 2.9% in broad Thursday rout",
    "s": "AP",
@@ -183,6 +286,25 @@
     "Megacaps dominate index fund weightings"
    ],
    "why": "Megacap tech makes up a large share of VTI and growth funds, so their declines drive overall portfolio losses."
+  },
+  {
+   "id": "eisenkot-israel-pm",
+   "h": "Gadi Eisenkot sworn in as Israel's prime minister, ending Netanyahu's tenure",
+   "s": "Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog-december-10-2026/",
+   "ts": "2026-12-10T20:38:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "EIS"
+   ],
+   "sum": "Former army chief Gadi Eisenkot won a Knesset confidence vote and was sworn in as Israel's prime minister, replacing Benjamin Netanyahu. His coalition relies on support from ultra-Orthodox and Arab parties, and its deal includes large funding for religious institutions and military-service exemptions that critics oppose. Eisenkot has made a state inquiry into the October 7 attacks a top goal. The change comes during an ongoing regional conflict involving Iran.",
+   "pts": [
+    "New government is Israel's 38th",
+    "Coalition backed by about 59 lawmakers",
+    "State inquiry into Oct. 7 a key priority"
+   ],
+   "why": "A change in Israeli leadership could shift the course of the Middle East conflict, which affects oil prices and global risk appetite."
   },
   {
    "id": "vanda-bausch-bid",
@@ -444,6 +566,49 @@
    "why": "Larger deficits can keep long-term yields elevated, weighing on bond funds."
   },
   {
+   "id": "fed-basel-final",
+   "h": "Fed finalizes Basel III capital rules in 4-3 vote, easing requirements for big banks",
+   "s": "VOZ",
+   "u": "https://voz.us/en/economy/261210/1001283/the-fed-approves-the-final-basel-iii-rules-by-a-vote-of-4-to-3-and-reduces-the-capital-req.html",
+   "ts": "2026-12-10T19:00:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "JPM",
+    "BAC",
+    "GS",
+    "KBWB"
+   ],
+   "sum": "The Federal Reserve board narrowly approved its final version of the Basel III bank capital overhaul, along with changes to the surcharge for the largest global banks. Reports say the package trims capital needs for big lenders by roughly 4%, or about $82 billion, with the new rules phasing in from January 2028. The split vote shows continued disagreement inside the Fed over bank safety. The relief comes as bank stocks have been sliding toward bear-market territory.",
+   "pts": [
+    "Board vote was 4-3",
+    "Large-bank capital cut about 4.1%",
+    "Rules take effect starting 2028"
+   ],
+   "why": "Lower capital requirements can free up cash for buybacks and dividends at big banks, a sizable weight in broad US index funds."
+  },
+  {
+   "id": "btc-long-liq-q4",
+   "h": "Bitcoin long liquidations near $10B this quarter, second-highest on record",
+   "s": "The Block",
+   "u": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
+   "ts": "2026-12-10T18:56:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT",
+    "MSTR"
+   ],
+   "sum": "Forced selling of leveraged bullish bitcoin futures bets has reached nearly $10 billion so far in the fourth quarter, trailing only the same quarter of 2025. December alone has already seen more long liquidations than all of the third quarter. Longs make up about 72% of total liquidations this quarter. Bitcoin had dropped nearly 30% in three days the week before, briefly touching about $40,800.",
+   "pts": [
+    "Q4 long liquidations about $9.97B",
+    "December already $3.46B",
+    "BTC near $47,500 at the time"
+   ],
+   "why": "Heavy leverage unwinds can keep bitcoin volatile, which matters directly for BTC holders."
+  },
+  {
    "id": "bond-30y-auction-dec10",
    "h": "30-year Treasury auction tails, clearing at 5.30% yield",
    "s": "TheStreet",
@@ -481,6 +646,64 @@
     "Follows Warner Bros. Discovery combination"
    ],
    "why": "Shows media consolidation is creating new content alliances, a small factor for broad funds."
+  },
+  {
+   "id": "msft-iis-zero-day",
+   "h": "Microsoft rushes emergency fix for an actively exploited Windows server flaw",
+   "s": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "ts": "2026-12-10T18:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "MSFT"
+   ],
+   "sum": "Microsoft released an out-of-band security update for a critical flaw in its IIS web server software that attackers are already exploiting. The emergency patch came days after a record-sized December Patch Tuesday. Companies running Windows web servers are being urged to update quickly. The fix adds to a week of security headlines, including AI-assisted attacks on state unemployment systems.",
+   "pts": [
+    "Zero-day in IIS web server",
+    "Patch issued outside regular schedule",
+    "Follows huge December Patch Tuesday"
+   ],
+   "why": "Security incidents add to pressure on Microsoft, a top holding in US stock funds, after a tough week for its shares."
+  },
+  {
+   "id": "symbotic-softbank-sale",
+   "h": "Symbotic drops about 8% after a SoftBank affiliate sells $284M of stock",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/symbotic-shares-fall-softbank-sells-175646537.html",
+   "ts": "2026-12-10T17:56:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "SYM",
+    "WMT"
+   ],
+   "sum": "Warehouse-robotics company Symbotic fell close to 8% after a SoftBank-linked investor sold about $284 million worth of shares. The sale weighed on the stock during an already broad market decline. Symbotic counts Walmart as its largest customer. Large insider-type sales often pressure shares in the short term.",
+   "pts": [
+    "Stake sale worth about $284M",
+    "SYM down ~7.8% to about $32.82",
+    "Comes amid wider tech selloff"
+   ],
+   "why": "Shows big holders trimming AI and automation exposure, a mood that also weighs on growth funds."
+  },
+  {
+   "id": "vw-audi-us-plant-delay",
+   "h": "Volkswagen delays decision on $4B Audi factory in the US until Christmas",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/vw-delays-4b-audi-us-172527171.html",
+   "ts": "2026-12-10T17:25:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "VWAGY"
+   ],
+   "sum": "Volkswagen's board pushed back its decision on building Audi's first US plant, a project worth about $4 billion, with a ruling now expected before Christmas. A site in Georgia has been in the running. The delay reflects uncertainty over US tariffs and costs for European carmakers. A US plant would help Audi avoid import duties on cars sold in America.",
+   "pts": [
+    "Project valued near $4B",
+    "Decision now due before Christmas",
+    "Georgia site under consideration"
+   ],
+   "why": "Signals how tariffs shape European investment in the US, relevant for international and auto holdings."
   },
   {
    "id": "caterpillar-nscale-hit",
@@ -741,6 +964,45 @@
    "why": "Steady biotech dealmaking supports valuations across health care funds such as PRHCX."
   },
   {
+   "id": "lionsgate-mediawan-talks",
+   "h": "Lionsgate jumps on report of merger talks with French producer Mediawan",
+   "s": "TheWrap",
+   "u": "https://www.thewrap.com/industry-news/deals-ma/lionsgate-mediawan-merger-talks/",
+   "ts": "2026-12-10T15:35:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "LION"
+   ],
+   "sum": "Lionsgate Studios is in talks to combine with France's Mediawan, according to reports first carried by Reuters. Some reports put the deal value around $4 billion. Lionsgate shares rose about 4% on the news. The talks add to a wave of media consolidation this month, including TF1's move on M6 and Paramount Skydance's new partnerships.",
+   "pts": [
+    "Deal value reported near $4B",
+    "LION up about 4%",
+    "Part of broader media consolidation"
+   ],
+   "why": "A minor deal story, but media M&A is picking up even as markets wobble."
+  },
+  {
+   "id": "livewire-bankruptcy",
+   "h": "Harley-Davidson's electric motorcycle spinoff LiveWire files for bankruptcy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/10/harley-davidsons-electric-motorcycle-business-livewire-files-for-bankruptcy-.html",
+   "ts": "2026-12-10T15:19:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "HOG",
+    "LVWR"
+   ],
+   "sum": "LiveWire, the electric motorcycle maker Harley-Davidson spun off, filed for bankruptcy protection after sales stalled. Reports say it plans to sell assets as part of the process. Harley-Davidson disclosed the move in a regulatory filing. The collapse adds to a string of setbacks for electric-vehicle startups.",
+   "pts": [
+    "EV motorcycle sales failed to take off",
+    "Asset sale planned",
+    "Harley remains the parent shareholder"
+   ],
+   "why": "A small hit for Harley, and another sign of strain in the EV sector."
+  },
+  {
    "id": "black-forest-mimic",
    "h": "Black Forest Labs buys robotics startup Mimic in nine-figure deal",
    "s": "SiliconANGLE",
@@ -933,6 +1195,27 @@
    "why": "A longer hiking cycle keeps short-term yields elevated, which helps cash and short bond funds but pressures stock valuations."
   },
   {
+   "id": "deepseek-ipo-250b",
+   "h": "DeepSeek reportedly targets a $250B valuation in a Shanghai IPO filing by February",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/technology/ai/articles/deepseek-reportedly-targets-250b-valuation-120213782.html",
+   "ts": "2026-12-10T12:02:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "BABA",
+    "KWEB"
+   ],
+   "sum": "Chinese AI developer DeepSeek is weighing a valuation of about $250 billion for an initial public offering on Shanghai's tech board, according to a Reuters report cited by several outlets. That would be close to triple the value it reportedly carried in October. The company is said to be aiming to file by early February despite US limits on advanced chip exports. A listing of that size would be one of the biggest AI IPOs anywhere.",
+   "pts": [
+    "Target near 3x October valuation",
+    "Filing could come by early February",
+    "Planned listing is in Shanghai, not the US"
+   ],
+   "why": "A richly valued Chinese AI champion adds competition for US AI leaders like Nvidia and is a test of global AI valuations."
+  },
+  {
    "id": "birkenstock-fy27-guide",
    "h": "Birkenstock sinks about 20% premarket as fiscal 2027 sales outlook falls far short",
    "s": "GlobalEye24",
@@ -973,6 +1256,26 @@
     "Signals AI chip demand remains strong"
    ],
    "why": "TSMC's sales are a real-time read on AI hardware demand that underpins Nvidia's results and a large part of international and US tech funds."
+  },
+  {
+   "id": "riyadh-attack-iran-pressure",
+   "h": "Houthi strike hits Riyadh tower as US vows to keep squeezing Iran",
+   "s": "Gulf News",
+   "u": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-10-1.500777972",
+   "ts": "2026-12-10T08:00:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "USO",
+    "XLE"
+   ],
+   "sum": "A projectile fired by Yemen's Houthis struck Riyadh's Kingdom Tower, injuring 13 people, and drew condemnation from the UAE. Secretary of State Rubio said economic pressure on Iran will continue until it gives up its enriched uranium and stops funding proxy groups. He credited US naval protection of shipping with helping calm oil prices. Airlines have flown tens of millions of extra kilometers this year to avoid restricted Middle East airspace.",
+   "pts": [
+    "13 hurt in Riyadh attack",
+    "US sanctions pressure on Iran to continue",
+    "Iraq proposes regional mediation group"
+   ],
+   "why": "Attacks on Gulf states keep a risk premium in oil, which feeds into inflation and energy stocks."
   },
   {
    "id": "us-futures-dec10",
@@ -1268,73 +1571,12 @@
    "why": "A longer hiking path keeps short-term yields high, pressuring bond fund prices but lifting their income."
   },
   {
-   "id": "china-car-ban-house",
-   "h": "House unanimously passes bill barring Chinese-linked cars from the US until at least 2042",
-   "s": "GlobalEye24",
-   "u": "https://globaleye24.com/news/us-house-passes-bill-banning-chinese-cars-until-at-least-2042-4696",
-   "ts": "2026-12-09T23:16:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "TSLA",
-    "GM",
-    "F"
-   ],
-   "sum": "The US House unanimously approved legislation to keep Chinese-linked vehicles out of the American market until at least 2042. The measure covers importing, selling and building such vehicles in the US. It now heads to the Senate. The bill would lock in protection for US and allied automakers against low-cost Chinese electric vehicles.",
-   "pts": [
-    "Unanimous House vote",
-    "Ban covers import, sale and US production",
-    "Runs through at least 2042; Senate next"
-   ],
-   "why": "Long-term shielding from Chinese EV competition supports US automakers but deepens US-China trade friction."
-  },
-  {
-   "id": "yen-161-dec9",
-   "h": "Yen weakens past 161 per dollar as Tokyo says it is watching with urgency",
-   "s": "Babypips",
-   "u": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09",
-   "ts": "2026-12-09T22:21:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "VXUS",
-    "EWJ"
-   ],
-   "sum": "The dollar rose to about 161 yen after the Fed signaled more hikes, keeping the Japanese currency near multi-decade lows. Japan's chief cabinet secretary said Tokyo and Washington are monitoring currency moves closely, language that traders treat as a warning of possible intervention. The broader dollar index slipped slightly on the day.",
-   "pts": [
-    "USD/JPY ~161.1",
-    "Japan repeats intervention-style warning",
-    "Dollar index ~104.6"
-   ],
-   "why": "Currency swings affect returns on Japanese stocks held in VXUS for US-dollar investors."
-  },
-  {
-   "id": "adbe-q4-fy26",
-   "h": "Adobe slides about 6% after hours as fiscal 2027 sales outlook misses by ~$1B",
-   "s": "StockAnalysis",
-   "u": "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/",
-   "ts": "2026-12-09T22:09:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "ADBE",
-    "IGV"
-   ],
-   "sum": "Adobe beat fourth-quarter estimates with revenue of about $6.87 billion and adjusted EPS of $6.38. But its fiscal 2027 revenue forecast of $27.9 to $28.1 billion fell roughly $1 billion short of expectations, and recurring revenue growth is expected to slow to about 3%. It was the first report under new CEO Anil Chakravarthy, and the stock fell further after a 5.7% drop in regular trading.",
-   "pts": [
-    "Q4 beat on revenue and EPS",
-    "FY27 revenue guide ~$1B below consensus",
-    "ARR growth seen slowing to ~3%"
-   ],
-   "why": "Adobe's weak outlook adds to pressure on software stocks, a meaningful slice of growth funds like FACGX."
-  },
-  {
    "id": "earnings-dec9-avgo-adbe",
    "h": "Broadcom beats with AI chip sales up 245% and guides Q1 revenue to $38.7B",
    "s": "Yahoo Finance (Investing.com)",
    "u": "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html",
    "ts": "2026-12-09T21:52:00Z",
-   "imp": "h",
+   "imp": "m",
    "cat": "Tech",
    "rel": [
     "AVGO",
@@ -1349,233 +1591,6 @@
     "Dividend +11%; $20B buyback"
    ],
    "why": "Strong AI demand from a key chip supplier eases worries about AI spending, supportive for NVDA and tech-heavy funds."
-  },
-  {
-   "id": "gold-pre-fed-dec9",
-   "h": "Gold rebounds nearly 2% to about $3,865 as yields fall after the Fed",
-   "s": "Vista Partners",
-   "u": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/",
-   "ts": "2026-12-09T21:40:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "GLD"
-   ],
-   "sum": "Gold reversed an early dip and closed sharply higher once the Fed decision was out. Futures ended near $3,865 an ounce, up close to 1.8%, as Treasury yields and the dollar eased. Traders read the hike as largely priced in, and the metal benefited from lower real yields.",
-   "pts": [
-    "Gold ~ $3,865, up ~1.8%",
-    "Dollar index slipped about 0.1%",
-    "Silver also rallied sharply"
-   ],
-   "why": "Gold strength often signals hedging demand; it can offset bond weakness in diversified portfolios."
-  },
-  {
-   "id": "oil-asia-dec9",
-   "h": "Oil eases: Brent settles near $89.70, WTI at $82 as fuel stocks build",
-   "s": "Rigzone (Bloomberg)",
-   "u": "https://www.rigzone.com/news/wire/oil_steadies_in_light_trading-09-dec-2026-185277-article/",
-   "ts": "2026-12-09T21:24:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "USO",
-    "XLE"
-   ],
-   "sum": "Oil prices drifted lower in light trading on Fed day. WTI settled at about $82.01 and Brent near $89.70. Government data showed a crude build offset by a sizable draw from the strategic reserve, while diesel inventories posted their biggest jump since early 2025. Tanker attacks near the Strait of Hormuz kept a floor under prices.",
-   "pts": [
-    "WTI $82.01, Brent ~$89.70",
-    "Diesel stocks up 5.9M barrels",
-    "Strategic reserve at a record low"
-   ],
-   "why": "Steady oil near $90 keeps inflation pressure in play, which matters for Fed policy and bond funds."
-  },
-  {
-   "id": "treasuries-dec9",
-   "h": "Treasury yields fall after the hike: 10-year ~4.94%, 2-year ~4.77%",
-   "s": "StockNow (Newsquawk)",
-   "u": "https://stocknow.ai/en/breaking-news/dgpgpj60p0l8gr1alj187gdk/us-market-wrap-markets-chop-to-hawkish-fed-dot-plots-ahead-of-nvda-10-q-and-cpi",
-   "ts": "2026-12-09T21:20:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "BND",
-    "TLT",
-    "VTI"
-   ],
-   "sum": "Treasuries rallied across the curve once Chair Warsh said inflation has not gotten worse even though it remains too high. The 10-year yield settled near 4.94%, down about 8 basis points and back below 5%. The 2-year fell about 5 basis points to 4.77% and the 30-year to about 5.31%. Attention now turns to Thursday's November CPI report.",
-   "pts": [
-    "10-year down ~8 bp to 4.94%",
-    "2-year down ~5 bp to 4.77%",
-    "30-year ~5.31%"
-   ],
-   "why": "Lower yields lift bond fund prices and ease pressure on stock valuations."
-  },
-  {
-   "id": "fed-dots-split-2027",
-   "h": "Fed dot plot: nine officials see two hikes in 2027, eight see three",
-   "s": "StockNow (Newsquawk)",
-   "u": "https://stocknow.ai/en/breaking-news/dgpgpj60p0l8gr1alj187gdk/us-market-wrap-markets-chop-to-hawkish-fed-dot-plots-ahead-of-nvda-10-q-and-cpi",
-   "ts": "2026-12-09T21:20:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "BND",
-    "TLT",
-    "VTI"
-   ],
-   "sum": "The Fed's new projections put the median rate at about 4.625% at the end of 2027, higher than markets expected. Nine officials pencil in two more quarter-point hikes next year and eight see three, while one sees cuts. Chair Warsh said the dot plot will continue until a new communication approach arrives in the new year. Futures price roughly a 70% chance of another hike in January.",
-   "pts": [
-    "Median 2027 rate ~4.625%",
-    "Committee nearly split between two and three hikes",
-    "January hike odds near 73%"
-   ],
-   "why": "A more hawkish path keeps yields elevated, a headwind for bond funds and richly valued growth stocks."
-  },
-  {
-   "id": "btc-pre-fed-dec9",
-   "h": "Bitcoin ends Fed day up about 6% near $50,200 as crypto stocks rally",
-   "s": "The Motley Fool",
-   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/09/1-crypto-market-today-dec-9-bitcoin-climbs-past-usd50-000-as-fed-raises-rates-and-wall-street-gets-a-major-crypto-policy-boost/",
-   "ts": "2026-12-09T21:16:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "ETH",
-    "IBIT",
-    "COIN"
-   ],
-   "sum": "Bitcoin dipped briefly after the Fed decision but recovered to finish the US session around $50,200, roughly 6% higher on the day. Ether climbed close to 6% to about $1,510. The bounce came alongside two policy moves seen as friendly to crypto: a Labor Department 401(k) rule and an SEC proposal on broker custody. Bitcoin is still down about 16% over the past week.",
-   "pts": [
-    "BTC ~ $50,200, +6%",
-    "ETH ~ $1,510, +5.7%",
-    "Spot bitcoin ETFs rose over 5%"
-   ],
-   "why": "A direct read on the BTC holding, which is rebounding but remains well below last week's levels."
-  },
-  {
-   "id": "us-futures-dec9",
-   "h": "S&P 500 ends flat after erasing a 1.4% post-Fed drop; small caps gain 0.7%",
-   "s": "AP via Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html",
-   "ts": "2026-12-09T21:10:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "VTI",
-    "SPY",
-    "QQQ",
-    "IWM"
-   ],
-   "sum": "US stocks swung sharply after the Fed's rate hike but finished almost unchanged. The S&P 500 closed at 7,258, up less than a point, after falling as much as 1.4% following the announcement. The Dow slipped a few points to 50,735, the Nasdaq rose 0.2% and the Russell 2000 gained 0.7%. Chip stocks led while Microsoft and other software names lagged.",
-   "pts": [
-    "S&P 500 +0.01%, Dow -0.01%, Nasdaq +0.2%",
-    "Russell 2000 +0.7%, up about 10% this year",
-    "VIX eased to around 20.7"
-   ],
-   "why": "The late recovery suggests investors had largely priced in the hike, a calmer backdrop for broad funds like VTI."
-  },
-  {
-   "id": "micron-buyback-dec9",
-   "h": "Micron closes up 11% as CHIPS Act buyback limit expires and board lifts buyback to $35B+",
-   "s": "Vista Partners",
-   "u": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/",
-   "ts": "2026-12-09T21:00:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "MU",
-    "SOXX",
-    "NVDA"
-   ],
-   "sum": "Micron shares jumped about 11% to roughly $739 after a two-year restriction on share repurchases tied to its CHIPS Act grant lapsed. The board expanded its buyback authorization to more than $35 billion. The move helped semiconductor ETFs gain over 3%. Micron reports earnings on December 17.",
-   "pts": [
-    "MU +11% to ~$739",
-    "Buyback authorization above $35B",
-    "Earnings due Dec 17"
-   ],
-   "why": "A strong day for chips supports NVDA and the tech-heavy part of VTI and growth funds."
-  },
-  {
-   "id": "warsh-trump-email",
-   "h": "Warsh says he never got the Trump aide's rate-cut email and isn't focused on stocks",
-   "s": "TIME",
-   "u": "https://time.com/article/2026/12/09/trump-federal-reserve-rate-hike-kevin-warsh-inflation/",
-   "ts": "2026-12-09T20:30:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "VTI",
-    "TLT"
-   ],
-   "sum": "At his press conference, Fed Chair Kevin Warsh said he did not receive the email a White House aide sent to Fed officials urging rate cuts, and the governors who did receive it still voted for the unanimous hike. Warsh also said he is not especially focused on the stock market when setting policy. The decision directly defied President Trump's public demands for lower rates. The episode highlights ongoing political pressure on the central bank.",
-   "pts": [
-    "Fed voted unanimously despite White House push",
-    "Warsh downplays stock-market reaction",
-    "Political pressure on the Fed persists"
-   ],
-   "why": "Signs the Fed stays independent support its inflation credibility, which matters for long-term bond yields."
-  },
-  {
-   "id": "warsh-presser-dec9",
-   "h": "Warsh calls inflation an unfair burden as he defends the hike at his press conference",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html",
-   "ts": "2026-12-09T19:35:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "VTI",
-    "TLT"
-   ],
-   "sum": "Fed Chair Kevin Warsh used his post-meeting briefing to stress that inflation remains too high and weighs most heavily on lower-income households. He pointed to the Fed projection that headline PCE inflation falls from 3.7% this year to 2.4% next year. The White House had pressed officials for cuts in the run-up to the decision, which Warsh addressed as questions arose.",
-   "pts": [
-    "Warsh frames inflation as a regressive burden",
-    "Projections show inflation easing in 2027",
-    "Political pressure for cuts persists"
-   ],
-   "why": "A firmly hawkish chair lowers odds of relief for rate-sensitive stocks and longer-duration bond funds."
-  },
-  {
-   "id": "software-selloff-dec9",
-   "h": "Software names slide after the Fed: Adobe down ~5%, Salesforce and Microsoft lower",
-   "s": "Unbiased Headlines",
-   "u": "https://unbiasedheadlines.com/article/dow-down-about-460-points-after-feds-12-0-rate-hike-and-signal-of-two-more",
-   "ts": "2026-12-09T19:30:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "ADBE",
-    "CRM",
-    "NOW",
-    "MSFT"
-   ],
-   "sum": "Software stocks were among the weakest groups after the rate decision. Adobe fell close to 5% ahead of its results tonight, Salesforce lost about 3.4% and ServiceNow about 2%. Microsoft was down more than 3% on the day, while chipmakers such as Micron, AMD and Marvell held gains.",
-   "pts": [
-    "Adobe -4.9% before earnings",
-    "Salesforce -3.4%, ServiceNow -2.1%",
-    "Chips outperform software"
-   ],
-   "why": "Rotation away from software within tech matters for growth funds like FACGX and large-cap tech exposure in VTI."
-  },
-  {
-   "id": "regional-banks-dec9",
-   "h": "Regional bank stocks fall for an eighth straight session",
-   "s": "Unbiased Headlines",
-   "u": "https://unbiasedheadlines.com/article/dow-down-about-460-points-after-feds-12-0-rate-hike-and-signal-of-two-more",
-   "ts": "2026-12-09T19:30:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "KRE",
-    "KBE"
-   ],
-   "sum": "Regional bank ETFs dropped more than 1% on Wednesday, extending their losing streak to eight sessions. Rising policy rates and worries about funding costs and credit quality continue to weigh on smaller lenders. The slide adds to recent pressure on bank stocks broadly.",
-   "pts": [
-    "KRE and KBE down over 1%",
-    "Eighth consecutive losing session"
-   ],
-   "why": "Persistent bank weakness can signal credit stress that spreads to broader equity and bond markets."
   },
   {
    "id": "fed-dec9-2026",
@@ -1597,25 +1612,6 @@
     "2027 core PCE forecast raised to 2.7%"
    ],
    "why": "Higher-for-longer rates pressure bond prices and stock valuations, especially growth names like NVDA and AMZN."
-  },
-  {
-   "id": "melrose-advent-bain",
-   "h": "Melrose soars 22% after confirming an £8.8B takeover approach from Advent and Bain",
-   "s": "BritBrief",
-   "u": "https://britbrief.co.uk/business/markets/ftse-100-up-as-melrose-surges-on-882bn-takeover-offer.html",
-   "ts": "2026-12-09T16:25:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "MRO.L"
-   ],
-   "sum": "Aerospace parts maker Melrose jumped about 22% after confirming a possible cash offer from Advent International and Bain Capital funds. The proposal is worth about 705 pence a share including a final dividend, valuing the company at roughly £8.8 billion. Analysts noted it is the eighth takeover situation in the FTSE 100 this year. The board has signaled it is inclined to back a firm offer.",
-   "pts": [
-    "Offer worth ~705p a share",
-    "Values Melrose near £8.8B",
-    "Eighth FTSE 100 bid situation of 2026"
-   ],
-   "why": "Private equity bids for UK companies highlight how cheap UK stocks look, which can lift international funds."
   }
  ]
 }
