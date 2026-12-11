@@ -1,6 +1,134 @@
 {
- "updated": "2026-12-11T17:38:41Z",
+ "updated": "2026-12-11T20:43:32Z",
  "items": [
+  {
+   "id": "us-stocks-midday-dec11",
+   "h": "Stocks rebound Friday: Nasdaq up about 1.1%, S&P 500 near 7,100 as oil slump helps",
+   "s": "Reuters via Korea Times",
+   "u": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery",
+   "ts": "2026-12-11T17:34:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VTI",
+    "QQQ",
+    "SPY",
+    "NVDA",
+    "AMZN"
+   ],
+   "sum": "US stocks bounced back by late morning Friday after Thursday's roughly 3% drop across the major indexes. Around noon New York time the S&P 500 was up about 0.7% near 7,098, the Nasdaq Composite gained about 1.1% and the Dow rose roughly half a percent. A sharp fall in crude prices eased inflation worries and lifted travel stocks and chipmakers, while energy shares lagged. The three indexes were still on track for a weekly loss of more than 3% heading into the session.",
+   "pts": [
+    "S&P 500 about +0.7%, Nasdaq about +1.1% near midday",
+    "Cheaper oil seen as a plus for the economy",
+    "Indexes still down over 3% on the week before Friday"
+   ],
+   "why": "A partial rebound after a steep rout helps broad funds like VTI, but the week remains sharply negative and volatility is high."
+  },
+  {
+   "id": "airlines-rally-dec11",
+   "h": "United and Southwest jump over 10%, Delta up 8% as jet fuel costs tumble",
+   "s": "Reuters via Korea Times",
+   "u": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery",
+   "ts": "2026-12-11T17:34:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "UAL",
+    "LUV",
+    "DAL",
+    "CCL"
+   ],
+   "sum": "Airline stocks were among Friday's biggest gainers as crude oil dropped to its lowest level since August. United Airlines and Southwest each climbed more than 10% and Delta rose around 8%, while cruise operators also moved higher. Fuel is one of the largest costs for carriers, so a falling oil price can quickly improve their profit outlook.",
+   "pts": [
+    "UAL and LUV up more than 10%",
+    "Delta about +8%; cruise lines also higher",
+    "Oil at lowest since August"
+   ],
+   "why": "Lower fuel costs shift profits from energy producers to transport and consumer names held across broad index funds."
+  },
+  {
+   "id": "amazon-gains-dec11",
+   "h": "Amazon rises about 2% as megacaps split during Friday's rebound",
+   "s": "Reuters via Korea Times",
+   "u": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery",
+   "ts": "2026-12-11T17:34:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "AMZN",
+    "META",
+    "GOOGL"
+   ],
+   "sum": "Amazon shares gained roughly 1.6% to 2% Friday as consumer discretionary stocks rose and lower oil prices eased cost worries. Meta was a standout gainer, while Alphabet fell. The mixed moves followed Thursday's broad megacap slump.",
+   "pts": [
+    "AMZN up about 1.6%-2%",
+    "Meta about +5%, Alphabet about -1.7%"
+   ],
+   "why": "A modest recovery for AMZN holders after this week's AI-related tech selloff."
+  },
+  {
+   "id": "vix-eases-dec11",
+   "h": "Fear gauge VIX falls about 11% to near 23 as stocks recover",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/stock-market-today/2026-12-11",
+   "ts": "2026-12-11T17:29:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "VIX",
+    "SPY"
+   ],
+   "sum": "Wall Street's volatility index eased about 11% to around 23.4 by midday Friday, after jumping above 26 during Thursday's selloff. Nine of the 11 S&P 500 sectors were higher, with communication services and consumer discretionary leading and energy the clear laggard.",
+   "pts": [
+    "VIX near 23.4, down about 11%",
+    "Nine of 11 sectors up at midday",
+    "Energy sector down about 4%"
+   ],
+   "why": "Calmer volatility helps, but a VIX above 20 still signals elevated risk for stock funds."
+  },
+  {
+   "id": "alphabet-piper-trim",
+   "h": "Alphabet slips about 2% after Piper Sandler trims its price target",
+   "s": "Everhint",
+   "u": "https://www.everhint.com/stock-market-news-december-11-2026-morning-update-last-9-hours-pacific-time/",
+   "ts": "2026-12-11T17:10:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "GOOGL",
+    "META"
+   ],
+   "sum": "Alphabet shares fell around 2% to 2.5% Friday, bucking the tech rebound, after Piper Sandler lowered its price target. Meta moved the other way, gaining as much as 5% during the session.",
+   "pts": [
+    "GOOGL down about 2%-2.5%",
+    "Piper Sandler cut its target",
+    "Meta up as much as 5%"
+   ],
+   "why": "Alphabet is a top holding in VTI and growth funds, so its lag trims the broader tech recovery."
+  },
+  {
+   "id": "chip-rebound-dec11",
+   "h": "Chip stocks lead rebound: Broadcom and Micron climb over 6%, semiconductor index up about 3.5%",
+   "s": "Reuters via Korea Times",
+   "u": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery",
+   "ts": "2026-12-11T17:00:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "AVGO",
+    "MU",
+    "AMD",
+    "NVDA",
+    "SOXX"
+   ],
+   "sum": "Semiconductor shares bounced Friday after Thursday's AI-driven selloff. Broadcom and Micron each gained more than 6%, AMD added close to 3% and the Philadelphia semiconductor index rose roughly 3.5% to 4% by midday. Nvidia lagged with only a small gain after its steep drop a day earlier, while AI cloud providers such as CoreWeave, IREN and Nebius kept falling.",
+   "pts": [
+    "AVGO and MU up over 6%",
+    "Chip index up roughly 3.5%-4%",
+    "Nvidia barely higher; neoclouds still down 6%-9%"
+   ],
+   "why": "NVDA holders saw little of the chip rebound, a sign investors are separating chipmakers from AI-infrastructure credit worries."
+  },
   {
    "id": "meta-micron-lead-tech",
    "h": "Meta and Micron gain about 5% as chip and big-tech names bounce",
@@ -83,28 +211,6 @@
    "why": "Massive dilution is a direct hit for GME holders; limited broad-market impact."
   },
   {
-   "id": "us-stocks-midday-dec11",
-   "h": "Stocks steady after Thursday rout as Nasdaq 100 climbs about 1% by late morning",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026",
-   "ts": "2026-12-11T16:02:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "QQQ",
-    "VTI",
-    "NVDA"
-   ],
-   "sum": "US stocks found their footing Friday after Thursday's near-3% S&P 500 drop. By late morning the Nasdaq 100 fund was up roughly 1.2% and the S&P 500 fund about 0.6%, after overnight futures had been down close to 1%. Small caps lagged, and the S&P 500 remains close to correction territory.",
-   "pts": [
-    "Nasdaq 100 fund up about 1.2%, S&P 500 fund up about 0.6% near 11 a.m. ET",
-    "Futures had been down nearly 1% overnight",
-    "Russell 2000 lagging in the rebound"
-   ],
-   "why": "A stabilizing session after a sharp selloff matters for VTI and growth-heavy funds, but the bounce is modest relative to Thursday's losses."
-  },
-  {
    "id": "rh-q3-miss",
    "h": "RH falls about 14% after earnings miss, trimmed outlook and downgrades",
    "s": "StockTitan",
@@ -140,24 +246,6 @@
     "Shares up roughly 10%"
    ],
    "why": "Minor for diversified health funds like PRHCX, though it reflects ongoing FDA timeline shifts."
-  },
-  {
-   "id": "johnson-outdoors-q4",
-   "h": "Johnson Outdoors sinks about 25% as quarterly sales drop 24%",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/news/JOUT/johnson-outdoors-reports-results-for-fiscal-year-n6wdiejsa6v4.html",
-   "ts": "2026-12-11T15:59:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "JOUT"
-   ],
-   "sum": "Johnson Outdoors fell about a quarter of its value after fiscal fourth-quarter sales fell about 24% to roughly $104 million. Its operating loss widened to about $20 million from about $8 million a year earlier.",
-   "pts": [
-    "Q4 sales about $104 million, down 24%",
-    "Operating loss widened"
-   ],
-   "why": "A small-cap consumer warning sign; negligible effect on broad funds."
   },
   {
    "id": "oil-falls-dec11",
@@ -203,6 +291,82 @@
    "why": "Energy is a meaningful slice of VTI and VXUS, so a sector-wide drop weighs on broad index returns even as cheaper fuel helps consumers."
   },
   {
+   "id": "cta-selling-wells",
+   "h": "Wells Fargo says trend-following funds may keep selling until the S&P 500 tops 7,400",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/stock-market-today/2026-12-11",
+   "ts": "2026-12-11T15:27:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "VTI"
+   ],
+   "sum": "A Wells Fargo strategist said systematic trend-following funds, known as CTAs, are likely to keep reducing stock exposure until the S&P 500 climbs back above about 7,400. That level is roughly 5% above where the index traded Friday morning, suggesting mechanical selling pressure could linger.",
+   "pts": [
+    "CTA selling seen continuing below about 7,400",
+    "Index traded near 7,050 Friday morning"
+   ],
+   "why": "Mechanical selling can extend declines in broad index funds even without new bad news."
+  },
+  {
+   "id": "airbnb-upgrades",
+   "h": "Airbnb gains about 3% after JPMorgan and Piper Sandler upgrade to Overweight",
+   "s": "Investrade",
+   "u": "https://investrade.com/mid-morning-look-december-11-2026/",
+   "ts": "2026-12-11T15:17:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "ABNB"
+   ],
+   "sum": "Airbnb shares rose roughly 3% Friday morning after two brokerages, JPMorgan and Piper Sandler, both raised the stock to Overweight. Travel names broadly benefited from the plunge in oil prices.",
+   "pts": [
+    "Two upgrades to Overweight",
+    "Shares up about 3%"
+   ],
+   "why": "A minor single-stock move; mainly relevant as a sign of improving sentiment toward travel stocks."
+  },
+  {
+   "id": "goldman-oilfield-coverage",
+   "h": "Goldman starts oilfield services with Buys on SLB and Baker Hughes, Sells on Patterson-UTI and NOV",
+   "s": "Investrade",
+   "u": "https://investrade.com/mid-morning-look-december-11-2026/",
+   "ts": "2026-12-11T15:17:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "SLB",
+    "BKR",
+    "WFRD",
+    "PTEN",
+    "NOV"
+   ],
+   "sum": "Goldman Sachs took over coverage of oilfield services stocks Friday, rating SLB, Weatherford, Helmerich & Payne, Baker Hughes and ProPetro as Buy. It assigned Sell ratings to Patterson-UTI and NOV. The calls came as energy shares were the weakest sector on a sharp oil decline.",
+   "pts": [
+    "Buy: SLB, WFRD, HP, BKR, PUMP",
+    "Sell: PTEN, NOV"
+   ],
+   "why": "Energy is a small slice of broad funds, but analyst views help gauge where the sector may find support."
+  },
+  {
+   "id": "travelers-wf-downgrade",
+   "h": "Wells Fargo cuts Travelers to Underweight",
+   "s": "Investrade",
+   "u": "https://investrade.com/mid-morning-look-december-11-2026/",
+   "ts": "2026-12-11T15:17:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "TRV"
+   ],
+   "sum": "Wells Fargo downgraded insurer Travelers to Underweight on Friday. The call was one of several notable analyst rating changes in a busy morning that also included upgrades for Airbnb and Roblox.",
+   "pts": [
+    "TRV cut to Underweight"
+   ],
+   "why": "A minor rating change for a large-cap insurer in US index funds."
+  },
+  {
    "id": "dell-nvidia-server-shift",
    "h": "Dell slides 7%-8% on Nvidia AI-server shift; neoclouds drop about 6%",
    "s": "Investrade",
@@ -224,30 +388,6 @@
     "Nvidia shares rose"
    ],
    "why": "Suggests Nvidia is tightening control of its AI supply chain, a plus for NVDA holders but a risk for server makers and AI infrastructure lenders."
-  },
-  {
-   "id": "airlines-rally-dec11",
-   "h": "Airlines and cruise lines jump as fuel costs plunge",
-   "s": "EverHint",
-   "u": "https://www.everhint.com/stock-market-news-december-11-2026-morning-update-last-9-hours-pacific-time/",
-   "ts": "2026-12-11T15:00:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "UAL",
-    "DAL",
-    "JBLU",
-    "AAL",
-    "CCL",
-    "RCL"
-   ],
-   "sum": "Fuel-sensitive travel stocks rallied on the oil slump. United, American and JetBlue gained roughly 5% to 7%, Delta about 4%, and Frontier around 10%. Carnival, Norwegian and Royal Caribbean rose more than 3%, with Royal Caribbean also lifting its dividend.",
-   "pts": [
-    "Major airlines up roughly 4%-7%",
-    "Cruise operators up over 3%",
-    "Royal Caribbean raised its quarterly dividend"
-   ],
-   "why": "Shows how the oil drop shifts winners within the market, offsetting some energy losses inside broad funds."
   },
   {
    "id": "huntington-breach-claim",
@@ -306,6 +446,48 @@
     "Waller and Cook speak Friday afternoon"
    ],
    "why": "A hawkish tilt from a typically moderate official raises the odds of a January hike, pressuring bond funds and rate-sensitive stocks."
+  },
+  {
+   "id": "sp500-near-correction",
+   "h": "S&P 500 closed Thursday about 9.9% below its October record, on the edge of a correction",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/stock-market-today/2026-12-11",
+   "ts": "2026-12-11T14:01:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "VTI"
+   ],
+   "sum": "Thursday's close left the S&P 500 near 7,047, roughly 9.9% under its Oct. 6 record high and just shy of the 10% drop that marks a correction. The index also posted its lowest close since Nov. 20, when it set its recent low near 6,910. Strategist Ed Yardeni said he expects those November lows to hold.",
+   "pts": [
+    "About 9.9% below the Oct. 6 peak",
+    "Lowest close since Nov. 20",
+    "Yardeni expects Nov. 20 low near 6,910 to hold"
+   ],
+   "why": "A formal correction would mark a meaningful drawdown for VTI and other broad US stock funds; the November low is the level to watch."
+  },
+  {
+   "id": "texas-grid-ai-delay",
+   "h": "Texas grid postpones 18 AI projects totaling about 11 gigawatts",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/stock-market-today/2026-12-11",
+   "ts": "2026-12-11T14:01:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "VST",
+    "CEG",
+    "AMZN"
+   ],
+   "sum": "Texas's power grid operator has postponed 18 AI-related projects that together would need roughly 11 gigawatts of electricity. The move adds to a string of setbacks for AI data-center build-outs this week, including a paused campus in West Virginia. Power availability is becoming a practical limit on how fast AI capacity can be added.",
+   "pts": [
+    "18 AI projects delayed",
+    "About 11 GW of demand",
+    "Adds to data-center slowdown worries"
+   ],
+   "why": "Grid limits could slow AI infrastructure spending that drives NVDA demand and cloud growth at AMZN."
   },
   {
    "id": "btc-below-47k-dec11",
@@ -449,26 +631,6 @@
    "why": "NVDA is a direct holding and a large weight in VTI, so any sustained rebound matters for portfolio value."
   },
   {
-   "id": "duol-rblx-upgrades",
-   "h": "Duolingo and Roblox rise premarket after analyst upgrades",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html",
-   "ts": "2026-12-11T12:27:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "DUOL",
-    "RBLX"
-   ],
-   "sum": "Duolingo gained about 3% before the open after JPMorgan upgraded the stock and set a $200 price target. Roblox also rose about 3% following upgrades from both Piper Sandler and JPMorgan.",
-   "pts": [
-    "DUOL +3% on JPMorgan upgrade",
-    "RBLX +3% on Piper Sandler and JPMorgan upgrades",
-    "Analysts see value after the tech selloff"
-   ],
-   "why": "Analysts are starting to call bottoms in beaten-down growth names, a possible early sign of stabilization."
-  },
-  {
    "id": "us-futures-dec11",
    "h": "US futures bounce premarket as Nvidia rebounds after Thursday's 3% rout",
    "s": "Yahoo Finance",
@@ -594,21 +756,26 @@
    "why": "Persistent outflows can extend pressure on index funds even if fundamentals hold up."
   },
   {
-   "id": "netflix-piper-downgrade",
-   "h": "Piper Sandler downgrades Netflix to Neutral",
-   "s": "SquawkNews",
-   "u": "https://squawknews.com/brief/livecast/2026-12-11",
-   "ts": "2026-12-11T10:35:00Z",
+   "id": "europe-chips-asml",
+   "h": "European chipmakers slide: ASML drops about 3%, Infineon and STMicro down over 4%",
+   "s": "Everhint",
+   "u": "https://www.everhint.com/stock-market-news-december-11-2026-morning-update-last-9-hours-pacific-time/",
+   "ts": "2026-12-11T10:30:00Z",
    "imp": "l",
-   "cat": "Business",
+   "cat": "World",
    "rel": [
-    "NFLX"
+    "ASML",
+    "IFNNY",
+    "STM",
+    "VXUS"
    ],
-   "sum": "Piper Sandler cut Netflix to Neutral from Overweight. The downgrade adds to a busy day of analyst calls across media and internet stocks.",
+   "sum": "European semiconductor shares extended their losses Friday following Asia's chip rout. ASML fell roughly 3%, Infineon about 4.6%, STMicroelectronics around 4% and Soitec close to 6%. London's FTSE 100 was down about 1%.",
    "pts": [
-    "Cut to Neutral from Overweight"
+    "ASML about -3%",
+    "Infineon -4.6%, STMicro -4.1%",
+    "FTSE 100 about -1%"
    ],
-   "why": "Netflix is a sizable holding in many growth funds such as FACGX."
+   "why": "European chipmakers are sizable VXUS holdings, so the slide weighed on international stock funds."
   },
   {
    "id": "altria-jt-imperial-bid",
@@ -670,45 +837,6 @@
    "why": "Shipping disruption in Hormuz remains a tail risk that could quickly reverse the oil decline and revive inflation fears."
   },
   {
-   "id": "uk-inflation-expectations",
-   "h": "UK public inflation expectations climb to 3.5% in BoE survey",
-   "s": "SquawkNews",
-   "u": "https://squawknews.com/brief/livecast/2026-12-11",
-   "ts": "2026-12-11T09:35:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "GBP",
-    "VXUS"
-   ],
-   "sum": "A Bank of England survey showed UK households now expect 3.5% inflation over the next year, up from 3.2%. Nearly two-thirds expect higher interest rates in the coming year, up from about half in August. The data came the same day the UK reported flat October growth.",
-   "pts": [
-    "Year-ahead expectations 3.5% from 3.2%",
-    "63% expect higher rates",
-    "Follows flat October GDP"
-   ],
-   "why": "Stagflation-like signals in the UK matter for European exposure in international funds like VXUS."
-  },
-  {
-   "id": "optu-chapter11-report",
-   "h": "OPTU shares sink about 23% premarket on report of a possible Chapter 11 filing",
-   "s": "Benzinga",
-   "u": "https://www.benzinga.com/trading-ideas/movers/26/12/64065820/why-stitch-fix-shares-are-trading-higher-by-around-12-here-are-20-stocks-moving-premarket",
-   "ts": "2026-12-11T09:33:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "OPTU"
-   ],
-   "sum": "Shares trading under the ticker OPTU fell about 23% to around 62 cents before the open after reports that the company could file for Chapter 11 bankruptcy protection as soon as next week. The move adds to signs of stress among heavily indebted companies as rates rise.",
-   "pts": [
-    "Shares about -23% premarket",
-    "Bankruptcy filing reportedly possible next week",
-    "Highlights credit stress in leveraged firms"
-   ],
-   "why": "Rising defaults among indebted companies are a risk to watch for high-yield exposure in bond funds."
-  },
-  {
    "id": "asia-rout-dec11",
    "h": "Asia routed Friday: Kospi sinks 5.4%, Nikkei 3.8% as chip stocks crater",
    "s": "SquawkNews",
@@ -751,25 +879,6 @@
    "why": "A stalling UK economy alongside rate-hike bets is a headwind for UK stocks held in international funds."
   },
   {
-   "id": "texas-gold-bars",
-   "h": "Texas buys nearly $500 million in gold bars for its reserves",
-   "s": "FX Broker Trust",
-   "u": "https://www.fxbrokertrust.com/insights/asian-stocks-hit-by-wall-street-selloff-as-kospi-halts-trading",
-   "ts": "2026-12-11T06:00:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "GLD"
-   ],
-   "sum": "The state of Texas has purchased close to $500 million worth of physical gold bars, according to market reports Friday. The purchase comes as gold has pulled back sharply from its highs amid a strong dollar and rising US rates.",
-   "pts": [
-    "Purchase worth nearly $500M",
-    "State buying physical bullion",
-    "Comes amid gold's pullback"
-   ],
-   "why": "Official-sector buying can help support gold prices during selloffs."
-  },
-  {
    "id": "gold-below-3660",
    "h": "Gold slips below $3,660 after its biggest one-day drop since September",
    "s": "investingLive",
@@ -806,24 +915,6 @@
     "More than 100 staff shifted to safety and security"
    ],
    "why": "A slower model cadence at a major AI developer could ripple into cloud and chip spending plans at AMZN and NVDA."
-  },
-  {
-   "id": "micron-db-cut",
-   "h": "Deutsche Bank cuts Micron price target 35% ahead of next week's results",
-   "s": "investingLive",
-   "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
-   "ts": "2026-12-11T03:45:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "NVDA"
-   ],
-   "sum": "Deutsche Bank lowered its Micron price target by 35% to $1,000 while keeping a buy rating. Micron reports results next Thursday, a key read on AI memory demand after this week's chip-stock rout.",
-   "pts": [
-    "Target cut to $1,000, rating still buy",
-    "Micron earnings due next Thursday"
-   ],
-   "why": "Micron's results will be a test of AI hardware demand that also matters for Nvidia."
   },
   {
    "id": "house-iran-war-powers",
@@ -864,25 +955,6 @@
     "SoftBank, Kioxia, Advantest, Tokyo Electron sharply lower"
    ],
    "why": "These names are among the largest weights in international and emerging-market funds and track the same AI trade as NVDA."
-  },
-  {
-   "id": "fdic-genius-stablecoin",
-   "h": "FDIC approves final stablecoin rules under the GENIUS Act",
-   "s": "KuCoin",
-   "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026",
-   "ts": "2026-12-11T02:15:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC"
-   ],
-   "sum": "The FDIC signed off on final rules implementing the GENIUS Act's stablecoin framework for banks it supervises. The step moves regulated dollar stablecoins closer to mainstream bank adoption. Nigeria's securities regulator also issued its first crypto exchange licenses.",
-   "pts": [
-    "Final FDIC rules under the GENIUS Act",
-    "Paves way for bank-issued stablecoins",
-    "Nigeria grants first exchange licenses"
-   ],
-   "why": "Clearer rules support longer-term institutional crypto adoption despite the price slump."
   },
   {
    "id": "yen-161-katayama",
@@ -1022,26 +1094,6 @@
     "WTI down about 0.7%"
    ],
    "why": "Falling gold and oil show the dollar and rate outlook are pressuring real assets, not just stocks."
-  },
-  {
-   "id": "intermex-wu-tro",
-   "h": "Intermex jumps after hours as court bars Western Union from walking away from merger",
-   "s": "Unusual Whales",
-   "u": "https://unusualwhales.com/news/intermex-restraining-order-western-union-merger-stock-2026-12-10",
-   "ts": "2026-12-10T21:30:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "IMXI",
-    "WU"
-   ],
-   "sum": "A Delaware Chancery Court judge granted Intermex a temporary restraining order that stops Western Union from terminating their merger agreement for now. Intermex shares rose roughly 11% to 12% in extended trading on the ruling. The case will decide whether Western Union can exit the deal it agreed to earlier. The fight highlights buyers trying to back out of agreed takeovers as markets turn rougher.",
-   "pts": [
-    "Temporary order blocks termination",
-    "IMXI up ~12% after hours",
-    "Litigation continues in Delaware"
-   ],
-   "why": "Merger disputes like this are a sign of deal stress, but direct impact on broad funds is small."
   },
   {
    "id": "us-stocks-plunge-dec10",
@@ -1391,24 +1443,6 @@
    "why": "Avoiding a lapse in the truce removes one tail risk for global stocks at a time when markets are already fragile."
   },
   {
-   "id": "bullard-jan-close-call",
-   "h": "Ex-Fed official Bullard calls a January hike a close call after November CPI",
-   "s": "Stocktwits via Yahoo Finance",
-   "u": "https://finance.yahoo.com/economy/policy/articles/us-cpi-falls-november-gas-144324576.html",
-   "ts": "2026-12-10T14:43:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT"
-   ],
-   "sum": "Former St. Louis Fed president James Bullard said the Fed got Wednesday's hike right and that Chair Warsh's camp wants to get tougher on inflation. He said markets pricing a 60% to 70% chance of a January hike is reasonable but called the decision a close call. He described the Fed's end-2027 core PCE projection of 2.7% as a modest goal.",
-   "pts": [
-    "Bullard: January hike decision a close call",
-    "Markets price roughly 60%-70% odds of another hike"
-   ],
-   "why": "The odds of a January hike drive short-term yields and bond fund returns."
-  },
-  {
    "id": "jan-hike-odds-dec10",
    "h": "January Fed hike odds climb to about 80% after the CPI report",
    "s": "Finwire",
@@ -1566,26 +1600,6 @@
     "Planned listing is in Shanghai, not the US"
    ],
    "why": "A richly valued Chinese AI champion adds competition for US AI leaders like Nvidia and is a test of global AI valuations."
-  },
-  {
-   "id": "birkenstock-fy27-guide",
-   "h": "Birkenstock sinks about 20% premarket as fiscal 2027 sales outlook falls far short",
-   "s": "GlobalEye24",
-   "u": "https://globaleye24.com/news/birkenstock-plunges-20-pct-premarket-on-weak-fy27-guidance-4782",
-   "ts": "2026-12-10T11:16:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "BIRK",
-    "XRT"
-   ],
-   "sum": "Birkenstock shares fell roughly 20% in premarket trading after the sandal maker guided to fiscal 2027 revenue growth of only 5% to 6%, well below the roughly 14% analysts had expected. Its earnings outlook also came in under forecasts. Management described the US footwear market as increasingly promotional and said the holiday season had started softer than planned. The warning follows a weak holiday guide from Lululemon earlier this week.",
-   "pts": [
-    "FY27 sales growth guided to 5-6% vs ~14% expected",
-    "EPS outlook also missed",
-    "CEO cites heavier US discounting and a slow holiday start"
-   ],
-   "why": "Another consumer brand flagging a soft, discount-heavy holiday adds to signs that US discretionary spending is cooling."
   },
   {
    "id": "fed-dec9-2026",
