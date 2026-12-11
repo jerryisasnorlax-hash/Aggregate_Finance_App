@@ -1,6 +1,305 @@
 {
- "updated": "2026-12-11T05:55:00Z",
+ "updated": "2026-12-11T13:50:00Z",
  "items": [
+  {
+   "id": "bp-shell-oil-slide",
+   "h": "BP and Shell drop about 4% as crude's slide hits European energy stocks",
+   "s": "BBC via Yahoo Finance",
+   "u": "https://finance.yahoo.com/energy/articles/oil-price-falls-lowest-since-131902587.html",
+   "ts": "2026-12-11T13:19:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "BP",
+    "SHEL",
+    "VXUS"
+   ],
+   "sum": "Shares of BP and Shell each fell around 4% Friday as Brent dropped as much as 6% to below $85 a barrel, dragging the FTSE 100 down about 1%. Traders priced in a lower chance of further escalation in the Iran war. Markets also continue to expect another Bank of England rate increase by February.",
+   "pts": [
+    "BP and Shell each about -4%",
+    "Brent briefly below $85",
+    "FTSE 100 about -1%"
+   ],
+   "why": "Energy majors are big weights in international funds, so oil's drop pressures VXUS even as it helps on inflation."
+  },
+  {
+   "id": "iea-2027-supply-cut",
+   "h": "IEA cuts 2027 oil supply forecast by 1.3 million barrels a day on Gulf attacks",
+   "s": "The Boston Report",
+   "u": "https://thebostonreport.com/2026/12/11/oil-prices-fall-iran-hopes-iea-cuts-2027-supply-forecast",
+   "ts": "2026-12-11T12:50:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "VXUS"
+   ],
+   "sum": "The International Energy Agency lowered its 2027 world oil supply outlook by about 1.3 million barrels a day to roughly 106.9 million, citing damage from attacks on tankers and refineries. Global supply dropped by about 2.3 million barrels a day in November. The agency now sees next year's surplus at around 2.5 million barrels a day, down from 3.8 million, and says demand will stay well below 2025 levels due to Hormuz disruption.",
+   "pts": [
+    "2027 supply forecast cut to about 106.9M b/d",
+    "Expected 2027 surplus trimmed to 2.5M b/d from 3.8M",
+    "November supply fell about 2.3M b/d"
+   ],
+   "why": "A smaller expected surplus limits how far oil can fall, which keeps an inflation risk alive for bond funds."
+  },
+  {
+   "id": "nvda-premarket-rebound",
+   "h": "Nvidia rebounds premarket after 5.5% slide, lifting AMD and Micron",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html",
+   "ts": "2026-12-11T12:27:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AMD",
+    "MU"
+   ],
+   "sum": "Nvidia shares were higher before Friday's open after a roughly 5.5% drop on Thursday tied to China chip-export and national-security concerns. The gain helped other chipmakers including AMD and Micron recover some ground. The stock has been the epicenter of the AI selloff and remains far below its autumn highs.",
+   "pts": [
+    "Nvidia up premarket after Thursday's 5.5% fall",
+    "AMD and Micron also bounce",
+    "Stock still near its lowest levels since early autumn"
+   ],
+   "why": "NVDA is a direct holding and a large weight in VTI, so any sustained rebound matters for portfolio value."
+  },
+  {
+   "id": "duol-rblx-upgrades",
+   "h": "Duolingo and Roblox rise premarket after analyst upgrades",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html",
+   "ts": "2026-12-11T12:27:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "DUOL",
+    "RBLX"
+   ],
+   "sum": "Duolingo gained about 3% before the open after JPMorgan upgraded the stock and set a $200 price target. Roblox also rose about 3% following upgrades from both Piper Sandler and JPMorgan.",
+   "pts": [
+    "DUOL +3% on JPMorgan upgrade",
+    "RBLX +3% on Piper Sandler and JPMorgan upgrades",
+    "Analysts see value after the tech selloff"
+   ],
+   "why": "Analysts are starting to call bottoms in beaten-down growth names, a possible early sign of stabilization."
+  },
+  {
+   "id": "us-futures-dec11",
+   "h": "US futures bounce premarket as Nvidia rebounds after Thursday's 3% rout",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
+   "ts": "2026-12-11T12:06:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "QQQ",
+    "VTI",
+    "NVDA"
+   ],
+   "sum": "Index futures turned higher before Friday's open, with Nasdaq 100 contracts up about 0.6% and S&P 500 futures up around 0.3%, after slipping overnight. The bounce follows Thursday's nearly 3% S&P 500 drop, which leaves the index about 4% lower over the first eight sessions of December. There are no major US economic reports or big earnings scheduled Friday, leaving sentiment and the shutdown deadline in focus.",
+   "pts": [
+    "Nasdaq 100 futures about +0.6%, S&P futures about +0.3%",
+    "Nvidia rebounding premarket, lifting AMD and Micron",
+    "No major US data or earnings on the calendar"
+   ],
+   "why": "Whether Friday holds a bounce will shape weekly losses in VTI and tech-heavy holdings like NVDA."
+  },
+  {
+   "id": "sp500-worst-dec-start",
+   "h": "S&P 500 suffers its worst start to December since 1980",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
+   "ts": "2026-12-11T12:00:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "VTI",
+    "NVDA"
+   ],
+   "sum": "After Thursday's near-3% drop, the S&P 500 is down roughly 4% through the first eight trading days of December, the weakest start to the month since 1980 by Yahoo Finance's count. The slide reflects a mix of a Fed that just hiked and signaled more, sticky inflation, delays to Texas data-center projects and scrutiny of Nvidia. Nvidia itself has fallen almost in half from its October record.",
+   "pts": [
+    "S&P 500 down about 4% in December so far",
+    "Worst December start since 1980",
+    "Nvidia nearly 50% below its October peak"
+   ],
+   "why": "The usual year-end seasonal tailwind has reversed, a reminder that broad index funds like VTI can see sharp drawdowns even in historically strong months."
+  },
+  {
+   "id": "oil-falls-dec11",
+   "h": "Oil plunges about 5% to lowest since August on hopes of Iran war de-escalation",
+   "s": "Reuters via MarineLink",
+   "u": "https://www.marinelink.com/news/oil-prices-tumble-us-moves-curb-iran-war-544981",
+   "ts": "2026-12-11T11:15:00Z",
+   "imp": "h",
+   "cat": "Commodities",
+   "rel": [
+    "VTI",
+    "VXUS"
+   ],
+   "sum": "Crude prices slid sharply Friday, with Brent down roughly $4.90 to about $85.30 a barrel and US crude down about $4.50 to near $77.40. Traders read the narrow House vote to limit the Iran campaign and the replacement of Netanyahu by Gadi Eisenkot as lowering the odds of further escalation. Both benchmarks are now down about 7% for the week, a second straight weekly loss, though analysts caution that tanker traffic through Hormuz has not fully normalized.",
+   "pts": [
+    "Brent about $85.30, WTI about $77.40, both down 5%+",
+    "Down about 7% on the week, second weekly drop",
+    "Driven by House Iran vote and change of Israeli leadership"
+   ],
+   "why": "Cheaper oil eases inflation pressure that has pushed the Fed to hike, a rare bright spot for bond funds and broad stock funds."
+  },
+  {
+   "id": "gold-rebound-dec11",
+   "h": "Gold rebounds about 1.7% to near $3,730 after its sharp midweek drop",
+   "s": "USA Today via Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-gold-rises-110906513.html",
+   "ts": "2026-12-11T11:09:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD"
+   ],
+   "sum": "Spot gold climbed roughly 1.7% to around $3,729 an ounce early Friday, recovering part of Thursday's steep loss. The metal is still down from about $3,795 a week ago and nearly $3,980 a month ago, and sits about 13% below its level a year earlier. A strong dollar and rising rate expectations have weighed on gold this quarter.",
+   "pts": [
+    "Spot gold about $3,729, up about 1.7%",
+    "Still below last week's $3,795",
+    "Down about 13% from a year ago"
+   ],
+   "why": "Gold's partial bounce shows some haven demand returning, but higher rates continue to cap its appeal."
+  },
+  {
+   "id": "stitch-fix-q1",
+   "h": "Stitch Fix jumps about 12% premarket on narrower loss and upbeat outlook",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/trading-ideas/movers/26/12/64065820/why-stitch-fix-shares-are-trading-higher-by-around-12-here-are-20-stocks-moving-premarket",
+   "ts": "2026-12-11T09:33:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "SFIX"
+   ],
+   "sum": "Stitch Fix shares rose nearly 12% before the open after it reported a smaller quarterly loss than expected and revenue of about $329 million, slightly ahead of forecasts. The company also guided second-quarter sales above analyst estimates.",
+   "pts": [
+    "Loss of 3 cents a share vs. 8 cents expected",
+    "Revenue about $329M vs. $326M expected",
+    "Q2 sales outlook above estimates"
+   ],
+   "why": "A small-cap beat with limited portfolio impact, but a sign some consumer names are holding up."
+  },
+  {
+   "id": "optu-chapter11-report",
+   "h": "OPTU shares sink about 23% premarket on report of a possible Chapter 11 filing",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/trading-ideas/movers/26/12/64065820/why-stitch-fix-shares-are-trading-higher-by-around-12-here-are-20-stocks-moving-premarket",
+   "ts": "2026-12-11T09:33:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "OPTU"
+   ],
+   "sum": "Shares trading under the ticker OPTU fell about 23% to around 62 cents before the open after reports that the company could file for Chapter 11 bankruptcy protection as soon as next week. The move adds to signs of stress among heavily indebted companies as rates rise.",
+   "pts": [
+    "Shares about -23% premarket",
+    "Bankruptcy filing reportedly possible next week",
+    "Highlights credit stress in leveraged firms"
+   ],
+   "why": "Rising defaults among indebted companies are a risk to watch for high-yield exposure in bond funds."
+  },
+  {
+   "id": "europe-stocks-dec11",
+   "h": "European stocks slide to two-week lows; DAX drops about 2% as AI financing fears spread",
+   "s": "Investing.com via Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-2-week-084319250.html",
+   "ts": "2026-12-11T08:43:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "ASML"
+   ],
+   "sum": "The STOXX 600 fell about 1.6% in morning trading Friday, adding to Thursday's 1.3% loss and putting the index on track for a weekly decline. Germany's DAX lost around 2.1%, with France, Spain and the UK each down more than 1.3%. Tech and chip-equipment names led losses after a European data-center developer paused a major US AI campus over financing delays and ASML flagged risks from proposed US curbs on China sales, while staples and healthcare held steady.",
+   "pts": [
+    "STOXX 600 about -1.6%, DAX about -2.1%",
+    "Chip-equipment stocks hit by US China-curb worries",
+    "Defensive staples and healthcare held up"
+   ],
+   "why": "European stocks make up a large slice of VXUS, so a broad selloff there compounds this week's US losses."
+  },
+  {
+   "id": "uk-gdp-oct-flat",
+   "h": "UK economy stalls in October, missing forecasts for slight growth",
+   "s": "ITV News via Yahoo",
+   "u": "https://uk.news.yahoo.com/uk-economy-flatlines-october-no-071140587.html",
+   "ts": "2026-12-11T08:08:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "VXUS"
+   ],
+   "sum": "Britain's economy recorded zero growth in October, short of the 0.1% gain economists expected, after a 0.2% rise in September. Services slipped 0.1% while production and construction grew, and car sales and repairs fell sharply. Output over the three months to October was still up 0.6%, helped by AI-related services activity.",
+   "pts": [
+    "October GDP flat vs. +0.1% expected",
+    "Services -0.1%; construction +0.7%",
+    "Three-month growth at 0.6%"
+   ],
+   "why": "A stalling UK economy alongside rate-hike bets is a headwind for UK stocks held in international funds."
+  },
+  {
+   "id": "asia-rout-dec11",
+   "h": "Asia routed Friday: Taiwan off 5.1%, Kospi 4.3%, Nikkei 3% as chip stocks crater",
+   "s": "AP",
+   "u": "https://www.news4jax.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/",
+   "ts": "2026-12-11T07:00:00Z",
+   "imp": "h",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "NVDA",
+    "TSM"
+   ],
+   "sum": "Asian markets extended Wall Street's Thursday collapse, with chip-heavy exchanges hit hardest. Taiwan's Taiex fell about 5.1%, South Korea's Kospi dropped 4.3% to roughly 5,121 after triggering a brief program-trading pause, and Japan's Nikkei 225 lost 3% to about 58,020. Australia's ASX 200 fell 2.3%, while Hong Kong and Shanghai declined about 1%.",
+   "pts": [
+    "Taiex -5.1%, Kospi -4.3%, Nikkei -3%",
+    "ASX 200 -2.3%; Hang Seng -1.2%, Shanghai -1%",
+    "SK Hynix fell more than 7%, Samsung about 5%"
+   ],
+   "why": "International stock funds like VXUS carry heavy weights in Taiwan, Korea and Japan, so this is a direct hit to non-US holdings."
+  },
+  {
+   "id": "texas-gold-bars",
+   "h": "Texas buys nearly $500 million in gold bars for its reserves",
+   "s": "FX Broker Trust",
+   "u": "https://www.fxbrokertrust.com/insights/asian-stocks-hit-by-wall-street-selloff-as-kospi-halts-trading",
+   "ts": "2026-12-11T06:00:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD"
+   ],
+   "sum": "The state of Texas has purchased close to $500 million worth of physical gold bars, according to market reports Friday. The purchase comes as gold has pulled back sharply from its highs amid a strong dollar and rising US rates.",
+   "pts": [
+    "Purchase worth nearly $500M",
+    "State buying physical bullion",
+    "Comes amid gold's pullback"
+   ],
+   "why": "Official-sector buying can help support gold prices during selloffs."
+  },
+  {
+   "id": "btc-below-47k-dec11",
+   "h": "Bitcoin hovers near $46,700, down about 8% since the Fed hike; fear gauge at 5",
+   "s": "CoinStats",
+   "u": "https://coinstats.app/news/395a74deb6e84eb309803badba34457aa16510b350fba75953eec45cbd2574e7_Crypto-market-December-11-2026-Bitcoin-at-46700-after-Fed-hike-Ether-exit-queue-swells/",
+   "ts": "2026-12-11T04:52:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC"
+   ],
+   "sum": "Bitcoin traded around $46,700 early Friday, roughly 4% lower on the day and about 8% below where it stood when the Fed announced its hike on Wednesday. The overnight low was near $46,300, and traders are eyeing the Dec. 8 low just above $46,150 as the next test. Ether sat near $1,450, and a popular crypto sentiment index registered 5 out of 100, deep in extreme-fear territory.",
+   "pts": [
+    "BTC about $46,700; overnight low near $46,300",
+    "Down about 8% since the Fed decision",
+    "Fear-and-greed index at 5 of 100"
+   ],
+   "why": "Bitcoin is moving like a high-beta risk asset in this selloff, offering no diversification for a portfolio already hit by stock losses."
+  },
   {
    "id": "gold-below-3660",
    "h": "Gold slips below $3,660 after its biggest one-day drop since September",
@@ -19,121 +318,25 @@
    "why": "Gold is failing as a hedge in this selloff because the driver is rising rates and a strong dollar."
   },
   {
-   "id": "asia-rout-dec11",
-   "h": "Asia routed Friday: Taiwan off about 5%, Kospi 4.5%, Nikkei 3% as chip stocks crater",
-   "s": "AP",
-   "u": "https://www.news4jax.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/",
-   "ts": "2026-12-11T04:41:00Z",
-   "imp": "h",
-   "cat": "Markets",
-   "rel": [
-    "VXUS",
-    "NVDA",
-    "TSM"
-   ],
-   "sum": "Asian markets extended Wall Street's Thursday collapse into Friday, with technology-heavy exchanges hit hardest. Taiwan's Taiex lost roughly 5%, South Korea's Kospi fell around 4.3% to 4.6% and triggered a program-selling pause, and Japan's Nikkei 225 dropped about 3%. Australia's ASX 200 shed about 2.3%, its worst day in three weeks, while Hong Kong and Shanghai fell a more modest 1% to 1.7%.",
-   "pts": [
-    "Taiex about -5%, Kospi about -4.5%, Nikkei about -3%",
-    "ASX 200 -2.3%; Hang Seng and Shanghai down 1-2%",
-    "Korea triggered a sell-side sidecar to slow program trading"
-   ],
-   "why": "International stock funds like VXUS carry heavy weights in Taiwan, Korea and Japan, so this is a direct hit to non-US holdings."
-  },
-  {
-   "id": "jgb-bonds-rally-dec11",
-   "h": "Bonds rally in Asia as investors seek safety; Japan's 10-year yield falls about 8bp",
-   "s": "investingLive",
-   "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
-   "ts": "2026-12-11T04:40:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "BND"
-   ],
-   "sum": "Government bonds caught a bid in Asia as stocks plunged, with Japan's 10-year yield dropping roughly 8 basis points to around 2.56% and Australian bonds also rallying. US 10-year Treasury yields hovered near 4.92% after touching about 4.99% Thursday. The US two-to-ten-year curve is the flattest since December 2024.",
-   "pts": [
-    "JGB 10-year about 2.56%, down ~8bp",
-    "US 10-year near 4.92%",
-    "2s10s curve flattest since Dec 2024"
-   ],
-   "why": "A flight to bonds offers some cushion for bond-fund holders after weeks of rising yields."
-  },
-  {
-   "id": "oil-falls-dec11",
-   "h": "Oil drops about 2%: Brent near $88, WTI near $80 as risk appetite collapses",
-   "s": "AP",
-   "u": "https://www.news4jax.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/",
-   "ts": "2026-12-11T04:30:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "VTI"
-   ],
-   "sum": "Crude prices slid in Asian trading Friday as the global stock selloff and a strong dollar weighed on commodities. Brent fell about 2.1% to around $88.33 a barrel and US crude lost about 2.3% to near $80. Lower fuel prices were already the main reason November consumer prices dipped month over month.",
-   "pts": [
-    "Brent about $88.33, WTI about $80.07",
-    "Strong dollar and risk-off mood weigh",
-    "Falling gasoline helped hold down headline CPI"
-   ],
-   "why": "Cheaper oil eases inflation pressure, a modest offset to the Fed's hawkish stance."
-  },
-  {
-   "id": "house-cr-march-2027",
-   "h": "Senate to vote Friday on House stopgap as shutdown deadline arrives",
+   "id": "anthropic-risk-report",
+   "h": "Anthropic raises its catastrophic-risk assessment and delays next frontier model training",
    "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know",
-   "ts": "2026-12-11T04:26:00Z",
+   "u": "https://aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+   "ts": "2026-12-11T04:19:00Z",
    "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "VTI",
-    "BND"
-   ],
-   "sum": "Federal funding runs out Friday, and the Senate plans to vote on the House-passed stopgap that would fund most of the government through March 19. The House approved it 344-74 earlier in the week, but Senate leaders had pushed a larger package and Democrats blocked an earlier procedural vote. A lapse would be the third shutdown this year, and Democrats take control of Congress next month.",
-   "pts": [
-    "Funding expires Friday, Dec. 11",
-    "House stopgap runs through March 19",
-    "Senate vote on the House bill expected Friday"
-   ],
-   "why": "A shutdown would delay economic data releases and add uncertainty to an already shaken bond and stock market."
-  },
-  {
-   "id": "ercot-data-centers",
-   "h": "Texas grid operator clears 344 data-center projects totaling about 180 GW",
-   "s": "investingLive",
-   "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
-   "ts": "2026-12-11T04:00:00Z",
-   "imp": "l",
    "cat": "Tech",
    "rel": [
     "NVDA",
-    "AMZN"
+    "AMZN",
+    "GOOGL"
    ],
-   "sum": "ERCOT approved 344 data-center projects representing roughly 180 gigawatts of demand and disqualified 18 others worth about 11 GW. The scale underscores how much AI-related power demand is queued up in Texas even as investors question data-center financing.",
+   "sum": "Anthropic said its assessment of catastrophic risk from AI misalignment and automated AI research has increased since August, based on testing of an unreleased model. In response it is delaying training of its next frontier model by at least six weeks and moving over 100 employees to alignment and security work. The company is now one of the most valuable AI firms, with its stock lockup expiring next week.",
    "pts": [
-    "344 projects, about 180 GW cleared",
-    "18 projects (~11 GW) disqualified",
-    "Highlights AI power demand amid funding worries"
+    "Misalignment risk raised to low from very low",
+    "Next frontier model training delayed at least six weeks",
+    "More than 100 staff shifted to safety and security"
    ],
-   "why": "Power access is a key bottleneck for AI buildouts that drive demand for Nvidia and Amazon's cloud."
-  },
-  {
-   "id": "ms-private-credit-redemptions",
-   "h": "Morgan Stanley private credit fund sees redemption requests fall about 20%",
-   "s": "investingLive",
-   "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
-   "ts": "2026-12-11T03:50:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "VTI"
-   ],
-   "sum": "Morgan Stanley's North Haven Private Income Fund said fourth-quarter redemption requests dropped roughly 20% from the prior quarter. The figure is a modest positive for private credit after months of worry about investor withdrawals and AI-related lending.",
-   "pts": [
-    "Q4 redemption requests down about 20%",
-    "Eases some private credit stress worries"
-   ],
-   "why": "Private credit strains have been a background risk for banks and broad markets."
+   "why": "A slower model cadence at a major AI developer could ripple into cloud and chip spending plans at AMZN and NVDA."
   },
   {
    "id": "micron-db-cut",
@@ -194,65 +397,6 @@
    "why": "These names are among the largest weights in international and emerging-market funds and track the same AI trade as NVDA."
   },
   {
-   "id": "us-futures-dec11",
-   "h": "US stock futures edge lower again in Asian hours after Thursday's 3% drop",
-   "s": "Global Eye 24",
-   "u": "https://globaleye24.com/news/asian-stocks-slide-as-wall-street-selloff-spreads-erasing-over-500b-4808",
-   "ts": "2026-12-11T02:30:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "QQQ",
-    "VTI"
-   ],
-   "sum": "Index futures slipped early Friday after Thursday's steep losses, with Nasdaq contracts down about half a percent and S&P 500 futures off around 0.3%. Thursday's session left only a few dozen S&P 500 stocks higher, with chip-equipment names like Applied Materials falling close to 9%. Nvidia touched a 52-week low during the selloff. Traders are watching whether dip buyers return before the weekend or whether selling extends into a correction.",
-   "pts": [
-    "Nasdaq futures ~-0.5%, S&P futures ~-0.3%",
-    "Only about 29 S&P 500 members rose Thursday",
-    "Nvidia hit a 52-week low"
-   ],
-   "why": "Another down day would push the S&P 500 into correction territory, directly affecting VTI and growth-heavy funds."
-  },
-  {
-   "id": "btc-below-47k-dec11",
-   "h": "Bitcoin sinks below $47,000 as crypto fear gauge hits extreme lows",
-   "s": "KuCoin",
-   "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026",
-   "ts": "2026-12-11T02:23:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC"
-   ],
-   "sum": "Bitcoin dropped under $47,000 after briefly trading above $51,000 earlier in the week, while ether fell to around $1,450. A widely followed crypto fear-and-greed index sank to 5, signaling extreme fear. Crypto-linked stocks were hit hard, with Strategy down about 8% and Coinbase about 6% on Thursday.",
-   "pts": [
-    "BTC near $46,900-$47,200; ETH near $1,450",
-    "Fear-and-greed index at 5",
-    "MSTR about -8%, COIN about -6%"
-   ],
-   "why": "Bitcoin is trading as a high-beta risk asset in this selloff, offering no diversification right now."
-  },
-  {
-   "id": "btc-quantum-migration",
-   "h": "About 600,000 BTC moved to safer addresses amid quantum-security worries",
-   "s": "KuCoin",
-   "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026",
-   "ts": "2026-12-11T02:20:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC"
-   ],
-   "sum": "On-chain data shows at least 600,000 bitcoin have shifted to addresses with unexposed public keys since a recent government warning about quantum computing risks. That has trimmed the share of supply considered vulnerable from about 36% to 33%. Coinbase plans a wallet migration around January 19, and Bybit is targeting late 2027.",
-   "pts": [
-    "600,000+ BTC moved to unexposed-key addresses",
-    "Vulnerable share down to about 33%",
-    "Coinbase migration slated near Jan. 19"
-   ],
-   "why": "Quantum risk is becoming a structural theme for long-term bitcoin holders."
-  },
-  {
    "id": "fdic-genius-stablecoin",
    "h": "FDIC approves final stablecoin rules under the GENIUS Act",
    "s": "KuCoin",
@@ -310,23 +454,24 @@
    "why": "A leasing model could change how Nvidia books revenue abroad, and regulatory risk is now a live factor for NVDA holders."
   },
   {
-   "id": "hk-prime-rate-hike",
-   "h": "HSBC and Standard Chartered raise Hong Kong prime rates for first time since 2023",
-   "s": "Saxo",
-   "u": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026",
-   "ts": "2026-12-11T01:00:00Z",
-   "imp": "l",
+   "id": "house-cr-march-2027",
+   "h": "Shutdown threat fades as Senate drops add-ons and plans Friday vote on House stopgap",
+   "s": "The New York Times via GV Wire",
+   "u": "https://gvwire.com/2026/12/10/shutdown-threat-dims-as-senate-plans-vote-on-stopgap-spending-bill/",
+   "ts": "2026-12-11T00:25:00Z",
+   "imp": "m",
    "cat": "Economy",
    "rel": [
-    "VXUS"
+    "VTI",
+    "BND"
    ],
-   "sum": "Two of Hong Kong's biggest banks lifted their prime lending rates, the first increase since 2023, following the Fed's hike under the city's dollar peg. Higher borrowing costs add pressure to Hong Kong's property market and local stocks. Insurer AIA had already fallen sharply on Thursday.",
+   "sum": "Senate Majority Leader John Thune abandoned plans to attach the defense policy bill, a farm bill and Iran war funding, and will instead hold a Friday vote on the House's clean stopgap. That bill, passed 344-74, keeps most agencies funded at current levels through March 19. Senate Democrats signaled support, lowering the odds of a shutdown when funding lapses at midnight Friday, while the White House's $200 billion-plus Iran war request is left for later.",
    "pts": [
-    "First HK prime increase since 2023",
-    "Follows the Fed hike via the currency peg",
-    "Adds strain on property and local equities"
+    "Senate vote Friday on House bill funding government to March 19",
+    "Defense, farm and Iran war add-ons dropped",
+    "Democrats signal support ahead of midnight deadline"
    ],
-   "why": "Fed tightening is spreading to Asian financial centers that hold weight in international funds."
+   "why": "Avoiding a shutdown keeps economic data flowing and removes one source of uncertainty from an already volatile bond and stock market."
   },
   {
    "id": "planet-labs-q3",
@@ -348,24 +493,6 @@
    "why": "Shows investors are punishing even small guidance trims in high-growth names."
   },
   {
-   "id": "woolworths-cyber",
-   "h": "Woolworths online shopping still down a week after cyberattack",
-   "s": "ABC News",
-   "u": "https://abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372",
-   "ts": "2026-12-10T23:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "Australian grocer Woolworths says online shopping and home delivery remain offline about a week after a cyberattack, and it is refunding all online orders. Stores and distribution centers are operating normally. A separate hack at Monash IVF reportedly exposed thousands of patient records.",
-   "pts": [
-    "Online orders refunded; stores open",
-    "Monash IVF also hit by a data breach"
-   ],
-   "why": "Cyberattacks on major retailers are a growing operational risk for companies held in international funds."
-  },
-  {
    "id": "gme-atm-600m",
    "h": "GameStop slides about 13% after hours on plan to sell up to 600 million shares",
    "s": "Tickeron",
@@ -383,44 +510,6 @@
     "Collectibles revenue up 47%"
    ],
    "why": "Mostly a single-stock story, but it shows companies tapping equity markets even as stocks fall."
-  },
-  {
-   "id": "australia-myefo",
-   "h": "Australia trims tax revenue forecasts and warns of building equity market risks",
-   "s": "ABC News",
-   "u": "https://abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372",
-   "ts": "2026-12-10T22:30:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "Australia's mid-year budget update cut expected tax receipts by about A$21 billion over three years and forecast growth of 1.5% this financial year. Treasury flagged rising risks in equity markets tied to US tech concentration and AI financing. The Australian dollar fell about 1.4% to near 65 US cents.",
-   "pts": [
-    "Tax receipts cut by about A$21B",
-    "Growth forecast 1.5% this year",
-    "Treasury warns of US tech concentration risk"
-   ],
-   "why": "A major government flagging AI-concentration risk echoes concerns hitting global stock funds."
-  },
-  {
-   "id": "eu-vdl-no-third-term",
-   "h": "Von der Leyen says she will not seek a third term as EU Commission chief",
-   "s": "Newsquawk",
-   "u": "https://stocknow.ai/en/breaking-news/oi44pzbganqc75ghtcqwxfo3/newsquawk-daily-asia-pac-opening-news-11th-december-2026",
-   "ts": "2026-12-10T22:17:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "European Commission President Ursula von der Leyen said she will not run for a third term. Separately, France raised its planned 2027 spending cuts to about 58 billion euros, and the Swiss National Bank kept rates at zero.",
-   "pts": [
-    "No third term for von der Leyen",
-    "France lifts 2027 cuts to EUR 58B",
-    "SNB holds at 0%"
-   ],
-   "why": "European political and fiscal shifts affect the euro and European stocks in international funds."
   },
   {
    "id": "trump-warsh-easy-road",
@@ -625,122 +714,6 @@
     "State inquiry into Oct. 7 a key priority"
    ],
    "why": "A change in Israeli leadership could shift the course of the Middle East conflict, which affects oil prices and global risk appetite."
-  },
-  {
-   "id": "alumis-cuts-staff",
-   "h": "Alumis falls about 21% as it narrows its pipeline and cuts a third of staff",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
-   "ts": "2026-12-10T20:06:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "ALMS"
-   ],
-   "sum": "Alumis submitted a US approval application for its psoriasis drug envudeucitinib but said it will pause work on other uses of the drug. The company is also cutting roughly one-third of its workforce to conserve cash. Investors sold the shares hard on the narrower outlook.",
-   "pts": [
-    "FDA filing submitted for psoriasis",
-    "Other indications paused",
-    "About one-third of jobs cut"
-   ],
-   "why": "A minor name, but a reminder of funding pressure on small biotechs as rates rise."
-  },
-  {
-   "id": "uec-production-miss",
-   "h": "Uranium Energy drops about 16% on lighter-than-hoped production",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
-   "ts": "2026-12-10T20:06:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "UEC",
-    "URA"
-   ],
-   "sum": "Uranium Energy reported quarterly production of about 80,400 pounds and guided to 110,000-125,000 pounds next quarter. The output disappointed investors who had expected a faster ramp. The stock was one of the day's biggest decliners.",
-   "pts": [
-    "Q1 output about 80,400 lb",
-    "Q2 guide 110k-125k lb",
-    "Shares about -16%"
-   ],
-   "why": "Shows how unforgiving markets are toward commodity producers missing ramp-up targets."
-  },
-  {
-   "id": "feim-results-jump",
-   "h": "Frequency Electronics soars about 26% on 35% revenue growth",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
-   "ts": "2026-12-10T20:06:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "FEIM"
-   ],
-   "sum": "Frequency Electronics reported fiscal second-quarter revenue of about $23.1 million, up 35%, with a 56% gross margin and $5.2 million in net income. The precision timing and defense electronics maker was one of few big gainers on a down day.",
-   "pts": [
-    "Revenue up 35% to $23.1M",
-    "Gross margin 56%",
-    "Net income $5.2M"
-   ],
-   "why": "A rare bright spot showing defense-tech demand holding up amid the broad selloff."
-  },
-  {
-   "id": "laes-ti-deal",
-   "h": "SEALSQ rises about 17% on Texas Instruments agreements worth up to $50M",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
-   "ts": "2026-12-10T20:06:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "LAES",
-    "TXN"
-   ],
-   "sum": "SEALSQ signed agreements with Texas Instruments worth up to about $50 million over seven years. The deals carry no minimum volume commitment, so the final value could be lower. The secure-chip maker's shares rallied on the news.",
-   "pts": [
-    "Up to ~$50M over seven years",
-    "No minimum volume",
-    "Shares about +17%"
-   ],
-   "why": "A small-cap tech move with little bearing on broad funds."
-  },
-  {
-   "id": "dakt-sales-dip",
-   "h": "Daktronics falls about 14% as quarterly sales decline despite stronger orders",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
-   "ts": "2026-12-10T20:06:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "DAKT"
-   ],
-   "sum": "Daktronics posted net sales of about $217 million, down from roughly $229 million a year earlier. Orders rose 27%, but investors focused on the revenue shortfall. The display maker's stock slid sharply.",
-   "pts": [
-    "Sales about $217M vs $229M",
-    "Orders up 27%",
-    "Shares about -14%"
-   ],
-   "why": "A minor earnings miss, but part of a pattern of harsh reactions to soft results."
-  },
-  {
-   "id": "capl-distribution-cut",
-   "h": "CrossAmerica Partners sinks about 18% after cutting its payout",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
-   "ts": "2026-12-10T20:06:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "CAPL"
-   ],
-   "sum": "CrossAmerica Partners, a fuel distribution partnership, said it will lower its quarterly distribution to $0.40 from $0.525 per unit. Income investors sold the units heavily on the roughly 24% payout reduction.",
-   "pts": [
-    "Distribution cut to $0.40 from $0.525",
-    "Units about -18%",
-    "About a 24% payout reduction"
-   ],
-   "why": "Higher rates are squeezing yield-focused businesses, a theme relevant to income investors."
   },
   {
    "id": "trump-fed-insane",
