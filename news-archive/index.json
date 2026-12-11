@@ -29,6 +29,16 @@
  },
  "reports": [
   {
+   "id": "2026-12-11",
+   "type": "daily",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "title": "Friday, Dec 11, 2026",
+   "headline": "Stocks bounce as oil sinks to August low, but the week still ends down over 3%",
+   "path": "news-archive/2026/12/2026-12-11.md",
+   "bytes": 4793
+  },
+  {
    "id": "2026-12-10",
    "type": "daily",
    "start": "2026-12-10",
@@ -81,16 +91,16 @@
  ],
  "log": [],
  "storage": {
-  "bytes": 22148,
+  "bytes": 26941,
   "budgetBytes": 5242880,
-  "ratio": 0.00422,
+  "ratio": 0.00514,
   "tier": "Relaxed",
   "byType": {
    "daily": {
-    "count": 5,
-    "bytes": 22148
+    "count": 6,
+    "bytes": 26941
    }
   },
-  "measured": "2026-12-10T21:59:21Z"
+  "measured": "2026-12-11T22:00:28Z"
  }
 }
