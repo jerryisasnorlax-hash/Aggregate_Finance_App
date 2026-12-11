@@ -1,6 +1,198 @@
 {
- "updated": "2026-12-11T02:38:26Z",
+ "updated": "2026-12-11T05:55:00Z",
  "items": [
+  {
+   "id": "gold-below-3660",
+   "h": "Gold slips below $3,660 after its biggest one-day drop since September",
+   "s": "investingLive",
+   "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
+   "ts": "2026-12-11T04:45:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [],
+   "sum": "Gold kept falling in Asia after losing roughly 3% to 4% on Thursday, its steepest daily decline since September. The surging dollar and higher real-yield expectations after the Fed's hike are pulling money out of the metal. Separately, Texas disclosed it bought nearly $500 million of gold bars for its rainy-day fund.",
+   "pts": [
+    "Spot gold below $3,660 in Asia Friday",
+    "Thursday's drop was the largest since September",
+    "Texas added about $500M of gold to reserves"
+   ],
+   "why": "Gold is failing as a hedge in this selloff because the driver is rising rates and a strong dollar."
+  },
+  {
+   "id": "asia-rout-dec11",
+   "h": "Asia routed Friday: Taiwan off about 5%, Kospi 4.5%, Nikkei 3% as chip stocks crater",
+   "s": "AP",
+   "u": "https://www.news4jax.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/",
+   "ts": "2026-12-11T04:41:00Z",
+   "imp": "h",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "NVDA",
+    "TSM"
+   ],
+   "sum": "Asian markets extended Wall Street's Thursday collapse into Friday, with technology-heavy exchanges hit hardest. Taiwan's Taiex lost roughly 5%, South Korea's Kospi fell around 4.3% to 4.6% and triggered a program-selling pause, and Japan's Nikkei 225 dropped about 3%. Australia's ASX 200 shed about 2.3%, its worst day in three weeks, while Hong Kong and Shanghai fell a more modest 1% to 1.7%.",
+   "pts": [
+    "Taiex about -5%, Kospi about -4.5%, Nikkei about -3%",
+    "ASX 200 -2.3%; Hang Seng and Shanghai down 1-2%",
+    "Korea triggered a sell-side sidecar to slow program trading"
+   ],
+   "why": "International stock funds like VXUS carry heavy weights in Taiwan, Korea and Japan, so this is a direct hit to non-US holdings."
+  },
+  {
+   "id": "jgb-bonds-rally-dec11",
+   "h": "Bonds rally in Asia as investors seek safety; Japan's 10-year yield falls about 8bp",
+   "s": "investingLive",
+   "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
+   "ts": "2026-12-11T04:40:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "BND"
+   ],
+   "sum": "Government bonds caught a bid in Asia as stocks plunged, with Japan's 10-year yield dropping roughly 8 basis points to around 2.56% and Australian bonds also rallying. US 10-year Treasury yields hovered near 4.92% after touching about 4.99% Thursday. The US two-to-ten-year curve is the flattest since December 2024.",
+   "pts": [
+    "JGB 10-year about 2.56%, down ~8bp",
+    "US 10-year near 4.92%",
+    "2s10s curve flattest since Dec 2024"
+   ],
+   "why": "A flight to bonds offers some cushion for bond-fund holders after weeks of rising yields."
+  },
+  {
+   "id": "oil-falls-dec11",
+   "h": "Oil drops about 2%: Brent near $88, WTI near $80 as risk appetite collapses",
+   "s": "AP",
+   "u": "https://www.news4jax.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/",
+   "ts": "2026-12-11T04:30:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "VTI"
+   ],
+   "sum": "Crude prices slid in Asian trading Friday as the global stock selloff and a strong dollar weighed on commodities. Brent fell about 2.1% to around $88.33 a barrel and US crude lost about 2.3% to near $80. Lower fuel prices were already the main reason November consumer prices dipped month over month.",
+   "pts": [
+    "Brent about $88.33, WTI about $80.07",
+    "Strong dollar and risk-off mood weigh",
+    "Falling gasoline helped hold down headline CPI"
+   ],
+   "why": "Cheaper oil eases inflation pressure, a modest offset to the Fed's hawkish stance."
+  },
+  {
+   "id": "house-cr-march-2027",
+   "h": "Senate to vote Friday on House stopgap as shutdown deadline arrives",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know",
+   "ts": "2026-12-11T04:26:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "VTI",
+    "BND"
+   ],
+   "sum": "Federal funding runs out Friday, and the Senate plans to vote on the House-passed stopgap that would fund most of the government through March 19. The House approved it 344-74 earlier in the week, but Senate leaders had pushed a larger package and Democrats blocked an earlier procedural vote. A lapse would be the third shutdown this year, and Democrats take control of Congress next month.",
+   "pts": [
+    "Funding expires Friday, Dec. 11",
+    "House stopgap runs through March 19",
+    "Senate vote on the House bill expected Friday"
+   ],
+   "why": "A shutdown would delay economic data releases and add uncertainty to an already shaken bond and stock market."
+  },
+  {
+   "id": "ercot-data-centers",
+   "h": "Texas grid operator clears 344 data-center projects totaling about 180 GW",
+   "s": "investingLive",
+   "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
+   "ts": "2026-12-11T04:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AMZN"
+   ],
+   "sum": "ERCOT approved 344 data-center projects representing roughly 180 gigawatts of demand and disqualified 18 others worth about 11 GW. The scale underscores how much AI-related power demand is queued up in Texas even as investors question data-center financing.",
+   "pts": [
+    "344 projects, about 180 GW cleared",
+    "18 projects (~11 GW) disqualified",
+    "Highlights AI power demand amid funding worries"
+   ],
+   "why": "Power access is a key bottleneck for AI buildouts that drive demand for Nvidia and Amazon's cloud."
+  },
+  {
+   "id": "ms-private-credit-redemptions",
+   "h": "Morgan Stanley private credit fund sees redemption requests fall about 20%",
+   "s": "investingLive",
+   "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
+   "ts": "2026-12-11T03:50:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "VTI"
+   ],
+   "sum": "Morgan Stanley's North Haven Private Income Fund said fourth-quarter redemption requests dropped roughly 20% from the prior quarter. The figure is a modest positive for private credit after months of worry about investor withdrawals and AI-related lending.",
+   "pts": [
+    "Q4 redemption requests down about 20%",
+    "Eases some private credit stress worries"
+   ],
+   "why": "Private credit strains have been a background risk for banks and broad markets."
+  },
+  {
+   "id": "micron-db-cut",
+   "h": "Deutsche Bank cuts Micron price target 35% ahead of next week's results",
+   "s": "investingLive",
+   "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
+   "ts": "2026-12-11T03:45:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "NVDA"
+   ],
+   "sum": "Deutsche Bank lowered its Micron price target by 35% to $1,000 while keeping a buy rating. Micron reports results next Thursday, a key read on AI memory demand after this week's chip-stock rout.",
+   "pts": [
+    "Target cut to $1,000, rating still buy",
+    "Micron earnings due next Thursday"
+   ],
+   "why": "Micron's results will be a test of AI hardware demand that also matters for Nvidia."
+  },
+  {
+   "id": "house-iran-war-powers",
+   "h": "House votes 213-208 to curb the Iran military campaign without approval",
+   "s": "investingLive",
+   "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
+   "ts": "2026-12-11T03:30:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VTI"
+   ],
+   "sum": "The House narrowly passed a measure requiring US forces to pull back from hostilities with Iran unless Congress authorizes them. The razor-thin margin highlights divisions over the conflict, which has also complicated the government-funding fight. Iran's military, meanwhile, said a deal with Washington looks unlikely despite Trump saying Tehran wants one.",
+   "pts": [
+    "House vote 213-208 on limiting Iran hostilities",
+    "Iran war limits are tangled in the funding debate",
+    "Iran's army casts doubt on a near-term deal"
+   ],
+   "why": "Middle East escalation risk feeds directly into oil prices and inflation expectations."
+  },
+  {
+   "id": "asia-chip-stocks-dec11",
+   "h": "SK Hynix, Samsung, TSMC and SoftBank lead Asia's chip-stock slide",
+   "s": "MLQ.ai",
+   "u": "https://mlq.ai/news/kospi-sinks-nearly-4-and-nikkei-27-as-wall-streets-rout-hits-asia/",
+   "ts": "2026-12-11T03:00:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "TSM",
+    "NVDA",
+    "VXUS"
+   ],
+   "sum": "Asia's AI and memory heavyweights bore the brunt of Friday's selling after Nvidia's 5.5% drop in New York. SK Hynix fell around 7% and Samsung Electronics about 5% in Seoul, while TSMC lost close to 5% in Taipei. In Tokyo, SoftBank Group, Kioxia, Advantest and Tokyo Electron all dropped between roughly 4.5% and 7%.",
+   "pts": [
+    "SK Hynix about -7%, Samsung about -5%",
+    "TSMC down nearly 5%",
+    "SoftBank, Kioxia, Advantest, Tokyo Electron sharply lower"
+   ],
+   "why": "These names are among the largest weights in international and emerging-market funds and track the same AI trade as NVDA."
+  },
   {
    "id": "us-futures-dec11",
    "h": "US stock futures edge lower again in Asian hours after Thursday's 3% drop",
@@ -23,27 +215,118 @@
    "why": "Another down day would push the S&P 500 into correction territory, directly affecting VTI and growth-heavy funds."
   },
   {
-   "id": "asia-rout-dec11",
-   "h": "Asia tumbles Friday after Wall Street rout: Taiwan down ~4.7%, Kospi ~3.6%, Nikkei ~3%",
-   "s": "MLQ.ai",
-   "u": "https://mlq.ai/news/kospi-sinks-nearly-4-and-nikkei-27-as-wall-streets-rout-hits-asia/",
-   "ts": "2026-12-11T00:30:00Z",
-   "imp": "h",
-   "cat": "Markets",
+   "id": "btc-below-47k-dec11",
+   "h": "Bitcoin sinks below $47,000 as crypto fear gauge hits extreme lows",
+   "s": "KuCoin",
+   "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026",
+   "ts": "2026-12-11T02:23:00Z",
+   "imp": "m",
+   "cat": "Crypto",
    "rel": [
-    "VXUS",
-    "EWJ",
-    "EWY",
-    "EWT",
-    "TSM"
+    "BTC"
    ],
-   "sum": "Asian markets opened sharply lower Friday as Thursday's US selloff spread overseas. South Korea's Kospi dropped close to 4% at the open, Japan's Nikkei 225 lost around 2.7% to 3%, and Taiwan's main index fell more than 4%, with Hong Kong and Australia also in the red. Regional reports estimate more than $500 billion in Asian market value was wiped out, on top of roughly $2.2 trillion lost in the US on Thursday. Chip-heavy markets took the worst hit as AI-spending worries and the Fed's hawkish turn weighed.",
+   "sum": "Bitcoin dropped under $47,000 after briefly trading above $51,000 earlier in the week, while ether fell to around $1,450. A widely followed crypto fear-and-greed index sank to 5, signaling extreme fear. Crypto-linked stocks were hit hard, with Strategy down about 8% and Coinbase about 6% on Thursday.",
    "pts": [
-    "Kospi touched about 5,109 early Friday",
-    "Nikkei near 58,190; Topix down ~2.2%",
-    "Hang Seng off about 2.2%; ASX 200 down ~1.7%"
+    "BTC near $46,900-$47,200; ETH near $1,450",
+    "Fear-and-greed index at 5",
+    "MSTR about -8%, COIN about -6%"
    ],
-   "why": "A synchronized global drop hits international funds like VXUS alongside US holdings, limiting diversification benefits this week."
+   "why": "Bitcoin is trading as a high-beta risk asset in this selloff, offering no diversification right now."
+  },
+  {
+   "id": "btc-quantum-migration",
+   "h": "About 600,000 BTC moved to safer addresses amid quantum-security worries",
+   "s": "KuCoin",
+   "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026",
+   "ts": "2026-12-11T02:20:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC"
+   ],
+   "sum": "On-chain data shows at least 600,000 bitcoin have shifted to addresses with unexposed public keys since a recent government warning about quantum computing risks. That has trimmed the share of supply considered vulnerable from about 36% to 33%. Coinbase plans a wallet migration around January 19, and Bybit is targeting late 2027.",
+   "pts": [
+    "600,000+ BTC moved to unexposed-key addresses",
+    "Vulnerable share down to about 33%",
+    "Coinbase migration slated near Jan. 19"
+   ],
+   "why": "Quantum risk is becoming a structural theme for long-term bitcoin holders."
+  },
+  {
+   "id": "fdic-genius-stablecoin",
+   "h": "FDIC approves final stablecoin rules under the GENIUS Act",
+   "s": "KuCoin",
+   "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026",
+   "ts": "2026-12-11T02:15:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC"
+   ],
+   "sum": "The FDIC signed off on final rules implementing the GENIUS Act's stablecoin framework for banks it supervises. The step moves regulated dollar stablecoins closer to mainstream bank adoption. Nigeria's securities regulator also issued its first crypto exchange licenses.",
+   "pts": [
+    "Final FDIC rules under the GENIUS Act",
+    "Paves way for bank-issued stablecoins",
+    "Nigeria grants first exchange licenses"
+   ],
+   "why": "Clearer rules support longer-term institutional crypto adoption despite the price slump."
+  },
+  {
+   "id": "yen-161-katayama",
+   "h": "Yen slides past 161 per dollar as Japan's finance chief warns of decisive action",
+   "s": "The Private Banker",
+   "u": "https://leprivatebanker.com/2026/12/11/yen-slips-past-161-per-dollar-as-japans-top-officials-warn-speculators-with-intervention-left-unspoken/",
+   "ts": "2026-12-11T02:06:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "VXUS"
+   ],
+   "sum": "The dollar pushed above 161 yen, close to a four-month high, as the Fed's hawkish turn widened the rate gap with Japan. Finance Minister Satsuki Katayama warned against moves detached from fundamentals but stopped short of signaling immediate intervention. Japan and the US last stepped in jointly in late July near 163 yen, and markets fully price a Bank of Japan hike to 1.5% next week.",
+   "pts": [
+    "USD/JPY above 161, near a four-month high",
+    "Tokyo warns but has not intervened",
+    "BoJ widely expected to hike to 1.5% next week"
+   ],
+   "why": "A weak yen cuts the dollar value of Japanese holdings in VXUS, and a surprise intervention could jolt currency and bond markets."
+  },
+  {
+   "id": "nvda-keep-chip-ownership",
+   "h": "Nvidia will keep ownership of some exported AI systems to stop diversion to China",
+   "s": "investingLive",
+   "u": "https://investinglive.com/stocks/nvidia-to-keep-ownership-of-some-exported-ai-chips-as-lawmakers-criticism-continues/",
+   "ts": "2026-12-11T01:39:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA"
+   ],
+   "sum": "After a nearly three-hour closed hearing, Jensen Huang told House intelligence lawmakers that Nvidia will retain ownership of AI systems placed with some foreign cloud providers and inspect them periodically. Members of both parties remained sharply critical, and the company still faces an SEC probe and possible export penalties. Congress is also preparing tighter chip-control measures, and Nvidia's shares drifted back toward recent lows.",
+   "pts": [
+    "Nvidia shifts to a rent-not-sell model for some overseas cloud clients",
+    "Bipartisan criticism continues after the closed hearing",
+    "SEC probe and possible export fines still pending"
+   ],
+   "why": "A leasing model could change how Nvidia books revenue abroad, and regulatory risk is now a live factor for NVDA holders."
+  },
+  {
+   "id": "hk-prime-rate-hike",
+   "h": "HSBC and Standard Chartered raise Hong Kong prime rates for first time since 2023",
+   "s": "Saxo",
+   "u": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026",
+   "ts": "2026-12-11T01:00:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "VXUS"
+   ],
+   "sum": "Two of Hong Kong's biggest banks lifted their prime lending rates, the first increase since 2023, following the Fed's hike under the city's dollar peg. Higher borrowing costs add pressure to Hong Kong's property market and local stocks. Insurer AIA had already fallen sharply on Thursday.",
+   "pts": [
+    "First HK prime increase since 2023",
+    "Follows the Fed hike via the currency peg",
+    "Adds strain on property and local equities"
+   ],
+   "why": "Fed tightening is spreading to Asian financial centers that hold weight in international funds."
   },
   {
    "id": "planet-labs-q3",
@@ -65,6 +348,24 @@
    "why": "Shows investors are punishing even small guidance trims in high-growth names."
   },
   {
+   "id": "woolworths-cyber",
+   "h": "Woolworths online shopping still down a week after cyberattack",
+   "s": "ABC News",
+   "u": "https://abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372",
+   "ts": "2026-12-10T23:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "VXUS"
+   ],
+   "sum": "Australian grocer Woolworths says online shopping and home delivery remain offline about a week after a cyberattack, and it is refunding all online orders. Stores and distribution centers are operating normally. A separate hack at Monash IVF reportedly exposed thousands of patient records.",
+   "pts": [
+    "Online orders refunded; stores open",
+    "Monash IVF also hit by a data breach"
+   ],
+   "why": "Cyberattacks on major retailers are a growing operational risk for companies held in international funds."
+  },
+  {
    "id": "gme-atm-600m",
    "h": "GameStop slides about 13% after hours on plan to sell up to 600 million shares",
    "s": "Tickeron",
@@ -82,6 +383,44 @@
     "Collectibles revenue up 47%"
    ],
    "why": "Mostly a single-stock story, but it shows companies tapping equity markets even as stocks fall."
+  },
+  {
+   "id": "australia-myefo",
+   "h": "Australia trims tax revenue forecasts and warns of building equity market risks",
+   "s": "ABC News",
+   "u": "https://abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372",
+   "ts": "2026-12-10T22:30:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "VXUS"
+   ],
+   "sum": "Australia's mid-year budget update cut expected tax receipts by about A$21 billion over three years and forecast growth of 1.5% this financial year. Treasury flagged rising risks in equity markets tied to US tech concentration and AI financing. The Australian dollar fell about 1.4% to near 65 US cents.",
+   "pts": [
+    "Tax receipts cut by about A$21B",
+    "Growth forecast 1.5% this year",
+    "Treasury warns of US tech concentration risk"
+   ],
+   "why": "A major government flagging AI-concentration risk echoes concerns hitting global stock funds."
+  },
+  {
+   "id": "eu-vdl-no-third-term",
+   "h": "Von der Leyen says she will not seek a third term as EU Commission chief",
+   "s": "Newsquawk",
+   "u": "https://stocknow.ai/en/breaking-news/oi44pzbganqc75ghtcqwxfo3/newsquawk-daily-asia-pac-opening-news-11th-december-2026",
+   "ts": "2026-12-10T22:17:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "VXUS"
+   ],
+   "sum": "European Commission President Ursula von der Leyen said she will not run for a third term. Separately, France raised its planned 2027 spending cuts to about 58 billion euros, and the Swiss National Bank kept rates at zero.",
+   "pts": [
+    "No third term for von der Leyen",
+    "France lifts 2027 cuts to EUR 58B",
+    "SNB holds at 0%"
+   ],
+   "why": "European political and fiscal shifts affect the euro and European stocks in international funds."
   },
   {
    "id": "trump-warsh-easy-road",
@@ -121,25 +460,6 @@
     "Shares down over 50% this year"
    ],
    "why": "Weak high-end housing-linked spending shows how higher mortgage rates are squeezing parts of the consumer economy."
-  },
-  {
-   "id": "house-cr-march-2027",
-   "h": "Senate pivots to House-passed stopgap as Friday shutdown deadline closes in",
-   "s": "Political.org",
-   "u": "https://political.org/2026/12/10/house-passes-stopgap-344-74-as-senate-blocks-rival-package-leaving-congress-days-from-a-shutdown/",
-   "ts": "2026-12-10T22:00:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "VTI"
-   ],
-   "sum": "After Senate leaders' broader spending package failed 45-50, Majority Leader Thune began moving the stopgap the House passed 344-74, which would fund agencies through March 19. Senate Democratic leader Schumer has signaled support for the House bill, improving odds of avoiding a lapse. Funding runs out at midnight Friday, so the Senate must act quickly to avert a shutdown starting Saturday.",
-   "pts": [
-    "House bill keeps most budgets flat through March 19",
-    "Senate needs 60 votes",
-    "Shutdown would begin Dec. 12 without passage"
-   ],
-   "why": "A shutdown would delay economic data and add uncertainty to an already shaky market."
   },
   {
    "id": "btc-below-48k-dec10",
@@ -305,26 +625,6 @@
     "State inquiry into Oct. 7 a key priority"
    ],
    "why": "A change in Israeli leadership could shift the course of the Middle East conflict, which affects oil prices and global risk appetite."
-  },
-  {
-   "id": "vanda-bausch-bid",
-   "h": "Vanda jumps about 30% after rejecting a $7-per-share cash bid from Bausch Health",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
-   "ts": "2026-12-10T20:06:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "VNDA",
-    "BHC"
-   ],
-   "sum": "Bausch Health proposed buying Vanda Pharmaceuticals for $7 a share in cash, a 66% premium to its late-November price. Vanda's board unanimously turned the offer down and adopted a shareholder rights plan to fend off an unsolicited approach. Shares still surged on hopes of a higher bid.",
-   "pts": [
-    "Offer at a 66% premium",
-    "Board adopted a poison pill",
-    "Stock up roughly 27%-34% intraday"
-   ],
-   "why": "A small-cap deal story, but it shows bidders are still hunting biotech bargains despite the selloff."
   },
   {
    "id": "alumis-cuts-staff",
@@ -526,46 +826,6 @@
    "why": "Stress among GPU cloud buyers is a demand risk for Nvidia and a key thread in the current tech selloff."
   },
   {
-   "id": "apld-meta-bonds-8pct",
-   "h": "Applied Digital sells $1.49B of data-center bonds at 8.5%, priced below par",
-   "s": "The Motley Fool",
-   "u": "https://www.fool.com/investing/2026/12/10/elon-musk-just-warned-that-ai-data-center-money-is-running-out-are-nebius-and-coreweave-stocks-in-trouble/",
-   "ts": "2026-12-10T19:02:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "APLD",
-    "META"
-   ],
-   "sum": "A subsidiary of Applied Digital priced about $1.49 billion of bonds to fund a data center leased to Meta, paying an 8.5% coupon at roughly 95.6 cents on the dollar. Fitch is expected to rate the debt in junk territory. The costly terms are being read as a sign that lenders want more compensation for AI infrastructure risk.",
-   "pts": [
-    "Coupon 8.5%, issued around 95.6",
-    "Expected junk rating from Fitch",
-    "Project leased to Meta"
-   ],
-   "why": "Higher borrowing costs for data centers could slow AI capex, which matters for chip and cloud stocks."
-  },
-  {
-   "id": "deficit-fy27-start",
-   "h": "US deficit hits $587B in first two months of fiscal 2027, up 28%",
-   "s": "Vista Partners",
-   "u": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
-   "ts": "2026-12-10T19:00:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "BND"
-   ],
-   "sum": "The federal government ran a deficit of about $587 billion in October and November, roughly 28% wider than a year earlier, according to Treasury figures. Interest costs on the debt climbed about 22%. Rising borrowing needs add to the supply of Treasuries the market must absorb.",
-   "pts": [
-    "Interest costs up about 22%",
-    "Deficit widening despite strong economy",
-    "Adds to Treasury supply pressure"
-   ],
-   "why": "Larger deficits can keep long-term yields elevated, weighing on bond funds."
-  },
-  {
    "id": "fed-basel-final",
    "h": "Fed finalizes Basel III capital rules in 4-3 vote, easing requirements for big banks",
    "s": "VOZ",
@@ -588,27 +848,6 @@
    "why": "Lower capital requirements can free up cash for buybacks and dividends at big banks, a sizable weight in broad US index funds."
   },
   {
-   "id": "btc-long-liq-q4",
-   "h": "Bitcoin long liquidations near $10B this quarter, second-highest on record",
-   "s": "The Block",
-   "u": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
-   "ts": "2026-12-10T18:56:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "IBIT",
-    "MSTR"
-   ],
-   "sum": "Forced selling of leveraged bullish bitcoin futures bets has reached nearly $10 billion so far in the fourth quarter, trailing only the same quarter of 2025. December alone has already seen more long liquidations than all of the third quarter. Longs make up about 72% of total liquidations this quarter. Bitcoin had dropped nearly 30% in three days the week before, briefly touching about $40,800.",
-   "pts": [
-    "Q4 long liquidations about $9.97B",
-    "December already $3.46B",
-    "BTC near $47,500 at the time"
-   ],
-   "why": "Heavy leverage unwinds can keep bitcoin volatile, which matters directly for BTC holders."
-  },
-  {
    "id": "bond-30y-auction-dec10",
    "h": "30-year Treasury auction tails, clearing at 5.30% yield",
    "s": "TheStreet",
@@ -627,83 +866,6 @@
     "Long bond yields above 5%"
    ],
    "why": "Weak demand at long-bond auctions can push yields higher, hurting bond fund prices."
-  },
-  {
-   "id": "psky-lightstorm",
-   "h": "Paramount Skydance jumps about 8% on James Cameron Lightstorm partnership",
-   "s": "Vista Partners",
-   "u": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
-   "ts": "2026-12-10T18:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "PSKY"
-   ],
-   "sum": "Paramount Skydance shares rose roughly 8% after it signed an exclusive partnership with James Cameron's Lightstorm Entertainment. The tie-up gives the newly combined media group, which absorbed Warner Bros. Discovery, access to a top blockbuster franchise maker. The stock bucked a sharply lower market.",
-   "pts": [
-    "Exclusive deal with Lightstorm",
-    "Rose against a falling market",
-    "Follows Warner Bros. Discovery combination"
-   ],
-   "why": "Shows media consolidation is creating new content alliances, a small factor for broad funds."
-  },
-  {
-   "id": "msft-iis-zero-day",
-   "h": "Microsoft rushes emergency fix for an actively exploited Windows server flaw",
-   "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-   "ts": "2026-12-10T18:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "MSFT"
-   ],
-   "sum": "Microsoft released an out-of-band security update for a critical flaw in its IIS web server software that attackers are already exploiting. The emergency patch came days after a record-sized December Patch Tuesday. Companies running Windows web servers are being urged to update quickly. The fix adds to a week of security headlines, including AI-assisted attacks on state unemployment systems.",
-   "pts": [
-    "Zero-day in IIS web server",
-    "Patch issued outside regular schedule",
-    "Follows huge December Patch Tuesday"
-   ],
-   "why": "Security incidents add to pressure on Microsoft, a top holding in US stock funds, after a tough week for its shares."
-  },
-  {
-   "id": "symbotic-softbank-sale",
-   "h": "Symbotic drops about 8% after a SoftBank affiliate sells $284M of stock",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/symbotic-shares-fall-softbank-sells-175646537.html",
-   "ts": "2026-12-10T17:56:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "SYM",
-    "WMT"
-   ],
-   "sum": "Warehouse-robotics company Symbotic fell close to 8% after a SoftBank-linked investor sold about $284 million worth of shares. The sale weighed on the stock during an already broad market decline. Symbotic counts Walmart as its largest customer. Large insider-type sales often pressure shares in the short term.",
-   "pts": [
-    "Stake sale worth about $284M",
-    "SYM down ~7.8% to about $32.82",
-    "Comes amid wider tech selloff"
-   ],
-   "why": "Shows big holders trimming AI and automation exposure, a mood that also weighs on growth funds."
-  },
-  {
-   "id": "vw-audi-us-plant-delay",
-   "h": "Volkswagen delays decision on $4B Audi factory in the US until Christmas",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/vw-delays-4b-audi-us-172527171.html",
-   "ts": "2026-12-10T17:25:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "VWAGY"
-   ],
-   "sum": "Volkswagen's board pushed back its decision on building Audi's first US plant, a project worth about $4 billion, with a ruling now expected before Christmas. A site in Georgia has been in the running. The delay reflects uncertainty over US tariffs and costs for European carmakers. A US plant would help Audi avoid import duties on cars sold in America.",
-   "pts": [
-    "Project valued near $4B",
-    "Decision now due before Christmas",
-    "Georgia site under consideration"
-   ],
-   "why": "Signals how tariffs shape European investment in the US, relevant for international and auto holdings."
   },
   {
    "id": "caterpillar-nscale-hit",
@@ -726,46 +888,6 @@
    "why": "It shows the AI buildout's financing risk spreading beyond chipmakers to industrial suppliers held in broad index funds."
   },
   {
-   "id": "amzn-relativity-leo",
-   "h": "Amazon orders 28 more Relativity Space launches for its Leo satellites",
-   "s": "Vista Partners",
-   "u": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
-   "ts": "2026-12-10T17:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "AMZN"
-   ],
-   "sum": "Amazon has booked 28 additional launches from Relativity Space, bringing its order to at least 70 flights for its Leo satellite internet network. About 400 Leo satellites are now in orbit, with another batch scheduled on a SpaceX rocket on December 19. The deal secures launch capacity as Amazon races to compete with Starlink.",
-   "pts": [
-    "At least 70 Relativity launches booked",
-    "Roughly 400 satellites in orbit",
-    "Next batch flies Dec. 19"
-   ],
-   "why": "Leo is a major capital project for Amazon, and launch capacity is key to turning it into revenue."
-  },
-  {
-   "id": "meta-muse-integrations",
-   "h": "Meta's Muse agent adds Adobe, HubSpot, Xero and other business apps",
-   "s": "TechCrunch",
-   "u": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-   "ts": "2026-12-10T17:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "META",
-    "ADBE",
-    "HUBS"
-   ],
-   "sum": "Meta expanded its Muse AI agent to connect with business tools including Adobe, HubSpot, Airtable, Gusto, Hootsuite, Xero and Zendesk. The move pushes Meta further into workplace AI, competing with Google, Microsoft and OpenAI agents. Integrations let the assistant act across common small-business software.",
-   "pts": [
-    "Seven new business integrations",
-    "Targets workplace and small-business users",
-    "Agent race among Big Tech intensifies"
-   ],
-   "why": "Shows Big Tech's AI spending is aimed at new revenue streams, a key test for valuations."
-  },
-  {
    "id": "ciena-slide-dec10",
    "h": "Ciena tumbles about 11% after quarterly profit falls short",
    "s": "Newslooks",
@@ -782,26 +904,6 @@
     "Adds to weakness in AI infrastructure stocks"
    ],
    "why": "Another sign of investor impatience with AI hardware suppliers, a theme that touches NVDA and broad tech exposure."
-  },
-  {
-   "id": "homebuilders-slide-dec10",
-   "h": "Homebuilders drop as higher-for-longer rates weigh: Lennar and Builders FirstSource fall",
-   "s": "Newslooks",
-   "u": "https://www.newslooks.com/dow-drops-nearly-1000-points-as-inflation-fuels-fears-of-more-fed-hikes/",
-   "ts": "2026-12-10T16:58:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "LEN",
-    "BLDR",
-    "XHB"
-   ],
-   "sum": "Rate-sensitive housing stocks slid, with Builders FirstSource down about 5% and Lennar about 4%. The move follows data showing existing home sales at their weakest pace since 2010 and a Fed that plans more hikes. Higher mortgage rates continue to squeeze housing demand.",
-   "pts": [
-    "BLDR ~-4.9%, LEN ~-3.9%",
-    "Housing pressured by prospect of more Fed hikes"
-   ],
-   "why": "Housing weakness is a drag on US growth and on cyclical stocks within broad index funds."
   },
   {
    "id": "nvda-slide-huang-hearing",
@@ -841,26 +943,6 @@
     "Float could rise about 21%, per 22V Research"
    ],
    "why": "Amazon is a major Anthropic backer, so swings in the newly public stock can affect sentiment around AMZN."
-  },
-  {
-   "id": "prime-rate-725",
-   "h": "Big US banks lift the prime lending rate to 7.25% after the Fed hike",
-   "s": "Pomegra",
-   "u": "https://pomegra.io/news/stock-market-today-dow-falls-2-on-ai-funding-rate-fears",
-   "ts": "2026-12-10T16:47:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "JPM",
-    "XLF"
-   ],
-   "sum": "Major banks raised their prime rate to 7.25% following Wednesday's quarter-point Fed increase. The prime rate sets the cost of many credit cards, home equity lines and small-business loans. Traders are now pricing in three or more additional Fed hikes in 2027.",
-   "pts": [
-    "Prime rate now 7.25%",
-    "Feeds into card and HELOC rates",
-    "Markets price 3+ hikes in 2027"
-   ],
-   "why": "Higher consumer borrowing costs can slow spending and weigh on growth-sensitive stocks over time."
   },
   {
    "id": "europe-stocks-dec10",
@@ -904,139 +986,24 @@
    "why": "Persistent bank weakness can signal credit stress that spreads to the broader economy."
   },
   {
-   "id": "conduct-raises-100m",
-   "h": "Palantir alumni's startup Conduct hits $1.35B valuation in $100M round",
-   "s": "TechCrunch",
-   "u": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-   "ts": "2026-12-10T16:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "SAP",
-    "ORCL"
-   ],
-   "sum": "Conduct, founded by former Palantir employees, raised $100 million led by Iconiq at a $1.35 billion valuation. The company uses AI to modernize aging enterprise systems such as SAP and Oracle software. Venture money keeps flowing to enterprise AI despite public-market jitters.",
-   "pts": [
-    "$100M round led by Iconiq",
-    "Targets legacy SAP and Oracle setups",
-    "Valuation $1.35B"
-   ],
-   "why": "Private AI funding stays strong even as public AI stocks sell off."
-  },
-  {
-   "id": "cyber-threat-davies",
-   "h": "Cyber director nominee tells Senate threat levels are the highest ever",
-   "s": "Vista Partners",
-   "u": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
-   "ts": "2026-12-10T16:00:00Z",
-   "imp": "l",
+   "id": "us-china-truce-extended",
+   "h": "Trump says the US-China trade truce will be extended ahead of a meeting with Xi",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/economy/policy/articles/trump-says-extend-china-trade-153025983.html",
+   "ts": "2026-12-10T15:30:00Z",
+   "imp": "m",
    "cat": "World",
    "rel": [
-    "CRWD",
-    "PANW"
+    "VXUS",
+    "VTI"
    ],
-   "sum": "The nominee for national cyber director, Kirsten Davies, told senators that cyber threat levels are at a historic high, pointing to attacks powered by AI. Her remarks follow reports this week of AI-driven attacks that forced several states to take unemployment portals offline.",
+   "sum": "President Trump said the trade truce with China, due to lapse on January 10, will be extended as he prepares to meet Xi Jinping. Decisions on rare-earth export controls and tariffs are being pushed back until after that meeting, and Trump said China will buy more US soybeans. Beijing separately objected to China-related provisions in the US defense bill and threatened countermeasures.",
    "pts": [
-    "AI-driven attacks cited",
-    "Follows state unemployment system breaches",
-    "Cybersecurity spending in focus"
+    "Truce that was set to expire Jan. 10 to be extended",
+    "Tariff and rare-earth decisions delayed until a Trump-Xi meeting",
+    "China to step up soybean purchases"
    ],
-   "why": "Rising cyber threats can support cybersecurity stocks while posing risks to companies broadly."
-  },
-  {
-   "id": "bms-halia-deal",
-   "h": "Bristol Myers agrees to buy Halia Therapeutics for $1.8B in cash",
-   "s": "Quartz",
-   "u": "https://qz.com/bristol-myers-halia-therapeutics-acquisition-bone-marrow-121026",
-   "ts": "2026-12-10T15:42:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "BMY",
-    "PRHCX"
-   ],
-   "sum": "Bristol Myers Squibb will pay $1.8 billion upfront, plus a possible milestone payment, for Halia Therapeutics, a Utah biotech. Halia's lead drug is an oral pill aimed at lower-risk myelodysplastic syndromes, a group of bone marrow disorders. It is Bristol's first acquisition this year, and the deal still needs antitrust clearance.",
-   "pts": [
-    "$1.8B cash plus contingent payment",
-    "Lead drug targets lower-risk MDS",
-    "Phase 2b trial planned"
-   ],
-   "why": "Steady biotech dealmaking supports valuations across health care funds such as PRHCX."
-  },
-  {
-   "id": "lionsgate-mediawan-talks",
-   "h": "Lionsgate jumps on report of merger talks with French producer Mediawan",
-   "s": "TheWrap",
-   "u": "https://www.thewrap.com/industry-news/deals-ma/lionsgate-mediawan-merger-talks/",
-   "ts": "2026-12-10T15:35:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "LION"
-   ],
-   "sum": "Lionsgate Studios is in talks to combine with France's Mediawan, according to reports first carried by Reuters. Some reports put the deal value around $4 billion. Lionsgate shares rose about 4% on the news. The talks add to a wave of media consolidation this month, including TF1's move on M6 and Paramount Skydance's new partnerships.",
-   "pts": [
-    "Deal value reported near $4B",
-    "LION up about 4%",
-    "Part of broader media consolidation"
-   ],
-   "why": "A minor deal story, but media M&A is picking up even as markets wobble."
-  },
-  {
-   "id": "livewire-bankruptcy",
-   "h": "Harley-Davidson's electric motorcycle spinoff LiveWire files for bankruptcy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/10/harley-davidsons-electric-motorcycle-business-livewire-files-for-bankruptcy-.html",
-   "ts": "2026-12-10T15:19:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "HOG",
-    "LVWR"
-   ],
-   "sum": "LiveWire, the electric motorcycle maker Harley-Davidson spun off, filed for bankruptcy protection after sales stalled. Reports say it plans to sell assets as part of the process. Harley-Davidson disclosed the move in a regulatory filing. The collapse adds to a string of setbacks for electric-vehicle startups.",
-   "pts": [
-    "EV motorcycle sales failed to take off",
-    "Asset sale planned",
-    "Harley remains the parent shareholder"
-   ],
-   "why": "A small hit for Harley, and another sign of strain in the EV sector."
-  },
-  {
-   "id": "black-forest-mimic",
-   "h": "Black Forest Labs buys robotics startup Mimic in nine-figure deal",
-   "s": "SiliconANGLE",
-   "u": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
-   "ts": "2026-12-10T15:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [],
-   "sum": "German AI image-model maker Black Forest Labs agreed to acquire Zurich-based Mimic Robotics for an undisclosed sum reported in the hundreds of millions. It is described as the largest acquisition of a European robotics startup so far. The move extends Black Forest beyond generative imagery into physical AI.",
-   "pts": [
-    "Price undisclosed, nine figures",
-    "Follows a $300M funding round",
-    "Push into robotics learning systems"
-   ],
-   "why": "Signals continued heavy private investment in AI and robotics, supporting demand for AI chips."
-  },
-  {
-   "id": "tf1-m6-talks",
-   "h": "TF1 enters exclusive talks to buy rival French broadcaster M6 for about EUR 1.9B",
-   "s": "TheWrap",
-   "u": "https://www.thewrap.com/industry-news/deals-ma/tf1-m6-merger-talks/",
-   "ts": "2026-12-10T14:56:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "TF1 opened exclusive negotiations to acquire M6, which would combine France's two biggest private TV groups. The offer values M6 at a 36% premium and targets about EUR 300 million in cost savings within three years. A similar merger was dropped about four years ago over regulator objections, and closing is not expected until late 2028.",
-   "pts": [
-    "36% premium to M6 shares",
-    "Bouygues would control about 45% of TF1",
-    "EUR 300M in targeted synergies"
-   ],
-   "why": "European media consolidation is a small positive for international equity funds holding these names."
+   "why": "Avoiding a lapse in the truce removes one tail risk for global stocks at a time when markets are already fragile."
   },
   {
    "id": "bullard-jan-close-call",
@@ -1234,6 +1201,25 @@
     "CEO cites heavier US discounting and a slow holiday start"
    ],
    "why": "Another consumer brand flagging a soft, discount-heavy holiday adds to signs that US discretionary spending is cooling."
+  },
+  {
+   "id": "china-cewc-easing",
+   "h": "China's top economic meeting signals rate and reserve-ratio cuts for 2027",
+   "s": "FXStreet",
+   "u": "https://www.fxstreet.com/news/china-signals-further-monetary-easing-at-central-economic-work-conference-202612101025",
+   "ts": "2026-12-10T10:25:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "VXUS"
+   ],
+   "sum": "China's annual Central Economic Work Conference set a moderately loose monetary stance and more active fiscal policy for next year. Leaders flagged interest-rate cuts and lower bank reserve requirements to keep liquidity ample, and pledged to keep the yuan broadly stable and to support capital-market stability. No specific targets were released.",
+   "pts": [
+    "Rate and RRR cuts flagged for 2027",
+    "More proactive fiscal policy promised",
+    "Yuan stability and market support emphasized"
+   ],
+   "why": "Chinese stimulus supports emerging-market and international equity holdings and global demand for commodities."
   },
   {
    "id": "tsmc-nov-sales",
