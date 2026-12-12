@@ -1,6 +1,143 @@
 {
- "updated": "2026-12-12T13:40:07Z",
+ "updated": "2026-12-12T17:44:37Z",
  "items": [
+  {
+   "id": "btc-rebound-dec12",
+   "h": "Bitcoin jumps about 5% to near $48,100 on Saturday, clawing back part of its December slide",
+   "s": "Around Prague",
+   "u": "https://aroundprague.cz/en/news/us/why-is-bitcoin-up-today-price-jumps-5-35-to-48-131-as-it-recovers-part-of-its",
+   "ts": "2026-12-12T14:33:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "ETH",
+    "MSTR"
+   ],
+   "sum": "Bitcoin rose roughly 5.4% over 24 hours to around $48,130 on Saturday, trading in a range of about $45,600 to $48,200, while ether gained about 4% to near $1,470. The bounce only partly reverses a drop to roughly $41,000 on Dec. 5, the weakest level since early 2024. The coin is still down about 47% this year, and sentiment gauges remain stuck at extreme fear.",
+   "pts": [
+    "24h range about $45,600-$48,200",
+    "Still down roughly 47% year to date",
+    "Fear & Greed index near 7, extreme fear"
+   ],
+   "why": "BTC holders get some relief, but the bounce comes from deeply oversold levels and doesn't yet signal a trend change."
+  },
+  {
+   "id": "eu-economic-kill-switch",
+   "h": "EU unveils plan for an economic 'kill switch' to cut reliance on foreign suppliers",
+   "s": "DW",
+   "u": "https://worldnews.whatfinger.com/2026/12/12/eu-preps-economic-kill-switch-for-emergencies/",
+   "ts": "2026-12-12T13:15:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "VGK",
+    "VXUS"
+   ],
+   "sum": "Brussels proposed measures to reduce Europe's dependence on foreign products and give the bloc more leverage in trade disputes. One concern cited is that connected cars on European roads could be remotely controlled from China or the US. Details on how emergency powers would work were limited.",
+   "pts": [
+    "Aims to cut dependence on foreign tech",
+    "Gives the EU more trade leverage",
+    "Connected cars cited as a risk"
+   ],
+   "why": "Tougher EU economic-security rules could affect US and Chinese tech firms selling in Europe and add to trade frictions."
+  },
+  {
+   "id": "ukraine-holiday-ceasefire",
+   "h": "Ukraine and Russia both back US plan for holiday ceasefires and a big prisoner swap",
+   "s": "BBC News",
+   "u": "https://worldnews.whatfinger.com/2026/12/12/ukraine-and-russia-signal-support-for-christmas-and-new-year-ceasefires-bbc-news/",
+   "ts": "2026-12-12T13:00:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VXUS",
+    "VGK"
+   ],
+   "sum": "Both Kyiv and Moscow have now signaled support for short ceasefires over the New Year and Orthodox Christmas after separate calls with President Trump. The Kremlin says the idea came from Putin, while Zelenskyy backed the US proposal without confirming a final deal. The sides also plan to swap 1,702 prisoners each around Dec. 15-16, even as fighting stayed intense this week.",
+   "pts": [
+    "Truces planned for Dec. 31-Jan. 2 and Jan. 6-8",
+    "Zelenskyy supports but hasn't confirmed a deal",
+    "3,404-person prisoner exchange expected mid-December"
+   ],
+   "why": "Any de-escalation in Ukraine could ease European energy and risk premiums, a modest plus for international stock funds like VXUS."
+  },
+  {
+   "id": "ledger-taproot-flaw",
+   "h": "Ledger confirms flaw in older Bitcoin app that could expose Taproot keys",
+   "s": "KuCoin News",
+   "u": "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e",
+   "ts": "2026-12-12T12:55:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC"
+   ],
+   "sum": "A flaw in Ledger's Bitcoin app versions before 2.6.0 could leak private keys for Taproot (bc1p) addresses after repeated sends from the same wallet. Galaxy Research put potential exposure at around 1,200 BTC, though observed thefts so far total about 1 BTC. Users are being urged to update firmware and app software and move funds from affected addresses.",
+   "pts": [
+    "Affects Ledger Bitcoin app below version 2.6.0",
+    "Roughly 1,200 BTC potentially exposed",
+    "Only about 1 BTC drained so far"
+   ],
+   "why": "Anyone self-custodying BTC on a Ledger device should check their app version, since security scares can also weigh on sentiment."
+  },
+  {
+   "id": "btc-forecast-cuts-etf-outflow",
+   "h": "TD Cowen slashes 2027 bitcoin target to about $104K as spot ETFs see $197M outflow",
+   "s": "KuCoin News",
+   "u": "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e",
+   "ts": "2026-12-12T12:00:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT",
+    "FBTC"
+   ],
+   "sum": "TD Cowen cut its end-2027 bitcoin forecast by roughly 35% to around $104,000, adding to a string of Wall Street target reductions. US spot bitcoin ETFs posted about $197 million of net outflows on Dec. 11, led by Fidelity's fund, leaving December flows negative so far. Goldman Sachs also dropped plans for a bitcoin income ETF.",
+   "pts": [
+    "TD Cowen 2027 target cut about 35%",
+    "About $197M ETF outflow on Dec. 11",
+    "December ETF flows negative month to date"
+   ],
+   "why": "Shrinking institutional demand and lower price targets are a headwind for BTC in the near term."
+  },
+  {
+   "id": "hylo-defi-exploit",
+   "h": "Solana DeFi protocol Hylo hit by roughly $5 million exploit",
+   "s": "KuCoin News",
+   "u": "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e",
+   "ts": "2026-12-12T10:00:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "SOL"
+   ],
+   "sum": "An attacker drained about $5.2 million from Hylo, a Solana-based DeFi protocol, by burning nearly 10 million of its hyUSD tokens from an earn pool in seconds. The protocol paused operations and traced the funds to an Ethereum wallet. Hylo offered the attacker a 10% bounty to return the rest within 48 hours.",
+   "pts": [
+    "About $5.2M taken",
+    "Protocol paused",
+    "10% white-hat bounty offered"
+   ],
+   "why": "A small hack on its own, but repeated DeFi exploits keep weighing on confidence across crypto."
+  },
+  {
+   "id": "serbia-explosives-blast",
+   "h": "Blasts at Serbian explosives factory near Belgrade injure about 700",
+   "s": "AFP via Yahoo News",
+   "u": "https://www.yahoo.com/news/world/articles/hundreds-injured-evacuations-ordered-blasts-075547858.html",
+   "ts": "2026-12-12T08:40:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [],
+   "sum": "Powerful explosions tore through the Prva Iskra explosives plant in Baric, about 30 km from Belgrade, early Saturday. Officials reported deaths, including a firefighter, and around 700 injuries. Authorities evacuated the town and declared a state of emergency while the cause is investigated.",
+   "pts": [
+    "Around 700 injured",
+    "Town evacuated, emergency declared",
+    "Cause not yet known"
+   ],
+   "why": "A human tragedy with limited direct market impact, though it touches European defense supply chains."
+  },
   {
    "id": "japan-tankan-preview",
    "h": "Japan's Tankan survey due Sunday night, seen improving ahead of BOJ meeting",
@@ -179,26 +316,6 @@
     "Silver joined the rebound"
    ],
    "why": "Gold's swings track real yields and the dollar, the same forces driving bond funds and BTC."
-  },
-  {
-   "id": "ukraine-holiday-ceasefire",
-   "h": "Trump says Putin agreed to holiday ceasefires in Ukraine and a 3,404-person prisoner swap",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire",
-   "ts": "2026-12-11T21:26:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "VXUS",
-    "VGK"
-   ],
-   "sum": "President Trump said after a 45-minute call that Vladimir Putin accepted two short truces around New Year and Orthodox Christmas, and the Kremlin confirmed it. Zelenskyy signaled support and floated adding a Dec. 24-26 window. The two sides also agreed to swap 1,702 prisoners each, tentatively on Dec. 15-16. The announcement came on one of the war's deadliest days, with a car bomb in Kyiv and drone strikes in Zaporizhzhia.",
-   "pts": [
-    "Truces planned for Dec. 31-Jan. 2 and Jan. 6-8",
-    "Prisoner exchange of 3,404 people expected mid-December",
-    "Fighting remained intense on Friday"
-   ],
-   "why": "Any de-escalation in Ukraine could ease European energy and risk premiums, a modest plus for international stock funds like VXUS."
   },
   {
    "id": "big-banks-bear-market",
@@ -397,47 +514,6 @@
    "why": "If you hold a 401(k) administered by Principal, trades and changes may be temporarily frozen."
   },
   {
-   "id": "vix-eases-dec11",
-   "h": "VIX fear gauge closes down 11% near 23 as stocks steady",
-   "s": "TheStreet Pro",
-   "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
-   "ts": "2026-12-11T21:02:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "VIX",
-    "SPY"
-   ],
-   "sum": "Wall Street's volatility index eased about 11% to around 23.4 by midday Friday, after jumping above 26 during Thursday's selloff. Nine of the 11 S&P 500 sectors were higher, with communication services and consumer discretionary leading and energy the clear laggard.",
-   "pts": [
-    "VIX near 23.4, down about 11%",
-    "Nine of 11 sectors up at midday",
-    "Energy sector down about 4%"
-   ],
-   "why": "Calmer volatility helps, but a VIX above 20 still signals elevated risk for stock funds."
-  },
-  {
-   "id": "strategy-strive-slide",
-   "h": "Strategy and Strive slide as bitcoin treasury stocks keep losing ground",
-   "s": "CoinDesk",
-   "u": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
-   "ts": "2026-12-11T21:00:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "MSTR",
-    "ASST",
-    "BTC"
-   ],
-   "sum": "Strategy fell about 4% to close near $60 on Friday, while fellow bitcoin-holding company Strive dropped around 6%. Their high-yield preferred shares are trading near record lows. Bitcoin itself hovered around $46,000 to $47,000 as rate and quantum-security worries lingered. The slide shows how leveraged crypto vehicles amplify bitcoin's moves.",
-   "pts": [
-    "MSTR closed near $60",
-    "Strive preferreds near record lows",
-    "Bitcoin stuck in mid-$40,000s"
-   ],
-   "why": "Pressure on crypto treasury firms signals fragile sentiment for BTC holders."
-  },
-  {
    "id": "oil-falls-dec11",
    "h": "Oil plunges about 6%: WTI settles near $77, Brent near $85, lowest since August",
    "s": "TheStreet Pro",
@@ -622,47 +698,6 @@
    "why": "Losing the bid is a setback for Amazon's Prime Video sports strategy, while Netflix's spending shows the rising cost of live sports for streamers."
   },
   {
-   "id": "karman-raise",
-   "h": "Karman Industries raises $320 million to cool Nvidia server racks",
-   "s": "Vista Global",
-   "u": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/",
-   "ts": "2026-12-11T17:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "GOOGL",
-    "MSFT"
-   ],
-   "sum": "Startup Karman Industries raised $320 million at a $1.6 billion valuation for its CO2-based heat pump systems used to cool AI server racks. Google and Microsoft took part in the round. Data-center cooling has become a bottleneck as AI chips run hotter. The deal shows private money still flowing to AI infrastructure despite public market jitters.",
-   "pts": [
-    "Valuation of $1.6 billion",
-    "Google and Microsoft invested",
-    "Targets Nvidia rack cooling"
-   ],
-   "why": "Continued private AI infrastructure funding supports the demand story behind NVDA."
-  },
-  {
-   "id": "amazon-ai-gadgets-2027",
-   "h": "Amazon plans to start selling portable AI gadgets in 2027",
-   "s": "TheStreet via Yahoo Finance",
-   "u": "https://finance.yahoo.com/technology/ai/articles/amazon-announces-ambitious-plans-reach-160700747.html",
-   "ts": "2026-12-11T16:07:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "AMZN",
-    "META"
-   ],
-   "sum": "Amazon devices chief Panos Panay said the company will bring mobile AI hardware to market next year and is testing several designs, including smart glasses. He did not confirm a phone. The move would put Amazon in more direct competition with Meta's AI wearables. Amazon's devices unit has a history of heavy losses, so investors will watch costs.",
-   "pts": [
-    "Mobile AI devices planned for 2027",
-    "Smart glasses among options",
-    "No phone confirmed"
-   ],
-   "why": "Signals new AMZN spending on hardware to push Alexa+ subscriptions."
-  },
-  {
    "id": "meta-micron-lead-tech",
    "h": "Meta and Micron gain about 5% as chip and big-tech names bounce",
    "s": "StockTitan",
@@ -727,27 +762,6 @@
     "Waller and Cook speak Friday afternoon"
    ],
    "why": "A hawkish tilt from a typically moderate official raises the odds of a January hike, pressuring bond funds and rate-sensitive stocks."
-  },
-  {
-   "id": "jpm-internet-picks-2027",
-   "h": "JPMorgan names Amazon, Meta and Alphabet its top internet stocks for 2027",
-   "s": "Vista Global",
-   "u": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/",
-   "ts": "2026-12-11T14:30:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "AMZN",
-    "META",
-    "GOOGL"
-   ],
-   "sum": "JPMorgan analyst Doug Anmuth put Amazon, Meta and Alphabet at the top of his internet list for next year. He argued that 2027 is likely to mark the low point for big tech free cash flow as AI spending peaks. Meta jumped about 5% on Friday. The call offered some support for megacaps after a bruising week.",
-   "pts": [
-    "Thesis: hyperscaler free cash flow troughs in 2027",
-    "Meta rose about 5% Friday",
-    "Amazon gained about 2%"
-   ],
-   "why": "A bullish call on AMZN, which you hold directly and which is a big weight in VTI and growth funds."
   },
   {
    "id": "sp500-near-correction",
@@ -933,6 +947,27 @@
     "AI and Fed cited as drivers"
    ],
    "why": "Persistent outflows can extend pressure on index funds even if fundamentals hold up."
+  },
+  {
+   "id": "nvda-10q-neocloud-warning",
+   "h": "Nvidia's delayed 10-Q warns neocloud funding strains could slow AI buildout",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html",
+   "ts": "2026-12-11T11:00:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "CRWV",
+    "NBIS"
+   ],
+   "sum": "Nvidia's late quarterly filing flagged that financing limits at neocloud customers could slow AI infrastructure spending and its own sales. The warning lands as Nscale paused an Anthropic-linked data center and as the Fed's hike makes borrowing costlier. Nebius and CoreWeave have been among the hardest-hit names as AI financing worries spread.",
+   "pts": [
+    "Risk factor tied to customer financing",
+    "Comes days after a Fed rate hike",
+    "Neocloud stocks under heavy pressure"
+   ],
+   "why": "NVDA holders should watch whether tighter credit for AI data center builders starts to dent chip demand."
   },
   {
    "id": "altria-jt-imperial-bid",
@@ -1403,25 +1438,6 @@
    "why": "Stress in AI-related credit could slow data-center spending that supports Nvidia and Amazon growth."
   },
   {
-   "id": "state-unemployment-cyberattacks",
-   "h": "Cyberattacks hit unemployment systems in at least 17 states; several portals taken offline",
-   "s": "Malwarebytes",
-   "u": "https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states",
-   "ts": "2026-12-10T19:17:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "VTI"
-   ],
-   "sum": "Attacks on state unemployment insurance systems that began Dec. 4 have affected at least 17 states, and at least seven took their portals offline. States reported surges in claims filed in the names of dead people and suspicious changes to claimants' bank and email details. Sites in nine states including Texas, Pennsylvania and New Jersey were down or limited as of Dec. 9. The Labor Department says a criminal probe is underway.",
-   "pts": [
-    "At least 17 states affected",
-    "Fraudulent claims and account changes reported",
-    "Labor Department opened criminal probe"
-   ],
-   "why": "Fraud and outages could distort weekly jobless claims data that markets and the Fed watch closely, adding noise to rate expectations for bond funds."
-  },
-  {
    "id": "musk-ai-debt-neoclouds",
    "h": "Musk says an AI debt crunch is already here; Nebius drops 10% and CoreWeave 6%",
    "s": "The Motley Fool",
@@ -1508,26 +1524,6 @@
    "why": "Keeping the truce in place lowers the risk of a sudden tariff shock that could hit global supply chains and stock funds like VTI and VXUS."
   },
   {
-   "id": "btc-christmas-crash-bets",
-   "h": "Bitcoin options traders scale back bets on a Christmas crash below $40,000",
-   "s": "The Block",
-   "u": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
-   "ts": "2026-12-10T15:00:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "IBIT"
-   ],
-   "sum": "Options data from Derive show the implied chance of bitcoin ending Christmas below $40,000 has dropped to roughly 8% to 14% from a peak of 46% last weekend. Implied volatility has also cooled sharply. Bitwise's CIO argued crypto could reach new highs if major chains complete post-quantum upgrades within a year. Sentiment gauges, however, remain at extreme fear.",
-   "pts": [
-    "Crash odds fell from 46% to about 10%",
-    "Volatility down to about 67%",
-    "Fear and Greed index near 6"
-   ],
-   "why": "Cooling crash bets suggest the BTC selloff may be stabilizing, though sentiment is still very weak."
-  },
-  {
    "id": "broadcom-q4-ai-guide",
    "h": "Broadcom AI chip sales jump 245% and guidance tops forecasts; $20B buyback approved",
    "s": "Unusual Whales",
@@ -1592,46 +1588,6 @@
    "why": "Adobe's weak outlook feeds fears that AI is eroding traditional software businesses, a drag on growth funds like FACGX that own software names."
   },
   {
-   "id": "brazil-selic-hold-dec",
-   "h": "Brazil holds Selic rate at 13.75% at its last meeting of 2026",
-   "s": "The Rio Times",
-   "u": "https://www.riotimesonline.com/brazil-holds-selic-rate-13-75-december-2026/",
-   "ts": "2026-12-09T22:00:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "EWZ",
-    "VXUS"
-   ],
-   "sum": "Brazil's central bank kept its benchmark Selic rate at 13.75% for a second straight meeting, its final decision of the year. Policymakers stressed caution on inflation and gave no timetable for further cuts. November consumer inflation later came in at 4.82% over 12 months. High local rates keep borrowing costs steep heading into 2027.",
-   "pts": [
-    "Selic held at 13.75%",
-    "Second consecutive hold",
-    "No signal on timing of cuts"
-   ],
-   "why": "Brazil is a sizable emerging-market weight in VXUS, and its rate path affects the real and Brazilian stock returns."
-  },
-  {
-   "id": "exa-500m-series-d",
-   "h": "AI search startup Exa raises $500M at a $7B valuation, tripling in seven months",
-   "s": "Unite.AI",
-   "u": "https://www.unite.ai/exa-raises-500m-series-d-at-7b-valuation-to-move-beyond-web-search/",
-   "ts": "2026-12-09T19:29:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "GOOGL",
-    "MSFT"
-   ],
-   "sum": "Exa, which builds web search tools for AI agents, raised $500 million in a Series D led by Menlo Ventures at a $7 billion valuation. Its prior round valued it at about $2.2 billion. The company says annual recurring revenue topped $100 million and that it serves more than a million developers at 8,000 companies. It plans to expand beyond search into a broader information engine for AI agents.",
-   "pts": [
-    "$500M Series D led by Menlo Ventures",
-    "Valuation $7B, up from about $2.2B",
-    "ARR above $100M"
-   ],
-   "why": "Private AI valuations keep climbing even as public AI stocks wobble, a sign that funding for AI infrastructure demand, which supports NVDA, has not dried up."
-  },
-  {
    "id": "fed-dec9-2026",
    "h": "Fed raises rates a quarter point to 4.00-4.25% and signals two more hikes in 2027",
    "s": "Yahoo Finance",
@@ -1651,6 +1607,46 @@
     "2027 core PCE forecast raised to 2.7%"
    ],
    "why": "Higher-for-longer rates pressure bond prices and stock valuations, especially growth names like NVDA and AMZN."
+  },
+  {
+   "id": "anthropic-lockup-dec15",
+   "h": "Anthropic's first IPO lock-up expires Tuesday, freeing up to 303 million shares",
+   "s": "Crypto Briefing",
+   "u": "https://cryptobriefing.com/spacex-anthropic-ipo-records-openai-2027/",
+   "ts": "2026-12-09T15:35:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "ANT",
+    "SPCX"
+   ],
+   "sum": "The first tranche of Anthropic's post-IPO lock-up ends on Dec. 15, allowing insiders to sell up to about 303 million shares, worth around $27 billion at recent prices. More tranches follow in January and February. SpaceX's lock-up ended Dec. 8, and the two listings accounted for most of the $177 billion raised in large US IPOs this year.",
+   "pts": [
+    "Up to ~303M shares unlock Dec. 15",
+    "Further releases in Jan. and Feb.",
+    "Anthropic joins Nasdaq-100 on Dec. 21"
+   ],
+   "why": "Insider selling could pressure a newly large Nasdaq-100 name just as index funds like VTI and QQQ add it."
+  },
+  {
+   "id": "samsung-modexus-deal",
+   "h": "Samsung agrees to buy data center cooling maker Modexus for $14.5 billion",
+   "s": "InsideArbitrage",
+   "u": "https://www.insidearbitrage.com/2026/12/samsung-to-acquire-modexus-for-14-50-billion/",
+   "ts": "2026-12-09T06:25:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "MOD",
+    "005930.KS"
+   ],
+   "sum": "Samsung Electronics agreed to acquire Modexus Solutions, the former Modine Manufacturing, in an all-cash deal valued at about $14.5 billion. Modexus holders get roughly $267 a share, about a 31% premium. The Wisconsin company makes thermal management gear including data center cooling, and the deal is expected to close in mid-2027.",
+   "pts": [
+    "About $267 per share in cash",
+    "Roughly 31% premium",
+    "Closing targeted for mid-2027"
+   ],
+   "why": "A big bet on AI data center cooling shows deep-pocketed buyers still see long-run value in AI infrastructure despite the selloff."
   }
  ]
 }
