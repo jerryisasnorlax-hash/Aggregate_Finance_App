@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:44:37Z",
+ "updated": "2026-12-12T20:43:46Z",
  "items": [
   {
    "id": "btc-rebound-dec12",
@@ -21,26 +21,6 @@
     "Fear & Greed index near 7, extreme fear"
    ],
    "why": "BTC holders get some relief, but the bounce comes from deeply oversold levels and doesn't yet signal a trend change."
-  },
-  {
-   "id": "eu-economic-kill-switch",
-   "h": "EU unveils plan for an economic 'kill switch' to cut reliance on foreign suppliers",
-   "s": "DW",
-   "u": "https://worldnews.whatfinger.com/2026/12/12/eu-preps-economic-kill-switch-for-emergencies/",
-   "ts": "2026-12-12T13:15:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "VGK",
-    "VXUS"
-   ],
-   "sum": "Brussels proposed measures to reduce Europe's dependence on foreign products and give the bloc more leverage in trade disputes. One concern cited is that connected cars on European roads could be remotely controlled from China or the US. Details on how emergency powers would work were limited.",
-   "pts": [
-    "Aims to cut dependence on foreign tech",
-    "Gives the EU more trade leverage",
-    "Connected cars cited as a risk"
-   ],
-   "why": "Tougher EU economic-security rules could affect US and Chinese tech firms selling in Europe and add to trade frictions."
   },
   {
    "id": "ukraine-holiday-ceasefire",
@@ -103,40 +83,28 @@
    "why": "Shrinking institutional demand and lower price targets are a headwind for BTC in the near term."
   },
   {
-   "id": "hylo-defi-exploit",
-   "h": "Solana DeFi protocol Hylo hit by roughly $5 million exploit",
-   "s": "KuCoin News",
-   "u": "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e",
-   "ts": "2026-12-12T10:00:00Z",
-   "imp": "l",
-   "cat": "Crypto",
+   "id": "oracle-earnings-dec14",
+   "h": "Oracle reports Monday, kicking off a week of Micron, Nike, FedEx-era retail and AI tests",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/earnings/week/2026-12-14",
+   "ts": "2026-12-12T11:09:00Z",
+   "imp": "m",
+   "cat": "Business",
    "rel": [
-    "SOL"
+    "ORCL",
+    "MU",
+    "NKE",
+    "LEN",
+    "ACN",
+    "CCL"
    ],
-   "sum": "An attacker drained about $5.2 million from Hylo, a Solana-based DeFi protocol, by burning nearly 10 million of its hyUSD tokens from an earn pool in seconds. The protocol paused operations and traced the funds to an Ethereum wallet. Hylo offered the attacker a 10% bounty to return the rest within 48 hours.",
+   "sum": "Oracle is slated to report fiscal second-quarter results after the close on Monday, Dec. 14, with consensus calling for about $1.89 in adjusted EPS on roughly $21.3 billion in revenue. The calendar then runs through Jabil and Lennar on Wednesday, Micron, Nike, Accenture, General Mills and Cintas on Thursday, and Carnival and Darden on Friday. Oracle arrives under heavy scrutiny after its credit protection costs climbed above junk-bond levels and its shares slid on worries about AI-driven borrowing.",
    "pts": [
-    "About $5.2M taken",
-    "Protocol paused",
-    "10% white-hat bounty offered"
+    "Oracle due after the bell Monday",
+    "Micron and Nike both report Thursday",
+    "AI financing worries frame the week"
    ],
-   "why": "A small hack on its own, but repeated DeFi exploits keep weighing on confidence across crypto."
-  },
-  {
-   "id": "serbia-explosives-blast",
-   "h": "Blasts at Serbian explosives factory near Belgrade injure about 700",
-   "s": "AFP via Yahoo News",
-   "u": "https://www.yahoo.com/news/world/articles/hundreds-injured-evacuations-ordered-blasts-075547858.html",
-   "ts": "2026-12-12T08:40:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [],
-   "sum": "Powerful explosions tore through the Prva Iskra explosives plant in Baric, about 30 km from Belgrade, early Saturday. Officials reported deaths, including a firefighter, and around 700 injuries. Authorities evacuated the town and declared a state of emergency while the cause is investigated.",
-   "pts": [
-    "Around 700 injured",
-    "Town evacuated, emergency declared",
-    "Cause not yet known"
-   ],
-   "why": "A human tragedy with limited direct market impact, though it touches European defense supply chains."
+   "why": "Oracle and Micron results are key reads on AI spending that drives NVDA and much of VTI's tech weighting."
   },
   {
    "id": "japan-tankan-preview",
@@ -384,27 +352,6 @@
    "why": "NVDA holders saw little of the chip rebound, a sign investors are separating chipmakers from AI-infrastructure credit worries."
   },
   {
-   "id": "airlines-rally-dec11",
-   "h": "Airlines soar as jet fuel tumbles: United, Alaska and American up 9%-12%",
-   "s": "TheStreet Pro",
-   "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
-   "ts": "2026-12-11T21:08:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "UAL",
-    "LUV",
-    "DAL",
-    "CCL"
-   ],
-   "sum": "US airline stocks posted big gains as oil fell to its lowest since August. United closed up about 10.8%, Alaska Air about 11.5% and American about 9.3%, with Delta and Southwest also sharply higher. Fuel is one of the largest costs for carriers, so lower crude quickly improves earnings expectations.",
-   "pts": [
-    "UAL +10.8%, ALK +11.5%, AAL +9.3%",
-    "Driven by oil's slide to a four-month low"
-   ],
-   "why": "Lower fuel costs shift profits from energy producers to transport and consumer names held across broad index funds."
-  },
-  {
    "id": "energy-stocks-slide-dec11",
    "h": "Energy sector sinks 4.9%; APA and Halliburton fall about 8%",
    "s": "TheStreet Pro",
@@ -472,46 +419,6 @@
     "Semiconductor index climbed about 4.2%"
    ],
    "why": "A partial bounce after Thursday's near-3% drop keeps broad funds like VTI just shy of correction territory heading into next week."
-  },
-  {
-   "id": "gme-atm-600m",
-   "h": "GameStop plunges about 18% after plan to sell up to 600 million shares",
-   "s": "TheStreet Pro",
-   "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
-   "ts": "2026-12-11T21:04:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "GME",
-    "EBAY"
-   ],
-   "sum": "GameStop shares fell roughly 9% to 12% Friday after the company filed to sell up to 600 million new shares through an at-the-market program. That is more than its roughly 505 million shares outstanding. Proceeds may partly fund its eBay deal.",
-   "pts": [
-    "Up to 600 million new shares via Jefferies",
-    "Exceeds current share count",
-    "Funding tied partly to eBay deal"
-   ],
-   "why": "Massive dilution is a direct hit for GME holders; limited broad-market impact."
-  },
-  {
-   "id": "pfg-outage-401k",
-   "h": "Principal Financial falls about 9% as 401(k) outage spreads and a class action is filed",
-   "s": "TheStreet Pro",
-   "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
-   "ts": "2026-12-11T21:03:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "PFG",
-    "AXP"
-   ],
-   "sum": "Principal Financial shares fell about 9% Friday and roughly 12% on the week as a multiday system outage kept some retirement savers locked out of their accounts. Employers including American Express, McCormick and Casey's reported disruptions for their plans. A proposed class action has been filed in federal court in Iowa. Principal serves about 42,000 plans and 11 million participants.",
-   "pts": [
-    "Some savers locked out for over a week",
-    "Big employers report disruptions",
-    "Proposed class action filed"
-   ],
-   "why": "If you hold a 401(k) administered by Principal, trades and changes may be temporarily frozen."
   },
   {
    "id": "oil-falls-dec11",
@@ -1232,6 +1139,25 @@
    "why": "Political pressure on the Fed can push long-term yields and inflation expectations around, affecting bond funds and stock valuations."
   },
   {
+   "id": "costco-earnings-due",
+   "h": "Costco quarterly profit jumps 26% on one-time gains; US comparable sales up 12.2%",
+   "s": "StockAnalysis",
+   "u": "https://stockanalysis.com/news/costco-q1-fy2027-earnings/",
+   "ts": "2026-12-10T21:58:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "COST"
+   ],
+   "sum": "Costco's fiscal first-quarter net income rose about 26% to $2.51 billion, or $5.66 a share, helped by $0.73 a share of one-time tax benefits and tariff refunds. Excluding those items, EPS of $4.93 matched forecasts, while revenue of $75.8 billion topped estimates. US comparable sales climbed 12.2%, or 8.3% excluding gasoline and currency, and paid memberships grew 4% to 84.6 million.",
+   "pts": [
+    "Core EPS $4.93, in line",
+    "Revenue $75.8B, above estimates",
+    "Renewal rate 92.4% in US and Canada"
+   ],
+   "why": "Costco's steady traffic and sales growth are a useful gauge of US consumer health amid a market pullback."
+  },
+  {
    "id": "btc-below-48k-dec10",
    "h": "Bitcoin ends the day down about 5% near $47,400 after heavy liquidations",
    "s": "Vista Partners",
@@ -1251,26 +1177,6 @@
     "Still near multi-year lows set last week"
    ],
    "why": "Bitcoin continues to trade like a high-beta risk asset, adding to portfolio swings during equity selloffs."
-  },
-  {
-   "id": "costco-earnings-due",
-   "h": "Costco beats with 11% comparable sales growth; shares edge up after hours",
-   "s": "Benzinga",
-   "u": "https://www.benzinga.com/markets/earnings/26/12/64062205/costco-posts-q1-double-beat-as-comparable-sales-jump-11",
-   "ts": "2026-12-10T21:35:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "COST",
-    "VTI"
-   ],
-   "sum": "Costco topped forecasts for its fiscal first quarter, earning $5.66 a share against estimates near $4.94, helped partly by about 26 cents from tariff refunds. Revenue reached about $75.8 billion, up roughly 12.7% from a year earlier, and total comparable sales rose 11%. Membership fee income grew to about $1.41 billion. Shares gained close to 1% in after-hours trading.",
-   "pts": [
-    "US comparable sales up 12.2%",
-    "Tariff refunds boosted EPS by about $0.26",
-    "951 warehouses worldwide"
-   ],
-   "why": "Strong Costco sales suggest consumer spending is holding up despite higher rates."
   },
   {
    "id": "commodities-dec10-pm",
@@ -1418,6 +1324,26 @@
    "why": "A strong dollar reduces the US-dollar value of international stock funds like VXUS, while steady yields cushion bond fund holders."
   },
   {
+   "id": "coinbase-quantum-jan19",
+   "h": "Coinbase targets Jan. 19 to make all the bitcoin it stores quantum-resistant",
+   "s": "Decrypt",
+   "u": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january?amp=1",
+   "ts": "2026-12-10T19:46:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "COIN",
+    "BTC"
+   ],
+   "sum": "Coinbase said it aims to move all of its stored bitcoin into quantum-resistant setups by Jan. 19, 2027, and 85% of all customer assets by the end of February. The exchange is shifting funds into single-use wallets, with bitcoin migrations under way since Dec. 4 and more rounds planned for mid-December and early January. It warned that large on-chain transfers tied to the effort are expected and should not be read as selling.",
+   "pts": [
+    "All stored BTC targeted by Jan. 19",
+    "85% of assets by Feb. 28",
+    "Big wallet moves are internal, not sales"
+   ],
+   "why": "Exchange-wide security upgrades aim to calm the quantum-risk fears that have weighed on BTC this month."
+  },
+  {
    "id": "oracle-cds-junk",
    "h": "Cost to insure Oracle debt now exceeds average junk bond spread",
    "s": "Vista Partners",
@@ -1482,6 +1408,26 @@
    "why": "Lower capital requirements can free up cash for buybacks and dividends at big banks, a sizable weight in broad US index funds."
   },
   {
+   "id": "ciena-inventory-charge",
+   "h": "Ciena sinks about 13% as an inventory charge drives an earnings miss despite a higher 2027 outlook",
+   "s": "StockAnalysis",
+   "u": "https://stockanalysis.com/news/ciena-q4-fy2026-earnings-raises-outlook/",
+   "ts": "2026-12-10T18:12:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "CIEN",
+    "NVDA"
+   ],
+   "sum": "Optical networking firm Ciena posted fourth-quarter revenue up 33% to $1.80 billion, ahead of estimates, but adjusted EPS of $1.89 missed after a $128 million inventory charge cut margins by about 3.4 points. The company lifted its fiscal 2027 revenue outlook to about $8.6 billion, roughly 33% growth, reported a record $10.9 billion backlog and approved a buyback of up to $5 billion. Shares still fell close to 13% midday as the broader tech selloff deepened.",
+   "pts": [
+    "Q4 revenue +33% to $1.80B",
+    "$128M inventory charge hit EPS by $0.34",
+    "FY27 revenue guide about $8.6B; $5B buyback"
+   ],
+   "why": "Ciena is an AI networking bellwether, so its swing shows how quickly AI hardware names are punished for any stumble."
+  },
+  {
    "id": "bond-30y-auction-dec10",
    "h": "30-year Treasury auction tails, clearing at 5.30% yield",
    "s": "TheStreet",
@@ -1500,6 +1446,26 @@
     "Long bond yields above 5%"
    ],
    "why": "Weak demand at long-bond auctions can push yields higher, hurting bond fund prices."
+  },
+  {
+   "id": "galaxy-600k-btc-quantum",
+   "h": "Galaxy: over 600,000 BTC moved to safer addresses since NSA encryption warning",
+   "s": "Stocktwits",
+   "u": "https://stocktwits.com/news-articles/markets/cryptocurrency/over-600-000-bitcoin-moved-to-quantum-safe-addresses-since-nsa-warning-galaxy-research-says/cN5NJATR9UG",
+   "ts": "2026-12-10T17:01:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "COIN"
+   ],
+   "sum": "Galaxy Research counted about 604,000 bitcoin moved by exchanges and large holders into addresses that do not expose public keys since the NSA urged an encryption upgrade earlier this month. Binance shifted about 340,000 BTC and Upbit roughly 200,000, cutting the share of supply seen as exposed to a future quantum attack to around 33% from 36%. At recent prices the moved coins are worth close to $29 billion.",
+   "pts": [
+    "About 604,000 BTC relocated",
+    "Exposed supply down to ~33% from ~36%",
+    "Core developers plan post-quantum proposals by late January"
+   ],
+   "why": "Large defensive moves help explain recent on-chain noise and BTC volatility tied to quantum-security fears."
   },
   {
    "id": "us-china-truce-extend",
@@ -1567,6 +1533,85 @@
    "why": "Inflation stuck near 3.7% keeps the Fed hiking, pressuring both bond funds and stock valuations."
   },
   {
+   "id": "birkenstock-fy27-guide-miss",
+   "h": "Birkenstock tumbles as fiscal 2027 outlook falls well short of forecasts",
+   "s": "Finviz",
+   "u": "https://finviz.com/news/432145/birkenstock-shares-fall-14-as-fy2027-revenue-and-earnings-guidance-misses-analyst-expectations",
+   "ts": "2026-12-10T11:46:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "BIRK"
+   ],
+   "sum": "Birkenstock shares slid about 14% before the open Thursday and deeper during the session after the sandal maker guided fiscal 2027 revenue to EUR 2.53-2.56 billion, below the roughly EUR 2.68 billion analysts expected. Constant-currency growth is seen slowing to 5%-6% from 15% this year, and adjusted EPS guidance of EUR 2.15-2.30 also missed. Fourth-quarter sales rose 16% to EUR 610 million, roughly in line, while the CEO said the US business leans too much on a single popular style.",
+   "pts": [
+    "FY27 growth seen at 5%-6% vs 15% in FY26",
+    "EPS guide below consensus of EUR 2.45",
+    "Up to $200M buybacks planned"
+   ],
+   "why": "A sharp slowdown at a premium consumer brand adds to signs that US discretionary spending is cooling."
+  },
+  {
+   "id": "openai-gpt63-astra",
+   "h": "OpenAI's GPT-6.3 Astra surfaces in Codex code ahead of a flagship rollout",
+   "s": "TestingCatalog",
+   "u": "https://www.testingcatalog.com/openai-preps-gpt-6-3-astra-with-persistent-reasoning-option.md",
+   "ts": "2026-12-10T09:36:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "MSFT",
+    "NVDA",
+    "ANT"
+   ],
+   "sum": "References to a new GPT-6.3 Astra model, including a new persistent reasoning setting, were spotted in OpenAI's Codex enterprise pages, pointing to an imminent upgrade less than a month after GPT-6.2 Astra. The leak came as OpenAI faces reports of slowing revenue growth and stiffer competition from Anthropic. Headline coverage on Friday indicated the company went on to roll the model out as its new ChatGPT flagship.",
+   "pts": [
+    "New persistent reasoning option spotted",
+    "Follows GPT-6.2 Astra from Nov. 17",
+    "Race with Anthropic intensifies"
+   ],
+   "why": "The pace of frontier-model releases shapes AI spending expectations that underpin NVDA, AMZN and big tech valuations."
+  },
+  {
+   "id": "nvda-doj-subpoena",
+   "h": "Nvidia's filing reveals a DOJ grand jury subpoena tied to Megaspeed",
+   "s": "investingLive",
+   "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/",
+   "ts": "2026-12-10T00:30:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA"
+   ],
+   "sum": "Nvidia's long-delayed quarterly report disclosed a previously unreported Justice Department grand jury subpoena connected to Megaspeed, a firm that has faced questions over possible diversion of AI chips. The disclosure landed alongside warnings about funding strains at smaller cloud customers. It adds legal uncertainty at a time when Nvidia shares have already been hit by reporting-control problems and export scrutiny.",
+   "pts": [
+    "Grand jury subpoena disclosed in 10-Q",
+    "Linked to chip-diversion concerns",
+    "Adds to Nvidia's regulatory overhang"
+   ],
+   "why": "Legal and export-control risk is a fresh headwind for NVDA, a top weight in VTI and growth funds."
+  },
+  {
+   "id": "boj-cgpi-hkma",
+   "h": "Japan wholesale inflation hits 7.7% as all 70 economists see a BOJ hike; Hong Kong raises rates",
+   "s": "investingLive",
+   "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/",
+   "ts": "2026-12-10T00:15:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "EWJ",
+    "VXUS"
+   ],
+   "sum": "Japan's corporate goods price index rose 7.7% from a year earlier in November, hotter than the 7.2% forecast, strengthening the case for tighter policy. Every one of 70 economists in a Reuters poll expects the Bank of Japan to lift its key rate to 1.5% on Dec. 18. The Hong Kong Monetary Authority also raised its base rate to 4.50%, tracking the Fed's latest hike.",
+   "pts": [
+    "Japan CGPI +7.7% y/y vs 7.2% expected",
+    "BOJ seen hiking to 1.5% Dec. 18",
+    "HKMA base rate now 4.50%"
+   ],
+   "why": "Rising rates across Asia lift global borrowing costs and can move the yen and international holdings in VXUS."
+  },
+  {
    "id": "adobe-fy27-guide-miss",
    "h": "Adobe slides after hours as its fiscal 2027 sales forecast falls about $1B short",
    "s": "StockAnalysis",
@@ -1586,67 +1631,6 @@
     "Stock down over 40% this year"
    ],
    "why": "Adobe's weak outlook feeds fears that AI is eroding traditional software businesses, a drag on growth funds like FACGX that own software names."
-  },
-  {
-   "id": "fed-dec9-2026",
-   "h": "Fed raises rates a quarter point to 4.00-4.25% and signals two more hikes in 2027",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html",
-   "ts": "2026-12-09T19:00:00Z",
-   "imp": "h",
-   "cat": "Economy",
-   "rel": [
-    "VTI",
-    "BND",
-    "TLT"
-   ],
-   "sum": "The Federal Reserve lifted its benchmark rate by 25 basis points to a 4.00% to 4.25% range in a unanimous vote, its second increase of this tightening cycle. Updated projections put the median policy rate at about 4.6% by the end of 2027, implying roughly two further quarter-point hikes next year. Officials see headline PCE inflation at 3.7% this year, easing to 2.4% in 2027, while core inflation for next year was revised up.",
-   "pts": [
-    "Unanimous 25 bp hike to 4.00-4.25%",
-    "Median dot implies ~50 bp more tightening in 2027",
-    "2027 core PCE forecast raised to 2.7%"
-   ],
-   "why": "Higher-for-longer rates pressure bond prices and stock valuations, especially growth names like NVDA and AMZN."
-  },
-  {
-   "id": "anthropic-lockup-dec15",
-   "h": "Anthropic's first IPO lock-up expires Tuesday, freeing up to 303 million shares",
-   "s": "Crypto Briefing",
-   "u": "https://cryptobriefing.com/spacex-anthropic-ipo-records-openai-2027/",
-   "ts": "2026-12-09T15:35:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "ANT",
-    "SPCX"
-   ],
-   "sum": "The first tranche of Anthropic's post-IPO lock-up ends on Dec. 15, allowing insiders to sell up to about 303 million shares, worth around $27 billion at recent prices. More tranches follow in January and February. SpaceX's lock-up ended Dec. 8, and the two listings accounted for most of the $177 billion raised in large US IPOs this year.",
-   "pts": [
-    "Up to ~303M shares unlock Dec. 15",
-    "Further releases in Jan. and Feb.",
-    "Anthropic joins Nasdaq-100 on Dec. 21"
-   ],
-   "why": "Insider selling could pressure a newly large Nasdaq-100 name just as index funds like VTI and QQQ add it."
-  },
-  {
-   "id": "samsung-modexus-deal",
-   "h": "Samsung agrees to buy data center cooling maker Modexus for $14.5 billion",
-   "s": "InsideArbitrage",
-   "u": "https://www.insidearbitrage.com/2026/12/samsung-to-acquire-modexus-for-14-50-billion/",
-   "ts": "2026-12-09T06:25:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "MOD",
-    "005930.KS"
-   ],
-   "sum": "Samsung Electronics agreed to acquire Modexus Solutions, the former Modine Manufacturing, in an all-cash deal valued at about $14.5 billion. Modexus holders get roughly $267 a share, about a 31% premium. The Wisconsin company makes thermal management gear including data center cooling, and the deal is expected to close in mid-2027.",
-   "pts": [
-    "About $267 per share in cash",
-    "Roughly 31% premium",
-    "Closing targeted for mid-2027"
-   ],
-   "why": "A big bet on AI data center cooling shows deep-pocketed buyers still see long-run value in AI infrastructure despite the selloff."
   }
  ]
 }
