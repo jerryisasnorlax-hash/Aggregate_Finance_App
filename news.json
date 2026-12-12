@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-12T02:38:44Z",
+ "updated": "2026-12-12T05:39:32Z",
  "items": [
+  {
+   "id": "japan-tankan-preview",
+   "h": "Japan's Tankan survey due Sunday night, seen improving ahead of BOJ meeting",
+   "s": "The Rio Times",
+   "u": "https://www.riotimesonline.com/global-economy-briefing-december-12-2026",
+   "ts": "2026-12-12T04:28:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "EWJ",
+    "VXUS"
+   ],
+   "sum": "The Bank of Japan's quarterly Tankan business survey is due late Sunday US time. Economists expect the sentiment index for large manufacturers to rise to about 26 from 24. A firm reading would strengthen expectations for a BOJ hike next week. Japanese stocks fell nearly 4% on Friday in a chip-led rout.",
+   "pts": [
+    "Large manufacturer index seen at 26",
+    "BOJ meets next week",
+    "Nikkei fell about 3.8% Friday"
+   ],
+   "why": "A BOJ hike could jolt the yen and Japanese stocks, a large part of VXUS."
+  },
   {
    "id": "week-ahead-dec14",
    "h": "Week ahead: ECB, Bank of England and BOJ decisions, plus Oracle, Micron and US retail sales",
@@ -84,6 +104,43 @@
    "why": "A slower hardware push from OpenAI eases a near-term threat to Apple's devices and shows how hard it is for AI firms to turn models into new consumer revenue."
   },
   {
+   "id": "senate-cr-test-vote",
+   "h": "Senate passes stopgap 82-14, averting shutdown and funding government to March 19",
+   "s": "KPBS (NPR)",
+   "u": "https://www.kpbs.org/news/politics/2026/12/11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown",
+   "ts": "2026-12-11T23:30:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [],
+   "sum": "The Senate approved the House-passed stopgap 82-14 hours before Friday's midnight deadline, sending it to President Trump. The bill keeps most agencies funded at current levels through March 19 and gives full-year money to veterans programs, military construction and Congress. A broader package including the defense bill and FISA renewal was dropped. It avoids what would have been the third shutdown of 2026.",
+   "pts": [
+    "Vote was 82-14 after a 344-74 House vote",
+    "Funding runs through March 19",
+    "Larger add-ons dropped"
+   ],
+   "why": "Removing shutdown risk avoids delays to economic data and a drag on growth heading into 2027."
+  },
+  {
+   "id": "huntington-breach-claim",
+   "h": "Huntington Bancshares slides after hackers claim a major data breach",
+   "s": "ThinkAdvisor",
+   "u": "https://thinkadvisor.com/2026/12/11/huntington-bancshares-stock-slides-after-reported-hack/",
+   "ts": "2026-12-11T21:58:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "HBAN",
+    "KRE"
+   ],
+   "sum": "Shares of Huntington Bancshares fell sharply Friday after a hacking group claimed to have pulled off a severe breach of the regional bank's systems. The bank said it is investigating the claim. The news landed during a week when big bank stocks were already under pressure and Principal Financial was dealing with its own multiday outage. Cyber incidents at financial firms are becoming a recurring market risk.",
+   "pts": [
+    "Hackers describe the intrusion as top-tier",
+    "Bank is reviewing the claim",
+    "Adds to a week of cyber-related selloffs in financials"
+   ],
+   "why": "Repeated cyber scares add to pressure on bank stocks, a meaningful slice of broad index funds like VTI."
+  },
+  {
    "id": "spacex-jumps-dec11",
    "h": "SpaceX shares jump about 4% to $144.76 as Tesla merger talks end",
    "s": "The Motley Fool",
@@ -102,6 +159,46 @@
     "Market cap near $1.9 trillion"
    ],
    "why": "SpaceX is now one of the largest US listed companies, so its swings increasingly move broad index funds like VTI."
+  },
+  {
+   "id": "gold-rebound-dec11",
+   "h": "Gold rebounds about 1.7% toward $3,730 as dollar and yields ease",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-gold-rises-110906513.html",
+   "ts": "2026-12-11T21:30:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "GLD",
+    "IAU"
+   ],
+   "sum": "Gold recovered part of its post-Fed losses on Friday, climbing to roughly $3,730 an ounce. A softer dollar, which slipped from a 21-month high, and lower Treasury yields helped lift the metal. Silver also bounced. Gold had suffered its sharpest one-day drop since September after the Fed's hike.",
+   "pts": [
+    "Gains near 1.7% on the day",
+    "Dollar eased from a 21-month high",
+    "Silver joined the rebound"
+   ],
+   "why": "Gold's swings track real yields and the dollar, the same forces driving bond funds and BTC."
+  },
+  {
+   "id": "ukraine-holiday-ceasefire",
+   "h": "Trump says Putin agreed to holiday ceasefires in Ukraine and a 3,404-person prisoner swap",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire",
+   "ts": "2026-12-11T21:26:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VXUS",
+    "VGK"
+   ],
+   "sum": "President Trump said after a 45-minute call that Vladimir Putin accepted two short truces around New Year and Orthodox Christmas, and the Kremlin confirmed it. Zelenskyy signaled support and floated adding a Dec. 24-26 window. The two sides also agreed to swap 1,702 prisoners each, tentatively on Dec. 15-16. The announcement came on one of the war's deadliest days, with a car bomb in Kyiv and drone strikes in Zaporizhzhia.",
+   "pts": [
+    "Truces planned for Dec. 31-Jan. 2 and Jan. 6-8",
+    "Prisoner exchange of 3,404 people expected mid-December",
+    "Fighting remained intense on Friday"
+   ],
+   "why": "Any de-escalation in Ukraine could ease European energy and risk premiums, a modest plus for international stock funds like VXUS."
   },
   {
    "id": "big-banks-bear-market",
@@ -281,7 +378,7 @@
   },
   {
    "id": "pfg-outage-401k",
-   "h": "Principal Financial falls about 9% as cyber outage disrupting 401(k)s drags on",
+   "h": "Principal Financial falls about 9% as 401(k) outage spreads and a class action is filed",
    "s": "TheStreet Pro",
    "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
    "ts": "2026-12-11T21:03:00Z",
@@ -291,11 +388,11 @@
     "PFG",
     "AXP"
    ],
-   "sum": "Principal Financial's web outage stretched into a ninth day, and several employers including American Express declared blackout periods for their 401(k) plans. Principal shares fell about 5%.",
+   "sum": "Principal Financial shares fell about 9% Friday and roughly 12% on the week as a multiday system outage kept some retirement savers locked out of their accounts. Employers including American Express, McCormick and Casey's reported disruptions for their plans. A proposed class action has been filed in federal court in Iowa. Principal serves about 42,000 plans and 11 million participants.",
    "pts": [
-    "Outage in its ninth day",
-    "Employers declaring 401(k) blackouts",
-    "Shares down about 5%"
+    "Some savers locked out for over a week",
+    "Big employers report disruptions",
+    "Proposed class action filed"
    ],
    "why": "If you hold a 401(k) administered by Principal, trades and changes may be temporarily frozen."
   },
@@ -318,6 +415,27 @@
     "Energy sector down about 4%"
    ],
    "why": "Calmer volatility helps, but a VIX above 20 still signals elevated risk for stock funds."
+  },
+  {
+   "id": "strategy-strive-slide",
+   "h": "Strategy and Strive slide as bitcoin treasury stocks keep losing ground",
+   "s": "CoinDesk",
+   "u": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
+   "ts": "2026-12-11T21:00:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "MSTR",
+    "ASST",
+    "BTC"
+   ],
+   "sum": "Strategy fell about 4% to close near $60 on Friday, while fellow bitcoin-holding company Strive dropped around 6%. Their high-yield preferred shares are trading near record lows. Bitcoin itself hovered around $46,000 to $47,000 as rate and quantum-security worries lingered. The slide shows how leveraged crypto vehicles amplify bitcoin's moves.",
+   "pts": [
+    "MSTR closed near $60",
+    "Strive preferreds near record lows",
+    "Bitcoin stuck in mid-$40,000s"
+   ],
+   "why": "Pressure on crypto treasury firms signals fragile sentiment for BTC holders."
   },
   {
    "id": "oil-falls-dec11",
@@ -360,148 +478,104 @@
    "why": "Weak holiday-quarter guidance from a big consumer brand adds to signs that discretionary spending is cooling."
   },
   {
-   "id": "adobe-fy27-outlook",
-   "h": "Adobe slides about 5% this week after fiscal 2027 outlook comes in below estimates",
-   "s": "Yahoo Finance (Investing.com)",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/week-earnings-ai-infrastructure-wins-210615811.html",
+   "id": "waller-hawkish-signal",
+   "h": "Fed's Waller backs quarter-point hike, says more may be needed if inflation sticks",
+   "s": "Reuters via Yahoo Finance",
+   "u": "https://finance.yahoo.com/economy/policy/articles/feds-waller-says-supported-quarter-202558530.html",
    "ts": "2026-12-11T20:25:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "ADBE"
-   ],
-   "sum": "Adobe's forecast for fiscal 2027 landed roughly 4% below what analysts expected, adding to worries that AI tools are pressuring traditional software businesses. The shares fell about 5.4% over the week. Software was one of several groups where guidance disappointed this earnings week, while AI hardware suppliers mostly beat.",
-   "pts": [
-    "FY27 outlook about 4% below consensus",
-    "Stock down about 5.4% for the week"
-   ],
-   "why": "Soft software guidance shows AI is splitting tech into winners and losers, which matters for growth funds like FACGX."
-  },
-  {
-   "id": "synopsys-beat",
-   "h": "Synopsys tops profit forecasts with $4.42 a share on $2.61 billion in revenue",
-   "s": "Yahoo Finance (Investing.com)",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/week-earnings-ai-infrastructure-wins-210615811.html",
-   "ts": "2026-12-11T20:20:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "SNPS",
-    "NVDA"
-   ],
-   "sum": "Chip-design software maker Synopsys reported quarterly earnings of $4.42 per share, ahead of the roughly $4.12 analysts expected. Revenue came to about $2.61 billion. The results fit a broader pattern this week of AI-infrastructure suppliers beating expectations.",
-   "pts": [
-    "EPS $4.42 vs about $4.12 expected",
-    "Revenue about $2.61B"
-   ],
-   "why": "Steady demand for chip-design tools suggests the AI chip pipeline behind Nvidia and Broadcom remains busy."
-  },
-  {
-   "id": "ledger-taproot-warning",
-   "h": "Ledger urges some bitcoin users to move funds sent from Taproot addresses on older app versions",
-   "s": "The Crypto Basic",
-   "u": "https://thecryptobasic.com/2026/12/11/tcb-daily-edition-what-happened-in-crypto-on-december-11-2026/",
-   "ts": "2026-12-11T18:36:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC"
-   ],
-   "sum": "Hardware wallet maker Ledger advised users who sent bitcoin from Taproot addresses using older versions of its Bitcoin app to move their funds. It said fixes are also rolling out for seven other apps. The warning adds to a month of security and cryptography worries in crypto.",
-   "pts": [
-    "Affects Bitcoin app versions below 2.6.0",
-    "Fixes coming for seven more apps"
-   ],
-   "why": "Security scares can weigh on crypto sentiment and on bitcoin prices."
-  },
-  {
-   "id": "eth-dormant-premine",
-   "h": "Dormant 2015 Ethereum pre-mine wallet moves 3,000 ETH",
-   "s": "The Crypto Basic",
-   "u": "https://thecryptobasic.com/2026/12/11/tcb-daily-edition-what-happened-in-crypto-on-december-11-2026/",
-   "ts": "2026-12-11T18:30:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "ETH"
-   ],
-   "sum": "An Ethereum address from the 2015 pre-mine that had long been inactive moved 3,000 ETH across seven transactions early Friday. The owner is unknown. Moves by old wallets are watched closely because they can signal potential selling.",
-   "pts": [
-    "3,000 ETH moved in seven transfers",
-    "Wallet dates to 2015 pre-mine"
-   ],
-   "why": "Large coins from early holders reaching the market can add pressure to already weak crypto prices."
-  },
-  {
-   "id": "zcash-nu8-testnet",
-   "h": "Zcash activates NU8 upgrade on its public testnet",
-   "s": "The Crypto Basic",
-   "u": "https://thecryptobasic.com/2026/12/11/tcb-daily-edition-what-happened-in-crypto-on-december-11-2026/",
-   "ts": "2026-12-11T18:20:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "ZEC"
-   ],
-   "sum": "Zcash activated its NU8 network upgrade on the public testnet at block 4,726,000. A date for the mainnet launch has not yet been set. Testnet activation is a standard step before a live network change.",
-   "pts": [
-    "NU8 live on testnet",
-    "Mainnet date not set"
-   ],
-   "why": "A minor crypto item with little direct impact on bitcoin or broad funds."
-  },
-  {
-   "id": "coinbase-mog-delist",
-   "h": "Coinbase to end trading of the MOG token on Jan. 11",
-   "s": "The Crypto Basic",
-   "u": "https://thecryptobasic.com/2026/12/11/tcb-daily-edition-what-happened-in-crypto-on-december-11-2026/",
-   "ts": "2026-12-11T18:10:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "COIN"
-   ],
-   "sum": "Coinbase plans to halt trading in the MOG memecoin around 2 p.m. ET on January 11, 2027. Delistings typically pressure a token's price and liquidity. The move is part of routine reviews of listed assets.",
-   "pts": [
-    "MOG trading ends Jan. 11, 2027"
-   ],
-   "why": "A small crypto story that mainly matters for memecoin holders."
-  },
-  {
-   "id": "senate-cr-test-vote",
-   "h": "Senate advances House stopgap 85-14, setting up vote to fund government to March 19",
-   "s": "ABC News",
-   "u": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
-   "ts": "2026-12-11T18:09:00Z",
    "imp": "m",
    "cat": "Economy",
-   "rel": [],
-   "sum": "The Senate cleared a key procedural hurdle on the House-passed stopgap spending bill by an 85-14 margin, well above the 60 votes needed. The measure would keep the government funded through March 19 after Senate leaders dropped a plan to attach the defense policy bill, a farm bill and other items. Timing of final passage was still being negotiated against Friday's midnight deadline, with a short lapse possible if the vote slipped to Saturday.",
-   "pts": [
-    "Test vote passed 85-14",
-    "Funds government through March 19",
-    "Final vote timing tied to midnight deadline"
+   "rel": [
+    "TLT",
+    "BND",
+    "VTI"
    ],
-   "why": "Avoiding another shutdown removes a source of data delays and economic drag that would have weighed on stocks and complicated the Fed's outlook."
+   "sum": "Fed Governor Christopher Waller said he went along with this week's quarter-point increase instead of pushing for a half point because the new projections sent a strongly hawkish message. Most officials now see one or two more hikes in 2027. He stressed the path depends on incoming data and suggested hiring could stay very weak. His comments reinforced the view that the Fed is not done tightening.",
+   "pts": [
+    "Waller had floated a half-point move before the meeting",
+    "Dot plot points to at least one or two more hikes next year",
+    "Says policy will follow the data"
+   ],
+   "why": "More Fed hikes keep pressure on bond fund prices and on richly valued growth stocks like NVDA and AMZN."
   },
   {
-   "id": "openai-astra-model",
-   "h": "OpenAI unveils its GPT-6.3 Astra model after backlash to its prior update",
-   "s": "Bloomberg",
-   "u": "https://bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update",
+   "id": "boe-hike-odds",
+   "h": "Traders see about 90% odds the Bank of England raises rates next week",
+   "s": "Vista Global",
+   "u": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/",
+   "ts": "2026-12-11T20:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "EWU",
+    "VXUS"
+   ],
+   "sum": "Money markets now price a near-certain quarter-point increase from the Bank of England at its meeting next week, even though UK growth stalled in October. The ECB is also expected to hike, while the Bank of Japan may move too. A wave of global tightening is raising borrowing costs well beyond the US. Strategists say high real yields are hard for stock investors to ignore.",
+   "pts": [
+    "BoE, ECB and BOJ all meet next week",
+    "UK economy flat in October",
+    "Global rate hikes spreading"
+   ],
+   "why": "Synchronized central bank hikes weigh on international stocks and bonds held in VXUS and bond funds."
+  },
+  {
+   "id": "goldman-junior-hiring-ai",
+   "h": "Goldman Sachs weighs cutting junior banker hiring by at least 10% as AI takes on grunt work",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-weighs-10-slash-201118655.html",
+   "ts": "2026-12-11T19:06:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "GS"
+   ],
+   "sum": "Goldman Sachs is considering trimming its intake of junior investment bankers by 10% or more, according to a Bloomberg report. AI tools are increasingly handling financial modeling and deal paperwork that entry-level staff used to do. The bank has not finalized the plan. It is one of the clearest signs yet of AI reshaping white-collar hiring on Wall Street.",
+   "pts": [
+    "Cut of at least 10% under consideration",
+    "AI now handles much modeling work",
+    "Plan not final"
+   ],
+   "why": "Shows AI productivity gains moving into big-bank cost structures, a theme behind tech-heavy funds like FACGX."
+  },
+  {
+   "id": "us-deficit-nov",
+   "h": "US budget deficit narrows to $183 billion in November, smaller than expected",
+   "s": "The Rio Times",
+   "u": "https://www.riotimesonline.com/global-economy-briefing-december-12-2026",
+   "ts": "2026-12-11T19:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "BND"
+   ],
+   "sum": "The federal government ran a November shortfall of about $183 billion, well below the roughly $250 billion economists expected and far smaller than October's gap. Tariff revenue and timing effects helped. This week's 30-year bond auction cleared at 5.3% with stronger demand than last time. A smaller deficit can ease some pressure on Treasury supply.",
+   "pts": [
+    "Deficit about $67B smaller than forecasts",
+    "30-year auction cleared near 5.3%",
+    "Lower borrowing needs support bonds"
+   ],
+   "why": "Less Treasury issuance pressure is mildly supportive for bond funds."
+  },
+  {
+   "id": "us-gas-prices-dec11",
+   "h": "US gasoline falls to about $3.45 a gallon, down nearly 50 cents in a month",
+   "s": "Vista Global",
+   "u": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/",
    "ts": "2026-12-11T18:00:00Z",
    "imp": "l",
-   "cat": "Tech",
+   "cat": "Commodities",
    "rel": [
-    "MSFT",
-    "NVDA"
+    "XLE",
+    "XLY"
    ],
-   "sum": "OpenAI introduced a new model called GPT-6.3 Astra, following criticism of an earlier update to its products. CEO Sam Altman discussed the release on a press call on Friday. The launch keeps up the rapid pace of model releases among leading AI labs. Investors are watching whether new models keep driving demand for AI computing power.",
+   "sum": "The national average for regular gasoline dropped to about $3.45 per gallon Friday, according to AAA, roughly 49 cents below a month ago. The slide tracks the sharp fall in crude this week. Cheaper fuel helped pull November headline inflation slightly lower. It also gives consumers some relief heading into the holidays.",
    "pts": [
-    "New GPT-6.3 Astra model released Friday",
-    "Comes after users pushed back on a previous update"
+    "Down about 49 cents in a month",
+    "Crude hit its lowest since August",
+    "Helps headline inflation"
    ],
-   "why": "Steady model launches sustain demand for AI chips and cloud capacity that underpins Nvidia and Amazon Web Services."
+   "why": "Lower fuel costs support consumer spending, which matters for AMZN and broad US funds."
   },
   {
    "id": "btc-below-47k-dec11",
@@ -525,43 +599,24 @@
    "why": "BTC holders face continued pressure as higher rates and risk-off sentiment weigh on crypto."
   },
   {
-   "id": "goldman-drops-btc-income-etf",
-   "h": "Goldman Sachs drops plan for a bitcoin premium-income ETF after buying NEOS",
-   "s": "The Block",
-   "u": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
-   "ts": "2026-12-11T17:50:00Z",
+   "id": "barkin-goolsbee-inflation",
+   "h": "Fed's Barkin sees broad price hikes early next year; Goolsbee calls services inflation troubling",
+   "s": "Reuters via WHTC",
+   "u": "https://whtc.com/2026/12/11/fed-policymakers-express-concerns-about-inflation-path/",
+   "ts": "2026-12-11T17:57:00Z",
    "imp": "l",
-   "cat": "Crypto",
+   "cat": "Economy",
    "rel": [
-    "GS",
-    "BTC"
+    "TLT",
+    "BND"
    ],
-   "sum": "Goldman Sachs asked regulators to withdraw its proposed Bitcoin Premium Income ETF, saying no shares were sold. The bank had filed in April and repeatedly delayed the fund's launch. The move follows Goldman's purchase of NEOS Investments, which already runs a bitcoin high-income fund with about $800 million in assets. Goldman now has crypto income exposure through the NEOS lineup instead.",
+   "sum": "Richmond Fed President Thomas Barkin favored a gradual approach but warned businesses are planning widespread price increases in the first quarter. Chicago Fed President Austan Goolsbee said services inflation looks worrisome and could justify a firmer response. Both will vote on policy in 2027, starting with the Jan. 26-27 meeting. Their remarks followed Thursday's roughly 3% stock market slide.",
    "pts": [
-    "Filing withdrawn; no shares ever sold",
-    "NEOS bitcoin income ETF holds ~$800M"
+    "Both are 2027 FOMC voters",
+    "Barkin flags first-quarter price increases",
+    "Goolsbee open to more aggressive action"
    ],
-   "why": "Wall Street keeps building bitcoin products, but consolidation like this shows demand is concentrated in a few funds."
-  },
-  {
-   "id": "amazon-gains-dec11",
-   "h": "Amazon rises about 2% as megacaps split during Friday's rebound",
-   "s": "Reuters via Korea Times",
-   "u": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery",
-   "ts": "2026-12-11T17:34:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "AMZN",
-    "META",
-    "GOOGL"
-   ],
-   "sum": "Amazon shares gained roughly 1.6% to 2% Friday as consumer discretionary stocks rose and lower oil prices eased cost worries. Meta was a standout gainer, while Alphabet fell. The mixed moves followed Thursday's broad megacap slump.",
-   "pts": [
-    "AMZN up about 1.6%-2%",
-    "Meta about +5%, Alphabet about -1.7%"
-   ],
-   "why": "A modest recovery for AMZN holders after this week's AI-related tech selloff."
+   "why": "Hawkish voters next year raise the odds of further hikes, weighing on bond funds."
   },
   {
    "id": "europe-stocks-dec11",
@@ -604,24 +659,24 @@
    "why": "A European hike would affect international funds like VXUS and global bond returns."
   },
   {
-   "id": "alphabet-piper-trim",
-   "h": "Alphabet slips about 2% after Piper Sandler trims its price target",
-   "s": "Everhint",
-   "u": "https://www.everhint.com/stock-market-news-december-11-2026-morning-update-last-9-hours-pacific-time/",
-   "ts": "2026-12-11T17:10:00Z",
-   "imp": "l",
-   "cat": "Tech",
+   "id": "iran-seizes-us-drone",
+   "h": "Iran's Guards claim seizure of another US underwater drone in Hormuz",
+   "s": "Anadolu via A News",
+   "u": "https://www.anews.com.tr/world/2026/12/11/iran-says-it-seized-us-underwater-drone-in-strait-of-hormuz",
+   "ts": "2026-12-11T17:14:00Z",
+   "imp": "m",
+   "cat": "World",
    "rel": [
-    "GOOGL",
-    "META"
+    "USO",
+    "XLE"
    ],
-   "sum": "Alphabet shares fell around 2% to 2.5% Friday, bucking the tech rebound, after Piper Sandler lowered its price target. Meta moved the other way, gaining as much as 5% during the session.",
+   "sum": "Iran's Revolutionary Guard said it captured a US REMUS 600 unmanned underwater vehicle in the Strait of Hormuz and posted a photo online. The claim came after US Central Command said shipping in the strait was moving normally. The Guard said a day earlier it had taken a third US undersea drone along with navigation equipment. The incidents keep tension high even as oil prices fell sharply this week.",
    "pts": [
-    "GOOGL down about 2%-2.5%",
-    "Piper Sandler cut its target",
-    "Meta up as much as 5%"
+    "Third such seizure claimed this week",
+    "US says shipping is flowing normally",
+    "Follows Iran's planned ban on ships tied to Israel"
    ],
-   "why": "Alphabet is a top holding in VTI and growth funds, so its lag trims the broader tech recovery."
+   "why": "Hormuz flare-ups can quickly reverse this week's oil slide, affecting inflation and rate expectations."
   },
   {
    "id": "netflix-world-cup-rights",
@@ -645,60 +700,45 @@
    "why": "Losing the bid is a setback for Amazon's Prime Video sports strategy, while Netflix's spending shows the rising cost of live sports for streamers."
   },
   {
-   "id": "europe-banks-slide-dec11",
-   "h": "European bank stocks drop 2.1%; Eurobank and Standard Chartered lead losses",
-   "s": "Reuters via AOL",
-   "u": "https://www.aol.com/articles/european-shares-head-weekly-loss-083043000.html",
-   "ts": "2026-12-11T16:45:00Z",
+   "id": "karman-raise",
+   "h": "Karman Industries raises $320 million to cool Nvidia server racks",
+   "s": "Vista Global",
+   "u": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/",
+   "ts": "2026-12-11T17:00:00Z",
    "imp": "l",
-   "cat": "Markets",
+   "cat": "Tech",
    "rel": [
-    "VXUS",
-    "EUFN"
+    "NVDA",
+    "GOOGL",
+    "MSFT"
    ],
-   "sum": "Europe's banking index fell about 2.1% on Friday as worries about rate hikes and AI-related lending risks hit financials. Eurobank dropped around 4.2% and Standard Chartered about 3.1%. Banks were the second-worst sector after energy.",
+   "sum": "Startup Karman Industries raised $320 million at a $1.6 billion valuation for its CO2-based heat pump systems used to cool AI server racks. Google and Microsoft took part in the round. Data-center cooling has become a bottleneck as AI chips run hotter. The deal shows private money still flowing to AI infrastructure despite public market jitters.",
    "pts": [
-    "Bank index -2.1%",
-    "Eurobank -4.2%, StanChart -3.1%"
+    "Valuation of $1.6 billion",
+    "Google and Microsoft invested",
+    "Targets Nvidia rack cooling"
    ],
-   "why": "Banks are a large weight in European indexes, so their weakness drags on international funds like VXUS."
+   "why": "Continued private AI infrastructure funding supports the demand story behind NVDA."
   },
   {
-   "id": "europe-airlines-rally-dec11",
-   "h": "European airlines take off on cheaper oil: Lufthansa up 7%, Wizz Air and Air France-KLM up about 7-8%",
-   "s": "MLQ.ai",
-   "u": "https://mlq.ai/news/european-stocks-fall-07-and-post-a-2-weekly-loss-as-bp-and-shell-sink/",
-   "ts": "2026-12-11T16:40:00Z",
+   "id": "amazon-ai-gadgets-2027",
+   "h": "Amazon plans to start selling portable AI gadgets in 2027",
+   "s": "TheStreet via Yahoo Finance",
+   "u": "https://finance.yahoo.com/technology/ai/articles/amazon-announces-ambitious-plans-reach-160700747.html",
+   "ts": "2026-12-11T16:07:00Z",
    "imp": "l",
-   "cat": "Markets",
+   "cat": "Tech",
    "rel": [
-    "VXUS"
+    "AMZN",
+    "META"
    ],
-   "sum": "Airlines were Europe's standout winners Friday as crude fell to its lowest since August. Lufthansa gained about 7.3% and Ryanair about 4.5%, while Wizz Air and Air France-KLM rose roughly 7-8%. Lower jet fuel costs directly improve airline profit outlooks.",
+   "sum": "Amazon devices chief Panos Panay said the company will bring mobile AI hardware to market next year and is testing several designs, including smart glasses. He did not confirm a phone. The move would put Amazon in more direct competition with Meta's AI wearables. Amazon's devices unit has a history of heavy losses, so investors will watch costs.",
    "pts": [
-    "Lufthansa +7.3%, Ryanair +4.5%",
-    "Wizz Air about +7.9%, Air France-KLM +7%"
+    "Mobile AI devices planned for 2027",
+    "Smart glasses among options",
+    "No phone confirmed"
    ],
-   "why": "The oil slump creates clear winners and losers inside international stock funds."
-  },
-  {
-   "id": "uk-gilts-ease-dec11",
-   "h": "UK 10-year gilt yield eases to about 5.03% as UK economy stalls",
-   "s": "MLQ.ai",
-   "u": "https://mlq.ai/news/european-stocks-fall-07-and-post-a-2-weekly-loss-as-bp-and-shell-sink/",
-   "ts": "2026-12-11T16:35:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "BND",
-    "BNDX"
-   ],
-   "sum": "The UK 10-year gilt yield fell about 7 basis points to roughly 5.03% after data showed zero growth in October. Germany's 10-year Bund yield sat near 3.12%. The FTSE 100 lost close to 0.9%.",
-   "pts": [
-    "Gilt yield down about 7 bp to 5.03%",
-    "Bund 10-year near 3.12%"
-   ],
-   "why": "Easing European yields help international bond funds, though UK growth is clearly weakening."
+   "why": "Signals new AMZN spending on hardware to push Alexa+ subscriptions."
   },
   {
    "id": "meta-micron-lead-tech",
@@ -724,79 +764,65 @@
    "why": "Megacap tech drives much of VTI and FACGX performance, so a rebound here offsets part of Thursday's losses."
   },
   {
-   "id": "stitch-fix-q1",
-   "h": "Stitch Fix soars over 40% on narrower loss and upbeat outlook",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/news/SFIX/stitch-fix-announces-first-quarter-of-fiscal-year-2027-financial-gwnut692tc83.html",
-   "ts": "2026-12-11T16:02:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "SFIX"
-   ],
-   "sum": "Stitch Fix shares jumped more than 40% by late morning after its fiscal first-quarter report. Revenue slipped about 4% to roughly $329 million, but investors focused on a narrower loss and an encouraging outlook. The move extends a sharp premarket gain.",
-   "pts": [
-    "Shares up more than 40%",
-    "Quarterly revenue about $329 million, down about 4%",
-    "Outlook beat expectations"
-   ],
-   "why": "A small-cap move with little direct effect on broad funds."
-  },
-  {
-   "id": "planet-labs-q3",
-   "h": "Planet Labs falls about 10% despite 32% revenue growth and big Europe contract",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/news/PL/planet-reports-financial-results-for-third-quarter-of-fiscal-year-w97gzj3t7z9r.html",
-   "ts": "2026-12-11T16:02:00Z",
-   "imp": "l",
+   "id": "nscale-anthropic-pause",
+   "h": "Nscale pauses Anthropic's West Virginia data center while it lines up financing",
+   "s": "Taipei Times (Bloomberg)",
+   "u": "https://taipeitimes.com/News/biz/archives/2026/12/12/2003869309",
+   "ts": "2026-12-11T16:00:00Z",
+   "imp": "m",
    "cat": "Tech",
    "rel": [
-    "PL"
+    "NVDA",
+    "NBIS",
+    "GLW",
+    "ANT"
    ],
-   "sum": "Planet Labs shares dropped about 10% after its fiscal third-quarter report, even though revenue rose 32% to about $107 million. It also announced a roughly 450 million euro European defense and intelligence contract expansion. Fourth-quarter guidance of about $113-118 million appeared to disappoint.",
+   "sum": "AI cloud provider Nscale is winding down construction on a large campus in Point Pleasant, West Virginia, being built for Anthropic until project financing closes, which it expects in early 2027. Anthropic committed about $45 billion over six years for the first phase but can exit if compute is late. Nscale also delayed an Nvidia credit backstop, shelved IPO plans, froze hiring and dropped a $1.65 billion Anyscale deal. The pause fed worries about funding strains among neocloud builders.",
    "pts": [
-    "Revenue up 32% to about $107 million",
-    "Large European defense deal",
-    "Guidance underwhelmed"
+    "Financing targeted for the first quarter of 2027",
+    "Anthropic deal worth about $45B over six years",
+    "Nebius and Corning fell on the news"
    ],
-   "why": "Shows how high-growth stocks are being punished on any guidance wobble in a risk-off market."
+   "why": "Funding stress at AI data-center builders is a direct risk to Nvidia's demand outlook and to the AI trade that drives VTI."
   },
   {
-   "id": "rh-q3-miss",
-   "h": "RH falls about 14% after earnings miss, trimmed outlook and downgrades",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/news/RH/rh-reports-third-quarter-fiscal-2026-ri90tgs3ng42.html",
-   "ts": "2026-12-11T16:01:00Z",
+   "id": "eu-22nd-sanctions",
+   "h": "EU envoys agree 22nd Russia sanctions package targeting shadow fleet and crypto",
+   "s": "Ukrainska Pravda",
+   "u": "https://www.pravda.com.ua/eng/news/2026/12/11/8067340/",
+   "ts": "2026-12-11T15:50:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "VXUS",
+    "VGK"
+   ],
+   "sum": "European Union ambassadors signed off on a 22nd round of sanctions on Russia. The package adds visa bans and further measures against the shadow tanker fleet Moscow uses to move oil, and reportedly reaches into crypto channels. It still needs formal adoption by member governments. The move came the same day Washington announced holiday truces in Ukraine.",
+   "pts": [
+    "Shadow fleet tankers are a key target",
+    "Package also touches crypto and visa bans",
+    "Formal adoption still required"
+   ],
+   "why": "Tighter curbs on Russian oil shipping can nudge energy prices and European markets held in international funds."
+  },
+  {
+   "id": "nissan-us-plants",
+   "h": "Nissan to invest $1.4 billion in Tennessee and Mississippi plants",
+   "s": "Vista Global",
+   "u": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/",
+   "ts": "2026-12-11T15:00:00Z",
    "imp": "l",
    "cat": "Business",
    "rel": [
-    "RH"
+    "NSANY"
    ],
-   "sum": "RH shares dropped about 14% after third-quarter revenue of about $909 million came in below its own guidance. The company also narrowed its full-year margin outlook. JPMorgan and Morgan Stanley both downgraded the stock, with Morgan Stanley slashing its target.",
+   "sum": "Nissan said it will put about $1.4 billion into its US factories in Tennessee and Mississippi, adding roughly 1,500 jobs through 2030. The automaker aims to build about 65% of the vehicles it sells in the US domestically, up from around 45%. The shift is a response to US tariffs on imports. It is another example of foreign manufacturers moving production stateside.",
    "pts": [
-    "Revenue up about 3%, short of guidance",
-    "Full-year margin outlook trimmed",
-    "JPMorgan and Morgan Stanley downgrades"
+    "About 1,500 new jobs by 2030",
+    "Local production share to rise to 65%",
+    "Tariff-driven reshoring"
    ],
-   "why": "Signals strain in high-end housing-linked spending as mortgage rates stay elevated."
-  },
-  {
-   "id": "corcept-fda-delay",
-   "h": "Corcept rises about 10% as FDA extends drug review to March",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/news/CORT/corcept-receives-extension-of-fda-review-period-for-its-new-drug-xm9ovjak2yf6.html",
-   "ts": "2026-12-11T16:01:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "CORT"
-   ],
-   "sum": "Corcept Therapeutics gained around 10% after the FDA extended its review of relacorilant for hypercortisolism by 90 days to March 17, 2027. Investors read the extension as a sign the application is still on track rather than a rejection.",
-   "pts": [
-    "Review pushed back 90 days to March 17",
-    "Shares up roughly 10%"
-   ],
-   "why": "Minor for diversified health funds like PRHCX, though it reflects ongoing FDA timeline shifts."
+   "why": "Reshoring by Japanese automakers affects VXUS holdings and US industrial investment."
   },
   {
    "id": "goolsbee-stalled-inflation",
@@ -818,6 +844,27 @@
     "Waller and Cook speak Friday afternoon"
    ],
    "why": "A hawkish tilt from a typically moderate official raises the odds of a January hike, pressuring bond funds and rate-sensitive stocks."
+  },
+  {
+   "id": "jpm-internet-picks-2027",
+   "h": "JPMorgan names Amazon, Meta and Alphabet its top internet stocks for 2027",
+   "s": "Vista Global",
+   "u": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/",
+   "ts": "2026-12-11T14:30:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "AMZN",
+    "META",
+    "GOOGL"
+   ],
+   "sum": "JPMorgan analyst Doug Anmuth put Amazon, Meta and Alphabet at the top of his internet list for next year. He argued that 2027 is likely to mark the low point for big tech free cash flow as AI spending peaks. Meta jumped about 5% on Friday. The call offered some support for megacaps after a bruising week.",
+   "pts": [
+    "Thesis: hyperscaler free cash flow troughs in 2027",
+    "Meta rose about 5% Friday",
+    "Amazon gained about 2%"
+   ],
+   "why": "A bullish call on AMZN, which you hold directly and which is a big weight in VTI and growth funds."
   },
   {
    "id": "sp500-near-correction",
@@ -860,25 +907,6 @@
     "Adds to data-center slowdown worries"
    ],
    "why": "Grid limits could slow AI infrastructure spending that drives NVDA demand and cloud growth at AMZN."
-  },
-  {
-   "id": "coinbase-quantum-cold-storage",
-   "h": "Coinbase to move all cold-storage bitcoin to better-protected wallets by Jan. 19",
-   "s": "The Company Chronicle",
-   "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026",
-   "ts": "2026-12-11T13:07:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "COIN",
-    "BTC"
-   ],
-   "sum": "Coinbase plans to shift all of the bitcoin it holds in cold storage into wallets with stronger protections by Jan. 19, 2027. The step is meant as a defense against possible future quantum or AI-driven attacks on encryption. Fears about such attacks have weighed heavily on bitcoin this month. A Washington state judge also ruled separately that Coinbase's staking service is not a securities offering, though the ruling is not final.",
-   "pts": [
-    "Migration deadline Jan. 19, 2027",
-    "Response to encryption-risk fears that hit BTC"
-   ],
-   "why": "Steps by big custodians to address encryption fears could help steady confidence in bitcoin after its steep December drop."
   },
   {
    "id": "iea-2027-supply-cut",
@@ -942,24 +970,6 @@
    "why": "NVDA is a direct holding and a large weight in VTI, so any sustained rebound matters for portfolio value."
   },
   {
-   "id": "openai-china-subsidiary",
-   "h": "OpenAI registers its first mainland China subsidiary, a Shanghai supply-chain unit",
-   "s": "Seoul Economic Daily",
-   "u": "https://en.sedaily.com/world/2026/12/11/openai-sets-up-first-subsidiary-in-china",
-   "ts": "2026-12-11T12:21:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "AAPL"
-   ],
-   "sum": "OpenAI has registered a small subsidiary in Shanghai's free trade zone focused on supply-chain management and electronics design. It is the company's first entity in mainland China, where ChatGPT remains blocked. The unit appears tied to OpenAI's hardware plans, and Luxshare has reportedly been lined up to assemble a portable AI device. The registered capital is modest at 500,000 yuan.",
-   "pts": [
-    "First OpenAI entity in mainland China",
-    "Linked to hardware manufacturing plans"
-   ],
-   "why": "OpenAI relying on Apple's Asian supply chain adds competition for manufacturing capacity in the AI device race."
-  },
-  {
    "id": "us-futures-dec11",
    "h": "US futures bounce premarket as Nvidia rebounds after Thursday's 3% rout",
    "s": "Yahoo Finance",
@@ -1001,6 +1011,26 @@
     "Nvidia nearly 50% below its October peak"
    ],
    "why": "The usual year-end seasonal tailwind has reversed, a reminder that broad index funds like VTI can see sharp drawdowns even in historically strong months."
+  },
+  {
+   "id": "brazil-ipca-nov",
+   "h": "Brazil's annual inflation eases to 4.82% in November",
+   "s": "The Rio Times",
+   "u": "https://www.riotimesonline.com/global-economy-briefing-december-12-2026",
+   "ts": "2026-12-11T12:00:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "EWZ",
+    "VXUS"
+   ],
+   "sum": "Brazil's consumer prices rose 0.36% in November, roughly in line with forecasts, leaving 12-month inflation at 4.82%. The central bank kept its Selic rate at 13.75% this week for a second straight meeting. Services activity unexpectedly slipped in October. Policymakers have not signaled when cuts might resume.",
+   "pts": [
+    "Monthly CPI up 0.36%",
+    "Selic held at 13.75%",
+    "Services volume fell 0.3% in October"
+   ],
+   "why": "Brazil is a key emerging market weight inside international funds like VXUS."
   },
   {
    "id": "iran-hormuz-israel-ban",
@@ -1081,25 +1111,6 @@
     "Oil kept falling despite the report"
    ],
    "why": "Shipping disruption in Hormuz remains a tail risk that could quickly reverse the oil decline and revive inflation fears."
-  },
-  {
-   "id": "kospi-foreign-selling",
-   "h": "Foreigners dump about 6.8 trillion won of Korean stocks in six sessions as Kospi tests 5,000",
-   "s": "Seoul Economic Daily",
-   "u": "https://en.sedaily.com/market/2026/12/11/share-buybacks-near-end-as-kospi-retests-5000-floor",
-   "ts": "2026-12-11T08:54:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "EWY",
-    "SSNLF"
-   ],
-   "sum": "Foreign investors have sold roughly 6.8 trillion won of Korean shares over six trading days, with SK Hynix and Samsung making up nearly four-fifths of the selling. Friday's 5.4% plunge left the Kospi around 5,064, near the 5,000 mark. SK Hynix fell more than 8% and Samsung almost 6%, with decliners far outnumbering gainers. Support from SK Hynix's share buyback is expected to end around Dec. 15.",
-   "pts": [
-    "SK Hynix and Samsung make up ~78% of foreign selling",
-    "SK Hynix buyback wraps up around Dec. 15"
-   ],
-   "why": "Korean chipmakers are big holdings in international funds like VXUS and a key read on AI memory demand tied to NVDA."
   },
   {
    "id": "asia-rout-dec11",
@@ -1569,6 +1580,26 @@
     "Long bond yields above 5%"
    ],
    "why": "Weak demand at long-bond auctions can push yields higher, hurting bond fund prices."
+  },
+  {
+   "id": "btc-christmas-crash-bets",
+   "h": "Bitcoin options traders scale back bets on a Christmas crash below $40,000",
+   "s": "The Block",
+   "u": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
+   "ts": "2026-12-10T15:00:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT"
+   ],
+   "sum": "Options data from Derive show the implied chance of bitcoin ending Christmas below $40,000 has dropped to roughly 8% to 14% from a peak of 46% last weekend. Implied volatility has also cooled sharply. Bitwise's CIO argued crypto could reach new highs if major chains complete post-quantum upgrades within a year. Sentiment gauges, however, remain at extreme fear.",
+   "pts": [
+    "Crash odds fell from 46% to about 10%",
+    "Volatility down to about 67%",
+    "Fear and Greed index near 6"
+   ],
+   "why": "Cooling crash bets suggest the BTC selloff may be stabilizing, though sentiment is still very weak."
   },
   {
    "id": "cpi-nov-preview",
