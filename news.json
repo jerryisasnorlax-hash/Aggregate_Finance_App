@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:43:46Z",
+ "updated": "2026-12-12T23:38:48Z",
  "items": [
   {
    "id": "btc-rebound-dec12",
@@ -107,26 +107,6 @@
    "why": "Oracle and Micron results are key reads on AI spending that drives NVDA and much of VTI's tech weighting."
   },
   {
-   "id": "japan-tankan-preview",
-   "h": "Japan's Tankan survey due Sunday night, seen improving ahead of BOJ meeting",
-   "s": "The Rio Times",
-   "u": "https://www.riotimesonline.com/global-economy-briefing-december-12-2026",
-   "ts": "2026-12-12T04:28:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "EWJ",
-    "VXUS"
-   ],
-   "sum": "The Bank of Japan's quarterly Tankan business survey is due late Sunday US time. Economists expect the sentiment index for large manufacturers to rise to about 26 from 24. A firm reading would strengthen expectations for a BOJ hike next week. Japanese stocks fell nearly 4% on Friday in a chip-led rout.",
-   "pts": [
-    "Large manufacturer index seen at 26",
-    "BOJ meets next week",
-    "Nikkei fell about 3.8% Friday"
-   ],
-   "why": "A BOJ hike could jolt the yen and Japanese stocks, a large part of VXUS."
-  },
-  {
    "id": "week-ahead-dec14",
    "h": "Week ahead: ECB, Bank of England and BOJ decisions, plus Oracle, Micron and US retail sales",
    "s": "MLQ.ai",
@@ -148,24 +128,6 @@
     "Retail sales Dec 16, PPI Dec 15"
    ],
    "why": "A wave of global hikes would weigh on international stock and bond funds, while Micron and Oracle results are key tests for the AI trade that drives NVDA."
-  },
-  {
-   "id": "anthropic-nasdaq100",
-   "h": "Anthropic set to join the Nasdaq-100 before the open on Dec. 21",
-   "s": "MLQ.ai",
-   "u": "https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/",
-   "ts": "2026-12-12T02:25:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "QQQ"
-   ],
-   "sum": "Anthropic will be added to the Nasdaq-100 index ahead of trading on Monday, Dec. 21, according to a Nasdaq announcement. The move comes shortly after the company was added to FTSE Russell indexes. Index inclusion forces funds that track the benchmark to buy the shares. It also marks another large AI company joining mainstream index products.",
-   "pts": [
-    "Joins Nasdaq-100 on Dec. 21",
-    "Index funds tracking QQQ must buy shares"
-   ],
-   "why": "Index additions shift money within funds like QQQ and broad US funds, adding to their exposure to AI companies."
   },
   {
    "id": "weekly-bond-rally-dec11",
@@ -1303,6 +1265,26 @@
    "why": "Pressure on Fed independence can unsettle bond markets and the dollar."
   },
   {
+   "id": "ndaa-rule-fails-chip-curbs",
+   "h": "House rule vote fails 197-224, stalling defense bill that carries AI chip export curbs",
+   "s": "FourWeekMBA",
+   "u": "https://fourweekmba.com/ai-daily-roundup-10-dec-2026-ai-stocks-fall-nvidia/",
+   "ts": "2026-12-10T20:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AMD"
+   ],
+   "sum": "The House voted down a procedural rule that would have brought the fiscal 2027 defense authorization bill to the floor, with 14 Republicans joining Democrats in opposition. The bill includes provisions that would tighten exports of advanced AI chips. The setback delays those curbs for now but does not kill them. It came on the same day Nvidia lost roughly $174 billion in market value in a broad AI selloff.",
+   "pts": [
+    "Rule failed 197-224 with 14 GOP defections",
+    "Bill carries AI chip export restrictions",
+    "Delay, not defeat, for the chip curbs"
+   ],
+   "why": "Export limits on AI chips bear directly on Nvidia's sales outlook, a major NVDA and growth-fund risk."
+  },
+  {
    "id": "treasuries-dollar-dec10",
    "h": "Dollar index climbs to its highest since March 2025; 10-year yield near 4.92%",
    "s": "Yahoo Finance",
@@ -1322,26 +1304,6 @@
     "Euro down about 0.8%"
    ],
    "why": "A strong dollar reduces the US-dollar value of international stock funds like VXUS, while steady yields cushion bond fund holders."
-  },
-  {
-   "id": "coinbase-quantum-jan19",
-   "h": "Coinbase targets Jan. 19 to make all the bitcoin it stores quantum-resistant",
-   "s": "Decrypt",
-   "u": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january?amp=1",
-   "ts": "2026-12-10T19:46:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "COIN",
-    "BTC"
-   ],
-   "sum": "Coinbase said it aims to move all of its stored bitcoin into quantum-resistant setups by Jan. 19, 2027, and 85% of all customer assets by the end of February. The exchange is shifting funds into single-use wallets, with bitcoin migrations under way since Dec. 4 and more rounds planned for mid-December and early January. It warned that large on-chain transfers tied to the effort are expected and should not be read as selling.",
-   "pts": [
-    "All stored BTC targeted by Jan. 19",
-    "85% of assets by Feb. 28",
-    "Big wallet moves are internal, not sales"
-   ],
-   "why": "Exchange-wide security upgrades aim to calm the quantum-risk fears that have weighed on BTC this month."
   },
   {
    "id": "oracle-cds-junk",
@@ -1448,6 +1410,25 @@
    "why": "Weak demand at long-bond auctions can push yields higher, hurting bond fund prices."
   },
   {
+   "id": "amzn-trainium4-robots",
+   "h": "Amazon slips about 3% as it lifts Trainium4 goals and tests stair-climbing delivery robots",
+   "s": "JournalArta / MarketBeat",
+   "u": "https://journalarta.com/en/2026/12/10/amazon-news-today-aws-robots-amzn-stock/",
+   "ts": "2026-12-10T17:20:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "AMZN"
+   ],
+   "sum": "Amazon shares fell roughly 3% on Thursday to around $250 during the broad market rout, leaving the stock about 10% under its August record. AWS now aims for its Trainium4 AI chip to deliver ten times the computing power of Trainium3, up from an earlier six-times goal, with availability expected in the second half of 2027. Amazon has also started small trials of a four-legged delivery robot that can climb stairs in Austin. Investors remain focused on heavy AI spending, which has pushed trailing free cash flow deeply negative.",
+   "pts": [
+    "Trainium4 target raised to 10x Trainium3, due 2H 2027",
+    "Stair-climbing delivery robot trials begin in Austin",
+    "Trailing 12-month free cash flow about -$42B"
+   ],
+   "why": "AMZN is a direct holding, and its AI chip ambitions and cash burn drive the case for the stock."
+  },
+  {
    "id": "galaxy-600k-btc-quantum",
    "h": "Galaxy: over 600,000 BTC moved to safer addresses since NSA encryption warning",
    "s": "Stocktwits",
@@ -1466,6 +1447,28 @@
     "Core developers plan post-quantum proposals by late January"
    ],
    "why": "Large defensive moves help explain recent on-chain noise and BTC volatility tied to quantum-security fears."
+  },
+  {
+   "id": "us-data-week-dec14",
+   "h": "Next week in US data: PPI, retail sales and year's last triple witching on Dec. 18",
+   "s": "Schaeffer's via Finviz",
+   "u": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026",
+   "ts": "2026-12-10T17:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "SPY",
+    "VTI",
+    "MU",
+    "NKE"
+   ],
+   "sum": "The coming week packs in key US releases: producer prices and the Empire State survey on Tuesday, retail sales, industrial production and flash PMIs on Wednesday, and housing starts plus jobless claims on Thursday. Friday brings the final consumer sentiment reading and the last quarterly triple-witching options expiration of 2026, which often fuels volatile trading. A White House inquiry committee on Fed Governor Lisa Cook is also scheduled to meet Monday. Earnings include Micron, Nike, Lennar, General Mills and Darden.",
+   "pts": [
+    "PPI Tuesday, retail sales Wednesday",
+    "Triple witching Friday, Dec. 18",
+    "White House panel on Fed's Lisa Cook meets Monday"
+   ],
+   "why": "Fresh inflation and spending data will shape bets on further Fed hikes, which drive both stock and bond fund returns."
   },
   {
    "id": "us-china-truce-extend",
@@ -1512,6 +1515,26 @@
    "why": "Strong custom-chip demand shows AI spending is still growing, a supportive sign for NVDA and the tech-heavy part of VTI even amid the recent selloff."
   },
   {
+   "id": "amodei-time-poy",
+   "h": "TIME names Anthropic CEO Dario Amodei its 2026 Person of the Year",
+   "s": "FourWeekMBA",
+   "u": "https://fourweekmba.com/ai-daily-roundup-10-dec-2026-ai-stocks-fall-nvidia/",
+   "ts": "2026-12-10T14:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "AMZN",
+    "GOOGL"
+   ],
+   "sum": "TIME magazine picked Anthropic chief executive Dario Amodei as its Person of the Year for 2026. The choice underscores how central the AI race has become to business and policy this year. Anthropic is a newly public company set to join the Nasdaq-100, and Amazon and Google are among its large backers. The honor comes as AI stocks face a sharp selloff over financing and rate worries.",
+   "pts": [
+    "Amodei named 2026 Person of the Year",
+    "Anthropic heads into the Nasdaq-100 on Dec. 21",
+    "Amazon is a major Anthropic investor"
+   ],
+   "why": "Anthropic's profile matters for Amazon, whose stake and AWS partnership tie it to the AI lab's fortunes."
+  },
+  {
    "id": "cpi-nov-preview",
    "h": "November CPI holds at 3.7%; prices dip 0.1% as gasoline drops 8.6%, core at 2.9%",
    "s": "Stocktwits via Yahoo Finance",
@@ -1531,6 +1554,26 @@
     "Gasoline -8.6%; food +0.5%; shelter +0.4%"
    ],
    "why": "Inflation stuck near 3.7% keeps the Fed hiking, pressuring both bond funds and stock valuations."
+  },
+  {
+   "id": "eisenkot-iran-outlook",
+   "h": "Analysts see little change in Israel-Iran standoff under new PM Eisenkot",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran",
+   "ts": "2026-12-10T12:05:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "USO",
+    "XLE"
+   ],
+   "sum": "Analysts expect no big strategic shift toward Iran now that Gadi Eisenkot has replaced Benjamin Netanyahu as Israel's prime minister. Eisenkot has criticized how the war was run and questioned regime change as a goal, yet has not ruled out further military action. His broad minority coalition, which depends on outside support from Arab-led parties, may make large new operations harder. President Trump has said the two see eye to eye on Iran.",
+   "pts": [
+    "Core conflict over nuclear and missile issues persists",
+    "Fragile coalition could restrain major strikes",
+    "Trump says he and Eisenkot are aligned on Iran"
+   ],
+   "why": "Middle East risk drives oil prices, which feed inflation, rate expectations and energy stocks in broad funds."
   },
   {
    "id": "birkenstock-fy27-guide-miss",
@@ -1592,45 +1635,23 @@
    "why": "Legal and export-control risk is a fresh headwind for NVDA, a top weight in VTI and growth funds."
   },
   {
-   "id": "boj-cgpi-hkma",
-   "h": "Japan wholesale inflation hits 7.7% as all 70 economists see a BOJ hike; Hong Kong raises rates",
-   "s": "investingLive",
-   "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/",
-   "ts": "2026-12-10T00:15:00Z",
+   "id": "tesla-eu-fsd-vote",
+   "h": "EU set to vote Dec. 15 on letting Tesla's supervised self-driving run across the bloc",
+   "s": "Tesla North",
+   "u": "https://teslanorth.com/2026/12/09/tesla-fsd-eu-vote-december-15-croatia/",
+   "ts": "2026-12-09T15:15:00Z",
    "imp": "l",
-   "cat": "Economy",
+   "cat": "Tech",
    "rel": [
-    "EWJ",
-    "VXUS"
+    "TSLA"
    ],
-   "sum": "Japan's corporate goods price index rose 7.7% from a year earlier in November, hotter than the 7.2% forecast, strengthening the case for tighter policy. Every one of 70 economists in a Reuters poll expects the Bank of Japan to lift its key rate to 1.5% on Dec. 18. The Hong Kong Monetary Authority also raised its base rate to 4.50%, tracking the Fed's latest hike.",
+   "sum": "A European Union technical committee has set aside time on Tuesday, Dec. 15, to consider extending a Dutch approval of Tesla's supervised driver-assistance software to the whole bloc. The meeting had been pushed back from Dec. 1. Germany's transport minister said he sees a good chance of agreement soon, though the draft agenda does not guarantee a vote takes place. Approval would open a large new market for Tesla's software after a rough week for the stock.",
    "pts": [
-    "Japan CGPI +7.7% y/y vs 7.2% expected",
-    "BOJ seen hiking to 1.5% Dec. 18",
-    "HKMA base rate now 4.50%"
+    "Vote would make the Dutch RDW approval EU-wide",
+    "Meeting moved from Dec. 1 to Dec. 15",
+    "Germany signals openness to a deal"
    ],
-   "why": "Rising rates across Asia lift global borrowing costs and can move the yen and international holdings in VXUS."
-  },
-  {
-   "id": "adobe-fy27-guide-miss",
-   "h": "Adobe slides after hours as its fiscal 2027 sales forecast falls about $1B short",
-   "s": "StockAnalysis",
-   "u": "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/",
-   "ts": "2026-12-09T22:09:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "ADBE",
-    "IGV",
-    "VTI"
-   ],
-   "sum": "Adobe's fourth-quarter revenue rose 11% to $6.87 billion and adjusted earnings of $6.38 a share both edged past estimates. But its fiscal 2027 revenue outlook of $27.9 billion to $28.1 billion came in well below the roughly $29 billion analysts wanted, even as its profit guide was above consensus. Recurring revenue growth also missed the company's own target. Shares fell nearly 6% after hours in new CEO Anil Chakravarthy's first report, adding to a 2026 decline of more than 40%.",
-   "pts": [
-    "FY27 revenue guide $27.9B-$28.1B vs $29.05B expected",
-    "Q4 revenue $6.87B, up 11%",
-    "Stock down over 40% this year"
-   ],
-   "why": "Adobe's weak outlook feeds fears that AI is eroding traditional software businesses, a drag on growth funds like FACGX that own software names."
+   "why": "Tesla is a big weight in VTI and growth funds, so a regulatory win or delay can move the broader tech complex."
   }
  ]
 }
