@@ -1,6 +1,129 @@
 {
- "updated": "2026-12-11T23:39:37Z",
+ "updated": "2026-12-12T02:38:44Z",
  "items": [
+  {
+   "id": "week-ahead-dec14",
+   "h": "Week ahead: ECB, Bank of England and BOJ decisions, plus Oracle, Micron and US retail sales",
+   "s": "MLQ.ai",
+   "u": "https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/",
+   "ts": "2026-12-12T02:30:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "ORCL",
+    "MU",
+    "NKE",
+    "FXE",
+    "FXY"
+   ],
+   "sum": "Next week brings three major central bank meetings, with the ECB and Bank of England deciding on Thursday and the Bank of Japan on Friday; all three are widely expected to raise rates. Oracle reports Monday after the close, and Micron and Nike follow on Thursday. US data includes November producer prices on Tuesday and retail sales on Wednesday, which analysts expect to be flat. University of Michigan sentiment closes the week on Friday.",
+   "pts": [
+    "ECB and BoE decide Dec 17; BOJ Dec 18",
+    "Oracle Dec 14, Micron and Nike Dec 17",
+    "Retail sales Dec 16, PPI Dec 15"
+   ],
+   "why": "A wave of global hikes would weigh on international stock and bond funds, while Micron and Oracle results are key tests for the AI trade that drives NVDA."
+  },
+  {
+   "id": "anthropic-nasdaq100",
+   "h": "Anthropic set to join the Nasdaq-100 before the open on Dec. 21",
+   "s": "MLQ.ai",
+   "u": "https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/",
+   "ts": "2026-12-12T02:25:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "QQQ"
+   ],
+   "sum": "Anthropic will be added to the Nasdaq-100 index ahead of trading on Monday, Dec. 21, according to a Nasdaq announcement. The move comes shortly after the company was added to FTSE Russell indexes. Index inclusion forces funds that track the benchmark to buy the shares. It also marks another large AI company joining mainstream index products.",
+   "pts": [
+    "Joins Nasdaq-100 on Dec. 21",
+    "Index funds tracking QQQ must buy shares"
+   ],
+   "why": "Index additions shift money within funds like QQQ and broad US funds, adding to their exposure to AI companies."
+  },
+  {
+   "id": "weekly-bond-rally-dec11",
+   "h": "Bonds rally on the week as oil slides; 10-year near 4.9%, dollar posts 7th straight weekly gain",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/economy/policy/articles/weekly-spread-oil-slide-ai-004434270.html",
+   "ts": "2026-12-12T00:44:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "SHY",
+    "DXY"
+   ],
+   "sum": "Treasuries ended a volatile week higher, with the 10-year yield down about 10 basis points to roughly 4.9% and the 2-year near 4.77%. Falling crude and nervousness about AI stocks pushed investors toward bonds even after the Fed's quarter-point hike. The dollar edged up again, its seventh weekly gain in a row and its longest such run since late 2024. Futures pricing now gives roughly 83% odds of another quarter-point Fed hike in January.",
+   "pts": [
+    "10-year yield fell about 10 bp on the week to ~4.9%",
+    "Long-bond ETF TLT gained about 1.5%",
+    "Markets price ~83% odds of a January hike"
+   ],
+   "why": "Lower long yields cushion bond funds, but high odds of another hike keep pressure on rate-sensitive stocks and a strong dollar trims returns on international funds like VXUS."
+  },
+  {
+   "id": "openai-hardware-delay",
+   "h": "OpenAI pushes back its consumer AI device reveal; no unveiling in 2026",
+   "s": "Fortune",
+   "u": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen",
+   "ts": "2026-12-12T00:17:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "AAPL",
+    "MSFT"
+   ],
+   "sum": "OpenAI will not show off its long-awaited consumer hardware device this year as it had planned, according to Fortune. The gadget, developed with former Apple designer Jony Ive, was already not expected to go on sale until 2027. Sam Altman asked reporters on a press call to let the company surprise people and warned that leaks may begin to appear. OpenAI is also in a trade-secrets fight with Apple, and a court filing says one supplier walked away over fears of losing Apple business.",
+   "pts": [
+    "Device reveal slips out of 2026; sales were already slated for 2027",
+    "Built with Jony Ive's team",
+    "Supply-chain friction tied to its legal dispute with Apple"
+   ],
+   "why": "A slower hardware push from OpenAI eases a near-term threat to Apple's devices and shows how hard it is for AI firms to turn models into new consumer revenue."
+  },
+  {
+   "id": "spacex-jumps-dec11",
+   "h": "SpaceX shares jump about 4% to $144.76 as Tesla merger talks end",
+   "s": "The Motley Fool",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/",
+   "ts": "2026-12-11T21:43:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPCX",
+    "TSLA"
+   ],
+   "sum": "SpaceX stock rose nearly 4% on Friday to close at $144.76, on volume more than double its three-month average. The collapse of merger talks with Tesla earlier in the week removed a source of uncertainty for holders. Even after the bounce, shares sit roughly 10% below their first-day close following the June IPO, giving a market value near $1.9 trillion. Morgan Stanley kept its bullish rating and $300 target.",
+   "pts": [
+    "Closed at $144.76 on 218 million shares",
+    "Tesla merger talks called off over valuation",
+    "Market cap near $1.9 trillion"
+   ],
+   "why": "SpaceX is now one of the largest US listed companies, so its swings increasingly move broad index funds like VTI."
+  },
+  {
+   "id": "big-banks-bear-market",
+   "h": "Eight of the 10 largest US banks are now in bear-market territory",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
+   "ts": "2026-12-11T21:13:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "COF",
+    "GS",
+    "BAC",
+    "XLF"
+   ],
+   "sum": "Most of the biggest US bank stocks have now fallen 20% or more from their highs as the Fed's rate hikes and fears about credit quality weigh on the group. Capital One has dropped about 35%, Goldman Sachs about 31% and Bank of America about 30%. The slide came even as the Fed this week eased capital rules for big lenders. Financials are a large slice of broad market funds, so the weakness has added to the S&P 500's slump.",
+   "pts": [
+    "Capital One down ~35%, Goldman ~31%, BofA ~30% from highs",
+    "8 of the 10 largest banks are in bear markets"
+   ],
+   "why": "Banks are a major weight in VTI and other broad funds, and deep bank losses can signal credit stress that spills into bond markets."
+  },
   {
    "id": "weekly-loss-dec11",
    "h": "Rough week: S&P 500 falls 3.2%, Dow 3.5% and Nasdaq 2.5% despite Friday bounce",
@@ -362,6 +485,25 @@
    "why": "Avoiding another shutdown removes a source of data delays and economic drag that would have weighed on stocks and complicated the Fed's outlook."
   },
   {
+   "id": "openai-astra-model",
+   "h": "OpenAI unveils its GPT-6.3 Astra model after backlash to its prior update",
+   "s": "Bloomberg",
+   "u": "https://bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update",
+   "ts": "2026-12-11T18:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "MSFT",
+    "NVDA"
+   ],
+   "sum": "OpenAI introduced a new model called GPT-6.3 Astra, following criticism of an earlier update to its products. CEO Sam Altman discussed the release on a press call on Friday. The launch keeps up the rapid pace of model releases among leading AI labs. Investors are watching whether new models keep driving demand for AI computing power.",
+   "pts": [
+    "New GPT-6.3 Astra model released Friday",
+    "Comes after users pushed back on a previous update"
+   ],
+   "why": "Steady model launches sustain demand for AI chips and cloud capacity that underpins Nvidia and Amazon Web Services."
+  },
+  {
    "id": "btc-below-47k-dec11",
    "h": "Bitcoin dips below $46,000 as week's losses top 8% after Fed hike",
    "s": "Bitcoin.com News",
@@ -381,6 +523,25 @@
     "About $155M of BTC liquidations in 24h"
    ],
    "why": "BTC holders face continued pressure as higher rates and risk-off sentiment weigh on crypto."
+  },
+  {
+   "id": "goldman-drops-btc-income-etf",
+   "h": "Goldman Sachs drops plan for a bitcoin premium-income ETF after buying NEOS",
+   "s": "The Block",
+   "u": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+   "ts": "2026-12-11T17:50:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "GS",
+    "BTC"
+   ],
+   "sum": "Goldman Sachs asked regulators to withdraw its proposed Bitcoin Premium Income ETF, saying no shares were sold. The bank had filed in April and repeatedly delayed the fund's launch. The move follows Goldman's purchase of NEOS Investments, which already runs a bitcoin high-income fund with about $800 million in assets. Goldman now has crypto income exposure through the NEOS lineup instead.",
+   "pts": [
+    "Filing withdrawn; no shares ever sold",
+    "NEOS bitcoin income ETF holds ~$800M"
+   ],
+   "why": "Wall Street keeps building bitcoin products, but consolidation like this shows demand is concentrated in a few funds."
   },
   {
    "id": "amazon-gains-dec11",
@@ -461,6 +622,27 @@
     "Meta up as much as 5%"
    ],
    "why": "Alphabet is a top holding in VTI and growth funds, so its lag trims the broader tech recovery."
+  },
+  {
+   "id": "netflix-world-cup-rights",
+   "h": "Netflix outbids Amazon and Fox for US rights to the 2030 and 2034 World Cups",
+   "s": "U.S. News & World Report",
+   "u": "https://www.usnews.com/news/sports/articles/2026-12-11/netflix-wins-us-broadcast-rights-to-the-2030-and-2034-mens-world-cups-ap-sources-say",
+   "ts": "2026-12-11T17:00:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "NFLX",
+    "AMZN",
+    "FOXA"
+   ],
+   "sum": "Netflix won the US English-language broadcast rights to the men's World Cups in 2030 and 2034, according to people familiar with the deal. Reports put the price at roughly $3.5 billion to $4 billion. Netflix beat bids from Amazon and from Fox together with Univision, taking the tournament away from Fox. The deal puts the world's most-watched sporting event behind a streaming subscription in the US.",
+   "pts": [
+    "Deal valued around $3.5B–$4B",
+    "Amazon and Fox-Univision lost out",
+    "Major push by Netflix into live sports"
+   ],
+   "why": "Losing the bid is a setback for Amazon's Prime Video sports strategy, while Netflix's spending shows the rising cost of live sports for streamers."
   },
   {
    "id": "europe-banks-slide-dec11",
@@ -617,119 +799,6 @@
    "why": "Minor for diversified health funds like PRHCX, though it reflects ongoing FDA timeline shifts."
   },
   {
-   "id": "cta-selling-wells",
-   "h": "Wells Fargo says trend-following funds may keep selling until the S&P 500 tops 7,400",
-   "s": "TheStreet Pro",
-   "u": "https://pro.thestreet.com/stock-market-today/2026-12-11",
-   "ts": "2026-12-11T15:27:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "VTI"
-   ],
-   "sum": "A Wells Fargo strategist said systematic trend-following funds, known as CTAs, are likely to keep reducing stock exposure until the S&P 500 climbs back above about 7,400. That level is roughly 5% above where the index traded Friday morning, suggesting mechanical selling pressure could linger.",
-   "pts": [
-    "CTA selling seen continuing below about 7,400",
-    "Index traded near 7,050 Friday morning"
-   ],
-   "why": "Mechanical selling can extend declines in broad index funds even without new bad news."
-  },
-  {
-   "id": "airbnb-upgrades",
-   "h": "Airbnb gains about 3% after JPMorgan and Piper Sandler upgrade to Overweight",
-   "s": "Investrade",
-   "u": "https://investrade.com/mid-morning-look-december-11-2026/",
-   "ts": "2026-12-11T15:17:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "ABNB"
-   ],
-   "sum": "Airbnb shares rose roughly 3% Friday morning after two brokerages, JPMorgan and Piper Sandler, both raised the stock to Overweight. Travel names broadly benefited from the plunge in oil prices.",
-   "pts": [
-    "Two upgrades to Overweight",
-    "Shares up about 3%"
-   ],
-   "why": "A minor single-stock move; mainly relevant as a sign of improving sentiment toward travel stocks."
-  },
-  {
-   "id": "goldman-oilfield-coverage",
-   "h": "Goldman starts oilfield services with Buys on SLB and Baker Hughes, Sells on Patterson-UTI and NOV",
-   "s": "Investrade",
-   "u": "https://investrade.com/mid-morning-look-december-11-2026/",
-   "ts": "2026-12-11T15:17:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "SLB",
-    "BKR",
-    "WFRD",
-    "PTEN",
-    "NOV"
-   ],
-   "sum": "Goldman Sachs took over coverage of oilfield services stocks Friday, rating SLB, Weatherford, Helmerich & Payne, Baker Hughes and ProPetro as Buy. It assigned Sell ratings to Patterson-UTI and NOV. The calls came as energy shares were the weakest sector on a sharp oil decline.",
-   "pts": [
-    "Buy: SLB, WFRD, HP, BKR, PUMP",
-    "Sell: PTEN, NOV"
-   ],
-   "why": "Energy is a small slice of broad funds, but analyst views help gauge where the sector may find support."
-  },
-  {
-   "id": "travelers-wf-downgrade",
-   "h": "Wells Fargo cuts Travelers to Underweight",
-   "s": "Investrade",
-   "u": "https://investrade.com/mid-morning-look-december-11-2026/",
-   "ts": "2026-12-11T15:17:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "TRV"
-   ],
-   "sum": "Wells Fargo downgraded insurer Travelers to Underweight on Friday. The call was one of several notable analyst rating changes in a busy morning that also included upgrades for Airbnb and Roblox.",
-   "pts": [
-    "TRV cut to Underweight"
-   ],
-   "why": "A minor rating change for a large-cap insurer in US index funds."
-  },
-  {
-   "id": "huntington-breach-claim",
-   "h": "Huntington Bancshares falls about 4% after hackers claim a breach",
-   "s": "EverHint",
-   "u": "https://www.everhint.com/stock-market-news-december-11-2026-morning-update-last-9-hours-pacific-time/",
-   "ts": "2026-12-11T15:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "HBAN"
-   ],
-   "sum": "Huntington Bancshares shares dropped close to 4% after a hacking group claimed to have breached the bank. The claim adds to pressure on regional bank stocks, which are already near bear-market territory.",
-   "pts": [
-    "Shares down about 4%",
-    "Breach claim unconfirmed",
-    "Bank stocks already weak"
-   ],
-   "why": "Adds to stress in regional banks, a segment of broad US funds that has been sliding."
-  },
-  {
-   "id": "baidu-first-dividend",
-   "h": "Baidu jumps about 6% after announcing its first cash dividend",
-   "s": "EverHint",
-   "u": "https://www.everhint.com/stock-market-news-december-11-2026-morning-update-last-9-hours-pacific-time/",
-   "ts": "2026-12-11T14:45:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "BIDU"
-   ],
-   "sum": "Baidu shares rose about 6% after its board approved the company's first-ever cash dividend, payable in late January 2027. Other Chinese tech names also gained, with Li Auto up about 8%.",
-   "pts": [
-    "First cash dividend, paid Jan. 29, 2027",
-    "Li Auto and Xpeng also higher"
-   ],
-   "why": "A shareholder-return shift by a major Chinese tech name, relevant to emerging-market exposure in VXUS."
-  },
-  {
    "id": "goolsbee-stalled-inflation",
    "h": "Fed's Goolsbee says inflation has stalled and backs raising rates",
    "s": "Investrade",
@@ -793,43 +862,23 @@
    "why": "Grid limits could slow AI infrastructure spending that drives NVDA demand and cloud growth at AMZN."
   },
   {
-   "id": "anthropic-ftse-russell",
-   "h": "Anthropic set to join FTSE Russell indexes at Friday's close",
-   "s": "EverHint",
-   "u": "https://www.everhint.com/stock-market-news-december-11-2026-morning-update-last-9-hours-pacific-time/",
-   "ts": "2026-12-11T13:30:00Z",
+   "id": "coinbase-quantum-cold-storage",
+   "h": "Coinbase to move all cold-storage bitcoin to better-protected wallets by Jan. 19",
+   "s": "The Company Chronicle",
+   "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026",
+   "ts": "2026-12-11T13:07:00Z",
    "imp": "l",
-   "cat": "Tech",
+   "cat": "Crypto",
    "rel": [
-    "VTI"
+    "COIN",
+    "BTC"
    ],
-   "sum": "Anthropic is slated to be added to FTSE Russell indexes at the close Friday, which should bring passive fund buying. The addition comes days before its share lockup expires on Dec. 15. Its CEO was also named Time's Person of the Year.",
+   "sum": "Coinbase plans to shift all of the bitcoin it holds in cold storage into wallets with stronger protections by Jan. 19, 2027. The step is meant as a defense against possible future quantum or AI-driven attacks on encryption. Fears about such attacks have weighed heavily on bitcoin this month. A Washington state judge also ruled separately that Coinbase's staking service is not a securities offering, though the ruling is not final.",
    "pts": [
-    "Index inclusion at Friday close",
-    "Lockup ends Dec. 15"
+    "Migration deadline Jan. 19, 2027",
+    "Response to encryption-risk fears that hit BTC"
    ],
-   "why": "Index additions can shift weights in broad funds and bring buying pressure ahead of lockup selling."
-  },
-  {
-   "id": "bp-shell-oil-slide",
-   "h": "BP and Shell drop about 4% as crude's slide hits European energy stocks",
-   "s": "BBC via Yahoo Finance",
-   "u": "https://finance.yahoo.com/energy/articles/oil-price-falls-lowest-since-131902587.html",
-   "ts": "2026-12-11T13:19:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "BP",
-    "SHEL",
-    "VXUS"
-   ],
-   "sum": "Shares of BP and Shell each fell around 4% Friday as Brent dropped as much as 6% to below $85 a barrel, dragging the FTSE 100 down about 1%. Traders priced in a lower chance of further escalation in the Iran war. Markets also continue to expect another Bank of England rate increase by February.",
-   "pts": [
-    "BP and Shell each about -4%",
-    "Brent briefly below $85",
-    "FTSE 100 about -1%"
-   ],
-   "why": "Energy majors are big weights in international funds, so oil's drop pressures VXUS even as it helps on inflation."
+   "why": "Steps by big custodians to address encryption fears could help steady confidence in bitcoin after its steep December drop."
   },
   {
    "id": "iea-2027-supply-cut",
@@ -893,6 +942,24 @@
    "why": "NVDA is a direct holding and a large weight in VTI, so any sustained rebound matters for portfolio value."
   },
   {
+   "id": "openai-china-subsidiary",
+   "h": "OpenAI registers its first mainland China subsidiary, a Shanghai supply-chain unit",
+   "s": "Seoul Economic Daily",
+   "u": "https://en.sedaily.com/world/2026/12/11/openai-sets-up-first-subsidiary-in-china",
+   "ts": "2026-12-11T12:21:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "AAPL"
+   ],
+   "sum": "OpenAI has registered a small subsidiary in Shanghai's free trade zone focused on supply-chain management and electronics design. It is the company's first entity in mainland China, where ChatGPT remains blocked. The unit appears tied to OpenAI's hardware plans, and Luxshare has reportedly been lined up to assemble a portable AI device. The registered capital is modest at 500,000 yuan.",
+   "pts": [
+    "First OpenAI entity in mainland China",
+    "Linked to hardware manufacturing plans"
+   ],
+   "why": "OpenAI relying on Apple's Asian supply chain adds competition for manufacturing capacity in the AI device race."
+  },
+  {
    "id": "us-futures-dec11",
    "h": "US futures bounce premarket as Nvidia rebounds after Thursday's 3% rout",
    "s": "Yahoo Finance",
@@ -936,64 +1003,23 @@
    "why": "The usual year-end seasonal tailwind has reversed, a reminder that broad index funds like VTI can see sharp drawdowns even in historically strong months."
   },
   {
-   "id": "uber-lyft-robotaxi-downgrade",
-   "h": "Wells Fargo cuts Uber and Lyft on robotaxi threat, starts Tesla at Equal Weight",
-   "s": "EverHint",
-   "u": "https://www.everhint.com/stock-market-news-december-11-2026-morning-update-last-9-hours-pacific-time/",
-   "ts": "2026-12-11T12:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
+   "id": "iran-hormuz-israel-ban",
+   "h": "Iran says ships calling at Israeli ports will be barred from Hormuz for up to 2 years",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+   "ts": "2026-12-11T11:05:00Z",
+   "imp": "m",
+   "cat": "World",
    "rel": [
-    "UBER",
-    "LYFT",
-    "TSLA",
-    "GOOGL"
+    "CL=F",
+    "BZ=F"
    ],
-   "sum": "Wells Fargo downgraded Uber to Equal Weight and Lyft to Underweight, arguing that robotaxi services from Tesla and Waymo threaten ride-hailing economics. The bank also started coverage of Tesla at Equal Weight with a $345 target.",
+   "sum": "Iran's strait authority said vessels that stop at Israeli ports from Jan. 1 will be blocked from passing through the Strait of Hormuz for as long as 24 months. Ships with direct Israeli ties through ownership, charter, origin or destination remain fully barred. Traffic through the strait is still well below normal, with tracking data showing about 118 crossings in the week to Dec. 6. Iranian state media also claimed the capture of another unmanned US underwater vessel.",
    "pts": [
-    "Uber cut to Equal Weight, Lyft to Underweight",
-    "Robotaxi competition cited",
-    "Tesla initiated at Equal Weight"
+    "Rule applies to port calls from Jan. 1, 2027",
+    "Hormuz transits still about 20% below recent levels"
    ],
-   "why": "Highlights autonomous driving as a disruption risk for widely held ride-hailing stocks."
-  },
-  {
-   "id": "btc-etf-inflows-week",
-   "h": "Spot bitcoin ETFs draw about $768M this week, on track to end a six-week outflow streak",
-   "s": "FXStreet",
-   "u": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-algo-bitcoin-crypto-european-wrap-11-december-202612111114",
-   "ts": "2026-12-11T11:14:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "IBIT"
-   ],
-   "sum": "US spot bitcoin ETFs took in roughly $768 million in net inflows through Thursday. That puts them on course for their first weekly inflow in about six weeks, even as bitcoin itself trades in the mid-$46,000s. Ether hovered just under $1,450.",
-   "pts": [
-    "About $768M net inflows through Thursday",
-    "Would snap a six-week outflow run"
-   ],
-   "why": "Fresh ETF buying is a sign some institutional demand is returning to bitcoin despite weak prices."
-  },
-  {
-   "id": "gold-rebound-dec11",
-   "h": "Gold rebounds about 1.7% to near $3,730 after its sharp midweek drop",
-   "s": "USA Today via Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-gold-rises-110906513.html",
-   "ts": "2026-12-11T11:09:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "GLD"
-   ],
-   "sum": "Spot gold climbed roughly 1.7% to around $3,729 an ounce early Friday, recovering part of Thursday's steep loss. The metal is still down from about $3,795 a week ago and nearly $3,980 a month ago, and sits about 13% below its level a year earlier. A strong dollar and rising rate expectations have weighed on gold this quarter.",
-   "pts": [
-    "Spot gold about $3,729, up about 1.7%",
-    "Still below last week's $3,795",
-    "Down about 13% from a year ago"
-   ],
-   "why": "Gold's partial bounce shows some haven demand returning, but higher rates continue to cap its appeal."
+   "why": "New shipping restrictions keep a risk premium in oil even after this week's price drop, which matters for inflation and bond yields."
   },
   {
    "id": "global-equity-outflows",
@@ -1014,28 +1040,6 @@
     "AI and Fed cited as drivers"
    ],
    "why": "Persistent outflows can extend pressure on index funds even if fundamentals hold up."
-  },
-  {
-   "id": "europe-chips-asml",
-   "h": "European chipmakers slide: ASML drops about 3%, Infineon and STMicro down over 4%",
-   "s": "Everhint",
-   "u": "https://www.everhint.com/stock-market-news-december-11-2026-morning-update-last-9-hours-pacific-time/",
-   "ts": "2026-12-11T10:30:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "ASML",
-    "IFNNY",
-    "STM",
-    "VXUS"
-   ],
-   "sum": "European semiconductor shares extended their losses Friday following Asia's chip rout. ASML fell roughly 3%, Infineon about 4.6%, STMicroelectronics around 4% and Soitec close to 6%. London's FTSE 100 was down about 1%.",
-   "pts": [
-    "ASML about -3%",
-    "Infineon -4.6%, STMicro -4.1%",
-    "FTSE 100 about -1%"
-   ],
-   "why": "European chipmakers are sizable VXUS holdings, so the slide weighed on international stock funds."
   },
   {
    "id": "altria-jt-imperial-bid",
@@ -1059,24 +1063,6 @@
    "why": "A large cross-border deal touching both US and international holdings, relevant to VTI and VXUS investors."
   },
   {
-   "id": "cloudflare-upgrade",
-   "h": "Cloudflare rises after Jefferies upgrade and $500 target",
-   "s": "EverHint",
-   "u": "https://www.everhint.com/stock-market-news-december-11-2026-morning-update-last-9-hours-pacific-time/",
-   "ts": "2026-12-11T10:05:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "NET"
-   ],
-   "sum": "Jefferies upgraded Cloudflare to Buy and lifted its price target to $500 from $315. The shares gained roughly 3% before the open.",
-   "pts": [
-    "Upgraded to Buy",
-    "Target raised to $500"
-   ],
-   "why": "A modest positive for growth-oriented tech holdings."
-  },
-  {
    "id": "hormuz-mines-tankers",
    "h": "Iran says two oil tankers hit naval mines in the Strait of Hormuz",
    "s": "SquawkNews",
@@ -1095,6 +1081,25 @@
     "Oil kept falling despite the report"
    ],
    "why": "Shipping disruption in Hormuz remains a tail risk that could quickly reverse the oil decline and revive inflation fears."
+  },
+  {
+   "id": "kospi-foreign-selling",
+   "h": "Foreigners dump about 6.8 trillion won of Korean stocks in six sessions as Kospi tests 5,000",
+   "s": "Seoul Economic Daily",
+   "u": "https://en.sedaily.com/market/2026/12/11/share-buybacks-near-end-as-kospi-retests-5000-floor",
+   "ts": "2026-12-11T08:54:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "EWY",
+    "SSNLF"
+   ],
+   "sum": "Foreign investors have sold roughly 6.8 trillion won of Korean shares over six trading days, with SK Hynix and Samsung making up nearly four-fifths of the selling. Friday's 5.4% plunge left the Kospi around 5,064, near the 5,000 mark. SK Hynix fell more than 8% and Samsung almost 6%, with decliners far outnumbering gainers. Support from SK Hynix's share buyback is expected to end around Dec. 15.",
+   "pts": [
+    "SK Hynix and Samsung make up ~78% of foreign selling",
+    "SK Hynix buyback wraps up around Dec. 15"
+   ],
+   "why": "Korean chipmakers are big holdings in international funds like VXUS and a key read on AI memory demand tied to NVDA."
   },
   {
    "id": "asia-rout-dec11",
@@ -1120,23 +1125,24 @@
    "why": "Heavy losses in Asian chip-heavy markets hit VXUS directly and reflect global AI sentiment that also drives NVDA."
   },
   {
-   "id": "uk-gdp-oct-flat",
-   "h": "UK economy stalls in October, missing forecasts for slight growth",
-   "s": "ITV News via Yahoo",
-   "u": "https://uk.news.yahoo.com/uk-economy-flatlines-october-no-071140587.html",
-   "ts": "2026-12-11T08:08:00Z",
-   "imp": "l",
+   "id": "boj-hike-poll-yen",
+   "h": "Yen firms near 161.6 as Tokyo warns on currency moves and economists expect a BOJ hike",
+   "s": "FXStreet",
+   "u": "https://www.fxstreet.com/news/japanese-yen-gains-ground-amid-tokyo-intervention-warnings-boj-rate-hike-expectations-202612110546",
+   "ts": "2026-12-11T05:46:00Z",
+   "imp": "m",
    "cat": "Economy",
    "rel": [
-    "VXUS"
+    "FXY",
+    "EWJ"
    ],
-   "sum": "Britain's economy recorded zero growth in October, short of the 0.1% gain economists expected, after a 0.2% rise in September. Services slipped 0.1% while production and construction grew, and car sales and repairs fell sharply. Output over the three months to October was still up 0.6%, helped by AI-related services activity.",
+   "sum": "The yen edged up from its lows around 161.6 per dollar after Japan's finance minister and her deputy again warned they will act against excessive moves. A Reuters poll shows most economists expect the Bank of Japan to raise rates by a quarter point at its Dec. 17-18 meeting. Many also see another increase by the end of March, with rates possibly reaching 2% by late 2027. Japan's economy shrank in the third quarter, complicating the central bank's path.",
    "pts": [
-    "October GDP flat vs. +0.1% expected",
-    "Services -0.1%; construction +0.7%",
-    "Three-month growth at 0.6%"
+    "USD/JPY near 161.6",
+    "BOJ meets Dec. 17-18; hike widely expected",
+    "Officials keep threatening intervention"
    ],
-   "why": "A stalling UK economy alongside rate-hike bets is a headwind for UK stocks held in international funds."
+   "why": "A BOJ hike or yen intervention could jolt global bond yields and move Japanese stocks, a big part of VXUS."
   },
   {
    "id": "gold-below-3660",
