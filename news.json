@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:39:32Z",
+ "updated": "2026-12-12T13:40:07Z",
  "items": [
   {
    "id": "japan-tankan-preview",
@@ -459,25 +459,6 @@
    "why": "Sharply lower oil eases inflation pressure that has pushed the Fed to hike, which helps bond funds, but hurts energy holdings inside broad stock funds."
   },
   {
-   "id": "lululemon-tariff-refund",
-   "h": "Lululemon beats on profit, but much of it came from tariff refunds and its outlook disappoints",
-   "s": "Yahoo Finance (Investing.com)",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/week-earnings-ai-infrastructure-wins-210615811.html",
-   "ts": "2026-12-11T20:30:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "LULU"
-   ],
-   "sum": "Lululemon reported quarterly earnings of $1.74 a share, well above the roughly $1.00 Wall Street expected. However, about $0.56 of that came from one-time tariff refunds. Its fourth-quarter profit guidance of $3.26 to $3.48 a share fell well short of the roughly $4.13 analysts had modeled.",
-   "pts": [
-    "EPS $1.74 vs about $1.00 expected",
-    "About $0.56 from tariff refunds",
-    "Q4 EPS guide far below consensus"
-   ],
-   "why": "Weak holiday-quarter guidance from a big consumer brand adds to signs that discretionary spending is cooling."
-  },
-  {
    "id": "waller-hawkish-signal",
    "h": "Fed's Waller backs quarter-point hike, says more may be needed if inflation sticks",
    "s": "Reuters via Yahoo Finance",
@@ -519,25 +500,6 @@
    "why": "Synchronized central bank hikes weigh on international stocks and bonds held in VXUS and bond funds."
   },
   {
-   "id": "goldman-junior-hiring-ai",
-   "h": "Goldman Sachs weighs cutting junior banker hiring by at least 10% as AI takes on grunt work",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-weighs-10-slash-201118655.html",
-   "ts": "2026-12-11T19:06:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "GS"
-   ],
-   "sum": "Goldman Sachs is considering trimming its intake of junior investment bankers by 10% or more, according to a Bloomberg report. AI tools are increasingly handling financial modeling and deal paperwork that entry-level staff used to do. The bank has not finalized the plan. It is one of the clearest signs yet of AI reshaping white-collar hiring on Wall Street.",
-   "pts": [
-    "Cut of at least 10% under consideration",
-    "AI now handles much modeling work",
-    "Plan not final"
-   ],
-   "why": "Shows AI productivity gains moving into big-bank cost structures, a theme behind tech-heavy funds like FACGX."
-  },
-  {
    "id": "us-deficit-nov",
    "h": "US budget deficit narrows to $183 billion in November, smaller than expected",
    "s": "The Rio Times",
@@ -556,26 +518,6 @@
     "Lower borrowing needs support bonds"
    ],
    "why": "Less Treasury issuance pressure is mildly supportive for bond funds."
-  },
-  {
-   "id": "us-gas-prices-dec11",
-   "h": "US gasoline falls to about $3.45 a gallon, down nearly 50 cents in a month",
-   "s": "Vista Global",
-   "u": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/",
-   "ts": "2026-12-11T18:00:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "XLE",
-    "XLY"
-   ],
-   "sum": "The national average for regular gasoline dropped to about $3.45 per gallon Friday, according to AAA, roughly 49 cents below a month ago. The slide tracks the sharp fall in crude this week. Cheaper fuel helped pull November headline inflation slightly lower. It also gives consumers some relief heading into the holidays.",
-   "pts": [
-    "Down about 49 cents in a month",
-    "Crude hit its lowest since August",
-    "Helps headline inflation"
-   ],
-   "why": "Lower fuel costs support consumer spending, which matters for AMZN and broad US funds."
   },
   {
    "id": "btc-below-47k-dec11",
@@ -597,26 +539,6 @@
     "About $155M of BTC liquidations in 24h"
    ],
    "why": "BTC holders face continued pressure as higher rates and risk-off sentiment weigh on crypto."
-  },
-  {
-   "id": "barkin-goolsbee-inflation",
-   "h": "Fed's Barkin sees broad price hikes early next year; Goolsbee calls services inflation troubling",
-   "s": "Reuters via WHTC",
-   "u": "https://whtc.com/2026/12/11/fed-policymakers-express-concerns-about-inflation-path/",
-   "ts": "2026-12-11T17:57:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "BND"
-   ],
-   "sum": "Richmond Fed President Thomas Barkin favored a gradual approach but warned businesses are planning widespread price increases in the first quarter. Chicago Fed President Austan Goolsbee said services inflation looks worrisome and could justify a firmer response. Both will vote on policy in 2027, starting with the Jan. 26-27 meeting. Their remarks followed Thursday's roughly 3% stock market slide.",
-   "pts": [
-    "Both are 2027 FOMC voters",
-    "Barkin flags first-quarter price increases",
-    "Goolsbee open to more aggressive action"
-   ],
-   "why": "Hawkish voters next year raise the odds of further hikes, weighing on bond funds."
   },
   {
    "id": "europe-stocks-dec11",
@@ -784,45 +706,6 @@
     "Nebius and Corning fell on the news"
    ],
    "why": "Funding stress at AI data-center builders is a direct risk to Nvidia's demand outlook and to the AI trade that drives VTI."
-  },
-  {
-   "id": "eu-22nd-sanctions",
-   "h": "EU envoys agree 22nd Russia sanctions package targeting shadow fleet and crypto",
-   "s": "Ukrainska Pravda",
-   "u": "https://www.pravda.com.ua/eng/news/2026/12/11/8067340/",
-   "ts": "2026-12-11T15:50:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "VXUS",
-    "VGK"
-   ],
-   "sum": "European Union ambassadors signed off on a 22nd round of sanctions on Russia. The package adds visa bans and further measures against the shadow tanker fleet Moscow uses to move oil, and reportedly reaches into crypto channels. It still needs formal adoption by member governments. The move came the same day Washington announced holiday truces in Ukraine.",
-   "pts": [
-    "Shadow fleet tankers are a key target",
-    "Package also touches crypto and visa bans",
-    "Formal adoption still required"
-   ],
-   "why": "Tighter curbs on Russian oil shipping can nudge energy prices and European markets held in international funds."
-  },
-  {
-   "id": "nissan-us-plants",
-   "h": "Nissan to invest $1.4 billion in Tennessee and Mississippi plants",
-   "s": "Vista Global",
-   "u": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/",
-   "ts": "2026-12-11T15:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "NSANY"
-   ],
-   "sum": "Nissan said it will put about $1.4 billion into its US factories in Tennessee and Mississippi, adding roughly 1,500 jobs through 2030. The automaker aims to build about 65% of the vehicles it sells in the US domestically, up from around 45%. The shift is a response to US tariffs on imports. It is another example of foreign manufacturers moving production stateside.",
-   "pts": [
-    "About 1,500 new jobs by 2030",
-    "Local production share to rise to 65%",
-    "Tariff-driven reshoring"
-   ],
-   "why": "Reshoring by Japanese automakers affects VXUS holdings and US industrial investment."
   },
   {
    "id": "goolsbee-stalled-inflation",
@@ -1013,26 +896,6 @@
    "why": "The usual year-end seasonal tailwind has reversed, a reminder that broad index funds like VTI can see sharp drawdowns even in historically strong months."
   },
   {
-   "id": "brazil-ipca-nov",
-   "h": "Brazil's annual inflation eases to 4.82% in November",
-   "s": "The Rio Times",
-   "u": "https://www.riotimesonline.com/global-economy-briefing-december-12-2026",
-   "ts": "2026-12-11T12:00:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "EWZ",
-    "VXUS"
-   ],
-   "sum": "Brazil's consumer prices rose 0.36% in November, roughly in line with forecasts, leaving 12-month inflation at 4.82%. The central bank kept its Selic rate at 13.75% this week for a second straight meeting. Services activity unexpectedly slipped in October. Policymakers have not signaled when cuts might resume.",
-   "pts": [
-    "Monthly CPI up 0.36%",
-    "Selic held at 13.75%",
-    "Services volume fell 0.3% in October"
-   ],
-   "why": "Brazil is a key emerging market weight inside international funds like VXUS."
-  },
-  {
    "id": "iran-hormuz-israel-ban",
    "h": "Iran says ships calling at Israeli ports will be barred from Hormuz for up to 2 years",
    "s": "Al Jazeera",
@@ -1111,6 +974,28 @@
     "Oil kept falling despite the report"
    ],
    "why": "Shipping disruption in Hormuz remains a tail risk that could quickly reverse the oil decline and revive inflation fears."
+  },
+  {
+   "id": "xi-g20-miami-confirmed",
+   "h": "China confirms Xi will attend Miami G20 starting Sunday, setting up 4th Trump-Xi meeting of 2026",
+   "s": "US News America",
+   "u": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/",
+   "ts": "2026-12-11T09:00:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "FXI",
+    "MCHI",
+    "VXUS",
+    "NVDA"
+   ],
+   "sum": "China's foreign ministry said President Xi Jinping will travel to the G20 summit in Miami, which runs Dec. 13-16 with leader sessions at Trump National Doral on Dec. 14-15. It will be the fourth in-person meeting between Xi and President Trump this year. Tariffs, AI and nuclear weapons are expected to be on the agenda, though reporting earlier in the week suggested no big breakthroughs are likely.",
+   "pts": [
+    "G20 runs Dec. 13-16 in Miami",
+    "Fourth Trump-Xi meeting this year",
+    "Tariffs, AI and chips on the agenda"
+   ],
+   "why": "The tone of US-China talks drives tariff risk and chip export rules, which matter for NVDA, AMZN's supply chain and international funds like VXUS."
   },
   {
    "id": "asia-rout-dec11",
@@ -1518,6 +1403,25 @@
    "why": "Stress in AI-related credit could slow data-center spending that supports Nvidia and Amazon growth."
   },
   {
+   "id": "state-unemployment-cyberattacks",
+   "h": "Cyberattacks hit unemployment systems in at least 17 states; several portals taken offline",
+   "s": "Malwarebytes",
+   "u": "https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states",
+   "ts": "2026-12-10T19:17:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "VTI"
+   ],
+   "sum": "Attacks on state unemployment insurance systems that began Dec. 4 have affected at least 17 states, and at least seven took their portals offline. States reported surges in claims filed in the names of dead people and suspicious changes to claimants' bank and email details. Sites in nine states including Texas, Pennsylvania and New Jersey were down or limited as of Dec. 9. The Labor Department says a criminal probe is underway.",
+   "pts": [
+    "At least 17 states affected",
+    "Fraudulent claims and account changes reported",
+    "Labor Department opened criminal probe"
+   ],
+   "why": "Fraud and outages could distort weekly jobless claims data that markets and the Fed watch closely, adding noise to rate expectations for bond funds."
+  },
+  {
    "id": "musk-ai-debt-neoclouds",
    "h": "Musk says an AI debt crunch is already here; Nebius drops 10% and CoreWeave 6%",
    "s": "The Motley Fool",
@@ -1582,6 +1486,28 @@
    "why": "Weak demand at long-bond auctions can push yields higher, hurting bond fund prices."
   },
   {
+   "id": "us-china-truce-extend",
+   "h": "Trump says the US will extend its China trade truce that was due to expire Jan. 10",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+   "ts": "2026-12-10T16:39:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "FXI",
+    "SOYB",
+    "NVDA",
+    "VXUS"
+   ],
+   "sum": "President Trump said Washington will prolong the trade agreement with Beijing that was set to lapse on Jan. 10, without saying for how long. He said China would step up purchases of soybeans and other goods. The truce, first struck in Busan, lowered US tariffs on Chinese goods in exchange for looser rare-earth export limits. The extension comes even as the administration has proposed fresh tariffs on China and other partners.",
+   "pts": [
+    "Truce had been set to expire Jan. 10",
+    "No length given for the extension",
+    "China expected to buy more US farm goods"
+   ],
+   "why": "Keeping the truce in place lowers the risk of a sudden tariff shock that could hit global supply chains and stock funds like VTI and VXUS."
+  },
+  {
    "id": "btc-christmas-crash-bets",
    "h": "Bitcoin options traders scale back bets on a Christmas crash below $40,000",
    "s": "The Block",
@@ -1600,6 +1526,28 @@
     "Fear and Greed index near 6"
    ],
    "why": "Cooling crash bets suggest the BTC selloff may be stabilizing, though sentiment is still very weak."
+  },
+  {
+   "id": "broadcom-q4-ai-guide",
+   "h": "Broadcom AI chip sales jump 245% and guidance tops forecasts; $20B buyback approved",
+   "s": "Unusual Whales",
+   "u": "https://unusualwhales.com/news/why-is-broadcom-stock-up-ai-chip-sales-guidance-2026-12-10",
+   "ts": "2026-12-10T14:53:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "AVGO",
+    "NVDA",
+    "SOXX",
+    "VTI"
+   ],
+   "sum": "Broadcom's fiscal fourth-quarter revenue nearly doubled to about $35.4 billion, with AI semiconductor sales up 245% to $22.3 billion, ahead of estimates. It guided next-quarter revenue to roughly $38.7 billion, including about $26 billion from AI chips, above the roughly $37.2 billion analysts expected. The board approved up to $20 billion in buybacks through 2027 and raised the quarterly dividend 11% to $0.72. Shares jumped about 8.7% after the report.",
+   "pts": [
+    "AI chip revenue $22.3B, up 245%",
+    "Q1 guide about $38.7B vs $37.2B expected",
+    "$20B buyback, dividend up 11%"
+   ],
+   "why": "Strong custom-chip demand shows AI spending is still growing, a supportive sign for NVDA and the tech-heavy part of VTI even amid the recent selloff."
   },
   {
    "id": "cpi-nov-preview",
@@ -1621,6 +1569,67 @@
     "Gasoline -8.6%; food +0.5%; shelter +0.4%"
    ],
    "why": "Inflation stuck near 3.7% keeps the Fed hiking, pressuring both bond funds and stock valuations."
+  },
+  {
+   "id": "adobe-fy27-guide-miss",
+   "h": "Adobe slides after hours as its fiscal 2027 sales forecast falls about $1B short",
+   "s": "StockAnalysis",
+   "u": "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/",
+   "ts": "2026-12-09T22:09:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "ADBE",
+    "IGV",
+    "VTI"
+   ],
+   "sum": "Adobe's fourth-quarter revenue rose 11% to $6.87 billion and adjusted earnings of $6.38 a share both edged past estimates. But its fiscal 2027 revenue outlook of $27.9 billion to $28.1 billion came in well below the roughly $29 billion analysts wanted, even as its profit guide was above consensus. Recurring revenue growth also missed the company's own target. Shares fell nearly 6% after hours in new CEO Anil Chakravarthy's first report, adding to a 2026 decline of more than 40%.",
+   "pts": [
+    "FY27 revenue guide $27.9B-$28.1B vs $29.05B expected",
+    "Q4 revenue $6.87B, up 11%",
+    "Stock down over 40% this year"
+   ],
+   "why": "Adobe's weak outlook feeds fears that AI is eroding traditional software businesses, a drag on growth funds like FACGX that own software names."
+  },
+  {
+   "id": "brazil-selic-hold-dec",
+   "h": "Brazil holds Selic rate at 13.75% at its last meeting of 2026",
+   "s": "The Rio Times",
+   "u": "https://www.riotimesonline.com/brazil-holds-selic-rate-13-75-december-2026/",
+   "ts": "2026-12-09T22:00:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "EWZ",
+    "VXUS"
+   ],
+   "sum": "Brazil's central bank kept its benchmark Selic rate at 13.75% for a second straight meeting, its final decision of the year. Policymakers stressed caution on inflation and gave no timetable for further cuts. November consumer inflation later came in at 4.82% over 12 months. High local rates keep borrowing costs steep heading into 2027.",
+   "pts": [
+    "Selic held at 13.75%",
+    "Second consecutive hold",
+    "No signal on timing of cuts"
+   ],
+   "why": "Brazil is a sizable emerging-market weight in VXUS, and its rate path affects the real and Brazilian stock returns."
+  },
+  {
+   "id": "exa-500m-series-d",
+   "h": "AI search startup Exa raises $500M at a $7B valuation, tripling in seven months",
+   "s": "Unite.AI",
+   "u": "https://www.unite.ai/exa-raises-500m-series-d-at-7b-valuation-to-move-beyond-web-search/",
+   "ts": "2026-12-09T19:29:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "GOOGL",
+    "MSFT"
+   ],
+   "sum": "Exa, which builds web search tools for AI agents, raised $500 million in a Series D led by Menlo Ventures at a $7 billion valuation. Its prior round valued it at about $2.2 billion. The company says annual recurring revenue topped $100 million and that it serves more than a million developers at 8,000 companies. It plans to expand beyond search into a broader information engine for AI agents.",
+   "pts": [
+    "$500M Series D led by Menlo Ventures",
+    "Valuation $7B, up from about $2.2B",
+    "ARR above $100M"
+   ],
+   "why": "Private AI valuations keep climbing even as public AI stocks wobble, a sign that funding for AI infrastructure demand, which supports NVDA, has not dried up."
   },
   {
    "id": "fed-dec9-2026",
