@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:37:50Z",
+ "updated": "2026-12-13T20:38:47Z",
  "items": [
   {
    "id": "btc-quantum-upgrade-back",
@@ -245,6 +245,26 @@
     "Big three banks 17-22% below peaks"
    ],
    "why": "The global selloff is spreading to Asian bank stocks held in international funds like VXUS."
+  },
+  {
+   "id": "eth-weak-staking-exits",
+   "h": "Ether struggles near $1,470 as about 1.4 million ETH queue to leave staking",
+   "s": "CryptoTicker",
+   "u": "https://cryptoticker.io/en/crypto-news/archiv/2026/12/",
+   "ts": "2026-12-13T01:17:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "ETH",
+    "BTC"
+   ],
+   "sum": "Ether's weekend bounce stalled around $1,467, lagging bitcoin's rebound. Roughly 1.4 million ETH is waiting to exit staking, a sign holders may be preparing to sell. Coinbase also plans to delist ten tokens in early January. The data point to fragile sentiment across crypto beyond bitcoin.",
+   "pts": [
+    "ETH rebound capped near $1,467",
+    "About 1.4M ETH in staking exit queue",
+    "Altcoin sentiment remains weak"
+   ],
+   "why": "Weak altcoin demand suggests crypto risk appetite is still fragile, a headwind for BTC holders too."
   },
   {
    "id": "ny-fed-bill-purchases",
@@ -526,6 +546,26 @@
    "why": "Repeated breaches at financial and travel firms raise compliance costs and reputational risk for European stocks in international funds."
   },
   {
+   "id": "btc-weekly-losing-streak",
+   "h": "Bitcoin heads for a record losing streak of weekly closes despite Saturday bounce",
+   "s": "CoinOtag",
+   "u": "https://en.coinotag.com/bitcoin-btc-ends-fed-hike-week-record-10th-red-candle",
+   "ts": "2026-12-12T09:22:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT"
+   ],
+   "sum": "Bitcoin has closed lower for nine straight weeks and is one red weekly candle away from a record tenth. Prices swung from under $41,000 to above $51,000 and back toward $47,000 during the Fed-hike week. Fears over quantum computing threats to cryptography sparked the early selling. Sunday's weekly close is being watched as a sentiment test.",
+   "pts": [
+    "Nine straight weekly losses so far",
+    "Week ranged roughly $41K to $51K",
+    "Sunday close decides record streak"
+   ],
+   "why": "A record losing streak underlines how hard BTC has been hit by tighter monetary policy and security fears."
+  },
+  {
    "id": "week-ahead-dec14",
    "h": "Week ahead: ECB, Bank of England and BOJ decisions, plus Oracle, Micron and US retail sales",
    "s": "MLQ.ai",
@@ -588,6 +628,26 @@
     "Supply-chain friction tied to its legal dispute with Apple"
    ],
    "why": "A slower hardware push from OpenAI eases a near-term threat to Apple's devices and shows how hard it is for AI firms to turn models into new consumer revenue."
+  },
+  {
+   "id": "btc-christmas-options-expiry",
+   "h": "About $9.5 billion in crypto options expire on Christmas Day",
+   "s": "CryptoTicker",
+   "u": "https://cryptoticker.io/en/crypto-news/archiv/2026/12/",
+   "ts": "2026-12-11T23:14:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "ETH"
+   ],
+   "sum": "A large batch of bitcoin and ether options worth roughly $9.5 billion is set to expire on December 25. Big expiries can pull prices toward key strike levels and boost volatility in thin holiday trading. The event comes as bitcoin sits far below its highs after a steep fourth-quarter slide. Traders are positioning for sharp swings into year-end.",
+   "pts": [
+    "$9.5B notional expires Dec. 25",
+    "Holiday liquidity is thin",
+    "Could amplify year-end volatility"
+   ],
+   "why": "Expect bigger BTC price swings into year-end, which matters for sizing or timing any crypto trades."
   },
   {
    "id": "huntington-breach-claim",
@@ -867,6 +927,26 @@
    "why": "Continued escalation in Ukraine keeps a risk premium on European energy and assets held in international funds like VXUS."
   },
   {
+   "id": "lisa-cook-hearing-dec14",
+   "h": "White House panel set to hold Monday hearing on removing Fed Governor Lisa Cook",
+   "s": "Briefs",
+   "u": "https://www.briefs.co/news/white-house-panel-moves-ahead-with-evidentiary-hearing-for-f/",
+   "ts": "2026-12-11T18:13:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "VTI"
+   ],
+   "sum": "A three-member White House committee plans to go ahead on December 14 with an evidentiary hearing on whether Fed Governor Lisa Cook made false mortgage statements that would justify her removal. The panel includes NEC Director Kevin Hassett. Cook's lawyers have called the process unfair and she has declined to appear unless evidence is shared. The case is a test of the Fed's independence from the White House.",
+   "pts": [
+    "Hearing scheduled for Monday, Dec. 14",
+    "Cook has declined to take part, citing fairness",
+    "Outcome bears on Fed independence"
+   ],
+   "why": "Any perceived erosion of Fed independence can push up long-term yields and inflation expectations, hurting bond funds."
+  },
+  {
    "id": "openai-gpt-6-3-astra",
    "h": "OpenAI launches GPT-6.3 Astra with native audio and video, raising AI rivalry",
    "s": "Kill The AI",
@@ -889,6 +969,26 @@
    "why": "Ongoing model launches sustain demand for Nvidia chips and cloud capacity at Amazon and Microsoft even as AI financing concerns grow."
   },
   {
+   "id": "ecb-hike-expected",
+   "h": "ECB seen lifting deposit rate to 2.75% Thursday, with one more hike possible in March",
+   "s": "MUFG Research",
+   "u": "https://www.mufgresearch.com/macro/european-macro-11-december-2026/",
+   "ts": "2026-12-11T17:21:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "VXUS",
+    "FACGX"
+   ],
+   "sum": "Economists broadly expect the European Central Bank to raise its deposit rate by a quarter point to 2.75% at its December 17 meeting, with markets pricing that move as near certain. MUFG expects staff to revise their 2027 inflation forecast up sharply to around 3% and still sees a final hike to 3% in March. Eurozone inflation eased to 3.7% in November, but remains well above target. The meeting is also among the last before Pablo Hernandez de Cos replaces Christine Lagarde in February.",
+   "pts": [
+    "Quarter-point hike to 2.75% widely expected Dec. 17",
+    "2027 inflation forecast seen raised toward 3%",
+    "Leadership handover to Hernandez de Cos in February"
+   ],
+   "why": "Higher euro-area rates weigh on European stocks and bonds held in VXUS and international funds, while a firmer euro can lift dollar returns on those holdings."
+  },
+  {
    "id": "europe-stocks-dec11",
    "h": "European stocks close down 0.6% and lose 2% on the week as energy sinks",
    "s": "Reuters via AOL",
@@ -908,25 +1008,6 @@
     "DAX -1.3%, FTSE 100 -0.8%"
    ],
    "why": "European weakness weighs on international funds like VXUS."
-  },
-  {
-   "id": "ecb-hike-expected",
-   "h": "ECB expected to raise rates a quarter point next week as Fed hawkishness spreads",
-   "s": "Reuters via AOL",
-   "u": "https://www.aol.com/articles/european-shares-head-weekly-loss-083043000.html",
-   "ts": "2026-12-11T17:21:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "VXUS",
-    "FEZ"
-   ],
-   "sum": "Markets expect the European Central Bank to lift rates by 25 basis points at its meeting next week. The expectation adds to a global tightening trend after the Fed's hike this week. Higher rates in Europe were among the factors behind this week's 2% drop in European shares.",
-   "pts": [
-    "ECB seen hiking 25 basis points next week",
-    "Follows the Fed's Dec. 9 hike"
-   ],
-   "why": "A European hike would affect international funds like VXUS and global bond returns."
   },
   {
    "id": "iran-seizes-us-drone",
@@ -970,6 +1051,26 @@
    "why": "Losing the bid is a setback for Amazon's Prime Video sports strategy, while Netflix's spending shows the rising cost of live sports for streamers."
   },
   {
+   "id": "nike-earnings-preview",
+   "h": "Nike reports Thursday with Wall Street bracing for EPS of about $0.36, down a third",
+   "s": "Finviz (Earnings Whispers)",
+   "u": "https://finviz.com/news/432799/nikes-first-quarter-under-its-reset-guidance-tests-whether-the-floor-holds",
+   "ts": "2026-12-11T16:10:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "NKE",
+    "VTI"
+   ],
+   "sum": "Nike posts fiscal second-quarter results after the close on December 17, the first report since it reset full-year guidance. Analysts expect earnings near $0.36 a share on about $11.1 billion in revenue, both well below a year ago. Greater China sales dropped sharply last quarter even as gross margin improved. The stock sits near $34, so investors want evidence the downturn is bottoming.",
+   "pts": [
+    "Consensus EPS about $0.36, revenue near $11.1B",
+    "Full-year guide calls for revenue decline",
+    "Greater China weakness is the key watch item"
+   ],
+   "why": "Nike is a bellwether for global consumer spending, a read-through for retail and consumer holdings in broad funds."
+  },
+  {
    "id": "nscale-anthropic-pause",
    "h": "Nscale pauses Anthropic's West Virginia data center while it lines up financing",
    "s": "Taipei Times (Bloomberg)",
@@ -990,6 +1091,45 @@
     "Nebius and Corning fell on the news"
    ],
    "why": "Funding stress at AI data-center builders is a direct risk to Nvidia's demand outlook and to the AI trade that drives VTI."
+  },
+  {
+   "id": "gold-weekly-hawkish-fed",
+   "h": "Gold slips back toward $3,700 as hawkish Fed projections cap rallies",
+   "s": "FXStreet",
+   "u": "https://www.fxstreet.com/analysis/gold-weekly-forecast-hawkish-fed-outlook-caps-precious-metals-upside-202612111505",
+   "ts": "2026-12-11T15:05:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD"
+   ],
+   "sum": "Gold briefly topped $3,800 for a three-week high before sliding nearly 4% on Thursday and settling around $3,700. The Fed's quarter-point hike to 4.00-4.25% came with projections showing further increases in 2027, with the median end-2027 rate raised to 4.6%. Higher expected real yields make non-yielding bullion less attractive. Analysts flag $3,500 as key support and the 50-day average near $3,920 as resistance.",
+   "pts": [
+    "Fed dot plot now shows more hikes in 2027",
+    "Gold fell about 4% Thursday after a $3,800 peak",
+    "Support cited near $3,500"
+   ],
+   "why": "A hawkish Fed that pressures gold also points to tighter conditions for stocks and bonds across a diversified portfolio."
+  },
+  {
+   "id": "latent-labs-abbvie",
+   "h": "Latent Labs unveils protein-design model and signs AbbVie partnership",
+   "s": "AI Weekly",
+   "u": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+   "ts": "2026-12-11T15:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "ABBV",
+    "PRHCX"
+   ],
+   "sum": "AI drug-discovery startup Latent Labs introduced a new protein design model that it says hit all of its test targets on the first attempt. The company also announced a multi-program collaboration with AbbVie. Founded by a former DeepMind scientist, it has raised about $75 million. The deal adds to big pharma's growing use of AI in early research.",
+   "pts": [
+    "New model reportedly hit all 24 targets",
+    "Multi-program deal with AbbVie",
+    "AI adoption spreading in drug discovery"
+   ],
+   "why": "AI tools that speed drug discovery could lift long-term productivity for pharma names held in health funds like PRHCX."
   },
   {
    "id": "boe-dec17-hike-or-hold",
@@ -1256,6 +1396,165 @@
     "SEC probe and possible export fines still pending"
    ],
    "why": "A leasing model could change how Nvidia books revenue abroad, and regulatory risk is now a live factor for NVDA holders."
+  },
+  {
+   "id": "coinbase-delists-ten-tokens",
+   "h": "Coinbase to delist ten tokens in early January",
+   "s": "CryptoTicker",
+   "u": "https://cryptoticker.io/en/crypto-news/archiv/2026/12/",
+   "ts": "2026-12-10T23:15:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "COIN"
+   ],
+   "sum": "Coinbase said it will remove trading support for ten smaller tokens on January 4 and January 7. Delistings usually hit the affected coins' prices and liquidity. The move comes amid falling crypto trading volumes industrywide. It reflects exchanges trimming thinly traded assets during the downturn.",
+   "pts": [
+    "Ten tokens delisted Jan. 4 and 7",
+    "Part of wider exchange cleanups",
+    "Crypto volumes have dropped sharply"
+   ],
+   "why": "A minor item, but shrinking listings and volumes point to a weaker crypto trading environment."
+  },
+  {
+   "id": "us-china-truce-extension",
+   "h": "Trump says he will extend the US-China trade truce before it expires in January",
+   "s": "Gray DC / WRDW",
+   "u": "https://www.wrdw.com/2026/12/10/trump-says-he-will-extend-us-china-trade-truce/?outputType=amp",
+   "ts": "2026-12-10T22:23:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "NVDA",
+    "AMZN",
+    "VXUS",
+    "FXI"
+   ],
+   "sum": "President Trump said the trade truce with China, due to lapse in January, will be extended, and predicted Beijing will buy more US soybeans. The truce was last rolled over for six months in August. The comment comes ahead of his fourth meeting this year with Xi Jinping on the sidelines of the Miami G20, where China has confirmed Xi will attend. Trump had recently floated 20% tariffs on Chinese goods over subsidies, so an extension lowers near-term escalation risk.",
+   "pts": [
+    "Truce set to expire around Jan. 10, 2027",
+    "Trump-Xi meeting expected at Miami G20",
+    "Recent threats of 20% tariffs remain in background"
+   ],
+   "why": "Avoiding a renewed tariff fight supports chipmakers like NVDA, retailers like AMZN and emerging-market stocks in VXUS."
+  },
+  {
+   "id": "house-ndaa-chip-bills-stall",
+   "h": "House rejects NDAA debate rule, stalling China chip-export bills",
+   "s": "AI Weekly",
+   "u": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+   "ts": "2026-12-10T22:00:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AMD",
+    "SOXX"
+   ],
+   "sum": "The House voted down the rule needed to debate the annual defense bill, with more than a dozen Republicans joining Democrats. The setback holds up several measures riding on the bill, including the Chip Security Act and other proposals to tighten AI chip exports to China. Lawmakers will need to regroup before year-end. The delay comes as Commerce Secretary Lutnick prepares to testify on export controls.",
+   "pts": [
+    "NDAA rule failed with GOP defections",
+    "Chip Security Act and related bills delayed",
+    "Export-control debate continues next week"
+   ],
+   "why": "Fewer new export curbs in the near term is mildly positive for NVDA's China-related sales outlook."
+  },
+  {
+   "id": "yield-curve-flattest-2yrs",
+   "h": "2-year/10-year Treasury spread shrinks to its tightest in two years after Fed hike",
+   "s": "Khaleej Times (Reuters)",
+   "u": "https://www.khaleejtimes.com/business/investors-brace-for-growth-risks-as-fed-signals-more-rate-hikes",
+   "ts": "2026-12-10T20:39:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "TLT",
+    "BND",
+    "VTI"
+   ],
+   "sum": "The gap between 2-year and 10-year Treasury yields narrowed to about 13 basis points, the smallest in two years, as investors priced more tightening after the Fed's hike. Chair Kevin Warsh signaled more action may be needed with inflation still too high. Strategists say financial conditions have tightened since October by the equivalent of well over a full point of rate hikes. A flattening curve is often read as a warning sign for future growth.",
+   "pts": [
+    "2s10s spread near 13 bp, a two-year low",
+    "Warsh says inflation still too high",
+    "Tighter conditions raise growth worries"
+   ],
+   "why": "A flattening curve hints at slower growth ahead, which matters for stock fund earnings and favors shorter-duration bond holdings."
+  },
+  {
+   "id": "time-poy-amodei",
+   "h": "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year",
+   "s": "AI Weekly",
+   "u": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+   "ts": "2026-12-10T20:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "AMZN",
+    "GOOGL"
+   ],
+   "sum": "Time magazine selected Anthropic chief executive Dario Amodei as its Person of the Year for 2026. The pick follows Anthropic's November listing, which valued the AI lab at roughly $1.5 trillion. Amodei and his co-founders have pledged to give away most of their equity. The honor underscores how central AI developers have become to markets and policy this year.",
+   "pts": [
+    "Recognition follows Anthropic's November IPO",
+    "Founders pledged to donate most of their stakes",
+    "Highlights AI's outsized market role"
+   ],
+   "why": "Anthropic is closely tied to AMZN as a major investor and cloud partner, so its profile affects sentiment around Amazon's AI story."
+  },
+  {
+   "id": "black-forest-mimic-robotics",
+   "h": "Black Forest Labs buys mimic robotics in nine-figure deal, starts robotics unit",
+   "s": "AI Weekly",
+   "u": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+   "ts": "2026-12-10T19:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [],
+   "sum": "German image-AI startup Black Forest Labs agreed to acquire Zurich-based mimic robotics for a sum reported in the hundreds of millions. More than 60 staff will join a new robotics division. The deal reflects a broader push by AI model makers into physical robotics. Private AI dealmaking remains active despite the recent selloff in AI stocks.",
+   "pts": [
+    "Deal valued in the nine figures",
+    "New robotics division with 60+ staff",
+    "AI labs expanding into robotics"
+   ],
+   "why": "Ongoing private AI deals signal continued investment appetite, a support for AI hardware suppliers like NVDA."
+  },
+  {
+   "id": "google-gemini-transcribe",
+   "h": "Google launches Gemini Transcribe speech models covering 93 languages",
+   "s": "AI Weekly",
+   "u": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+   "ts": "2026-12-10T18:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "GOOGL"
+   ],
+   "sum": "Google released two speech-to-text models, one for batch jobs and one for live streaming, under the Gemini Transcribe name. They support 93 languages, long recordings of up to eight hours and custom vocabulary lists. The launch deepens competition in enterprise voice AI. It adds to a busy stretch of AI product releases from the big labs.",
+   "pts": [
+    "Batch and live versions released",
+    "93 languages, recordings up to 8 hours",
+    "Targets enterprise transcription market"
+   ],
+   "why": "Shows big tech keeps shipping AI products, supporting the AI spending story behind tech-heavy funds like VTI and FACGX."
+  },
+  {
+   "id": "us-week-ppi-retail-witching",
+   "h": "Busy US week: PPI Tuesday, retail sales Wednesday, triple witching Friday",
+   "s": "Finviz (Schaeffer's)",
+   "u": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026",
+   "ts": "2026-12-10T17:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "VTI",
+    "SPY"
+   ],
+   "sum": "The coming week packs in producer prices on Tuesday, then retail sales, industrial production and flash PMIs on Wednesday. Housing starts, the Philadelphia Fed survey and jobless claims follow Thursday, and Friday brings the year's final triple-witching options expiration. Earnings include Micron, Nike, Lennar, General Mills, Darden and Cintas. With the Fed now hiking, any upside inflation surprise could add to January hike bets.",
+   "pts": [
+    "PPI Dec. 15, retail sales Dec. 16",
+    "Final triple witching of 2026 on Dec. 18",
+    "Micron, Nike, Lennar among earnings"
+   ],
+   "why": "Fresh inflation and spending data will steer January Fed hike odds, which drive both bond fund prices and stock valuations."
   }
  ]
 }
