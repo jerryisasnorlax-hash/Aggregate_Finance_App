@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-12T23:38:48Z",
+ "updated": "2026-12-13T02:37:19Z",
  "items": [
+  {
+   "id": "ai-credit-spreads-dec12",
+   "h": "AI credit stress builds: hyperscaler bond spreads widen and junk-bond ETF hits 20-month low",
+   "s": "TLDR Daily News",
+   "u": "https://tldrdailynews.com/news/business/business/fed-hike-triggers-ai-debt-selloff-and-record-stock-drops-dnjvjlcwvr",
+   "ts": "2026-12-12T19:26:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "AMZN",
+    "META",
+    "ORCL",
+    "NVDA",
+    "HYG"
+   ],
+   "sum": "The Fed's latest hike and fresh doubts about AI project financing are spilling into credit markets. Spreads on bonds issued by AI-heavy tech firms such as Amazon, Meta and Oracle have widened, and Nvidia's 2036 notes have weakened by about 20 basis points this month. A widely held high-yield corporate bond ETF fell to its lowest price since April 2025. The pause of Nscale's large West Virginia data center while it hunts for funding added to worries about how the AI buildout gets paid for.",
+   "pts": [
+    "Hyperscaler bond spreads widening",
+    "High-yield bond ETF at lowest since April 2025",
+    "Fed officials signal more quarter-point hikes into 2027"
+   ],
+   "why": "Wider credit spreads raise borrowing costs for AI spenders like Amazon and can weigh on bond funds and growth stocks in VTI."
+  },
   {
    "id": "btc-rebound-dec12",
    "h": "Bitcoin jumps about 5% to near $48,100 on Saturday, clawing back part of its December slide",
@@ -1614,44 +1637,6 @@
     "Race with Anthropic intensifies"
    ],
    "why": "The pace of frontier-model releases shapes AI spending expectations that underpin NVDA, AMZN and big tech valuations."
-  },
-  {
-   "id": "nvda-doj-subpoena",
-   "h": "Nvidia's filing reveals a DOJ grand jury subpoena tied to Megaspeed",
-   "s": "investingLive",
-   "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/",
-   "ts": "2026-12-10T00:30:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA"
-   ],
-   "sum": "Nvidia's long-delayed quarterly report disclosed a previously unreported Justice Department grand jury subpoena connected to Megaspeed, a firm that has faced questions over possible diversion of AI chips. The disclosure landed alongside warnings about funding strains at smaller cloud customers. It adds legal uncertainty at a time when Nvidia shares have already been hit by reporting-control problems and export scrutiny.",
-   "pts": [
-    "Grand jury subpoena disclosed in 10-Q",
-    "Linked to chip-diversion concerns",
-    "Adds to Nvidia's regulatory overhang"
-   ],
-   "why": "Legal and export-control risk is a fresh headwind for NVDA, a top weight in VTI and growth funds."
-  },
-  {
-   "id": "tesla-eu-fsd-vote",
-   "h": "EU set to vote Dec. 15 on letting Tesla's supervised self-driving run across the bloc",
-   "s": "Tesla North",
-   "u": "https://teslanorth.com/2026/12/09/tesla-fsd-eu-vote-december-15-croatia/",
-   "ts": "2026-12-09T15:15:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "TSLA"
-   ],
-   "sum": "A European Union technical committee has set aside time on Tuesday, Dec. 15, to consider extending a Dutch approval of Tesla's supervised driver-assistance software to the whole bloc. The meeting had been pushed back from Dec. 1. Germany's transport minister said he sees a good chance of agreement soon, though the draft agenda does not guarantee a vote takes place. Approval would open a large new market for Tesla's software after a rough week for the stock.",
-   "pts": [
-    "Vote would make the Dutch RDW approval EU-wide",
-    "Meeting moved from Dec. 1 to Dec. 15",
-    "Germany signals openness to a deal"
-   ],
-   "why": "Tesla is a big weight in VTI and growth funds, so a regulatory win or delay can move the broader tech complex."
   }
  ]
 }
