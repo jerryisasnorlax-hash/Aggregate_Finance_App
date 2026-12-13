@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:41:02Z",
+ "updated": "2026-12-13T17:37:50Z",
  "items": [
   {
    "id": "btc-quantum-upgrade-back",
@@ -784,6 +784,27 @@
    "why": "A partial bounce after Thursday's near-3% drop keeps broad funds like VTI just shy of correction territory heading into next week."
   },
   {
+   "id": "anthropic-russell-entry",
+   "h": "Anthropic enters Russell 1000 after Friday close; Nasdaq-100 entry follows Dec. 21",
+   "s": "FourWeekMBA",
+   "u": "https://fourweekmba.com/ai-russell-adds-anthropic-tonight-counting-7-4-of-its-shares/",
+   "ts": "2026-12-11T21:00:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "ANT",
+    "VTI",
+    "QQQ"
+   ],
+   "sum": "FTSE Russell fast-tracked newly listed Anthropic into the Russell 1000 and Top 200 after Friday's close, counting about 980 million shares, roughly 7.4% of the total, as investable. At Thursday's price that float was worth around $114 billion against a market value near $1.5 trillion. Stephens estimated the rebalance at about $88 billion of trading, and the stock rose about 4% Friday ahead of Monday's analyst initiations from its IPO banks. Nasdaq-100 inclusion is slated for Dec. 21, though five state treasurers had asked index providers to slow down.",
+   "pts": [
+    "Russell 1000 entry after Dec. 11 close",
+    "About 7.4% of shares counted as float",
+    "Nasdaq-100 add due Dec. 21; analyst coverage starts Monday"
+   ],
+   "why": "Index funds like VTI now hold Anthropic, and a second forced-buying wave hits Nasdaq-100 trackers next week, which can pull money from other megacap tech names such as NVDA and AMZN."
+  },
+  {
    "id": "oil-falls-dec11",
    "h": "Oil plunges about 6%: WTI settles near $77, Brent near $85, lowest since August",
    "s": "TheStreet Pro",
@@ -969,6 +990,27 @@
     "Nebius and Corning fell on the news"
    ],
    "why": "Funding stress at AI data-center builders is a direct risk to Nvidia's demand outlook and to the AI trade that drives VTI."
+  },
+  {
+   "id": "boe-dec17-hike-or-hold",
+   "h": "Bank of England decision Thursday is a coin flip between a hold at 4% and another hike",
+   "s": "FXStreet (Danske Bank)",
+   "u": "https://www.fxstreet.com/analysis/bank-of-england-a-pause-before-further-tightening-202612111430",
+   "ts": "2026-12-11T14:30:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "EWU",
+    "GBPUSD",
+    "VXUS"
+   ],
+   "sum": "Danske Bank expects the BoE to keep Bank Rate at 4.00% on Dec. 17 after November's first hike in over three years, but flags a clear risk of a second increase. UK inflation rose to 3.6% in October and the central bank sees it nearing 5% by mid-2027, mostly because of energy. A Reuters poll found economists almost evenly split, while markets price a high chance of a move. Danske's base case is hikes in February and later in the first half of 2027, taking rates to 4.50%.",
+   "pts": [
+    "Economists split roughly 30-26 between hold and hike",
+    "UK CPI 3.6% and seen near 5% by mid-2027",
+    "Danske sees Bank Rate at 4.50% by mid-2027"
+   ],
+   "why": "A surprise BoE hike would add to the global tightening wave hitting bond funds and could move the pound and UK stocks inside VXUS."
   },
   {
    "id": "texas-grid-ai-delay",
@@ -1157,6 +1199,27 @@
    "why": "A slower model cadence at a major AI developer could ripple into cloud and chip spending plans at AMZN and NVDA."
   },
   {
+   "id": "boj-tankan-goldman-hike",
+   "h": "BOJ Tankan lands tonight as Goldman sees a hike to 1.5% this week and 2% by mid-2027",
+   "s": "investingLive",
+   "u": "https://investinglive.com/central-banks/goldman-sees-boj-hiking-to-1-5-next-week-with-2-more-moves-possible-by-june-2027/",
+   "ts": "2026-12-11T03:53:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "EWJ",
+    "USDJPY",
+    "VXUS"
+   ],
+   "sum": "Goldman Sachs expects the Bank of Japan to lift its policy rate a quarter point to 1.5% at its Dec. 17-18 meeting, with further moves in March and June 2027 that could bring it to 2%. The yen sits near 161.6 per dollar, close to its weakest since late July, and Tokyo has said a too-weak currency is unwelcome. The BOJ's quarterly Tankan business survey is due Sunday evening US time and will be read as a final check on the hike. A private Reuters survey had already shown factory sentiment slipping from a five-year high.",
+   "pts": [
+    "Goldman: 25bp hike to 1.5% this week",
+    "Tankan out ~23:50 UTC Sunday",
+    "Yen near 161.6 per dollar"
+   ],
+   "why": "Higher Japanese rates can firm the yen and pull global bond yields up, affecting Japanese stocks in VXUS and the carry trades that feed risk assets like BTC."
+  },
+  {
    "id": "house-iran-war-powers",
    "h": "House votes 213-208 to curb the Iran military campaign without approval",
    "s": "investingLive",
@@ -1193,48 +1256,6 @@
     "SEC probe and possible export fines still pending"
    ],
    "why": "A leasing model could change how Nvidia books revenue abroad, and regulatory risk is now a live factor for NVDA holders."
-  },
-  {
-   "id": "lisa-cook-inquiry-dec14",
-   "h": "White House inquiry panel on Fed Governor Lisa Cook meets Monday",
-   "s": "Finviz (Schaeffer's)",
-   "u": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026",
-   "ts": "2026-12-10T17:00:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "VTI"
-   ],
-   "sum": "A White House committee set up to investigate Fed Governor Lisa Cook is scheduled to meet on Monday, Dec. 14, part of the administration's long-running effort to remove her. The meeting kicks off a busy week that also brings PPI, retail sales, industrial production and flash PMI data. Friday's quarterly triple-witching options expiration closes out the week.",
-   "pts": [
-    "Cook inquiry meeting set for Dec. 14",
-    "PPI Tuesday; retail sales and PMIs Wednesday",
-    "Triple witching on Friday, Dec. 18"
-   ],
-   "why": "Pressure on Fed independence can push up long-term yields, which weighs on bond funds and stock valuations."
-  },
-  {
-   "id": "us-china-truce-extend",
-   "h": "Trump says the US will extend its China trade truce that was due to expire Jan. 10",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
-   "ts": "2026-12-10T16:39:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "FXI",
-    "SOYB",
-    "NVDA",
-    "VXUS"
-   ],
-   "sum": "President Trump said Washington will prolong the trade agreement with Beijing that was set to lapse on Jan. 10, without saying for how long. He said China would step up purchases of soybeans and other goods. The truce, first struck in Busan, lowered US tariffs on Chinese goods in exchange for looser rare-earth export limits. The extension comes even as the administration has proposed fresh tariffs on China and other partners.",
-   "pts": [
-    "Truce had been set to expire Jan. 10",
-    "No length given for the extension",
-    "China expected to buy more US farm goods"
-   ],
-   "why": "Keeping the truce in place lowers the risk of a sudden tariff shock that could hit global supply chains and stock funds like VTI and VXUS."
   }
  ]
 }
