@@ -1,6 +1,193 @@
 {
- "updated": "2026-12-13T20:38:47Z",
+ "updated": "2026-12-13T23:39:46Z",
  "items": [
+  {
+   "id": "vietnam-trade-deal-g20",
+   "h": "Trump set to sign Vietnam trade deal at G20, with an India deal also seen as possible",
+   "s": "GMA News / AFP",
+   "u": "https://www.gmanetwork.com/news/topstories/world/1012542/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom/story/",
+   "ts": "2026-12-13T23:13:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VNM",
+    "INDA",
+    "VXUS"
+   ],
+   "sum": "Trump is expected to sign a trade agreement with Vietnam during the G20 in Miami, and US officials see a good chance of reaching a deal with India too. No agreements with Mexico or Canada are expected. Vietnam is a major supplier of US imports and a key alternative manufacturing base to China.",
+   "pts": [
+    "Vietnam deal signing expected at the summit",
+    "India deal described as likely",
+    "No Mexico or Canada deals expected"
+   ],
+   "why": "Trade deals with Asian supply hubs could ease tariff costs for US retailers like Amazon and support emerging-market stocks in VXUS."
+  },
+  {
+   "id": "futures-open-dec13",
+   "h": "Stock futures rise Sunday night after a second straight weekly loss on Wall Street",
+   "s": "CNBC via MLQ",
+   "u": "https://mlq.ai/news/us-stock-futures-rise-after-wall-streets-second-straight-weekly-loss/",
+   "ts": "2026-12-13T23:06:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "QQQ",
+    "DIA",
+    "NVDA",
+    "GOOGL"
+   ],
+   "sum": "US index futures opened higher Sunday evening, with S&P 500 futures up about half a percent and Dow futures up roughly 150 points. The bounce follows a week in which the S&P 500 lost 3.2% and the Dow 3.5%, their second weekly decline in a row. Nvidia slid more than 8% last week and Alphabet about 5.6% as worries grew over how the AI build-out will be financed. Stubborn inflation and Fed projections of two more hikes next year also weighed.",
+   "pts": [
+    "S&P 500 futures +0.5%, Dow futures +0.3%",
+    "Nvidia fell over 8% last week",
+    "Oracle reports Monday, PPI Tuesday"
+   ],
+   "why": "An early bid is a modest relief signal for VTI and NVDA after a bruising week, but Oracle results and PPI will decide whether it holds."
+  },
+  {
+   "id": "xi-departs-g20-miami",
+   "h": "Xi and other leaders land in Miami for G20; US downplays odds of a Trump-Xi breakthrough",
+   "s": "Anadolu Agency",
+   "u": "https://www.anews.com.tr/world/2026/12/13/world-leaders-arrive-in-miami-for-21st-g20-summit-in-us",
+   "ts": "2026-12-13T22:00:00Z",
+   "imp": "h",
+   "cat": "World",
+   "rel": [
+    "FXI",
+    "VXUS",
+    "NVDA",
+    "AMZN"
+   ],
+   "sum": "Chinese President Xi Jinping arrived in Florida on Sunday along with leaders including Modi, Carney, von der Leyen, Albanese and Sheinbaum for the G20 summit at Trump National Doral on Monday and Tuesday. US officials said they expect no announcements from a small Trump-Xi dinner on Tuesday. The US-China tariff truce runs out on January 10, and markets are watching for any signal of an extension.",
+   "pts": [
+    "Summit runs Dec 14-15 at Doral",
+    "US officials expect no Trump-Xi announcements",
+    "Tariff truce expires Jan 10"
+   ],
+   "why": "Any hint on extending the US-China truce matters for chip makers like NVDA, Amazon's supply chain and international holdings in VXUS."
+  },
+  {
+   "id": "putin-zoom-g20",
+   "h": "Putin to join Miami G20 by video as Lavrov attends; South Africa left out",
+   "s": "GMA News / AFP",
+   "u": "https://www.gmanetwork.com/news/topstories/world/1012542/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom/story/",
+   "ts": "2026-12-13T21:00:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "VXUS"
+   ],
+   "sum": "Russian President Vladimir Putin will take part in the G20 remotely, with Foreign Minister Sergei Lavrov arriving in Miami in person on Sunday. South Africa was excluded from this year's summit and Ukraine's president was not invited. Severe storms in South Florida could also disrupt the schedule.",
+   "pts": [
+    "Putin joins via video link",
+    "South Africa excluded, Zelensky not invited"
+   ],
+   "why": "Russia's participation adds a geopolitical wildcard to a summit that markets mainly watch for trade and energy signals."
+  },
+  {
+   "id": "hormuz-five-tankers-mines",
+   "h": "Iran's Guards say five tankers hit mines in Hormuz in a day; US Central Command denies it",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
+   "ts": "2026-12-13T20:00:00Z",
+   "imp": "h",
+   "cat": "World",
+   "rel": [
+    "CL=F",
+    "BZ=F",
+    "XLE",
+    "USO"
+   ],
+   "sum": "Iran's Revolutionary Guards claimed on Sunday that five tankers struck naval mines in the Strait of Hormuz over the previous 24 hours, up from three they cited earlier in the day. US Central Command rejected the claim. The reports land just after oil fell about 6% on Friday to four-month lows on hopes of de-escalation. Any confirmed damage to shipping in the strait could quickly reverse that slide when energy markets reopen.",
+   "pts": [
+    "IRGC claim of five mine strikes disputed by CENTCOM",
+    "Oil had just dropped to four-month lows Friday",
+    "Risk of a sharp oil rebound at Sunday/Monday open"
+   ],
+   "why": "A renewed oil spike would feed inflation fears, pressure bond funds and complicate the Fed outlook already weighing on stocks."
+  },
+  {
+   "id": "eisenkot-israel-pm",
+   "h": "Israel's new prime minister Eisenkot expected to meet Trump next week",
+   "s": "Khaleej Times",
+   "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-13-2026",
+   "ts": "2026-12-13T16:00:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "EIS"
+   ],
+   "sum": "Gadi Eisenkot, newly installed as Israel's prime minister, is expected to meet President Trump next week, according to an official. EU Commission President von der Leyen congratulated him, while rival rallies for and against the new government drew thousands in Tel Aviv.",
+   "pts": [
+    "Trump meeting expected next week",
+    "Rival rallies in Tel Aviv"
+   ],
+   "why": "A change in Israeli leadership could shift the course of the Iran conflict that is driving oil volatility."
+  },
+  {
+   "id": "btc-streak-snap-watch",
+   "h": "Bitcoin near $48,200 heads into weekly close above its open, poised to end a 9-week losing run",
+   "s": "FinancialMarkets.com",
+   "u": "https://www.financialmarkets.com/article/bitcoin-heads-into-sundays-close-above-its-weekly-open-with-a-nine-week-losing-s",
+   "ts": "2026-12-13T15:39:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT",
+    "COIN",
+    "MSTR"
+   ],
+   "sum": "Bitcoin traded around $48,200 on Sunday, roughly 4% above this week's open near $46,400, putting it on track to snap a nine-week streak of weekly losses. US spot bitcoin ETFs took in about $571 million last week, ending six weeks of outflows. The coin is still down about 20% in December and sits far below its 50-day and 200-day averages, and roughly $10 billion of Deribit options expire on Christmas Day.",
+   "pts": [
+    "About 4% above the weekly open",
+    "Spot ETFs saw ~$571M inflows last week",
+    "Still ~20% lower in December"
+   ],
+   "why": "A first weekly gain in over two months would hint the BTC selloff is stabilizing, though the trend remains firmly down."
+  },
+  {
+   "id": "strategy-btc-underwater",
+   "h": "Strategy's 853,000 bitcoin now worth about $41B, roughly 36% below what it paid",
+   "s": "FinancialMarkets.com",
+   "u": "https://www.financialmarkets.com/article/bitcoin-heads-into-sundays-close-above-its-weekly-open-with-a-nine-week-losing-s",
+   "ts": "2026-12-13T15:30:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "MSTR",
+    "BTC"
+   ],
+   "sum": "Strategy, the largest corporate bitcoin holder, owns about 853,000 coins acquired for roughly $64.3 billion. At current prices that stake is worth around $41.1 billion, leaving it about 36% under water. The shares closed Friday near $60.",
+   "pts": [
+    "Cost basis about $64.3B",
+    "Market value near $41.1B",
+    "MSTR around $60"
+   ],
+   "why": "Deep losses at the biggest corporate holder raise the risk of forced selling narratives that can weigh on BTC sentiment."
+  },
+  {
+   "id": "houthi-saudi-pipeline-attacks",
+   "h": "Houthis claim strikes on Riyadh, Jeddah and a key Saudi pipeline; Saudi prince skips G20",
+   "s": "Khaleej Times",
+   "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-13-2026",
+   "ts": "2026-12-13T14:00:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "BZ=F",
+    "CL=F",
+    "XLE"
+   ],
+   "sum": "Yemen's Houthis said they launched attacks on Riyadh, Jeddah and an important Saudi oil pipeline, and the Saudi-led coalition reported intercepting a drone over the capital. Drone activity disrupted some Saudi flights. Crown Prince Mohammed bin Salman cancelled his G20 trip and sent the defense minister, who is expected to urge Trump to calm tensions with Iran.",
+   "pts": [
+    "Saudi pipeline among claimed targets",
+    "Drone intercepted over Riyadh; flights disrupted",
+    "Saudi defense minister to press Trump on de-escalation"
+   ],
+   "why": "Threats to Saudi export routes add to Gulf supply risk, which can lift oil and inflation expectations that hurt bonds and broad equities."
+  },
   {
    "id": "btc-quantum-upgrade-back",
    "h": "Adam Back backs quantum-resistant Bitcoin upgrade as $30B of coins move from exposed addresses",
@@ -21,6 +208,61 @@
     "Developers aim for initial proposals by end of January"
    ],
    "why": "A credible security upgrade path could ease the quantum fears that helped drive bitcoin to 2024 lows this month."
+  },
+  {
+   "id": "iran-energy-shortage",
+   "h": "Iran shuts schools and offices and cuts gas to Tehran malls as energy shortage deepens",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
+   "ts": "2026-12-13T12:00:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "CL=F",
+    "NG=F"
+   ],
+   "sum": "Iran is closing schools and government offices and has cut natural gas to major Tehran shopping centers as winter fuel shortages bite. A Tehran official blamed US pressure for the gas squeeze. The strain adds to domestic pressure on Iran's leadership during the conflict.",
+   "pts": [
+    "Schools and offices closed",
+    "Gas supply cut to big Tehran malls"
+   ],
+   "why": "Economic stress inside Iran is a factor in whether Gulf tensions, and oil risk premiums, ease or escalate."
+  },
+  {
+   "id": "microsoft-ai-law-proposal",
+   "h": "Microsoft's Brad Smith urges Congress to pass AI safety law in the first half of 2027",
+   "s": "AIBriefs",
+   "u": "https://aibriefs.news/briefing/2026-12-13",
+   "ts": "2026-12-13T11:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "MSFT"
+   ],
+   "sum": "Microsoft President Brad Smith proposed that Congress enact federal AI safety legislation by mid-2027, including government testing of advanced models before release. The push comes as states such as California advance their own AI rules.",
+   "pts": [
+    "Calls for pre-release government evaluations",
+    "Target of first half 2027"
+   ],
+   "why": "A federal framework could shape compliance costs and product timelines across the big tech names in VTI."
+  },
+  {
+   "id": "google-nano-banana-3",
+   "h": "Google releases Nano Banana 3 image model with layer editing and 8K upscaling",
+   "s": "AIBriefs",
+   "u": "https://aibriefs.news/briefing/2026-12-13",
+   "ts": "2026-12-13T10:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "GOOGL"
+   ],
+   "sum": "Google launched a new version of its Nano Banana image-generation model that adds layer-based editing and upscaling to 8K. It is priced at a few cents per thousand images, keeping pressure on rival image tools.",
+   "pts": [
+    "Adds layer editing and 8K upscaling",
+    "Aggressive low pricing"
+   ],
+   "why": "Cheaper, stronger AI tools intensify competition among the big platforms held in broad US stock funds."
   },
   {
    "id": "oracle-earnings-dec14",
@@ -68,23 +310,61 @@
    "why": "Micron is a read-through on AI hardware spending that drives NVDA and much of the tech weight in VTI."
   },
   {
-   "id": "tether-7b-frozen",
-   "h": "Tether says it has frozen more than $7 billion of USDT tied to illicit activity",
-   "s": "crypto.news",
-   "u": "https://crypto.news/tether-7-billion-usdt-frozen-illicit-activity",
-   "ts": "2026-12-13T09:11:00Z",
+   "id": "alibaba-qwen4-open",
+   "h": "Alibaba releases open-source Qwen4 model under a permissive license",
+   "s": "AIBriefs",
+   "u": "https://aibriefs.news/briefing/2026-12-13",
+   "ts": "2026-12-13T09:00:00Z",
    "imp": "l",
-   "cat": "Crypto",
+   "cat": "Tech",
    "rel": [
-    "BTC"
+    "BABA",
+    "NVDA"
    ],
-   "sum": "Stablecoin issuer Tether said its cumulative freezes of USDT linked to crime now exceed $7 billion, a running total rather than a single new action. The company cited quick freezes after October's Binance hack and roughly $550 million of Iran-linked tokens frozen this year. Critics point to a lawsuit over frozen funds and steep recovery fees for some victims.",
+   "sum": "Alibaba published a mid-sized mixture-of-experts Qwen4 model under the Apache 2.0 license, with immediate support in popular open-source tooling. Chinese open models continue to narrow the gap with US systems at low cost.",
    "pts": [
-    "Over $7B frozen in total, not in one action",
-    "About $550M Iran-linked USDT frozen in 2026",
-    "Faces a lawsuit over frozen funds"
+    "Apache 2.0 open license",
+    "Day-one support in common tools"
    ],
-   "why": "Tether is central to crypto liquidity, so its enforcement posture affects regulatory risk across the market bitcoin trades in."
+   "why": "Capable low-cost Chinese models add to questions about the returns on US AI spending that underpin NVDA's valuation."
+  },
+  {
+   "id": "albanese-ai-ceos-g20",
+   "h": "Australia's Albanese to meet Altman, Amodei and Pichai on the G20 sidelines",
+   "s": "Carly",
+   "u": "https://www.usecarly.com/blog/ai-news-2026-12-13/",
+   "ts": "2026-12-13T08:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "GOOGL"
+   ],
+   "sum": "Australian Prime Minister Anthony Albanese plans Monday meetings in Miami with the chiefs of OpenAI, Anthropic and Google. AI policy and investment are expected to be on the agenda as several leaders use the G20 to court tech firms.",
+   "pts": [
+    "Meetings set for Monday in Miami",
+    "AI investment and regulation in focus"
+   ],
+   "why": "Government deals with AI firms can steer where data-center spending, and chip demand, ends up."
+  },
+  {
+   "id": "waymo-swiss-re-safety",
+   "h": "Swiss Re study finds Waymo robotaxis cut injury claims sharply versus human drivers",
+   "s": "AIBriefs",
+   "u": "https://aibriefs.news/briefing/2026-12-13",
+   "ts": "2026-12-13T07:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "GOOGL",
+    "UBER",
+    "TSLA"
+   ],
+   "sum": "A Swiss Re analysis covering about 220 million autonomous miles found Waymo vehicles produced bodily-injury claims at a far lower rate than a human-driver benchmark. Insurer data like this could speed regulatory acceptance of robotaxis.",
+   "pts": [
+    "About 220 million miles studied",
+    "Injury claims at least 86% lower"
+   ],
+   "why": "Stronger safety evidence supports Alphabet's robotaxi business and the autonomy theme in broad US funds."
   },
   {
    "id": "ledger-taproot-flaw",
@@ -124,45 +404,6 @@
     "Sentiment gauge at extreme fear"
    ],
    "why": "Bitcoin holders face continued volatility; deep fear readings have sometimes preceded rebounds, but leverage is still being flushed out."
-  },
-  {
-   "id": "vietnam-trade-deal-g20",
-   "h": "Trump expected to sign a Vietnam trade deal around the G20 summit",
-   "s": "MarketPro (citing CNBC)",
-   "u": "https://www.marketpro.live/global-markets-daily-brief-december-13-2026.html",
-   "ts": "2026-12-13T06:00:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "NKE",
-    "VXUS"
-   ],
-   "sum": "President Trump is expected to sign a trade agreement with Vietnam on the sidelines of the Miami G20 meetings, alongside his planned talks with Xi Jinping. Vietnam is a key manufacturing hub for apparel, footwear and electronics.",
-   "pts": [
-    "Deal expected during G20 week",
-    "Vietnam is a major supplier of shoes and electronics"
-   ],
-   "why": "Lower tariff risk on Vietnam helps consumer brands like Nike, which reports earnings this week."
-  },
-  {
-   "id": "burnham-g20-ai-safety",
-   "h": "UK PM Burnham to push for a global AI safety agreement at the G20",
-   "s": "MarketPro (citing Investing.com)",
-   "u": "https://www.marketpro.live/global-markets-daily-brief-december-13-2026.html",
-   "ts": "2026-12-13T06:00:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "NVDA",
-    "MSFT",
-    "GOOGL"
-   ],
-   "sum": "British Prime Minister Andy Burnham plans to press G20 leaders for an international agreement on AI safety. The push comes as US lawmakers debate tougher AI rules and AI labs flag rising risks from their own systems.",
-   "pts": [
-    "UK seeks global AI safety pact",
-    "Adds to rising regulatory pressure on AI"
-   ],
-   "why": "Coordinated AI rules could slow deployment or raise costs for AI leaders held in tech-heavy funds."
   },
   {
    "id": "sp500-ytd-shrinks-week-ahead",
@@ -205,66 +446,6 @@
     "Could shape licensing rules for AI chip exports"
    ],
    "why": "Tighter export rules or penalties would weigh directly on Nvidia, a top holding in growth and tech-heavy funds."
-  },
-  {
-   "id": "xi-departs-g20-miami",
-   "h": "Xi leaves Beijing for Miami G20, setting up a fresh Trump-Xi trade meeting",
-   "s": "ANI",
-   "u": "https://www.aninews.in/news/world/us/chinese-president-xi-jinping-leaves-beijing-for-g20-summit-in-miami20261213101538/",
-   "ts": "2026-12-13T04:45:00Z",
-   "imp": "h",
-   "cat": "World",
-   "rel": [
-    "VXUS",
-    "VTI",
-    "NVDA",
-    "AMZN"
-   ],
-   "sum": "Chinese President Xi Jinping has departed for the G20 leaders' summit in Miami, which China says he will attend from Dec. 13 to 16. The trip sets up the fourth in-person meeting between Xi and President Trump this year. Trump has already said the US will extend the trade truce with China that was due to lapse Jan. 10, and markets will watch for any formal deal on tariffs, chips or rare earths.",
-   "pts": [
-    "Xi in Miami Dec. 13-16 for the G20",
-    "Fourth Trump-Xi meeting of 2026",
-    "Trade truce extension and chip curbs are the key watch items"
-   ],
-   "why": "A constructive Trump-Xi outcome could ease trade risk for multinationals, chipmakers like Nvidia and international funds, while a breakdown would add to an already shaky market."
-  },
-  {
-   "id": "singapore-banks-sti-slide",
-   "h": "Singapore stocks drop 4.6% on the week as DBS, OCBC and UOB slide",
-   "s": "Beansprout",
-   "u": "https://growbeansprout.com/weekly-update-13-dec-2026",
-   "ts": "2026-12-13T03:00:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "The Straits Times Index fell about 4.6% last week, led by losses at Singapore's three big banks, which are now 17% to 22% off their highs with dividend yields near 5%. The exchange is also reportedly planning institutional prediction-market contracts in early 2027.",
-   "pts": [
-    "STI down about 4.6% on the week",
-    "Big three banks 17-22% below peaks"
-   ],
-   "why": "The global selloff is spreading to Asian bank stocks held in international funds like VXUS."
-  },
-  {
-   "id": "eth-weak-staking-exits",
-   "h": "Ether struggles near $1,470 as about 1.4 million ETH queue to leave staking",
-   "s": "CryptoTicker",
-   "u": "https://cryptoticker.io/en/crypto-news/archiv/2026/12/",
-   "ts": "2026-12-13T01:17:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "ETH",
-    "BTC"
-   ],
-   "sum": "Ether's weekend bounce stalled around $1,467, lagging bitcoin's rebound. Roughly 1.4 million ETH is waiting to exit staking, a sign holders may be preparing to sell. Coinbase also plans to delist ten tokens in early January. The data point to fragile sentiment across crypto beyond bitcoin.",
-   "pts": [
-    "ETH rebound capped near $1,467",
-    "About 1.4M ETH in staking exit queue",
-    "Altcoin sentiment remains weak"
-   ],
-   "why": "Weak altcoin demand suggests crypto risk appetite is still fragile, a headwind for BTC holders too."
   },
   {
    "id": "ny-fed-bill-purchases",
@@ -325,26 +506,6 @@
    "why": "Healthcare M&A supports biotech valuations and is directly relevant to a health sciences fund like PRHCX."
   },
   {
-   "id": "robinhood-crypto-volume-halves",
-   "h": "Robinhood crypto trading volume nearly halves while event contracts jump 117%",
-   "s": "MarketPro (citing Cointelegraph)",
-   "u": "https://www.marketpro.live/global-markets-daily-brief-december-13-2026.html",
-   "ts": "2026-12-12T20:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "HOOD",
-    "COIN",
-    "BTC"
-   ],
-   "sum": "Robinhood's latest monthly figures show crypto trading volume dropping by nearly half, while trading in event contracts, its prediction-market product, climbed 117%. The shift mirrors weak crypto sentiment and booming interest in prediction markets.",
-   "pts": [
-    "Crypto volume down almost 50%",
-    "Event contracts up 117%"
-   ],
-   "why": "Falling crypto activity is a warning sign for exchange revenues and reflects the risk-off mood around bitcoin."
-  },
-  {
    "id": "ai-credit-spreads-dec12",
    "h": "AI credit stress builds: hyperscaler bond spreads widen and junk-bond ETF hits 20-month low",
    "s": "TLDR Daily News",
@@ -368,81 +529,44 @@
    "why": "Wider credit spreads raise borrowing costs for AI spenders like Amazon and can weigh on bond funds and growth stocks in VTI."
   },
   {
-   "id": "trump-media-btc-binance",
-   "h": "Trump Media moves 300 bitcoin, about $14M, to Binance",
-   "s": "Bacoor News",
-   "u": "https://news.bacoor.io/market/2026-12-12/",
-   "ts": "2026-12-12T18:00:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "DJT",
-    "BTC"
-   ],
-   "sum": "On-chain data show Trump Media sent 300 BTC worth roughly $14 million to the Binance exchange, a move often read as preparation to sell. The company's large bitcoin treasury bet has lost value sharply as crypto prices slid this quarter.",
-   "pts": [
-    "300 BTC sent to Binance",
-    "Treasury strategy under pressure from price slump"
-   ],
-   "why": "Selling by corporate bitcoin holders can add supply pressure in a fragile market."
-  },
-  {
-   "id": "canada-india-trade-deal",
-   "h": "Canada and India clinch trade deal with farm tariff cuts and investment pledges",
-   "s": "MarketPro (citing Investing.com)",
-   "u": "https://www.marketpro.live/global-markets-daily-brief-december-13-2026.html",
-   "ts": "2026-12-12T18:00:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "VXUS",
-    "EWC",
-    "INDA"
-   ],
-   "sum": "Canada and India reached a trade agreement that includes concessions on agricultural tariffs and commitments to boost investment. The deal marks a thaw after a long period of strained relations between the two countries.",
-   "pts": [
-    "Includes farm tariff concessions",
-    "Comes with investment pledges"
-   ],
-   "why": "Improving trade ties support growth in two markets that are meaningful weights in international funds."
-  },
-  {
-   "id": "lummis-hold-act",
-   "h": "Sen. Lummis files bill to protect crypto ETF investors during blockchain forks",
-   "s": "Benzinga",
-   "u": "https://benzinga.com/crypto/cryptocurrency/26/12/64104835/bitcoin-nestle-crypto-ransom-lummis-etf",
+   "id": "openai-abc-math-claims",
+   "h": "OpenAI posts AI-written math papers claiming the abc conjecture; outside checks partly pass",
+   "s": "Carly",
+   "u": "https://www.usecarly.com/blog/ai-news-2026-12-13/",
    "ts": "2026-12-12T17:00:00Z",
    "imp": "l",
-   "cat": "Crypto",
+   "cat": "Tech",
    "rel": [
-    "BTC",
-    "IBIT"
+    "MSFT",
+    "NVDA"
    ],
-   "sum": "Senator Cynthia Lummis introduced the HOLD Act, which sets rules for how spot single-asset crypto ETPs treat investor funds when a blockchain splits. The bill is timely as Bitcoin developers debate a quantum-resistant upgrade that could, in some scenarios, involve a fork.",
+   "sum": "OpenAI added a dozen AI-generated mathematics manuscripts to its public repository, including claimed results on the abc conjecture and a form of the Riemann hypothesis. An MIT mathematician re-ran the accompanying Lean proofs and found most checks passed, but cautioned that this does not confirm the statements match the papers. Anthropic researchers have made similar claims that remain unverified.",
    "pts": [
-    "HOLD Act covers spot single-asset crypto ETPs",
-    "Targets investor protection during forks"
+    "12 new manuscripts, including abc claims",
+    "Lean checks largely pass but questions remain"
    ],
-   "why": "Clearer fork rules would reduce a tail risk for anyone holding bitcoin through an ETF."
+   "why": "Claims of AI research breakthroughs feed the narrative behind heavy AI spending that drives NVDA and big-tech valuations."
   },
   {
-   "id": "hylo-exploit-bamboo-freeze",
-   "h": "Solana protocol Hylo loses $5.2M in exploit; Australian app Bamboo freezes withdrawals",
-   "s": "Bacoor News",
-   "u": "https://news.bacoor.io/market/2026-12-12/",
-   "ts": "2026-12-12T16:00:00Z",
-   "imp": "l",
-   "cat": "Crypto",
+   "id": "oracle-financing-doubts",
+   "h": "Morningstar questions Oracle's $20B data-center funding plan ahead of Monday results",
+   "s": "Morningstar",
+   "u": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries",
+   "ts": "2026-12-12T15:00:00Z",
+   "imp": "m",
+   "cat": "Business",
    "rel": [
-    "SOL",
-    "BTC"
+    "ORCL",
+    "NVDA",
+    "AMZN"
    ],
-   "sum": "Hylo, a Solana-based protocol, lost about $5.2 million in an exploit that unfolded in seconds, knocking its dollar token well below its peg. In Australia, crypto app Bamboo halted withdrawals with about $18.5 million of customer money stuck, affecting more than 10,000 users.",
+   "sum": "Morningstar expects Oracle's cloud infrastructure sales to more than double to over $9 billion when it reports Monday, but calls the company's plan to fund its data-center build with just $20 billion of new debt and equity questionable. The firm models capital spending topping $100 billion by fiscal 2028. Oracle leans heavily on OpenAI, which has reserved more than $300 billion of capacity.",
    "pts": [
-    "Hylo stablecoin fell to about $0.72",
-    "Bamboo freeze affects 10,500+ customers"
+    "OCI revenue seen up about 122%",
+    "Funding plan relies on vendor financing and cash flow",
+    "OpenAI is the dominant backlog customer"
    ],
-   "why": "Security failures keep weighing on crypto sentiment and invite tighter regulation."
+   "why": "Oracle is now a bellwether for AI financing stress, and a weak report could hit NVDA and the wider AI trade in VTI."
   },
   {
    "id": "nestle-breach-crypto-ransom",
@@ -504,46 +628,6 @@
     "3,404-person prisoner exchange expected mid-December"
    ],
    "why": "Any de-escalation in Ukraine could ease European energy and risk premiums, a modest plus for international stock funds like VXUS."
-  },
-  {
-   "id": "btc-forecast-cuts-etf-outflow",
-   "h": "TD Cowen slashes 2027 bitcoin target to about $104K as spot ETFs see $197M outflow",
-   "s": "KuCoin News",
-   "u": "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e",
-   "ts": "2026-12-12T12:00:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "IBIT",
-    "FBTC"
-   ],
-   "sum": "TD Cowen cut its end-2027 bitcoin forecast by roughly 35% to around $104,000, adding to a string of Wall Street target reductions. US spot bitcoin ETFs posted about $197 million of net outflows on Dec. 11, led by Fidelity's fund, leaving December flows negative so far. Goldman Sachs also dropped plans for a bitcoin income ETF.",
-   "pts": [
-    "TD Cowen 2027 target cut about 35%",
-    "About $197M ETF outflow on Dec. 11",
-    "December ETF flows negative month to date"
-   ],
-   "why": "Shrinking institutional demand and lower price targets are a headwind for BTC in the near term."
-  },
-  {
-   "id": "uk-data-breaches-hl-ryanair",
-   "h": "Data breaches hit Hargreaves Lansdown customers and Ryanair, Jet2 passengers",
-   "s": "Share Talk",
-   "u": "https://www.share-talk.com/share-talk-weekly-stock-market-news-review-sunday-13th-december-2026/",
-   "ts": "2026-12-12T12:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "RYAAY",
-    "VXUS"
-   ],
-   "sum": "Investment platform Hargreaves Lansdown disclosed a breach of customer data, and the UK's Financial Conduct Authority is engaging with the firm. Separately, passenger details from Ryanair and Jet2 were exposed through a breach at payments provider Apexx. The incidents add to a wave of cyberattacks across Europe and Australia this month.",
-   "pts": [
-    "FCA engaging with Hargreaves Lansdown",
-    "Ryanair and Jet2 data exposed via Apexx"
-   ],
-   "why": "Repeated breaches at financial and travel firms raise compliance costs and reputational risk for European stocks in international funds."
   },
   {
    "id": "btc-weekly-losing-streak",
@@ -628,26 +712,6 @@
     "Supply-chain friction tied to its legal dispute with Apple"
    ],
    "why": "A slower hardware push from OpenAI eases a near-term threat to Apple's devices and shows how hard it is for AI firms to turn models into new consumer revenue."
-  },
-  {
-   "id": "btc-christmas-options-expiry",
-   "h": "About $9.5 billion in crypto options expire on Christmas Day",
-   "s": "CryptoTicker",
-   "u": "https://cryptoticker.io/en/crypto-news/archiv/2026/12/",
-   "ts": "2026-12-11T23:14:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "ETH"
-   ],
-   "sum": "A large batch of bitcoin and ether options worth roughly $9.5 billion is set to expire on December 25. Big expiries can pull prices toward key strike levels and boost volatility in thin holiday trading. The event comes as bitcoin sits far below its highs after a steep fourth-quarter slide. Traders are positioning for sharp swings into year-end.",
-   "pts": [
-    "$9.5B notional expires Dec. 25",
-    "Holiday liquidity is thin",
-    "Could amplify year-end volatility"
-   ],
-   "why": "Expect bigger BTC price swings into year-end, which matters for sizing or timing any crypto trades."
   },
   {
    "id": "huntington-breach-claim",
@@ -1093,45 +1157,6 @@
    "why": "Funding stress at AI data-center builders is a direct risk to Nvidia's demand outlook and to the AI trade that drives VTI."
   },
   {
-   "id": "gold-weekly-hawkish-fed",
-   "h": "Gold slips back toward $3,700 as hawkish Fed projections cap rallies",
-   "s": "FXStreet",
-   "u": "https://www.fxstreet.com/analysis/gold-weekly-forecast-hawkish-fed-outlook-caps-precious-metals-upside-202612111505",
-   "ts": "2026-12-11T15:05:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "GLD"
-   ],
-   "sum": "Gold briefly topped $3,800 for a three-week high before sliding nearly 4% on Thursday and settling around $3,700. The Fed's quarter-point hike to 4.00-4.25% came with projections showing further increases in 2027, with the median end-2027 rate raised to 4.6%. Higher expected real yields make non-yielding bullion less attractive. Analysts flag $3,500 as key support and the 50-day average near $3,920 as resistance.",
-   "pts": [
-    "Fed dot plot now shows more hikes in 2027",
-    "Gold fell about 4% Thursday after a $3,800 peak",
-    "Support cited near $3,500"
-   ],
-   "why": "A hawkish Fed that pressures gold also points to tighter conditions for stocks and bonds across a diversified portfolio."
-  },
-  {
-   "id": "latent-labs-abbvie",
-   "h": "Latent Labs unveils protein-design model and signs AbbVie partnership",
-   "s": "AI Weekly",
-   "u": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
-   "ts": "2026-12-11T15:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "ABBV",
-    "PRHCX"
-   ],
-   "sum": "AI drug-discovery startup Latent Labs introduced a new protein design model that it says hit all of its test targets on the first attempt. The company also announced a multi-program collaboration with AbbVie. Founded by a former DeepMind scientist, it has raised about $75 million. The deal adds to big pharma's growing use of AI in early research.",
-   "pts": [
-    "New model reportedly hit all 24 targets",
-    "Multi-program deal with AbbVie",
-    "AI adoption spreading in drug discovery"
-   ],
-   "why": "AI tools that speed drug discovery could lift long-term productivity for pharma names held in health funds like PRHCX."
-  },
-  {
    "id": "boe-dec17-hike-or-hold",
    "h": "Bank of England decision Thursday is a coin flip between a hold at 4% and another hike",
    "s": "FXStreet (Danske Bank)",
@@ -1194,87 +1219,6 @@
    "why": "A smaller expected surplus limits how far oil can fall, which keeps an inflation risk alive for bond funds."
   },
   {
-   "id": "iran-hormuz-israel-ban",
-   "h": "Iran says ships calling at Israeli ports will be barred from Hormuz for up to 2 years",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
-   "ts": "2026-12-11T11:05:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "CL=F",
-    "BZ=F"
-   ],
-   "sum": "Iran's strait authority said vessels that stop at Israeli ports from Jan. 1 will be blocked from passing through the Strait of Hormuz for as long as 24 months. Ships with direct Israeli ties through ownership, charter, origin or destination remain fully barred. Traffic through the strait is still well below normal, with tracking data showing about 118 crossings in the week to Dec. 6. Iranian state media also claimed the capture of another unmanned US underwater vessel.",
-   "pts": [
-    "Rule applies to port calls from Jan. 1, 2027",
-    "Hormuz transits still about 20% below recent levels"
-   ],
-   "why": "New shipping restrictions keep a risk premium in oil even after this week's price drop, which matters for inflation and bond yields."
-  },
-  {
-   "id": "nvda-10q-neocloud-warning",
-   "h": "Nvidia's delayed 10-Q warns neocloud funding strains could slow AI buildout",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html",
-   "ts": "2026-12-11T11:00:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "CRWV",
-    "NBIS"
-   ],
-   "sum": "Nvidia's late quarterly filing flagged that financing limits at neocloud customers could slow AI infrastructure spending and its own sales. The warning lands as Nscale paused an Anthropic-linked data center and as the Fed's hike makes borrowing costlier. Nebius and CoreWeave have been among the hardest-hit names as AI financing worries spread.",
-   "pts": [
-    "Risk factor tied to customer financing",
-    "Comes days after a Fed rate hike",
-    "Neocloud stocks under heavy pressure"
-   ],
-   "why": "NVDA holders should watch whether tighter credit for AI data center builders starts to dent chip demand."
-  },
-  {
-   "id": "altria-jt-imperial-bid",
-   "h": "Altria and Japan Tobacco reportedly plan joint bid for Imperial Brands",
-   "s": "EverHint",
-   "u": "https://www.everhint.com/stock-market-news-december-11-2026-morning-update-last-9-hours-pacific-time/",
-   "ts": "2026-12-11T10:10:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "MO",
-    "IMB.L",
-    "2914.T"
-   ],
-   "sum": "Altria and Japan Tobacco are preparing a joint takeover offer for Imperial Brands, according to a Nikkei Asia report. Imperial shares rose in London on the news. A deal would reshape the global tobacco industry.",
-   "pts": [
-    "Report from Nikkei Asia",
-    "Imperial Brands shares climbed",
-    "Would be a major industry consolidation"
-   ],
-   "why": "A large cross-border deal touching both US and international holdings, relevant to VTI and VXUS investors."
-  },
-  {
-   "id": "hormuz-mines-tankers",
-   "h": "Iran says two oil tankers hit naval mines in the Strait of Hormuz",
-   "s": "SquawkNews",
-   "u": "https://squawknews.com/brief/livecast/2026-12-11",
-   "ts": "2026-12-11T09:50:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "BZ=F",
-    "CL=F"
-   ],
-   "sum": "Iranian state television reported that two oil tankers struck naval mines in the Strait of Hormuz, citing the Revolutionary Guards navy. Iran also declared a Saturday holiday to conserve energy. The reports did little to halt the slide in crude prices, as markets focused on signs of de-escalation.",
-   "pts": [
-    "Revolutionary Guards navy reported mine strikes on two tankers",
-    "Iran declared a Saturday holiday to manage energy use",
-    "Oil kept falling despite the report"
-   ],
-   "why": "Shipping disruption in Hormuz remains a tail risk that could quickly reverse the oil decline and revive inflation fears."
-  },
-  {
    "id": "asia-rout-dec11",
    "h": "Asia routed Friday: Kospi sinks 5.4%, Nikkei 3.8% as chip stocks crater",
    "s": "SquawkNews",
@@ -1296,265 +1240,6 @@
     "China held up better"
    ],
    "why": "Heavy losses in Asian chip-heavy markets hit VXUS directly and reflect global AI sentiment that also drives NVDA."
-  },
-  {
-   "id": "boj-hike-poll-yen",
-   "h": "Yen firms near 161.6 as Tokyo warns on currency moves and economists expect a BOJ hike",
-   "s": "FXStreet",
-   "u": "https://www.fxstreet.com/news/japanese-yen-gains-ground-amid-tokyo-intervention-warnings-boj-rate-hike-expectations-202612110546",
-   "ts": "2026-12-11T05:46:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "FXY",
-    "EWJ"
-   ],
-   "sum": "The yen edged up from its lows around 161.6 per dollar after Japan's finance minister and her deputy again warned they will act against excessive moves. A Reuters poll shows most economists expect the Bank of Japan to raise rates by a quarter point at its Dec. 17-18 meeting. Many also see another increase by the end of March, with rates possibly reaching 2% by late 2027. Japan's economy shrank in the third quarter, complicating the central bank's path.",
-   "pts": [
-    "USD/JPY near 161.6",
-    "BOJ meets Dec. 17-18; hike widely expected",
-    "Officials keep threatening intervention"
-   ],
-   "why": "A BOJ hike or yen intervention could jolt global bond yields and move Japanese stocks, a big part of VXUS."
-  },
-  {
-   "id": "anthropic-risk-report",
-   "h": "Anthropic raises its catastrophic-risk assessment and delays next frontier model training",
-   "s": "Al Jazeera",
-   "u": "https://aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
-   "ts": "2026-12-11T04:19:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "AMZN",
-    "GOOGL"
-   ],
-   "sum": "Anthropic said its assessment of catastrophic risk from AI misalignment and automated AI research has increased since August, based on testing of an unreleased model. In response it is delaying training of its next frontier model by at least six weeks and moving over 100 employees to alignment and security work. The company is now one of the most valuable AI firms, with its stock lockup expiring next week.",
-   "pts": [
-    "Misalignment risk raised to low from very low",
-    "Next frontier model training delayed at least six weeks",
-    "More than 100 staff shifted to safety and security"
-   ],
-   "why": "A slower model cadence at a major AI developer could ripple into cloud and chip spending plans at AMZN and NVDA."
-  },
-  {
-   "id": "boj-tankan-goldman-hike",
-   "h": "BOJ Tankan lands tonight as Goldman sees a hike to 1.5% this week and 2% by mid-2027",
-   "s": "investingLive",
-   "u": "https://investinglive.com/central-banks/goldman-sees-boj-hiking-to-1-5-next-week-with-2-more-moves-possible-by-june-2027/",
-   "ts": "2026-12-11T03:53:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "EWJ",
-    "USDJPY",
-    "VXUS"
-   ],
-   "sum": "Goldman Sachs expects the Bank of Japan to lift its policy rate a quarter point to 1.5% at its Dec. 17-18 meeting, with further moves in March and June 2027 that could bring it to 2%. The yen sits near 161.6 per dollar, close to its weakest since late July, and Tokyo has said a too-weak currency is unwelcome. The BOJ's quarterly Tankan business survey is due Sunday evening US time and will be read as a final check on the hike. A private Reuters survey had already shown factory sentiment slipping from a five-year high.",
-   "pts": [
-    "Goldman: 25bp hike to 1.5% this week",
-    "Tankan out ~23:50 UTC Sunday",
-    "Yen near 161.6 per dollar"
-   ],
-   "why": "Higher Japanese rates can firm the yen and pull global bond yields up, affecting Japanese stocks in VXUS and the carry trades that feed risk assets like BTC."
-  },
-  {
-   "id": "house-iran-war-powers",
-   "h": "House votes 213-208 to curb the Iran military campaign without approval",
-   "s": "investingLive",
-   "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
-   "ts": "2026-12-11T03:30:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "VTI"
-   ],
-   "sum": "The House narrowly passed a measure requiring US forces to pull back from hostilities with Iran unless Congress authorizes them. The razor-thin margin highlights divisions over the conflict, which has also complicated the government-funding fight. Iran's military, meanwhile, said a deal with Washington looks unlikely despite Trump saying Tehran wants one.",
-   "pts": [
-    "House vote 213-208 on limiting Iran hostilities",
-    "Iran war limits are tangled in the funding debate",
-    "Iran's army casts doubt on a near-term deal"
-   ],
-   "why": "Middle East escalation risk feeds directly into oil prices and inflation expectations."
-  },
-  {
-   "id": "nvda-keep-chip-ownership",
-   "h": "Nvidia will keep ownership of some exported AI systems to stop diversion to China",
-   "s": "investingLive",
-   "u": "https://investinglive.com/stocks/nvidia-to-keep-ownership-of-some-exported-ai-chips-as-lawmakers-criticism-continues/",
-   "ts": "2026-12-11T01:39:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA"
-   ],
-   "sum": "After a nearly three-hour closed hearing, Jensen Huang told House intelligence lawmakers that Nvidia will retain ownership of AI systems placed with some foreign cloud providers and inspect them periodically. Members of both parties remained sharply critical, and the company still faces an SEC probe and possible export penalties. Congress is also preparing tighter chip-control measures, and Nvidia's shares drifted back toward recent lows.",
-   "pts": [
-    "Nvidia shifts to a rent-not-sell model for some overseas cloud clients",
-    "Bipartisan criticism continues after the closed hearing",
-    "SEC probe and possible export fines still pending"
-   ],
-   "why": "A leasing model could change how Nvidia books revenue abroad, and regulatory risk is now a live factor for NVDA holders."
-  },
-  {
-   "id": "coinbase-delists-ten-tokens",
-   "h": "Coinbase to delist ten tokens in early January",
-   "s": "CryptoTicker",
-   "u": "https://cryptoticker.io/en/crypto-news/archiv/2026/12/",
-   "ts": "2026-12-10T23:15:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "COIN"
-   ],
-   "sum": "Coinbase said it will remove trading support for ten smaller tokens on January 4 and January 7. Delistings usually hit the affected coins' prices and liquidity. The move comes amid falling crypto trading volumes industrywide. It reflects exchanges trimming thinly traded assets during the downturn.",
-   "pts": [
-    "Ten tokens delisted Jan. 4 and 7",
-    "Part of wider exchange cleanups",
-    "Crypto volumes have dropped sharply"
-   ],
-   "why": "A minor item, but shrinking listings and volumes point to a weaker crypto trading environment."
-  },
-  {
-   "id": "us-china-truce-extension",
-   "h": "Trump says he will extend the US-China trade truce before it expires in January",
-   "s": "Gray DC / WRDW",
-   "u": "https://www.wrdw.com/2026/12/10/trump-says-he-will-extend-us-china-trade-truce/?outputType=amp",
-   "ts": "2026-12-10T22:23:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "NVDA",
-    "AMZN",
-    "VXUS",
-    "FXI"
-   ],
-   "sum": "President Trump said the trade truce with China, due to lapse in January, will be extended, and predicted Beijing will buy more US soybeans. The truce was last rolled over for six months in August. The comment comes ahead of his fourth meeting this year with Xi Jinping on the sidelines of the Miami G20, where China has confirmed Xi will attend. Trump had recently floated 20% tariffs on Chinese goods over subsidies, so an extension lowers near-term escalation risk.",
-   "pts": [
-    "Truce set to expire around Jan. 10, 2027",
-    "Trump-Xi meeting expected at Miami G20",
-    "Recent threats of 20% tariffs remain in background"
-   ],
-   "why": "Avoiding a renewed tariff fight supports chipmakers like NVDA, retailers like AMZN and emerging-market stocks in VXUS."
-  },
-  {
-   "id": "house-ndaa-chip-bills-stall",
-   "h": "House rejects NDAA debate rule, stalling China chip-export bills",
-   "s": "AI Weekly",
-   "u": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
-   "ts": "2026-12-10T22:00:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "AMD",
-    "SOXX"
-   ],
-   "sum": "The House voted down the rule needed to debate the annual defense bill, with more than a dozen Republicans joining Democrats. The setback holds up several measures riding on the bill, including the Chip Security Act and other proposals to tighten AI chip exports to China. Lawmakers will need to regroup before year-end. The delay comes as Commerce Secretary Lutnick prepares to testify on export controls.",
-   "pts": [
-    "NDAA rule failed with GOP defections",
-    "Chip Security Act and related bills delayed",
-    "Export-control debate continues next week"
-   ],
-   "why": "Fewer new export curbs in the near term is mildly positive for NVDA's China-related sales outlook."
-  },
-  {
-   "id": "yield-curve-flattest-2yrs",
-   "h": "2-year/10-year Treasury spread shrinks to its tightest in two years after Fed hike",
-   "s": "Khaleej Times (Reuters)",
-   "u": "https://www.khaleejtimes.com/business/investors-brace-for-growth-risks-as-fed-signals-more-rate-hikes",
-   "ts": "2026-12-10T20:39:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "TLT",
-    "BND",
-    "VTI"
-   ],
-   "sum": "The gap between 2-year and 10-year Treasury yields narrowed to about 13 basis points, the smallest in two years, as investors priced more tightening after the Fed's hike. Chair Kevin Warsh signaled more action may be needed with inflation still too high. Strategists say financial conditions have tightened since October by the equivalent of well over a full point of rate hikes. A flattening curve is often read as a warning sign for future growth.",
-   "pts": [
-    "2s10s spread near 13 bp, a two-year low",
-    "Warsh says inflation still too high",
-    "Tighter conditions raise growth worries"
-   ],
-   "why": "A flattening curve hints at slower growth ahead, which matters for stock fund earnings and favors shorter-duration bond holdings."
-  },
-  {
-   "id": "time-poy-amodei",
-   "h": "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year",
-   "s": "AI Weekly",
-   "u": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
-   "ts": "2026-12-10T20:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "AMZN",
-    "GOOGL"
-   ],
-   "sum": "Time magazine selected Anthropic chief executive Dario Amodei as its Person of the Year for 2026. The pick follows Anthropic's November listing, which valued the AI lab at roughly $1.5 trillion. Amodei and his co-founders have pledged to give away most of their equity. The honor underscores how central AI developers have become to markets and policy this year.",
-   "pts": [
-    "Recognition follows Anthropic's November IPO",
-    "Founders pledged to donate most of their stakes",
-    "Highlights AI's outsized market role"
-   ],
-   "why": "Anthropic is closely tied to AMZN as a major investor and cloud partner, so its profile affects sentiment around Amazon's AI story."
-  },
-  {
-   "id": "black-forest-mimic-robotics",
-   "h": "Black Forest Labs buys mimic robotics in nine-figure deal, starts robotics unit",
-   "s": "AI Weekly",
-   "u": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
-   "ts": "2026-12-10T19:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [],
-   "sum": "German image-AI startup Black Forest Labs agreed to acquire Zurich-based mimic robotics for a sum reported in the hundreds of millions. More than 60 staff will join a new robotics division. The deal reflects a broader push by AI model makers into physical robotics. Private AI dealmaking remains active despite the recent selloff in AI stocks.",
-   "pts": [
-    "Deal valued in the nine figures",
-    "New robotics division with 60+ staff",
-    "AI labs expanding into robotics"
-   ],
-   "why": "Ongoing private AI deals signal continued investment appetite, a support for AI hardware suppliers like NVDA."
-  },
-  {
-   "id": "google-gemini-transcribe",
-   "h": "Google launches Gemini Transcribe speech models covering 93 languages",
-   "s": "AI Weekly",
-   "u": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
-   "ts": "2026-12-10T18:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "GOOGL"
-   ],
-   "sum": "Google released two speech-to-text models, one for batch jobs and one for live streaming, under the Gemini Transcribe name. They support 93 languages, long recordings of up to eight hours and custom vocabulary lists. The launch deepens competition in enterprise voice AI. It adds to a busy stretch of AI product releases from the big labs.",
-   "pts": [
-    "Batch and live versions released",
-    "93 languages, recordings up to 8 hours",
-    "Targets enterprise transcription market"
-   ],
-   "why": "Shows big tech keeps shipping AI products, supporting the AI spending story behind tech-heavy funds like VTI and FACGX."
-  },
-  {
-   "id": "us-week-ppi-retail-witching",
-   "h": "Busy US week: PPI Tuesday, retail sales Wednesday, triple witching Friday",
-   "s": "Finviz (Schaeffer's)",
-   "u": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026",
-   "ts": "2026-12-10T17:00:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "VTI",
-    "SPY"
-   ],
-   "sum": "The coming week packs in producer prices on Tuesday, then retail sales, industrial production and flash PMIs on Wednesday. Housing starts, the Philadelphia Fed survey and jobless claims follow Thursday, and Friday brings the year's final triple-witching options expiration. Earnings include Micron, Nike, Lennar, General Mills, Darden and Cintas. With the Fed now hiking, any upside inflation surprise could add to January hike bets.",
-   "pts": [
-    "PPI Dec. 15, retail sales Dec. 16",
-    "Final triple witching of 2026 on Dec. 18",
-    "Micron, Nike, Lennar among earnings"
-   ],
-   "why": "Fresh inflation and spending data will steer January Fed hike odds, which drive both bond fund prices and stock valuations."
   }
  ]
 }
