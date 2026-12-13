@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:37:19Z",
+ "updated": "2026-12-13T05:39:46Z",
  "items": [
   {
    "id": "ai-credit-spreads-dec12",
@@ -212,9 +212,9 @@
   },
   {
    "id": "huntington-breach-claim",
-   "h": "Huntington Bancshares slides after hackers claim a major data breach",
-   "s": "ThinkAdvisor",
-   "u": "https://thinkadvisor.com/2026/12/11/huntington-bancshares-stock-slides-after-reported-hack/",
+   "h": "Huntington Bancshares sinks 6.6% to 52-week low after hackers claim data breach",
+   "s": "Unusual Whales",
+   "u": "https://unusualwhales.com/news/huntington-bancshares-falls-on-heavy-volume-after-hackers-claim-data-breach-2026-12-11",
    "ts": "2026-12-11T21:58:00Z",
    "imp": "m",
    "cat": "Business",
@@ -222,11 +222,11 @@
     "HBAN",
     "KRE"
    ],
-   "sum": "Shares of Huntington Bancshares fell sharply Friday after a hacking group claimed to have pulled off a severe breach of the regional bank's systems. The bank said it is investigating the claim. The news landed during a week when big bank stocks were already under pressure and Principal Financial was dealing with its own multiday outage. Cyber incidents at financial firms are becoming a recurring market risk.",
+   "sum": "Huntington Bancshares closed Friday at $12.64, down 6.6% and at a 52-week low, on volume more than five times normal. A hacking group claimed it took over a terabyte of loan records, customer data and transaction histories. The bank says it is investigating with outside experts, has not confirmed a breach and sees no impact on operations or customer accounts so far. The drop added to a rough week for bank stocks.",
    "pts": [
-    "Hackers describe the intrusion as top-tier",
-    "Bank is reviewing the claim",
-    "Adds to a week of cyber-related selloffs in financials"
+    "Shares close at $12.64, a 52-week low",
+    "Volume about 5.6 times the 30-day average",
+    "Bank has not confirmed any breach"
    ],
    "why": "Repeated cyber scares add to pressure on bank stocks, a meaningful slice of broad index funds like VTI."
   },
@@ -249,6 +249,27 @@
     "Market cap near $1.9 trillion"
    ],
    "why": "SpaceX is now one of the largest US listed companies, so its swings increasingly move broad index funds like VTI."
+  },
+  {
+   "id": "fed-jan-hike-odds-74",
+   "h": "Bets on another Fed hike in January jump to about 74% after this week's increase",
+   "s": "Unusual Whales",
+   "u": "https://unusualwhales.com/news/fed-january-hike-odds-jump-in-week-of-rate-increase-weekly-board-2026-12-11",
+   "ts": "2026-12-11T21:38:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "BND",
+    "VTI"
+   ],
+   "sum": "Prediction-market odds that the Fed raises rates again at its January meeting climbed to about 74% from 54% a week earlier, the biggest weekly move on that board. Odds of no change fell to roughly 23%. The shift followed the Fed's unanimous quarter-point hike this week and its signal of at least two more increases in 2027. Hawkish remarks from several Fed officials added to the repricing.",
+   "pts": [
+    "January hike odds near 74%, up 20 points in a week",
+    "Hold odds down to about 23%",
+    "Fed signaled at least two more hikes in 2027"
+   ],
+   "why": "More expected hikes keep pressure on bond fund prices and stock valuations, especially growth names like AMZN and NVDA."
   },
   {
    "id": "gold-rebound-dec11",
@@ -488,6 +509,47 @@
    "why": "Less Treasury issuance pressure is mildly supportive for bond funds."
   },
   {
+   "id": "kyiv-car-bomb-dec11",
+   "h": "Car bomb in central Kyiv kills a Ukrainian general; Russian strike on bus kills 20",
+   "s": "Times of Israel (AP)",
+   "u": "https://www.timesofisrael.com/kyiv-car-bomb-kills-4-including-top-army-commander-russian-strike-on-bus-kills-20/",
+   "ts": "2026-12-11T18:59:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VXUS",
+    "VGK"
+   ],
+   "sum": "A car bombing in central Kyiv killed four people, among them Brig. Gen. Serhii Sirchenko, a deputy commander of Ukraine's northern operational command. Separately, a Russian strike on a bus in the Zaporizhzhia region killed 20 people and wounded 11. Ukraine called the Kyiv blast terrorism and blamed Moscow. The violence came the same day Trump announced holiday ceasefire plans, underlining how fragile those plans are.",
+   "pts": [
+    "Four killed in Kyiv blast, including a senior general",
+    "20 dead in strike on a bus in Zaporizhzhia",
+    "UN says civilian deaths rose 76% from June to November vs. a year earlier"
+   ],
+   "why": "Continued escalation in Ukraine keeps a risk premium on European energy and assets held in international funds like VXUS."
+  },
+  {
+   "id": "anthropic-index-entry",
+   "h": "Anthropic enters FTSE Russell indexes from Monday, adding index-fund demand",
+   "s": "XTB",
+   "u": "https://www.xtb.com/int/market-analysis/news-and-research/daily-summary-tech-leads-wall-street-rebound-as-oil-and-gas-plunge",
+   "ts": "2026-12-11T18:03:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "ANT",
+    "VTI",
+    "VXUS"
+   ],
+   "sum": "Newly listed Anthropic was set to join FTSE Russell indexes after Friday's close, so it takes effect when markets open Monday. Index funds tracking those benchmarks must buy the shares, which can create a burst of demand. Earlier index-rule notices pointed to a later Nasdaq-100 entry as well.",
+   "pts": [
+    "Addition effective at Monday's open",
+    "Forces buying by passive funds tracking FTSE Russell",
+    "Further index additions may follow"
+   ],
+   "why": "Broad funds like VTI and VXUS will start holding Anthropic, increasing their AI concentration slightly."
+  },
+  {
    "id": "btc-below-47k-dec11",
    "h": "Bitcoin dips below $46,000 as week's losses top 8% after Fed hike",
    "s": "Bitcoin.com News",
@@ -590,6 +652,27 @@
    "why": "Losing the bid is a setback for Amazon's Prime Video sports strategy, while Netflix's spending shows the rising cost of live sports for streamers."
   },
   {
+   "id": "micron-earnings-preview",
+   "h": "Micron's Dec. 17 report: whisper number sits above guidance as shares lag",
+   "s": "Finviz (Earnings Whispers)",
+   "u": "https://finviz.com/news/432800/microns-whisper-sits-above-its-own-guidance-as-a-battered-stock-tests-the-memory-boom",
+   "ts": "2026-12-11T16:10:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "MU",
+    "NVDA",
+    "SOXX"
+   ],
+   "sum": "Analysts expect Micron to post adjusted earnings of about $38.28 a share on roughly $62 billion in revenue when it reports Dec. 17, with an unofficial whisper figure near $39.86. Management had guided to $37.15-$39.15 a share and a gross margin of about 86%, slightly lower than last quarter. The stock trades below its 200-day average despite a reported backlog of around $150 billion. The report is seen as a key test of whether AI memory demand is holding up.",
+   "pts": [
+    "Street EPS view about $38.28 vs. whisper near $39.86",
+    "Revenue expected around $62 billion",
+    "Shares near $710, under the 200-day average"
+   ],
+   "why": "Micron is a read-through on AI hardware spending that drives NVDA and much of the tech weight in VTI."
+  },
+  {
    "id": "meta-micron-lead-tech",
    "h": "Meta and Micron gain about 5% as chip and big-tech names bounce",
    "s": "StockTitan",
@@ -635,6 +718,27 @@
    "why": "Funding stress at AI data-center builders is a direct risk to Nvidia's demand outlook and to the AI trade that drives VTI."
   },
   {
+   "id": "ai-token-prices-collapse",
+   "h": "AI model prices per token fell about 84% this year, OpenRouter data shows",
+   "s": "MarketingProfs",
+   "u": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week",
+   "ts": "2026-12-11T15:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AMZN",
+    "GOOGL"
+   ],
+   "sum": "An analysis of OpenRouter traffic found the average price paid per million AI tokens dropped roughly 84% between January and late November, to about 14 cents. A WPP Media forecast sees ad revenue from generative AI search more than doubling to about $22.9 billion in 2027. An EY survey found nearly all business leaders had seen an AI agent failure or near miss in the past year.",
+   "pts": [
+    "Average token price down about 84% in 2026",
+    "Gen-AI search ads seen near $22.9B in 2027",
+    "Most firms report AI agent mishaps"
+   ],
+   "why": "Falling AI prices boost usage but squeeze margins, a key question for cloud providers like AMZN and chip suppliers like NVDA."
+  },
+  {
    "id": "goolsbee-stalled-inflation",
    "h": "Fed's Goolsbee says inflation has stalled and backs raising rates",
    "s": "Investrade",
@@ -654,6 +758,26 @@
     "Waller and Cook speak Friday afternoon"
    ],
    "why": "A hawkish tilt from a typically moderate official raises the odds of a January hike, pressuring bond funds and rate-sensitive stocks."
+  },
+  {
+   "id": "ing-ai-assistant",
+   "h": "ING plans AI banking assistant able to make payments, rolling out in early 2027",
+   "s": "Finimize",
+   "u": "https://finimize.com/content/ing-plans-an-ai-banking-assistant-as-financials-slip",
+   "ts": "2026-12-11T14:24:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "ING",
+    "VXUS"
+   ],
+   "sum": "Dutch bank ING is preparing an AI assistant that can carry out transactions such as payments for customers, with a launch planned for early 2027, according to a Bloomberg report. The move comes as banks race to deploy AI agents while financial stocks are under pressure. It is one of the first big European banks to let an AI tool move money directly.",
+   "pts": [
+    "Assistant can execute payments",
+    "Launch targeted for early 2027",
+    "Banks stepping up AI agent use"
+   ],
+   "why": "Shows AI spreading into European financials, a sizable sector in international funds like VXUS."
   },
   {
    "id": "sp500-near-correction",
@@ -946,6 +1070,26 @@
     "China held up better"
    ],
    "why": "Heavy losses in Asian chip-heavy markets hit VXUS directly and reflect global AI sentiment that also drives NVDA."
+  },
+  {
+   "id": "g20-doral-trump-hosts",
+   "h": "Trump hosts G20 at his Doral resort; Putin skips, South Africa left out, Xi attends",
+   "s": "La DH (AFP)",
+   "u": "https://www.dhnet.be/dernieres-depeches/2026/12/11/trump-affaibli-accueille-le-g20-en-maitre-de-maison-S36I6IVA7ZHYNFXRRFMXL57IDE/",
+   "ts": "2026-12-11T07:47:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VXUS",
+    "FXI"
+   ],
+   "sum": "The G20 leaders' summit is being held at Trump's Doral golf resort near Miami, with leaders of 15 non-member countries such as Qatar and the UAE also invited. Putin declined and is sending Foreign Minister Lavrov, Zelenskyy was not invited, and member South Africa was excluded. China's Xi will attend and hold his fourth meeting of the year with Trump. AFP describes Trump as arriving politically weakened after recent setbacks at home.",
+   "pts": [
+    "Summit runs Dec. 14-15 at Trump National Doral",
+    "Putin sends Lavrov; South Africa excluded",
+    "Fourth Trump-Xi meeting of 2026 on the sidelines"
+   ],
+   "why": "Any trade signals from the Trump-Xi meeting could move Chinese and global stocks in VXUS as well as chip names like NVDA."
   },
   {
    "id": "boj-hike-poll-yen",
@@ -1288,26 +1432,6 @@
    "why": "Pressure on Fed independence can unsettle bond markets and the dollar."
   },
   {
-   "id": "ndaa-rule-fails-chip-curbs",
-   "h": "House rule vote fails 197-224, stalling defense bill that carries AI chip export curbs",
-   "s": "FourWeekMBA",
-   "u": "https://fourweekmba.com/ai-daily-roundup-10-dec-2026-ai-stocks-fall-nvidia/",
-   "ts": "2026-12-10T20:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "AMD"
-   ],
-   "sum": "The House voted down a procedural rule that would have brought the fiscal 2027 defense authorization bill to the floor, with 14 Republicans joining Democrats in opposition. The bill includes provisions that would tighten exports of advanced AI chips. The setback delays those curbs for now but does not kill them. It came on the same day Nvidia lost roughly $174 billion in market value in a broad AI selloff.",
-   "pts": [
-    "Rule failed 197-224 with 14 GOP defections",
-    "Bill carries AI chip export restrictions",
-    "Delay, not defeat, for the chip curbs"
-   ],
-   "why": "Export limits on AI chips bear directly on Nvidia's sales outlook, a major NVDA and growth-fund risk."
-  },
-  {
    "id": "treasuries-dollar-dec10",
    "h": "Dollar index climbs to its highest since March 2025; 10-year yield near 4.92%",
    "s": "Yahoo Finance",
@@ -1371,68 +1495,6 @@
    "why": "Stress among GPU cloud buyers is a demand risk for Nvidia and a key thread in the current tech selloff."
   },
   {
-   "id": "fed-basel-final",
-   "h": "Fed finalizes Basel III capital rules in 4-3 vote, easing requirements for big banks",
-   "s": "VOZ",
-   "u": "https://voz.us/en/economy/261210/1001283/the-fed-approves-the-final-basel-iii-rules-by-a-vote-of-4-to-3-and-reduces-the-capital-req.html",
-   "ts": "2026-12-10T19:00:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "JPM",
-    "BAC",
-    "GS",
-    "KBWB"
-   ],
-   "sum": "The Federal Reserve board narrowly approved its final version of the Basel III bank capital overhaul, along with changes to the surcharge for the largest global banks. Reports say the package trims capital needs for big lenders by roughly 4%, or about $82 billion, with the new rules phasing in from January 2028. The split vote shows continued disagreement inside the Fed over bank safety. The relief comes as bank stocks have been sliding toward bear-market territory.",
-   "pts": [
-    "Board vote was 4-3",
-    "Large-bank capital cut about 4.1%",
-    "Rules take effect starting 2028"
-   ],
-   "why": "Lower capital requirements can free up cash for buybacks and dividends at big banks, a sizable weight in broad US index funds."
-  },
-  {
-   "id": "ciena-inventory-charge",
-   "h": "Ciena sinks about 13% as an inventory charge drives an earnings miss despite a higher 2027 outlook",
-   "s": "StockAnalysis",
-   "u": "https://stockanalysis.com/news/ciena-q4-fy2026-earnings-raises-outlook/",
-   "ts": "2026-12-10T18:12:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "CIEN",
-    "NVDA"
-   ],
-   "sum": "Optical networking firm Ciena posted fourth-quarter revenue up 33% to $1.80 billion, ahead of estimates, but adjusted EPS of $1.89 missed after a $128 million inventory charge cut margins by about 3.4 points. The company lifted its fiscal 2027 revenue outlook to about $8.6 billion, roughly 33% growth, reported a record $10.9 billion backlog and approved a buyback of up to $5 billion. Shares still fell close to 13% midday as the broader tech selloff deepened.",
-   "pts": [
-    "Q4 revenue +33% to $1.80B",
-    "$128M inventory charge hit EPS by $0.34",
-    "FY27 revenue guide about $8.6B; $5B buyback"
-   ],
-   "why": "Ciena is an AI networking bellwether, so its swing shows how quickly AI hardware names are punished for any stumble."
-  },
-  {
-   "id": "bond-30y-auction-dec10",
-   "h": "30-year Treasury auction tails, clearing at 5.30% yield",
-   "s": "TheStreet",
-   "u": "https://pro.thestreet.com/stock-market-today/2026-12-10",
-   "ts": "2026-12-10T18:05:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "BND"
-   ],
-   "sum": "The Treasury sold $22 billion of 30-year bonds at a high yield of 5.300%, about one basis point above where the market expected. Demand measures were mixed: the bid-to-cover ratio improved from November while foreign and other indirect buyers took about 71%. Long-term yields remain near multi-year highs.",
-   "pts": [
-    "Tail of about 1.1 basis points",
-    "Bid-to-cover 2.57",
-    "Long bond yields above 5%"
-   ],
-   "why": "Weak demand at long-bond auctions can push yields higher, hurting bond fund prices."
-  },
-  {
    "id": "amzn-trainium4-robots",
    "h": "Amazon slips about 3% as it lifts Trainium4 goals and tests stair-climbing delivery robots",
    "s": "JournalArta / MarketBeat",
@@ -1452,24 +1514,24 @@
    "why": "AMZN is a direct holding, and its AI chip ambitions and cash burn drive the case for the stock."
   },
   {
-   "id": "galaxy-600k-btc-quantum",
-   "h": "Galaxy: over 600,000 BTC moved to safer addresses since NSA encryption warning",
-   "s": "Stocktwits",
-   "u": "https://stocktwits.com/news-articles/markets/cryptocurrency/over-600-000-bitcoin-moved-to-quantum-safe-addresses-since-nsa-warning-galaxy-research-says/cN5NJATR9UG",
-   "ts": "2026-12-10T17:01:00Z",
+   "id": "lisa-cook-inquiry-dec14",
+   "h": "White House inquiry panel on Fed Governor Lisa Cook meets Monday",
+   "s": "Finviz (Schaeffer's)",
+   "u": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026",
+   "ts": "2026-12-10T17:00:00Z",
    "imp": "m",
-   "cat": "Crypto",
+   "cat": "Economy",
    "rel": [
-    "BTC",
-    "COIN"
+    "TLT",
+    "VTI"
    ],
-   "sum": "Galaxy Research counted about 604,000 bitcoin moved by exchanges and large holders into addresses that do not expose public keys since the NSA urged an encryption upgrade earlier this month. Binance shifted about 340,000 BTC and Upbit roughly 200,000, cutting the share of supply seen as exposed to a future quantum attack to around 33% from 36%. At recent prices the moved coins are worth close to $29 billion.",
+   "sum": "A White House committee set up to investigate Fed Governor Lisa Cook is scheduled to meet on Monday, Dec. 14, part of the administration's long-running effort to remove her. The meeting kicks off a busy week that also brings PPI, retail sales, industrial production and flash PMI data. Friday's quarterly triple-witching options expiration closes out the week.",
    "pts": [
-    "About 604,000 BTC relocated",
-    "Exposed supply down to ~33% from ~36%",
-    "Core developers plan post-quantum proposals by late January"
+    "Cook inquiry meeting set for Dec. 14",
+    "PPI Tuesday; retail sales and PMIs Wednesday",
+    "Triple witching on Friday, Dec. 18"
    ],
-   "why": "Large defensive moves help explain recent on-chain noise and BTC volatility tied to quantum-security fears."
+   "why": "Pressure on Fed independence can push up long-term yields, which weighs on bond funds and stock valuations."
   },
   {
    "id": "us-data-week-dec14",
@@ -1516,6 +1578,23 @@
    "why": "Keeping the truce in place lowers the risk of a sudden tariff shock that could hit global supply chains and stock funds like VTI and VXUS."
   },
   {
+   "id": "g20-miami-logistics",
+   "h": "G20 delegations arrive in Miami ahead of Dec. 14-15 summit, with road and flight limits",
+   "s": "Latin Times",
+   "u": "https://www.latintimes.com/miami-airport-braces-g20-what-travelers-need-know-before-flying-through-dec-16-602524",
+   "ts": "2026-12-10T16:17:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [],
+   "sum": "Some 34 G20 delegations began landing at Miami International Airport on Thursday ahead of the summit at Trump National Doral. Each arrival brings short flight restrictions, and overflow aircraft are being sent to Homestead Air Reserve Base. Parts of Florida's Turnpike near Doral will close for hours on Monday, and hundreds of officers are guarding the delegations.",
+   "pts": [
+    "34 delegations arriving from Dec. 10",
+    "Turnpike closures near Doral on Monday",
+    "Commercial flights expected to keep running"
+   ],
+   "why": "Mostly logistics, but it confirms the summit and the Trump-Xi meeting are on track for early next week."
+  },
+  {
    "id": "broadcom-q4-ai-guide",
    "h": "Broadcom AI chip sales jump 245% and guidance tops forecasts; $20B buyback approved",
    "s": "Unusual Whales",
@@ -1538,26 +1617,6 @@
    "why": "Strong custom-chip demand shows AI spending is still growing, a supportive sign for NVDA and the tech-heavy part of VTI even amid the recent selloff."
   },
   {
-   "id": "amodei-time-poy",
-   "h": "TIME names Anthropic CEO Dario Amodei its 2026 Person of the Year",
-   "s": "FourWeekMBA",
-   "u": "https://fourweekmba.com/ai-daily-roundup-10-dec-2026-ai-stocks-fall-nvidia/",
-   "ts": "2026-12-10T14:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "AMZN",
-    "GOOGL"
-   ],
-   "sum": "TIME magazine picked Anthropic chief executive Dario Amodei as its Person of the Year for 2026. The choice underscores how central the AI race has become to business and policy this year. Anthropic is a newly public company set to join the Nasdaq-100, and Amazon and Google are among its large backers. The honor comes as AI stocks face a sharp selloff over financing and rate worries.",
-   "pts": [
-    "Amodei named 2026 Person of the Year",
-    "Anthropic heads into the Nasdaq-100 on Dec. 21",
-    "Amazon is a major Anthropic investor"
-   ],
-   "why": "Anthropic's profile matters for Amazon, whose stake and AWS partnership tie it to the AI lab's fortunes."
-  },
-  {
    "id": "cpi-nov-preview",
    "h": "November CPI holds at 3.7%; prices dip 0.1% as gasoline drops 8.6%, core at 2.9%",
    "s": "Stocktwits via Yahoo Finance",
@@ -1577,66 +1636,6 @@
     "Gasoline -8.6%; food +0.5%; shelter +0.4%"
    ],
    "why": "Inflation stuck near 3.7% keeps the Fed hiking, pressuring both bond funds and stock valuations."
-  },
-  {
-   "id": "eisenkot-iran-outlook",
-   "h": "Analysts see little change in Israel-Iran standoff under new PM Eisenkot",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran",
-   "ts": "2026-12-10T12:05:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "USO",
-    "XLE"
-   ],
-   "sum": "Analysts expect no big strategic shift toward Iran now that Gadi Eisenkot has replaced Benjamin Netanyahu as Israel's prime minister. Eisenkot has criticized how the war was run and questioned regime change as a goal, yet has not ruled out further military action. His broad minority coalition, which depends on outside support from Arab-led parties, may make large new operations harder. President Trump has said the two see eye to eye on Iran.",
-   "pts": [
-    "Core conflict over nuclear and missile issues persists",
-    "Fragile coalition could restrain major strikes",
-    "Trump says he and Eisenkot are aligned on Iran"
-   ],
-   "why": "Middle East risk drives oil prices, which feed inflation, rate expectations and energy stocks in broad funds."
-  },
-  {
-   "id": "birkenstock-fy27-guide-miss",
-   "h": "Birkenstock tumbles as fiscal 2027 outlook falls well short of forecasts",
-   "s": "Finviz",
-   "u": "https://finviz.com/news/432145/birkenstock-shares-fall-14-as-fy2027-revenue-and-earnings-guidance-misses-analyst-expectations",
-   "ts": "2026-12-10T11:46:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "BIRK"
-   ],
-   "sum": "Birkenstock shares slid about 14% before the open Thursday and deeper during the session after the sandal maker guided fiscal 2027 revenue to EUR 2.53-2.56 billion, below the roughly EUR 2.68 billion analysts expected. Constant-currency growth is seen slowing to 5%-6% from 15% this year, and adjusted EPS guidance of EUR 2.15-2.30 also missed. Fourth-quarter sales rose 16% to EUR 610 million, roughly in line, while the CEO said the US business leans too much on a single popular style.",
-   "pts": [
-    "FY27 growth seen at 5%-6% vs 15% in FY26",
-    "EPS guide below consensus of EUR 2.45",
-    "Up to $200M buybacks planned"
-   ],
-   "why": "A sharp slowdown at a premium consumer brand adds to signs that US discretionary spending is cooling."
-  },
-  {
-   "id": "openai-gpt63-astra",
-   "h": "OpenAI's GPT-6.3 Astra surfaces in Codex code ahead of a flagship rollout",
-   "s": "TestingCatalog",
-   "u": "https://www.testingcatalog.com/openai-preps-gpt-6-3-astra-with-persistent-reasoning-option.md",
-   "ts": "2026-12-10T09:36:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "MSFT",
-    "NVDA",
-    "ANT"
-   ],
-   "sum": "References to a new GPT-6.3 Astra model, including a new persistent reasoning setting, were spotted in OpenAI's Codex enterprise pages, pointing to an imminent upgrade less than a month after GPT-6.2 Astra. The leak came as OpenAI faces reports of slowing revenue growth and stiffer competition from Anthropic. Headline coverage on Friday indicated the company went on to roll the model out as its new ChatGPT flagship.",
-   "pts": [
-    "New persistent reasoning option spotted",
-    "Follows GPT-6.2 Astra from Nov. 17",
-    "Race with Anthropic intensifies"
-   ],
-   "why": "The pace of frontier-model releases shapes AI spending expectations that underpin NVDA, AMZN and big tech valuations."
   }
  ]
 }
