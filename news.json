@@ -1,6 +1,338 @@
 {
- "updated": "2026-12-14T02:50:00Z",
+ "updated": "2026-12-14T05:41:26Z",
  "items": [
+  {
+   "id": "xi-departs-g20-miami",
+   "h": "G20 opens in Miami: Xi meets EU leaders and Merz; Trump to host Xi for dinner Tuesday",
+   "s": "IANS",
+   "u": "https://ianslive.in/world-leaders-arrive-in-miami-for-g20--20261214091803",
+   "ts": "2026-12-14T05:03:00Z",
+   "imp": "h",
+   "cat": "World",
+   "rel": [
+    "FXI",
+    "VXUS",
+    "NVDA",
+    "AMZN"
+   ],
+   "sum": "World leaders gathered in Miami on Sunday ahead of the two-day G20 summit that starts Monday. China's Xi Jinping met German Chancellor Friedrich Merz and top EU officials, who pushed for wider market access and dependable supply chains. President Trump is due to meet Turkey's Erdogan on Monday, oversee the signing of a Vietnam trade deal, and host Xi for dinner on Tuesday, where extending the US-China trade truce that expires January 10 is expected to come up.",
+   "pts": [
+    "Trump-Xi dinner set for Tuesday",
+    "US-China truce expires January 10",
+    "Vietnam trade deal to be signed Monday"
+   ],
+   "why": "Any extension or breakdown of the US-China truce would move tariffs, chip stocks like NVDA, AMZN's supply chain and international funds."
+  },
+  {
+   "id": "gold-slides-3700",
+   "h": "Gold slips back toward $3,700 as Fed hike bets and a strong dollar cap gains",
+   "s": "FinScans",
+   "u": "https://finscans.com/news/2026/12/14/gold-slides-to-3700-as-fed-hike-bets-and-bullish-usd-cap",
+   "ts": "2026-12-14T04:55:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD",
+    "IAU"
+   ],
+   "sum": "Gold eased to around $3,700 an ounce early Monday after a rebound stalled near $3,750. Traders see better than 80% odds of another Fed hike in January, and the dollar is hovering near a 21-month high, both of which weigh on the non-yielding metal. US producer prices on Tuesday and retail sales on Wednesday are the next tests.",
+   "pts": [
+    "Gold near $3,700 after stalling at $3,750",
+    "Dollar near 21-month high",
+    "PPI and retail sales could shift the outlook"
+   ],
+   "why": "Gold is a hedge against stock and bond weakness; its slide shows how much rate-hike fears dominate right now."
+  },
+  {
+   "id": "absa-tanzania-merger",
+   "h": "Absa to merge its two Tanzania banks into a $3.5B lender",
+   "s": "PressBee (allAfrica)",
+   "u": "https://eng.pressbee.net/show5007521.html",
+   "ts": "2026-12-14T04:48:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "ABG.JO"
+   ],
+   "sum": "South Africa's Absa Group plans to combine its two Tanzanian banking units, with National Bank of Commerce taking over Absa Bank Tanzania's business. The merged bank would hold about $3.5 billion in assets, making it Tanzania's third-largest lender. The plan was announced on December 11.",
+   "pts": [
+    "Combined assets about $3.5B",
+    "Would rank third in Tanzania",
+    "NBC to absorb Absa Bank Tanzania"
+   ],
+   "why": "A small emerging-market banking move with limited direct impact on broad international funds."
+  },
+  {
+   "id": "galaxy-btc-deepest-bear",
+   "h": "Galaxy says this is bitcoin's deepest bear market once volatility is factored in",
+   "s": "BitcoinWorld",
+   "u": "https://bitcoinworld.co.in/bitcoin-deepest-bear-market-volatility/",
+   "ts": "2026-12-14T04:30:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "MSTR"
+   ],
+   "sum": "Bitcoin's roughly 66% fall from its peak is smaller in percentage terms than past cycles, but Galaxy research head Alex Thorn argues it is the most severe bear market when adjusted for the asset's lower volatility. On-chain data cited in the report show only about 39% of supply is in profit, the lowest share since 2018. Spot bitcoin ETFs have seen close to $7.8 billion of outflows since late October.",
+   "pts": [
+    "Drawdown about 66% from record",
+    "Supply in profit lowest since 2018",
+    "ETF outflows near $7.8B since late October"
+   ],
+   "why": "Signals deep capitulation in BTC, which can precede a bottom but also shows how weak demand remains."
+  },
+  {
+   "id": "btc-48k-etf-outflows-dec14",
+   "h": "Bitcoin hovers just under $48,000 as spot ETFs log about $197M of Friday outflows",
+   "s": "Phemex",
+   "u": "https://phemex.com/blogs/bitcoin-price-analysis-dec-14-2026-etf-flows",
+   "ts": "2026-12-14T03:55:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT",
+    "FBTC"
+   ],
+   "sum": "Bitcoin traded near $47,900 early Monday, within a 24-hour range of roughly $47,100 to $48,700. US spot bitcoin ETFs saw about $197 million of net outflows on Friday, led by Fidelity's FBTC, though the full week still showed net inflows of around $571 million. Higher US interest rates continue to weigh on risk appetite for crypto.",
+   "pts": [
+    "BTC near $47,900 early Monday",
+    "Friday ETF outflows about $197M",
+    "Week overall still net positive for ETFs"
+   ],
+   "why": "ETF flows are a key gauge of institutional demand for BTC; continued outflows would limit any rebound."
+  },
+  {
+   "id": "hk-shares-china-data",
+   "h": "Hong Kong stocks edge up as investors await China's November activity data",
+   "s": "Matrix News (Nikkei)",
+   "u": "https://web.matrixnews.in/news/wud7jfmmtvrac/hong-kong-shares-edge-higher-ahead-of-china-economic-data",
+   "ts": "2026-12-14T02:30:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "EWH",
+    "FXI",
+    "VXUS"
+   ],
+   "sum": "The Hang Seng index rose slightly to around 22,266 in Monday morning trade, helped by Friday's rebound in US tech shares. Gains were modest because investors are holding back ahead of China's retail sales and industrial output figures due Tuesday. Recent Chinese data have shown weak demand and falling prices.",
+   "pts": [
+    "Hang Seng up about 0.2% in the morning",
+    "China activity data due Tuesday",
+    "Stimulus hopes have faded since last week"
+   ],
+   "why": "China's economic health affects emerging-market and international holdings in VXUS."
+  },
+  {
+   "id": "india-gift-nifty-dec14",
+   "h": "Indian stocks set for firmer start as Asian markets rally and oil stays near lows",
+   "s": "Upstox",
+   "u": "https://upstox.com/news/market-news/stocks/strong-start-for-indian-stocks-today-gift-nifty-futures-hint-gap-up-open-on-dec-14-key-factors-investors-need-to-track/article-204953/",
+   "ts": "2026-12-14T02:18:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "INDA",
+    "VXUS"
+   ],
+   "sum": "GIFT Nifty futures pointed to a higher open for Indian equities on Monday after the Nifty 50 gained about 0.8% on Friday to near 25,922. Lower crude prices help India, a big oil importer, and regional markets were rising. Foreign investors were small net sellers on Friday while local institutions bought.",
+   "pts": [
+    "GIFT Nifty near 26,079",
+    "Nifty closed Friday near 25,922",
+    "Lower oil a tailwind for India"
+   ],
+   "why": "India is a growing weight in international and emerging-market funds like VXUS."
+  },
+  {
+   "id": "kennedy-nvidia-probe-rubio",
+   "h": "Senate may call Rubio and Bessent in widening probe of Nvidia chips reaching China",
+   "s": "The News International",
+   "u": "https://www.thenews.com.pk/latest/1427577-senator-john-kennedy-seeks-testimony-from-rubio-and-bessent-in-nvidia-investigation",
+   "ts": "2026-12-14T02:00:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "SMH"
+   ],
+   "sum": "Senator John Kennedy said the Senate Banking Committee could seek testimony from Secretary of State Marco Rubio and Treasury Secretary Scott Bessent in its inquiry into whether Nvidia AI chips were smuggled to China. The probe centers on Singapore-based Megaspeed and Nvidia CEO Jensen Huang's ties to a former Megaspeed executive. Commerce Secretary Howard Lutnick is already set to testify this week on export-control enforcement.",
+   "pts": [
+    "Probe focuses on chips routed via Singapore's Megaspeed",
+    "Lutnick testifies Thursday",
+    "Lawmakers question Commerce's enforcement"
+   ],
+   "why": "Tougher export scrutiny is a direct headline risk for NVDA and the AI chip names in growth funds."
+  },
+  {
+   "id": "asia-chip-rebound-dec14",
+   "h": "Asia rebounds Monday: Nikkei and Kospi climb over 2% as chip stocks recover",
+   "s": "TradingKey",
+   "u": "https://www.tradingkey.com/analysis/stocks/more/262347051-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey",
+   "ts": "2026-12-14T01:30:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "EWJ",
+    "EWY",
+    "VXUS",
+    "NVDA"
+   ],
+   "sum": "Japanese and South Korean shares opened the week higher, recovering part of Friday's steep losses. The Nikkei 225 rose about 2.2% to near 58,800 and the Kospi gained about 2.2% to near 5,177 in early trade. Memory and chip makers led, with SK Hynix up about 3% and Samsung up about 1.5%, after US semiconductor stocks bounced more than 4% on Friday.",
+   "pts": [
+    "Nikkei +2.2%, Kospi +2.2% early Monday",
+    "Chipmakers lead after Friday's US semiconductor bounce",
+    "Follows Friday's 5.4% Kospi and 3.8% Nikkei rout"
+   ],
+   "why": "A steadier Asian chip complex helps VXUS and eases pressure on AI-linked holdings like NVDA."
+  },
+  {
+   "id": "tankan-q4-highest-1991",
+   "h": "Japan's Tankan factory mood hits 27, the best since 1991, firming bets on a BOJ hike Friday",
+   "s": "FXStreet",
+   "u": "https://www.fxstreet.com/news/japanese-yen-flatlines-after-bojs-quarterly-tankan-business-survey-202612140114",
+   "ts": "2026-12-14T01:15:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "EWJ",
+    "FXY",
+    "VXUS"
+   ],
+   "sum": "The Bank of Japan's quarterly Tankan survey showed large manufacturers' sentiment rising to 27 from 24, above the 26 forecast and the highest reading since 1991. Big non-manufacturers improved to 36. The strong data backs expectations that the BOJ will lift rates by a quarter point at Friday's meeting. The yen barely moved, with the dollar holding near 161.45 yen as Tokyo keeps warning against excessive currency moves.",
+   "pts": [
+    "Large-manufacturer index 27 vs 26 expected",
+    "BOJ widely seen hiking 25bp on Friday",
+    "USD/JPY near 161.45 amid intervention warnings"
+   ],
+   "why": "Higher Japanese rates and a possible yen intervention can jolt global bond yields and Japanese stocks held in VXUS."
+  },
+  {
+   "id": "oil-rebounds-houthi-dec14",
+   "h": "Oil bounces from four-month lows as Houthi strikes on Saudi targets stir supply worries",
+   "s": "Business Recorder (Reuters)",
+   "u": "https://www.brecorder.com/news/40453501/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+   "ts": "2026-12-14T01:10:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "USO",
+    "BNO",
+    "XLE"
+   ],
+   "sum": "Crude prices edged higher early Monday after hitting their lowest levels since August on Friday. Brent rose about 0.8% to roughly $85.40 a barrel and WTI gained about 0.7% to near $77.70, after both fell more than 7% last week. Traders were wary of further Houthi attacks after the group claimed strikes on Jeddah's port and a pumping station on Saudi Arabia's East-West pipeline. A new Israeli government and a US House vote to limit the Iran war had eased escalation fears last week.",
+   "pts": [
+    "Brent ~$85.40, WTI ~$77.70 early Monday",
+    "Both benchmarks lost over 7% last week",
+    "Houthi claims on Saudi pipeline add risk premium"
+   ],
+   "why": "Oil's swings drive inflation expectations, which matter for Fed hikes and for bond funds and broad stock funds."
+  },
+  {
+   "id": "softbank-skyvault-jump",
+   "h": "SoftBank jumps nearly 10% after reports it quickly sold data-center startup SkyVault",
+   "s": "TradingKey",
+   "u": "https://www.tradingkey.com/analysis/stocks/more/262347051-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey",
+   "ts": "2026-12-14T01:00:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "SFTBY",
+    "NVDA"
+   ],
+   "sum": "SoftBank Group shares surged about 10% to around 3,648 yen in early Tokyo trading. Reports said the company swiftly unloaded data-center startup SkyVault shortly after buying it, over worries about possible links to a former executive of Megaspeed, the Singapore firm at the center of the Nvidia chip-export probe. Investors appeared relieved that SoftBank cut its exposure to the controversy.",
+   "pts": [
+    "SoftBank up ~10% to about 3,648 yen",
+    "SkyVault sold over possible Megaspeed ties",
+    "SoftBank remains heavily indebted from AI bets"
+   ],
+   "why": "SoftBank is a bellwether for AI financing risk, which feeds into sentiment on NVDA and large AI spenders like AMZN."
+  },
+  {
+   "id": "fed-jan-hike-odds-74",
+   "h": "Odds of a January Fed hike climb to about 83% as Kashkari says inflation is far too high",
+   "s": "FXStreet",
+   "u": "https://www.fxstreet.com/news/euro-gains-ground-on-ecb-rate-hike-odds-202612140054",
+   "ts": "2026-12-14T00:55:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "BND",
+    "VTI"
+   ],
+   "sum": "Futures markets now put roughly 83% odds on another quarter-point Fed increase in January, up from about 74% late last week. Minneapolis Fed President Neel Kashkari said inflation remains far too high and there is little reason to end the hiking cycle early. Most Fed officials project at least two more hikes in 2027 after last week's move to 4.00%-4.25%.",
+   "pts": [
+    "January hike odds near 83%",
+    "Kashkari signals no early end to hikes",
+    "Dot plot shows more hikes in 2027"
+   ],
+   "why": "More Fed hikes would pressure bond fund prices and richly valued growth stocks like NVDA and AMZN."
+  },
+  {
+   "id": "ecb-hike-euro-kashkari",
+   "h": "Euro firms ahead of expected ECB hike as Fed's Kashkari keeps hawkish tone",
+   "s": "FXStreet",
+   "u": "https://www.fxstreet.com/news/euro-gains-ground-on-ecb-rate-hike-odds-202612140054",
+   "ts": "2026-12-14T00:55:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "FXE",
+    "VXUS",
+    "BND"
+   ],
+   "sum": "The euro rose for a second day toward $1.079 in Asian trade as markets brace for a third ECB rate increase this year on Thursday. Many analysts also see another ECB move next quarter with euro-area inflation running about twice the target. On the US side, Minneapolis Fed President Neel Kashkari said inflation remains far too high, and futures now price roughly 83% odds of another Fed hike in January.",
+   "pts": [
+    "EUR/USD near 1.079",
+    "ECB expected to lift deposit rate to 2.75% Thursday",
+    "Fed January hike odds near 83%"
+   ],
+   "why": "Synchronized rate hikes in the US and Europe weigh on bond funds and on valuations of international stocks."
+  },
+  {
+   "id": "expro-baker-hughes-subsea",
+   "h": "Expro agrees $3.5B deal for Baker Hughes' subsea and flexible pipe businesses",
+   "s": "Business Wire via Yahoo Finance",
+   "u": "https://finance.yahoo.com/energy/articles/expro-acquire-baker-hughes-subsea-003000944.html",
+   "ts": "2026-12-14T00:30:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "XPRO",
+    "BKR"
+   ],
+   "sum": "Oilfield services firm Expro will buy Baker Hughes' subsea projects and flexible pipe units for a base price of $3.5 billion. Baker Hughes will receive about $1.7 billion in cash, roughly 99 million new Expro shares and $350 million of preferred stock, leaving it with about 47% of the combined company. The enlarged Expro expects about $4.4 billion in revenue and $150 million in yearly cost savings. Closing is targeted for the second half of 2027.",
+   "pts": [
+    "Base price $3.5B in cash, stock and preferred",
+    "Baker Hughes to own about 47% of combined Expro",
+    "Close expected in 2H 2027"
+   ],
+   "why": "Baker Hughes is a sizable energy holding in broad index funds like VTI, and the deal sharpens its focus on gas and power technology."
+  },
+  {
+   "id": "futures-open-dec13",
+   "h": "Stock futures rise about 0.4% Sunday night after a second straight weekly loss",
+   "s": "JBizNews",
+   "u": "https://jbiznews.com/oracle-micron-and-retail-sales-test-wall-street-this-week/",
+   "ts": "2026-12-13T23:21:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "QQQ",
+    "DIA",
+    "NVDA",
+    "GOOGL"
+   ],
+   "sum": "US stock index futures opened the week higher, with S&P 500 futures up about 0.46% near 7,101, Dow futures up about 183 points and Nasdaq-100 futures up about 0.4%. Last week the S&P 500 fell about 3.2% and the Dow 3.5% amid AI funding worries and the Fed's rate hike. Oracle reports Monday after the close, with PPI Tuesday, retail sales Wednesday and Micron and Nike Thursday; quarterly futures and options expire Friday.",
+   "pts": [
+    "S&P futures +0.46%, Nasdaq-100 +0.4%",
+    "Oracle results Monday after the bell",
+    "PPI, retail sales and triple witching ahead"
+   ],
+   "why": "A rebound attempt after two losing weeks matters for VTI and growth funds, but Oracle and inflation data could quickly flip sentiment."
+  },
   {
    "id": "vietnam-trade-deal-g20",
    "h": "Trump set to sign Vietnam trade deal at G20, with an India deal also seen as possible",
@@ -21,51 +353,6 @@
     "No Mexico or Canada deals expected"
    ],
    "why": "Trade deals with Asian supply hubs could ease tariff costs for US retailers like Amazon and support emerging-market stocks in VXUS."
-  },
-  {
-   "id": "futures-open-dec13",
-   "h": "Stock futures rise Sunday night after a second straight weekly loss on Wall Street",
-   "s": "CNBC via MLQ",
-   "u": "https://mlq.ai/news/us-stock-futures-rise-after-wall-streets-second-straight-weekly-loss/",
-   "ts": "2026-12-13T23:06:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "QQQ",
-    "DIA",
-    "NVDA",
-    "GOOGL"
-   ],
-   "sum": "US index futures opened higher Sunday evening, with S&P 500 futures up about half a percent and Dow futures up roughly 150 points. The bounce follows a week in which the S&P 500 lost 3.2% and the Dow 3.5%, their second weekly decline in a row. Nvidia slid more than 8% last week and Alphabet about 5.6% as worries grew over how the AI build-out will be financed. Stubborn inflation and Fed projections of two more hikes next year also weighed.",
-   "pts": [
-    "S&P 500 futures +0.5%, Dow futures +0.3%",
-    "Nvidia fell over 8% last week",
-    "Oracle reports Monday, PPI Tuesday"
-   ],
-   "why": "An early bid is a modest relief signal for VTI and NVDA after a bruising week, but Oracle results and PPI will decide whether it holds."
-  },
-  {
-   "id": "xi-departs-g20-miami",
-   "h": "Xi and other leaders land in Miami for G20; US downplays odds of a Trump-Xi breakthrough",
-   "s": "Anadolu Agency",
-   "u": "https://www.anews.com.tr/world/2026/12/13/world-leaders-arrive-in-miami-for-21st-g20-summit-in-us",
-   "ts": "2026-12-13T22:00:00Z",
-   "imp": "h",
-   "cat": "World",
-   "rel": [
-    "FXI",
-    "VXUS",
-    "NVDA",
-    "AMZN"
-   ],
-   "sum": "Chinese President Xi Jinping arrived in Florida on Sunday along with leaders including Modi, Carney, von der Leyen, Albanese and Sheinbaum for the G20 summit at Trump National Doral on Monday and Tuesday. US officials said they expect no announcements from a small Trump-Xi dinner on Tuesday. The US-China tariff truce runs out on January 10, and markets are watching for any signal of an extension.",
-   "pts": [
-    "Summit runs Dec 14-15 at Doral",
-    "US officials expect no Trump-Xi announcements",
-    "Tariff truce expires Jan 10"
-   ],
-   "why": "Any hint on extending the US-China truce matters for chip makers like NVDA, Amazon's supply chain and international holdings in VXUS."
   },
   {
    "id": "putin-zoom-g20",
@@ -124,6 +411,28 @@
     "Rival rallies in Tel Aviv"
    ],
    "why": "A change in Israeli leadership could shift the course of the Iran conflict that is driving oil volatility."
+  },
+  {
+   "id": "us-data-week-ppi-retail",
+   "h": "Big data week: producer prices Tuesday and retail sales Wednesday test the Fed's hike path",
+   "s": "24/7 Wall St. via Yahoo Finance",
+   "u": "https://finance.yahoo.com/economy/policy/articles/fed-just-raised-rates-5-155543522.html",
+   "ts": "2026-12-13T15:55:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "SPY",
+    "VTI",
+    "BND",
+    "TLT"
+   ],
+   "sum": "After last week's quarter-point Fed hike to 4.00%-4.25%, investors face five key US reports. November producer prices arrive Tuesday, with annual wholesale inflation expected to cool to about 5.8% from 6.5%. Retail sales and industrial production follow Wednesday, then housing starts Thursday and final consumer sentiment Friday. Consumer prices were up 3.7% from a year earlier in November.",
+   "pts": [
+    "PPI Tue, retail sales and output Wed",
+    "Wholesale inflation seen easing to ~5.8%",
+    "Results will shape January hike odds"
+   ],
+   "why": "Hot inflation or spending data would raise odds of more Fed hikes, pressuring bond funds and stock valuations."
   },
   {
    "id": "btc-streak-snap-watch",
@@ -187,6 +496,26 @@
     "Saudi defense minister to press Trump on de-escalation"
    ],
    "why": "Threats to Saudi export routes add to Gulf supply risk, which can lift oil and inflation expectations that hurt bonds and broad equities."
+  },
+  {
+   "id": "december-dealmaking-roundup",
+   "h": "Year-end deal rush: Clearlake buys Troon for $2B as Nexans, TPG strike big takeovers",
+   "s": "The Economy",
+   "u": "https://economy.com.pk/year-end-ma-surge-clearlakes-2-billion-troon-buyout-leads-december-dealmaking/",
+   "ts": "2026-12-13T12:52:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "TPG",
+    "NEX.PA"
+   ],
+   "sum": "Dealmakers are closing out 2026 with a burst of activity. Clearlake Capital agreed to buy golf operator Troon from TPG and Leonard Green for about $2 billion. Nexans struck a $4.4 billion deal for grid-equipment maker Viakable, and TPG with CPP Investments agreed to buy benefits platform ParetoHealth for $6.5 billion.",
+   "pts": [
+    "Clearlake-Troon about $2B",
+    "Nexans-Viakable $4.4B",
+    "TPG and CPP buy ParetoHealth for $6.5B"
+   ],
+   "why": "Steady M&A despite higher rates suggests corporate confidence and supports financial and grid-equipment stocks."
   },
   {
    "id": "btc-quantum-upgrade-back",
@@ -773,27 +1102,6 @@
    "why": "SpaceX is now one of the largest US listed companies, so its swings increasingly move broad index funds like VTI."
   },
   {
-   "id": "fed-jan-hike-odds-74",
-   "h": "Bets on another Fed hike in January jump to about 74% after this week's increase",
-   "s": "Unusual Whales",
-   "u": "https://unusualwhales.com/news/fed-january-hike-odds-jump-in-week-of-rate-increase-weekly-board-2026-12-11",
-   "ts": "2026-12-11T21:38:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "BND",
-    "VTI"
-   ],
-   "sum": "Prediction-market odds that the Fed raises rates again at its January meeting climbed to about 74% from 54% a week earlier, the biggest weekly move on that board. Odds of no change fell to roughly 23%. The shift followed the Fed's unanimous quarter-point hike this week and its signal of at least two more increases in 2027. Hawkish remarks from several Fed officials added to the repricing.",
-   "pts": [
-    "January hike odds near 74%, up 20 points in a week",
-    "Hold odds down to about 23%",
-    "Fed signaled at least two more hikes in 2027"
-   ],
-   "why": "More expected hikes keep pressure on bond fund prices and stock valuations, especially growth names like AMZN and NVDA."
-  },
-  {
    "id": "gold-rebound-dec11",
    "h": "Gold rebounds about 1.7% toward $3,730 as dollar and yields ease",
    "s": "Yahoo Finance",
@@ -835,74 +1143,6 @@
    "why": "Banks are a major weight in VTI and other broad funds, and deep bank losses can signal credit stress that spills into bond markets."
   },
   {
-   "id": "weekly-loss-dec11",
-   "h": "Rough week: S&P 500 falls 3.2%, Dow 3.5% and Nasdaq 2.5% despite Friday bounce",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
-   "ts": "2026-12-11T21:13:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "QQQ",
-    "DIA",
-    "VTI"
-   ],
-   "sum": "Even with Friday's chip-led rebound, all three major US indexes posted sizable weekly losses. The S&P 500 lost about 3.2% for the week, the Dow about 3.5% and the Nasdaq about 2.5%. The selling was driven by the Fed's rate hike and signals of more to come, sticky inflation data and growing doubts about financing for AI data centers.",
-   "pts": [
-    "S&P 500 down about 3.2% on the week",
-    "Dow -3.5%, Nasdaq -2.5%",
-    "Hawkish Fed and AI-financing fears drove losses"
-   ],
-   "why": "A 3% weekly drop is a meaningful hit to US stock funds and shows how rate-hike fears and AI doubts are now driving the market together."
-  },
-  {
-   "id": "chip-rebound-dec11",
-   "h": "Chips lead rebound: Broadcom jumps 8.7%, Micron 6.6%, semiconductor index up 4.2%",
-   "s": "TheStreet Pro",
-   "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
-   "ts": "2026-12-11T21:10:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "AVGO",
-    "MU",
-    "AMD",
-    "NVDA",
-    "SOXX"
-   ],
-   "sum": "Semiconductor stocks led Friday's recovery after Thursday's steep selloff. Broadcom closed up about 8.7% and Micron about 6.6%, and the chip index rose roughly 4.2%. Nvidia gained about 1.9% and Meta nearly 6%, though AI-cloud names like CoreWeave fell about 7%.",
-   "pts": [
-    "AVGO +8.7%, MU +6.6%",
-    "Semiconductor index +4.2%",
-    "NVDA +1.9%, CRWV -7.2%"
-   ],
-   "why": "NVDA holders saw little of the chip rebound, a sign investors are separating chipmakers from AI-infrastructure credit worries."
-  },
-  {
-   "id": "dell-nvidia-server-shift",
-   "h": "Dell closes down about 9% on Nvidia AI-server shift; CoreWeave falls 7%",
-   "s": "TheStreet Pro",
-   "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
-   "ts": "2026-12-11T21:06:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "DELL",
-    "NVDA",
-    "CRWV",
-    "NBIS",
-    "IREN"
-   ],
-   "sum": "Dell shares fell 7% to 8% on reports that Nvidia plans to overhaul how it supplies AI servers to regional cloud providers, potentially cutting out middlemen. AI cloud operators CoreWeave, Nebius and IREN each lost around 5% to 6% amid ongoing worries about AI financing. Nvidia itself was higher on the day.",
-   "pts": [
-    "Dell down about 7%-8%",
-    "CoreWeave, Nebius and IREN down roughly 5%-6%",
-    "Nvidia shares rose"
-   ],
-   "why": "Suggests Nvidia is tightening control of its AI supply chain, a plus for NVDA holders but a risk for server makers and AI infrastructure lenders."
-  },
-  {
    "id": "us-stocks-close-dec11",
    "h": "Nasdaq closes up 1.1% as chips rebound; S&P 500 ends up 0.3% at 7,066, Dow dips 0.3%",
    "s": "TheStreet Pro",
@@ -927,27 +1167,6 @@
    "why": "A partial bounce after Thursday's near-3% drop keeps broad funds like VTI just shy of correction territory heading into next week."
   },
   {
-   "id": "anthropic-russell-entry",
-   "h": "Anthropic enters Russell 1000 after Friday close; Nasdaq-100 entry follows Dec. 21",
-   "s": "FourWeekMBA",
-   "u": "https://fourweekmba.com/ai-russell-adds-anthropic-tonight-counting-7-4-of-its-shares/",
-   "ts": "2026-12-11T21:00:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "ANT",
-    "VTI",
-    "QQQ"
-   ],
-   "sum": "FTSE Russell fast-tracked newly listed Anthropic into the Russell 1000 and Top 200 after Friday's close, counting about 980 million shares, roughly 7.4% of the total, as investable. At Thursday's price that float was worth around $114 billion against a market value near $1.5 trillion. Stephens estimated the rebalance at about $88 billion of trading, and the stock rose about 4% Friday ahead of Monday's analyst initiations from its IPO banks. Nasdaq-100 inclusion is slated for Dec. 21, though five state treasurers had asked index providers to slow down.",
-   "pts": [
-    "Russell 1000 entry after Dec. 11 close",
-    "About 7.4% of shares counted as float",
-    "Nasdaq-100 add due Dec. 21; analyst coverage starts Monday"
-   ],
-   "why": "Index funds like VTI now hold Anthropic, and a second forced-buying wave hits Nasdaq-100 trackers next week, which can pull money from other megacap tech names such as NVDA and AMZN."
-  },
-  {
    "id": "oil-falls-dec11",
    "h": "Oil plunges about 6%: WTI settles near $77, Brent near $85, lowest since August",
    "s": "TheStreet Pro",
@@ -967,213 +1186,6 @@
     "Iran war risk premium fading"
    ],
    "why": "Sharply lower oil eases inflation pressure that has pushed the Fed to hike, which helps bond funds, but hurts energy holdings inside broad stock funds."
-  },
-  {
-   "id": "waller-hawkish-signal",
-   "h": "Fed's Waller backs quarter-point hike, says more may be needed if inflation sticks",
-   "s": "Reuters via Yahoo Finance",
-   "u": "https://finance.yahoo.com/economy/policy/articles/feds-waller-says-supported-quarter-202558530.html",
-   "ts": "2026-12-11T20:25:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "BND",
-    "VTI"
-   ],
-   "sum": "Fed Governor Christopher Waller said he went along with this week's quarter-point increase instead of pushing for a half point because the new projections sent a strongly hawkish message. Most officials now see one or two more hikes in 2027. He stressed the path depends on incoming data and suggested hiring could stay very weak. His comments reinforced the view that the Fed is not done tightening.",
-   "pts": [
-    "Waller had floated a half-point move before the meeting",
-    "Dot plot points to at least one or two more hikes next year",
-    "Says policy will follow the data"
-   ],
-   "why": "More Fed hikes keep pressure on bond fund prices and on richly valued growth stocks like NVDA and AMZN."
-  },
-  {
-   "id": "kyiv-car-bomb-dec11",
-   "h": "Car bomb in central Kyiv kills a Ukrainian general; Russian strike on bus kills 20",
-   "s": "Times of Israel (AP)",
-   "u": "https://www.timesofisrael.com/kyiv-car-bomb-kills-4-including-top-army-commander-russian-strike-on-bus-kills-20/",
-   "ts": "2026-12-11T18:59:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "VXUS",
-    "VGK"
-   ],
-   "sum": "A car bombing in central Kyiv killed four people, among them Brig. Gen. Serhii Sirchenko, a deputy commander of Ukraine's northern operational command. Separately, a Russian strike on a bus in the Zaporizhzhia region killed 20 people and wounded 11. Ukraine called the Kyiv blast terrorism and blamed Moscow. The violence came the same day Trump announced holiday ceasefire plans, underlining how fragile those plans are.",
-   "pts": [
-    "Four killed in Kyiv blast, including a senior general",
-    "20 dead in strike on a bus in Zaporizhzhia",
-    "UN says civilian deaths rose 76% from June to November vs. a year earlier"
-   ],
-   "why": "Continued escalation in Ukraine keeps a risk premium on European energy and assets held in international funds like VXUS."
-  },
-  {
-   "id": "lisa-cook-hearing-dec14",
-   "h": "Fed's Lisa Cook calls Monday White House removal hearing an 'ambush' and won't attend",
-   "s": "Boston Globe (AP)",
-   "u": "https://www.bostonglobe.com/2026/12/11/nation/lisa-cook-federal-reserve-trump/",
-   "ts": "2026-12-11T18:56:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "VTI"
-   ],
-   "sum": "Fed Governor Lisa Cook's lawyers said she will skip a White House committee hearing set for Monday, December 14, describing it as an ambush. The three-member panel, which includes Kevin Hassett, is weighing whether to remove her over mortgage-fraud allegations she denies and for which no charges have been filed; the White House says the hearing will go ahead as scheduled. The Supreme Court earlier let Cook stay in her job while litigation continues but left room for a new attempt with notice and a chance to respond.",
-   "pts": [
-    "Hearing proceeds Monday without Cook",
-    "Cook denies the allegations; no charges filed",
-    "Seen as a test of Fed independence"
-   ],
-   "why": "Any perceived erosion of Fed independence can push up long-term yields and inflation expectations, hurting bond funds."
-  },
-  {
-   "id": "openai-gpt-6-3-astra",
-   "h": "OpenAI launches GPT-6.3 Astra with native audio and video, raising AI rivalry",
-   "s": "Kill The AI",
-   "u": "https://killtheai.com/news/top-10-ai-news-today-december-12-2026/",
-   "ts": "2026-12-11T18:00:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "MSFT",
-    "NVDA",
-    "GOOGL",
-    "AMZN"
-   ],
-   "sum": "OpenAI released GPT-6.3 Astra, a model that handles audio and video natively and posts top scores on a key coding benchmark, edging rival models from Google and Anthropic. Paid ChatGPT tiers get three times more usage, and API speeds were raised. The launch comes amid growing worries about how AI data center spending will be financed.",
-   "pts": [
-    "Native audio and video",
-    "Leads a major coding benchmark",
-    "3x usage for paid plans"
-   ],
-   "why": "Ongoing model launches sustain demand for Nvidia chips and cloud capacity at Amazon and Microsoft even as AI financing concerns grow."
-  },
-  {
-   "id": "ecb-hike-expected",
-   "h": "ECB seen lifting deposit rate to 2.75% Thursday, with one more hike possible in March",
-   "s": "MUFG Research",
-   "u": "https://www.mufgresearch.com/macro/european-macro-11-december-2026/",
-   "ts": "2026-12-11T17:21:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "VXUS",
-    "FACGX"
-   ],
-   "sum": "Economists broadly expect the European Central Bank to raise its deposit rate by a quarter point to 2.75% at its December 17 meeting, with markets pricing that move as near certain. MUFG expects staff to revise their 2027 inflation forecast up sharply to around 3% and still sees a final hike to 3% in March. Eurozone inflation eased to 3.7% in November, but remains well above target. The meeting is also among the last before Pablo Hernandez de Cos replaces Christine Lagarde in February.",
-   "pts": [
-    "Quarter-point hike to 2.75% widely expected Dec. 17",
-    "2027 inflation forecast seen raised toward 3%",
-    "Leadership handover to Hernandez de Cos in February"
-   ],
-   "why": "Higher euro-area rates weigh on European stocks and bonds held in VXUS and international funds, while a firmer euro can lift dollar returns on those holdings."
-  },
-  {
-   "id": "europe-stocks-dec11",
-   "h": "European stocks close down 0.6% and lose 2% on the week as energy sinks",
-   "s": "Reuters via AOL",
-   "u": "https://www.aol.com/articles/european-shares-head-weekly-loss-083043000.html",
-   "ts": "2026-12-11T17:21:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "VGK",
-    "ASML",
-    "VXUS"
-   ],
-   "sum": "The STOXX 600 ended Friday down about 0.6% near 643.7 after being off more than 2% early, and lost roughly 2% for the week. Energy fell over 4% as oil hit a four-month low, while banks dropped about 2%. Germany's DAX lost about 1.3% and the FTSE 100 about 0.8%.",
-   "pts": [
-    "STOXX 600 -0.6%, -2% for week",
-    "Energy -4.3%, banks -2.1%",
-    "DAX -1.3%, FTSE 100 -0.8%"
-   ],
-   "why": "European weakness weighs on international funds like VXUS."
-  },
-  {
-   "id": "iran-seizes-us-drone",
-   "h": "Iran's Guards claim seizure of another US underwater drone in Hormuz",
-   "s": "Anadolu via A News",
-   "u": "https://www.anews.com.tr/world/2026/12/11/iran-says-it-seized-us-underwater-drone-in-strait-of-hormuz",
-   "ts": "2026-12-11T17:14:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "USO",
-    "XLE"
-   ],
-   "sum": "Iran's Revolutionary Guard said it captured a US REMUS 600 unmanned underwater vehicle in the Strait of Hormuz and posted a photo online. The claim came after US Central Command said shipping in the strait was moving normally. The Guard said a day earlier it had taken a third US undersea drone along with navigation equipment. The incidents keep tension high even as oil prices fell sharply this week.",
-   "pts": [
-    "Third such seizure claimed this week",
-    "US says shipping is flowing normally",
-    "Follows Iran's planned ban on ships tied to Israel"
-   ],
-   "why": "Hormuz flare-ups can quickly reverse this week's oil slide, affecting inflation and rate expectations."
-  },
-  {
-   "id": "netflix-world-cup-rights",
-   "h": "Netflix outbids Amazon and Fox for US rights to the 2030 and 2034 World Cups",
-   "s": "U.S. News & World Report",
-   "u": "https://www.usnews.com/news/sports/articles/2026-12-11/netflix-wins-us-broadcast-rights-to-the-2030-and-2034-mens-world-cups-ap-sources-say",
-   "ts": "2026-12-11T17:00:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "NFLX",
-    "AMZN",
-    "FOXA"
-   ],
-   "sum": "Netflix won the US English-language broadcast rights to the men's World Cups in 2030 and 2034, according to people familiar with the deal. Reports put the price at roughly $3.5 billion to $4 billion. Netflix beat bids from Amazon and from Fox together with Univision, taking the tournament away from Fox. The deal puts the world's most-watched sporting event behind a streaming subscription in the US.",
-   "pts": [
-    "Deal valued around $3.5B–$4B",
-    "Amazon and Fox-Univision lost out",
-    "Major push by Netflix into live sports"
-   ],
-   "why": "Losing the bid is a setback for Amazon's Prime Video sports strategy, while Netflix's spending shows the rising cost of live sports for streamers."
-  },
-  {
-   "id": "nike-earnings-preview",
-   "h": "Nike reports Thursday with Wall Street bracing for EPS of about $0.36, down a third",
-   "s": "Finviz (Earnings Whispers)",
-   "u": "https://finviz.com/news/432799/nikes-first-quarter-under-its-reset-guidance-tests-whether-the-floor-holds",
-   "ts": "2026-12-11T16:10:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "NKE",
-    "VTI"
-   ],
-   "sum": "Nike posts fiscal second-quarter results after the close on December 17, the first report since it reset full-year guidance. Analysts expect earnings near $0.36 a share on about $11.1 billion in revenue, both well below a year ago. Greater China sales dropped sharply last quarter even as gross margin improved. The stock sits near $34, so investors want evidence the downturn is bottoming.",
-   "pts": [
-    "Consensus EPS about $0.36, revenue near $11.1B",
-    "Full-year guide calls for revenue decline",
-    "Greater China weakness is the key watch item"
-   ],
-   "why": "Nike is a bellwether for global consumer spending, a read-through for retail and consumer holdings in broad funds."
-  },
-  {
-   "id": "nscale-anthropic-pause",
-   "h": "Nscale pauses Anthropic's West Virginia data center while it lines up financing",
-   "s": "Taipei Times (Bloomberg)",
-   "u": "https://taipeitimes.com/News/biz/archives/2026/12/12/2003869309",
-   "ts": "2026-12-11T16:00:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "NBIS",
-    "GLW",
-    "ANT"
-   ],
-   "sum": "AI cloud provider Nscale is winding down construction on a large campus in Point Pleasant, West Virginia, being built for Anthropic until project financing closes, which it expects in early 2027. Anthropic committed about $45 billion over six years for the first phase but can exit if compute is late. Nscale also delayed an Nvidia credit backstop, shelved IPO plans, froze hiring and dropped a $1.65 billion Anyscale deal. The pause fed worries about funding strains among neocloud builders.",
-   "pts": [
-    "Financing targeted for the first quarter of 2027",
-    "Anthropic deal worth about $45B over six years",
-    "Nebius and Corning fell on the news"
-   ],
-   "why": "Funding stress at AI data-center builders is a direct risk to Nvidia's demand outlook and to the AI trade that drives VTI."
   },
   {
    "id": "fed-dot-plot-2027-hikes",
@@ -1197,104 +1209,6 @@
    "why": "A higher-for-longer path weighs on bond fund prices and stock valuations, especially richly valued growth names like NVDA and AMZN."
   },
   {
-   "id": "boe-dec17-hike-or-hold",
-   "h": "Bank of England decision Thursday is a coin flip between a hold at 4% and another hike",
-   "s": "FXStreet (Danske Bank)",
-   "u": "https://www.fxstreet.com/analysis/bank-of-england-a-pause-before-further-tightening-202612111430",
-   "ts": "2026-12-11T14:30:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "EWU",
-    "GBPUSD",
-    "VXUS"
-   ],
-   "sum": "Danske Bank expects the BoE to keep Bank Rate at 4.00% on Dec. 17 after November's first hike in over three years, but flags a clear risk of a second increase. UK inflation rose to 3.6% in October and the central bank sees it nearing 5% by mid-2027, mostly because of energy. A Reuters poll found economists almost evenly split, while markets price a high chance of a move. Danske's base case is hikes in February and later in the first half of 2027, taking rates to 4.50%.",
-   "pts": [
-    "Economists split roughly 30-26 between hold and hike",
-    "UK CPI 3.6% and seen near 5% by mid-2027",
-    "Danske sees Bank Rate at 4.50% by mid-2027"
-   ],
-   "why": "A surprise BoE hike would add to the global tightening wave hitting bond funds and could move the pound and UK stocks inside VXUS."
-  },
-  {
-   "id": "hogan-cahill-law-merger",
-   "h": "Hogan Lovells Cadwalader agrees to combine with Cahill Gordon & Reindel",
-   "s": "The Middle Market",
-   "u": "https://www.themiddlemarket.com/latest-news/hogan-lovells-cadwalader-to-combine-with-cahill-gordon-reindel",
-   "ts": "2026-12-11T14:15:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [],
-   "sum": "Law firm Hogan Lovells Cadwalader plans to merge with Cahill Gordon & Reindel, a firm known for leveraged finance and capital markets work. The tie-up aims to broaden the combined firm's finance practice across the full credit cycle and bolster its corporate, regulatory and litigation groups. Terms and timing were not disclosed in the summary available.",
-   "pts": [
-    "Adds Cahill's leveraged finance expertise",
-    "Part of an ongoing wave of big law-firm mergers"
-   ],
-   "why": "Mostly a deal-market signal: law-firm consolidation reflects expectations for busier debt and M&A activity."
-  },
-  {
-   "id": "texas-grid-ai-delay",
-   "h": "Texas grid postpones 18 AI projects totaling about 11 gigawatts",
-   "s": "TheStreet Pro",
-   "u": "https://pro.thestreet.com/stock-market-today/2026-12-11",
-   "ts": "2026-12-11T14:01:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "VST",
-    "CEG",
-    "AMZN"
-   ],
-   "sum": "Texas's power grid operator has postponed 18 AI-related projects that together would need roughly 11 gigawatts of electricity. The move adds to a string of setbacks for AI data-center build-outs this week, including a paused campus in West Virginia. Power availability is becoming a practical limit on how fast AI capacity can be added.",
-   "pts": [
-    "18 AI projects delayed",
-    "About 11 GW of demand",
-    "Adds to data-center slowdown worries"
-   ],
-   "why": "Grid limits could slow AI infrastructure spending that drives NVDA demand and cloud growth at AMZN."
-  },
-  {
-   "id": "sun-pharma-organon-close",
-   "h": "Sun Pharma completes its $14-a-share cash takeover of Organon; OGN to be delisted",
-   "s": "PR Newswire via Finviz",
-   "u": "https://finviz.com/news/432747/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company",
-   "ts": "2026-12-11T13:57:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "OGN",
-    "PRHCX"
-   ],
-   "sum": "India's Sun Pharma has closed its all-cash purchase of women's health and biosimilars maker Organon at $14 per share, under the agreement first announced in April. Organon becomes a wholly owned unit and its NYSE-listed shares will be removed from trading. The combined group employs more than 55,000 people in about 150 countries and ranks among the world's top 25 drugmakers by market value.",
-   "pts": [
-    "All-cash deal at $14 per Organon share",
-    "Organon (OGN) leaves the NYSE",
-    "Biopharma's largest deal announced in 2026"
-   ],
-   "why": "Health-care funds such as PRHCX holding Organon receive cash, and the deal highlights continued consolidation in pharma."
-  },
-  {
-   "id": "iea-2027-supply-cut",
-   "h": "IEA cuts 2027 oil supply forecast by 1.3 million barrels a day on Gulf attacks",
-   "s": "The Boston Report",
-   "u": "https://thebostonreport.com/2026/12/11/oil-prices-fall-iran-hopes-iea-cuts-2027-supply-forecast",
-   "ts": "2026-12-11T12:50:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "The International Energy Agency lowered its 2027 world oil supply outlook by about 1.3 million barrels a day to roughly 106.9 million, citing damage from attacks on tankers and refineries. Global supply dropped by about 2.3 million barrels a day in November. The agency now sees next year's surplus at around 2.5 million barrels a day, down from 3.8 million, and says demand will stay well below 2025 levels due to Hormuz disruption.",
-   "pts": [
-    "2027 supply forecast cut to about 106.9M b/d",
-    "Expected 2027 surplus trimmed to 2.5M b/d from 3.8M",
-    "November supply fell about 2.3M b/d"
-   ],
-   "why": "A smaller expected surplus limits how far oil can fall, which keeps an inflation risk alive for bond funds."
-  },
-  {
    "id": "asia-rout-dec11",
    "h": "Asia routed Friday: Kospi sinks 5.4%, Nikkei 3.8% as chip stocks crater",
    "s": "SquawkNews",
@@ -1316,46 +1230,6 @@
     "China held up better"
    ],
    "why": "Heavy losses in Asian chip-heavy markets hit VXUS directly and reflect global AI sentiment that also drives NVDA."
-  },
-  {
-   "id": "modi-g20-us-priorities",
-   "h": "Modi heads to Miami G20 as US sets deregulation, energy and AI as summit priorities",
-   "s": "Republic World",
-   "u": "https://www.republicworld.com/global-news/from-ai-to-energy-security-trump-s-3-big-priorities-for-2026-g20-summit-as-pm-modi-heads-to-miami-2026-12-11-143025",
-   "ts": "2026-12-11T06:47:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "INDA",
-    "VXUS"
-   ],
-   "sum": "India's foreign secretary said the US has framed its G20 agenda around cutting regulation, securing affordable energy supply chains and advancing AI and new technology. Prime Minister Modi is in Miami from December 13 to 15 and plans to attend all three summit sessions. Most of the India-US trade negotiation is said to be complete, though Washington has indicated no deal is slated to be unveiled at the summit itself.",
-   "pts": [
-    "US priorities: deregulation, energy security, AI",
-    "Modi in Miami Dec. 13-15",
-    "India-US trade deal close but not expected at summit"
-   ],
-   "why": "Progress on US-India trade could lift Indian equities held in international funds like VXUS."
-  },
-  {
-   "id": "boj-hike-1-5-goldman",
-   "h": "Goldman expects Bank of Japan to raise rates to 1.5% next week, with two more hikes by mid-2027",
-   "s": "investingLive",
-   "u": "https://investinglive.com/central-banks/goldman-sees-boj-hiking-to-1-5-next-week-with-2-more-moves-possible-by-june-2027/",
-   "ts": "2026-12-11T03:53:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "VXUS",
-    "EWJ"
-   ],
-   "sum": "Goldman Sachs forecasts a quarter-point Bank of Japan hike to 1.5% when the central bank meets December 17-18, arguing the Fed's latest increase makes a move more likely. The bank also sees room for further hikes in March and June 2027 as underlying inflation firms, which would take the rate to 2%. The yen has been weak, with the dollar near 161.6 yen, close to its strongest level since late July, and Japanese officials have signaled discomfort with an undervalued currency.",
-   "pts": [
-    "BOJ decision due Friday, Dec. 18 Tokyo time",
-    "Goldman sees policy rate reaching 2% by mid-2027",
-    "Dollar near 161.6 yen"
-   ],
-   "why": "A BOJ hike and yen moves affect Japanese stocks in VXUS and can ripple into global bond yields and carry trades."
   }
  ]
 }
