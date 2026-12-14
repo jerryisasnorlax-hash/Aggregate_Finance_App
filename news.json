@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:39:46Z",
+ "updated": "2026-12-14T02:50:00Z",
  "items": [
   {
    "id": "vietnam-trade-deal-g20",
@@ -714,6 +714,25 @@
    "why": "A slower hardware push from OpenAI eases a near-term threat to Apple's devices and shows how hard it is for AI firms to turn models into new consumer revenue."
   },
   {
+   "id": "gold-kitco-survey-dec11",
+   "h": "Wall Street split on gold's next move after hawkish Fed as metal holds near $3,730",
+   "s": "Kitco",
+   "u": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main",
+   "ts": "2026-12-11T23:15:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD"
+   ],
+   "sum": "Kitco's weekly survey found professional forecasters divided on gold: six of 14 expect gains next week, three see declines and five expect sideways trading. Spot gold swung between about $3,854 and $3,641 during the week as the Fed hiked and signaled at least two more increases next year. November consumer prices rose 3.7% from a year earlier, with core at 2.9%. Retail investors polled were more upbeat than analysts.",
+   "pts": [
+    "43% of analysts bullish, 21% bearish",
+    "Weekly range roughly $3,641-$3,854",
+    "Main Street retains a bullish tilt"
+   ],
+   "why": "Gold often acts as a hedge when rates and inflation stay high, offering a counterweight to stock and bond losses."
+  },
+  {
    "id": "huntington-breach-claim",
    "h": "Huntington Bancshares sinks 6.6% to 52-week low after hackers claim data breach",
    "s": "Unusual Whales",
@@ -992,21 +1011,21 @@
   },
   {
    "id": "lisa-cook-hearing-dec14",
-   "h": "White House panel set to hold Monday hearing on removing Fed Governor Lisa Cook",
-   "s": "Briefs",
-   "u": "https://www.briefs.co/news/white-house-panel-moves-ahead-with-evidentiary-hearing-for-f/",
-   "ts": "2026-12-11T18:13:00Z",
+   "h": "Fed's Lisa Cook calls Monday White House removal hearing an 'ambush' and won't attend",
+   "s": "Boston Globe (AP)",
+   "u": "https://www.bostonglobe.com/2026/12/11/nation/lisa-cook-federal-reserve-trump/",
+   "ts": "2026-12-11T18:56:00Z",
    "imp": "m",
    "cat": "Economy",
    "rel": [
     "TLT",
     "VTI"
    ],
-   "sum": "A three-member White House committee plans to go ahead on December 14 with an evidentiary hearing on whether Fed Governor Lisa Cook made false mortgage statements that would justify her removal. The panel includes NEC Director Kevin Hassett. Cook's lawyers have called the process unfair and she has declined to appear unless evidence is shared. The case is a test of the Fed's independence from the White House.",
+   "sum": "Fed Governor Lisa Cook's lawyers said she will skip a White House committee hearing set for Monday, December 14, describing it as an ambush. The three-member panel, which includes Kevin Hassett, is weighing whether to remove her over mortgage-fraud allegations she denies and for which no charges have been filed; the White House says the hearing will go ahead as scheduled. The Supreme Court earlier let Cook stay in her job while litigation continues but left room for a new attempt with notice and a chance to respond.",
    "pts": [
-    "Hearing scheduled for Monday, Dec. 14",
-    "Cook has declined to take part, citing fairness",
-    "Outcome bears on Fed independence"
+    "Hearing proceeds Monday without Cook",
+    "Cook denies the allegations; no charges filed",
+    "Seen as a test of Fed independence"
    ],
    "why": "Any perceived erosion of Fed independence can push up long-term yields and inflation expectations, hurting bond funds."
   },
@@ -1157,6 +1176,27 @@
    "why": "Funding stress at AI data-center builders is a direct risk to Nvidia's demand outlook and to the AI trade that drives VTI."
   },
   {
+   "id": "fed-dot-plot-2027-hikes",
+   "h": "Fed projections now point to more hikes in 2027, with median year-end rate seen at 4.6%",
+   "s": "FXStreet",
+   "u": "https://www.fxstreet.com/analysis/gold-weekly-forecast-hawkish-fed-outlook-caps-precious-metals-upside-202612111505",
+   "ts": "2026-12-11T15:05:00Z",
+   "imp": "h",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "VTI",
+    "GLD"
+   ],
+   "sum": "Alongside this week's quarter-point increase to a 4.00%-4.25% range, Fed officials lifted their median projection for the end-2027 policy rate to 4.6%, up from 4.1% in September. Half of the 18 policymakers penciled in two more hikes next year and eight saw three, while just one projected a cut. Futures traders put roughly 70% odds on another move in January. The hawkish outlook capped a mid-week gold rally that faded after the CPI release.",
+   "pts": [
+    "Median end-2027 rate forecast raised to 4.6% from 4.1%",
+    "17 of 18 officials see further hikes next year",
+    "About 70% odds priced for a January hike"
+   ],
+   "why": "A higher-for-longer path weighs on bond fund prices and stock valuations, especially richly valued growth names like NVDA and AMZN."
+  },
+  {
    "id": "boe-dec17-hike-or-hold",
    "h": "Bank of England decision Thursday is a coin flip between a hold at 4% and another hike",
    "s": "FXStreet (Danske Bank)",
@@ -1176,6 +1216,22 @@
     "Danske sees Bank Rate at 4.50% by mid-2027"
    ],
    "why": "A surprise BoE hike would add to the global tightening wave hitting bond funds and could move the pound and UK stocks inside VXUS."
+  },
+  {
+   "id": "hogan-cahill-law-merger",
+   "h": "Hogan Lovells Cadwalader agrees to combine with Cahill Gordon & Reindel",
+   "s": "The Middle Market",
+   "u": "https://www.themiddlemarket.com/latest-news/hogan-lovells-cadwalader-to-combine-with-cahill-gordon-reindel",
+   "ts": "2026-12-11T14:15:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [],
+   "sum": "Law firm Hogan Lovells Cadwalader plans to merge with Cahill Gordon & Reindel, a firm known for leveraged finance and capital markets work. The tie-up aims to broaden the combined firm's finance practice across the full credit cycle and bolster its corporate, regulatory and litigation groups. Terms and timing were not disclosed in the summary available.",
+   "pts": [
+    "Adds Cahill's leveraged finance expertise",
+    "Part of an ongoing wave of big law-firm mergers"
+   ],
+   "why": "Mostly a deal-market signal: law-firm consolidation reflects expectations for busier debt and M&A activity."
   },
   {
    "id": "texas-grid-ai-delay",
@@ -1198,6 +1254,26 @@
     "Adds to data-center slowdown worries"
    ],
    "why": "Grid limits could slow AI infrastructure spending that drives NVDA demand and cloud growth at AMZN."
+  },
+  {
+   "id": "sun-pharma-organon-close",
+   "h": "Sun Pharma completes its $14-a-share cash takeover of Organon; OGN to be delisted",
+   "s": "PR Newswire via Finviz",
+   "u": "https://finviz.com/news/432747/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company",
+   "ts": "2026-12-11T13:57:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "OGN",
+    "PRHCX"
+   ],
+   "sum": "India's Sun Pharma has closed its all-cash purchase of women's health and biosimilars maker Organon at $14 per share, under the agreement first announced in April. Organon becomes a wholly owned unit and its NYSE-listed shares will be removed from trading. The combined group employs more than 55,000 people in about 150 countries and ranks among the world's top 25 drugmakers by market value.",
+   "pts": [
+    "All-cash deal at $14 per Organon share",
+    "Organon (OGN) leaves the NYSE",
+    "Biopharma's largest deal announced in 2026"
+   ],
+   "why": "Health-care funds such as PRHCX holding Organon receive cash, and the deal highlights continued consolidation in pharma."
   },
   {
    "id": "iea-2027-supply-cut",
@@ -1240,6 +1316,46 @@
     "China held up better"
    ],
    "why": "Heavy losses in Asian chip-heavy markets hit VXUS directly and reflect global AI sentiment that also drives NVDA."
+  },
+  {
+   "id": "modi-g20-us-priorities",
+   "h": "Modi heads to Miami G20 as US sets deregulation, energy and AI as summit priorities",
+   "s": "Republic World",
+   "u": "https://www.republicworld.com/global-news/from-ai-to-energy-security-trump-s-3-big-priorities-for-2026-g20-summit-as-pm-modi-heads-to-miami-2026-12-11-143025",
+   "ts": "2026-12-11T06:47:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "INDA",
+    "VXUS"
+   ],
+   "sum": "India's foreign secretary said the US has framed its G20 agenda around cutting regulation, securing affordable energy supply chains and advancing AI and new technology. Prime Minister Modi is in Miami from December 13 to 15 and plans to attend all three summit sessions. Most of the India-US trade negotiation is said to be complete, though Washington has indicated no deal is slated to be unveiled at the summit itself.",
+   "pts": [
+    "US priorities: deregulation, energy security, AI",
+    "Modi in Miami Dec. 13-15",
+    "India-US trade deal close but not expected at summit"
+   ],
+   "why": "Progress on US-India trade could lift Indian equities held in international funds like VXUS."
+  },
+  {
+   "id": "boj-hike-1-5-goldman",
+   "h": "Goldman expects Bank of Japan to raise rates to 1.5% next week, with two more hikes by mid-2027",
+   "s": "investingLive",
+   "u": "https://investinglive.com/central-banks/goldman-sees-boj-hiking-to-1-5-next-week-with-2-more-moves-possible-by-june-2027/",
+   "ts": "2026-12-11T03:53:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VXUS",
+    "EWJ"
+   ],
+   "sum": "Goldman Sachs forecasts a quarter-point Bank of Japan hike to 1.5% when the central bank meets December 17-18, arguing the Fed's latest increase makes a move more likely. The bank also sees room for further hikes in March and June 2027 as underlying inflation firms, which would take the rate to 2%. The yen has been weak, with the dollar near 161.6 yen, close to its strongest level since late July, and Japanese officials have signaled discomfort with an undervalued currency.",
+   "pts": [
+    "BOJ decision due Friday, Dec. 18 Tokyo time",
+    "Goldman sees policy rate reaching 2% by mid-2027",
+    "Dollar near 161.6 yen"
+   ],
+   "why": "A BOJ hike and yen moves affect Japanese stocks in VXUS and can ripple into global bond yields and carry trades."
   }
  ]
 }
