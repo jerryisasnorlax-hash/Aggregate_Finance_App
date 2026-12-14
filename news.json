@@ -1,6 +1,153 @@
 {
- "updated": "2026-12-14T17:50:00Z",
+ "updated": "2026-12-14T20:38:59Z",
  "items": [
+  {
+   "id": "bayer-bms-stroke-trial",
+   "h": "Bristol Myers sinks about 9% after its stroke drug misses; Bayer gains",
+   "s": "Kalkine Media",
+   "u": "https://kalkine.com/news/general-news/which-of-the-top-4-monday-drops-with-a-confirmed-catalyst-did-the-most-damage-to-the-outlook-rh-nyserh-hims-hers-health-nysehims-vanda-pharmaceuticals-nasdaqvnda-or-bristol-myers-squibb-nysebmy",
+   "ts": "2026-12-14T19:30:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "BMY",
+    "JNJ",
+    "BAYRY",
+    "PRHCX"
+   ],
+   "sum": "Bristol Myers Squibb shares dropped roughly 9% on Monday, one of their worst days in at least a year, after a late-stage trial of its blood thinner milvexian in stroke patients failed to meet its main goal. The drug, developed with Johnson & Johnson, did not raise major bleeding risk, and a separate atrial fibrillation study is due in early 2027. Bayer, which has a rival drug in the same class, rose in Europe on the news.",
+   "pts": [
+    "BMY down about 9% to near $54",
+    "Partner J&J; AF trial readout due Q1 2027",
+    "Bayer rallied on reduced competitive threat"
+   ],
+   "why": "BMY is a large pharma name commonly held in health care funds like PRHCX, so the setback can dent fund returns."
+  },
+  {
+   "id": "futures-premarket-dec14",
+   "h": "US stocks fall into the afternoon; S&P 500 down about 0.7% before Oracle report",
+   "s": "Eurasia Business News",
+   "u": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/",
+   "ts": "2026-12-14T19:00:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "QQQ",
+    "VTI",
+    "NVDA",
+    "ORCL"
+   ],
+   "sum": "An early rally on Wall Street faded through Monday, with the S&P 500 sliding to roughly 7,015 in the early afternoon, about 0.7% lower, after touching about 7,113 shortly after the open. The Dow lost around half a percent and the Nasdaq held up slightly better as memory chip names rebounded. Investors were positioning ahead of Oracle's results after the bell and an Anthropic share lockup expiry, while hawkish Fed talk kept pressure on stocks.",
+   "pts": [
+    "S&P 500 swung from about +0.7% early to about -0.7%",
+    "Memory stocks such as Micron and Sandisk bounced",
+    "Oracle reports after the close; Anthropic lockup ends Tuesday"
+   ],
+   "why": "A second straight losing week is possible, which would weigh directly on VTI and broad US stock funds."
+  },
+  {
+   "id": "rh-guidance-cut-dec14",
+   "h": "RH slides about 9% to a nine-year low after cutting its sales outlook",
+   "s": "Kalkine Media",
+   "u": "https://kalkine.com/news/retail/why-did-rh-drop-868-to-5887-as-analyst-downgrades-pushed-it-to-a-nine-year-low-and-what-does-it-mean-for-rh-nyserh",
+   "ts": "2026-12-14T19:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "RH"
+   ],
+   "sum": "Furniture retailer RH extended last week's steep losses on Monday, falling close to 9% to its lowest level since 2017 after analysts cut their ratings. The company missed quarterly revenue and profit estimates and roughly halved its full-year sales growth forecast. Its debt load of more than $2 billion adds to concerns as the housing market cools.",
+   "pts": [
+    "Shares near $59 after a 20%+ drop Friday",
+    "Full-year sales growth guidance cut to about 3%",
+    "Quarterly loss versus an expected profit"
+   ],
+   "why": "RH's warning is a sign that higher rates are hurting housing-linked consumer spending."
+  },
+  {
+   "id": "lisa-cook-hearing-dec14",
+   "h": "White House holds closed-door hearing on firing Fed Governor Cook; she refuses to attend",
+   "s": "ABC News",
+   "u": "https://abcnews.com/Politics/white-house-holds-hearing-fed-governor-lisa-cook/story?id=138906359",
+   "ts": "2026-12-14T18:50:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "SPY"
+   ],
+   "sum": "The White House held a private hearing on Monday on President Trump's effort to remove Federal Reserve Governor Lisa Cook over allegations about how she listed homes on mortgage applications. Cook denies wrongdoing and declined to take part, with her lawyer calling the process unfair. A panel of three administration officials is expected to send Trump a written recommendation, and the White House said there is no active criminal probe of her.",
+   "pts": [
+    "Panel: Hassett, Sonderling and Lucas",
+    "Cook calls the hearing unfair and skips it",
+    "A June Supreme Court ruling required notice before any for-cause removal"
+   ],
+   "why": "A successful removal would raise questions about Fed independence, which could push up long-term yields and the risk premium on US assets."
+  },
+  {
+   "id": "treasuries-rally-dec14",
+   "h": "Treasuries firm as 10-year yield slips to about 4.85% despite hawkish Fed talk",
+   "s": "Eurasia Business News",
+   "u": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/",
+   "ts": "2026-12-14T18:30:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "IEF",
+    "BND"
+   ],
+   "sum": "US government bonds gained on Monday, with the 10-year yield falling about 5 basis points to around 4.85% and the 30-year to about 5.23%. The 2-year yield eased only slightly to roughly 4.74%, keeping the curve unusually flat. The move came even as St. Louis Fed President Musalem argued that more rate increases will be needed, suggesting buyers are betting tighter policy will slow growth.",
+   "pts": [
+    "10-year near 4.85%, 30-year near 5.23%",
+    "2-year near 4.74%, curve stays very flat",
+    "Producer prices due Tuesday morning"
+   ],
+   "why": "Lower long-term yields help bond fund prices, though a flat curve signals markets expect the Fed's hikes to cool the economy."
+  },
+  {
+   "id": "hims-barclays-downgrade",
+   "h": "Hims & Hers drops about 9% to a 52-week low on Barclays downgrade",
+   "s": "Kalkine Media",
+   "u": "https://kalkine.com/news/healthcare/why-did-hims-hers-sink-895-to-1176-after-a-barclays-downgrade-and-what-does-it-mean-for-hims-hers-health-nysehims",
+   "ts": "2026-12-14T18:30:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "HIMS"
+   ],
+   "sum": "Telehealth company Hims & Hers fell to a fresh 52-week low near $11.80 after Barclays cut the stock to Equal Weight and slashed its price target to $14. The company had already reduced its profit outlook, and its gross margin has fallen sharply from a year ago. The move adds to a rough year for the once high-flying stock.",
+   "pts": [
+    "Barclays target cut about 60% to $14",
+    "Full-year EBITDA outlook lowered",
+    "Gross margin near 57%, down from about 74%"
+   ],
+   "why": "A small-cap story with limited impact on broad funds, but it reflects pressure on growth names with thinning margins."
+  },
+  {
+   "id": "memory-chips-rebound-dec14",
+   "h": "Memory chip stocks rebound ahead of Micron's results on Thursday",
+   "s": "Eastern Herald",
+   "u": "https://easternherald.com/market/sp-500-today-december-14-2026/",
+   "ts": "2026-12-14T17:40:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "MU",
+    "SNDK",
+    "WDC",
+    "MRVL",
+    "NVDA"
+   ],
+   "sum": "Memory and storage stocks recovered on Monday, with Micron up about 2% intraday and Sandisk, Western Digital and Marvell also higher. Micron remains well below its June peak ahead of quarterly results Thursday, where analysts expect revenue near $62 billion. Nvidia lagged, slipping about 1.6% amid continued scrutiny of its China export licences.",
+   "pts": [
+    "Micron up about 2%, still far below its June high",
+    "Nvidia down about 1.6%",
+    "Micron reports Thursday after the close"
+   ],
+   "why": "Chip stocks are a big driver of tech-heavy funds and NVDA; Micron's report will test AI demand."
+  },
   {
    "id": "oil-rebounds-houthi-dec14",
    "h": "Oil edges higher after Friday's 6% plunge; Brent holds near $85",
@@ -20,29 +167,6 @@
     "Gulf security risks support prices"
    ],
    "why": "Cheaper oil eases inflation pressure, which matters for bond funds and the Fed's hike path."
-  },
-  {
-   "id": "futures-premarket-dec14",
-   "h": "US stocks slip midday as early gains fade before Oracle results",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
-   "ts": "2026-12-14T17:00:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "QQQ",
-    "DIA",
-    "VTI",
-    "ORCL"
-   ],
-   "sum": "Wall Street gave back a modest premarket rally on Monday, with the Dow off roughly half a percent near midday and the S&P 500 down about 0.3%. The Nasdaq held up better, slipping only slightly, as chip names steadied. Investors are cautious ahead of Oracle's results after the close and a week packed with central bank decisions and US data. Fresh hawkish Fed commentary added to the hesitancy.",
-   "pts": [
-    "Dow about -0.5% near 48,760 at midday",
-    "S&P 500 near 7,043; Nasdaq roughly flat to slightly lower",
-    "10-year yield eased to about 4.86%"
-   ],
-   "why": "A soft start to a heavy event week keeps broad US funds like VTI under pressure while the AI trade awaits Oracle's verdict."
   },
   {
    "id": "oracle-earnings-dec14",
@@ -66,6 +190,26 @@
    "why": "Oracle's spending and financing outlook will ripple through AI suppliers like NVDA and cloud rivals like AMZN."
   },
   {
+   "id": "vanda-fda-crl",
+   "h": "Vanda falls about 11% after FDA rejects its Quimilza application",
+   "s": "Kalkine Media",
+   "u": "https://kalkine.com/news/general-news/which-of-the-top-4-monday-drops-with-a-confirmed-catalyst-did-the-most-damage-to-the-outlook-rh-nyserh-hims-hers-health-nysehims-vanda-pharmaceuticals-nasdaqvnda-or-bristol-myers-squibb-nysebmy",
+   "ts": "2026-12-14T17:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "VNDA",
+    "BHC"
+   ],
+   "sum": "Vanda Pharmaceuticals shares fell around 11% to about $5.20 after the FDA issued a complete response letter for its drug Quimilza, citing issues at a third-party manufacturer. The company gave no timeline to resolve the problem. Vanda had recently rejected a $7 per share cash approach from Bausch Health, a price now well above where the stock trades.",
+   "pts": [
+    "FDA letter cites manufacturing issues",
+    "Bausch's $7 a share proposal was rejected last week",
+    "Shares near $5.20"
+   ],
+   "why": "Minor for broad portfolios; relevant mainly to small-cap biotech exposure."
+  },
+  {
    "id": "anthropic-buy-initiations-lockup",
    "h": "Anthropic shares rise as Goldman and Morgan Stanley start at Buy before lockup expiry",
    "s": "TipRanks",
@@ -81,8 +225,8 @@
    ],
    "sum": "Anthropic stock moved higher Monday after Goldman Sachs and Morgan Stanley, among the banks that led its IPO, began coverage with Buy ratings as the post-listing quiet period ended. The shares had dipped before the open on worries about a lockup expiry on Tuesday that frees about 300 million shares for sale. The company is also set to join the Nasdaq-100 on Dec 21. Amazon and Google are major investors in Anthropic.",
    "pts": [
-    "Lead IPO banks initiate with Buy ratings",
-    "Lockup expiry Tuesday covers ~300M shares",
+    "Lockup on about 303 million shares ends Tuesday",
+    "Underwriters forecast roughly $60B of cash burn next year",
     "Joins Nasdaq-100 on Dec 21"
    ],
    "why": "Anthropic's trading affects AMZN, a major backer, and sentiment toward AI chip suppliers like NVDA."
@@ -127,6 +271,26 @@
     "Analysts tilt toward AI chip exposure"
    ],
    "why": "Analyst rotations show where Wall Street sees AI upside, relevant to chip holdings like NVDA."
+  },
+  {
+   "id": "tesla-rebounds-spacex-fallout",
+   "h": "Tesla bounces about 4% but remains down about 11% since SpaceX merger talks collapsed",
+   "s": "24/7 Wall St.",
+   "u": "https://247wallst.com/investing/2026/12/14/tesla-makes-great-cars-says-elon-musk-the-stock-just-climbed-4-but-its-still-down-11-in-a-week-after-the-spacex-merger-talks-collapsed/",
+   "ts": "2026-12-14T16:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "TSLA",
+    "SPCX"
+   ],
+   "sum": "Tesla shares recovered some ground on Monday, climbing around 4%, helped by the expansion of its driver-assist subscription to China. The stock is still roughly 11% lower than a week ago, when talks to combine Tesla with SpaceX ended over disagreements about valuation. Elon Musk has dismissed reports of a renewed merger.",
+   "pts": [
+    "Up about 4% Monday",
+    "Still down about 11% over a week",
+    "Merger talks ended over price"
+   ],
+   "why": "Tesla is a top-10 weight in US index funds like VTI, so its swings move the broad market."
   },
   {
    "id": "btc-below-47k-dec14",
@@ -191,6 +355,26 @@
    "why": "A stronger dollar reduces the US-dollar value of foreign holdings in funds like VXUS."
   },
   {
+   "id": "hsbc-sp500-8500-2027",
+   "h": "HSBC sets 8,500 S&P 500 target for end-2027, about 19% above current levels",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+   "ts": "2026-12-14T15:00:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "VTI"
+   ],
+   "sum": "HSBC's strategists published a 2027 outlook calling for the S&P 500 to reach 8,500, implying a gain of roughly 19% from where the index trades now. The bank expects earnings to grow about 16% next year. Separately, Goldman Sachs noted that the S&P 500 has fallen about 10% from its October record while the index excluding AI stocks is up modestly, showing how concentrated the selloff has been.",
+   "pts": [
+    "HSBC sees 16% earnings growth in 2027",
+    "S&P 500 is about 10% below its Oct. 6 peak",
+    "Non-AI stocks and consumer staples have held up"
+   ],
+   "why": "A bullish Wall Street target is a reminder that strategists see the AI-led pullback as a buying chance for broad index funds like VTI."
+  },
+  {
    "id": "fed-musalem-more-hikes-dec14",
    "h": "Fed's Musalem says rates still too low; January hike odds near 83%",
    "s": "Yahoo Finance",
@@ -251,6 +435,67 @@
     "BTC below holders' average cost basis"
    ],
    "why": "Continued corporate buying offers some support, but hedging activity signals caution for BTC holders."
+  },
+  {
+   "id": "atlanticus-axiom-bank",
+   "h": "Atlanticus to buy Axiom Bank in all-stock deal and become a bank holding company",
+   "s": "Kalkine Media",
+   "u": "https://kalkine.com/news/announcements/atlanticus-to-acquire-axiom-bank-in-stock-for-stock-deal",
+   "ts": "2026-12-14T13:42:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "ATLC"
+   ],
+   "sum": "Consumer lender Atlanticus Holdings agreed to acquire Florida-based Axiom Bancshares in a stock swap priced at Axiom's book value. Both companies are largely controlled by the same family. After closing, Atlanticus would become a Fed-supervised bank holding company and move its credit card business to Axiom Bank, pending regulatory and shareholder approvals.",
+   "pts": [
+    "Stock-for-stock at 1.0x book value",
+    "Needs OCC, Fed and shareholder approval",
+    "Credit cards to be issued by Axiom"
+   ],
+   "why": "A small deal, but another example of fintechs seeking bank charters."
+  },
+  {
+   "id": "canada-cpi-miss-dec14",
+   "h": "Canada's inflation cools to 2.4%, below forecasts; loonie hits year low",
+   "s": "Newsquawk via StockNow",
+   "u": "https://stocknow.ai/en/breaking-news/vvaehcw5y8znq06axgw206lw/newsquawk-european-market-wrap-14th-december-2026",
+   "ts": "2026-12-14T13:30:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "EWC",
+    "VXUS"
+   ],
+   "sum": "Canadian consumer prices rose 2.4% from a year earlier in November, softer than the 2.6% economists expected. The Canadian dollar weakened, pushing the US dollar to its strongest level of the year against it near 1.444. The data gives the Bank of Canada room to hold back while other central banks tighten.",
+   "pts": [
+    "CPI 2.4% vs 2.6% expected",
+    "USD/CAD at a 2026 high near 1.444",
+    "Contrast with hawkish Fed, ECB and BoE"
+   ],
+   "why": "A weaker Canadian dollar reduces the US-dollar value of Canadian stocks held in international funds like VXUS."
+  },
+  {
+   "id": "biotech-ash-movers-dec14",
+   "h": "Legend Biotech and Oruka jump on strong trial data; Brighthouse rises on sale plan",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026",
+   "ts": "2026-12-14T13:10:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "LEGN",
+    "ORKA",
+    "BHF",
+    "CRMD"
+   ],
+   "sum": "Several smaller names rallied before the open on Monday. Legend Biotech climbed about 15% after early blood cancer data at the ASH meeting showed complete responses in all patients at one dose level, and Oruka gained about 16% on long-term psoriasis results. Insurer Brighthouse Financial rose about 7% after saying it is pursuing a sale of the company following the end of an earlier merger deal.",
+   "pts": [
+    "Legend +15% on ASH data",
+    "Oruka +16%, Phase 3 planned early 2027",
+    "CorMedix +14% on Medicare coverage deal"
+   ],
+   "why": "Shows biotech catalysts still drive big single-stock moves that can lift health care funds."
   },
   {
    "id": "hormuz-five-tankers-mines",
@@ -396,25 +641,24 @@
    "why": "Index changes force buying and selling by QQQ-style funds and show how fast AI names are moving into mainstream benchmarks."
   },
   {
-   "id": "bayer-bms-stroke-trial",
-   "h": "Bayer rises after rival Bristol Myers' stroke drug trial misses its main goal",
-   "s": "Newsquawk via StockNow",
-   "u": "https://stocknow.ai/en/breaking-news/vvaehcw5y8znq06axgw206lw/newsquawk-european-market-wrap-14th-december-2026",
-   "ts": "2026-12-14T10:00:00Z",
-   "imp": "m",
-   "cat": "Business",
+   "id": "india-flat-oyo-ipo",
+   "h": "Indian stocks end flat as IPO wave including OYO draws investors",
+   "s": "Business Standard",
+   "u": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html",
+   "ts": "2026-12-14T10:30:00Z",
+   "imp": "l",
+   "cat": "World",
    "rel": [
-    "BMY",
-    "JNJ",
-    "BAYRY"
+    "INDA",
+    "VXUS"
    ],
-   "sum": "Bayer shares gained in Europe on Monday after Bristol Myers Squibb said a late-stage stroke study of its blood thinner, developed with Johnson & Johnson, failed to meet its primary endpoint. The result weakens a competitor to Bayer's own drug in the same class. It is another setback for the Bristol Myers program after an earlier trial was halted. The news weighed on sentiment toward the US drugmaker.",
+   "sum": "India's Sensex and Nifty finished Monday little changed, with the Nifty near 25,930, as pharma and realty gains offset weakness in consumer staples and state-run banks. An early rise driven by lower oil prices faded. Several IPOs are open for bids, including OYO parent Oravel Stays, and traders think the central bank's recent large hike may mark the end of its tightening.",
    "pts": [
-    "Bristol Myers' Librexia stroke trial missed its primary goal",
-    "Drug developed with J&J",
-    "Bayer gains as a rival falters"
+    "Nifty near 25,930, Sensex near 84,600",
+    "Pharma and realty up about 1%",
+    "OYO IPO in day two of bidding"
    ],
-   "why": "Big pharma pipeline setbacks matter for health care funds like PRHCX."
+   "why": "India is a growing part of emerging-market exposure inside VXUS."
   },
   {
    "id": "nscale-anthropic-datacenter-halt",
@@ -668,6 +912,46 @@
    "why": "Memory makers are key suppliers to Nvidia's AI systems and a large part of Korea's weight in VXUS."
   },
   {
+   "id": "barclays-luxury-auto-cuts",
+   "h": "Barclays downgrades Ferrari, LVMH, Hermes and several automakers",
+   "s": "Newsquawk",
+   "u": "https://www.newsquawk.com/headlines/additional-european-equity-news---14th-december-2026",
+   "ts": "2026-12-14T07:30:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "RACE",
+    "LVMUY",
+    "STLA"
+   ],
+   "sum": "Barclays cut its ratings on a broad group of European luxury and car stocks on Monday, including Ferrari, LVMH, Hermes, Aston Martin, Renault, Stellantis and Valeo. At the same time it upgraded BMW and Porsche, signaling a preference for select German carmakers. The calls added pressure on consumer discretionary names in Europe.",
+   "pts": [
+    "Luxury names cut to Underweight or Equal Weight",
+    "BMW and Porsche upgraded",
+    "Stellantis also among stocks on the move in the US"
+   ],
+   "why": "European luxury and auto stocks are sizable holdings in international funds such as VXUS."
+  },
+  {
+   "id": "engie-storengy-stake-sale",
+   "h": "Engie agrees to sell 30% of gas storage unit Storengy France at 4.9 billion euro value",
+   "s": "Newsquawk",
+   "u": "https://www.newsquawk.com/headlines/additional-european-equity-news---14th-december-2026",
+   "ts": "2026-12-14T07:30:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "ENGIY"
+   ],
+   "sum": "French utility Engie agreed to sell a 30% stake in Storengy France, its gas storage business, in a deal valuing the unit at about 4.9 billion euros including debt. The sale is part of a wave of asset deals in Europe's energy sector on Monday, alongside BP's North Sea exit and a TotalEnergies field disposal.",
+   "pts": [
+    "Enterprise value about EUR 4.9bn",
+    "TotalEnergies also sells Congo field stake",
+    "Comes as EU gas prices hit a two-month low"
+   ],
+   "why": "Signals continued asset recycling by European energy majors, which are common holdings in international funds."
+  },
+  {
    "id": "nexfibre-cma-block",
    "h": "UK competition watchdog blocks Nexfibre's $2.6B takeover of Netomnia owner",
    "s": "SquawkNews",
@@ -750,6 +1034,27 @@
     "Tanker incidents near Hormuz continue"
    ],
    "why": "Escalation risk in the Gulf can lift oil and inflation fears, pressuring both stock and bond funds."
+  },
+  {
+   "id": "aws-ergo-model-comeback",
+   "h": "AWS ends 2026 on a growth rebound and pushes its own open-weight AI model, Ergo",
+   "s": "Forbes",
+   "u": "https://forbes.com/sites/janakirammsv/2026/12/14/aws-ends-2026-with-a-comeback-and-enters-2027-with-a-clean-ai-strategy",
+   "ts": "2026-12-14T05:46:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "AMZN",
+    "GOOGL",
+    "MSFT"
+   ],
+   "sum": "A Forbes analysis argues Amazon Web Services has regained momentum, citing third-quarter revenue growth of about 39% to $46 billion, its fastest pace in nearly five years. Amazon is promoting Ergo, a large open-weight AI model priced cheaply on its Bedrock platform and run on its own Trainium3 chips. Rivals Google Cloud and Azure are still growing faster, but AWS keeps the widest margins.",
+   "pts": [
+    "AWS Q3 revenue up about 39% to $46B",
+    "Ergo model runs on Amazon's Trainium3 chips",
+    "Bedrock token volume up about 17x"
+   ],
+   "why": "Supports the case for AMZN, since AWS drives most of Amazon's profit."
   },
   {
    "id": "sun-pharma-organon-close",
@@ -1344,196 +1649,6 @@
     "OpenAI is the dominant backlog customer"
    ],
    "why": "Oracle is now a bellwether for AI financing stress, and a weak report could hit NVDA and the wider AI trade in VTI."
-  },
-  {
-   "id": "nestle-breach-crypto-ransom",
-   "h": "Nestle confirms data breach as hackers reportedly demand $80M crypto ransom",
-   "s": "Benzinga",
-   "u": "https://benzinga.com/crypto/cryptocurrency/26/12/64104835/bitcoin-nestle-crypto-ransom-lummis-etf",
-   "ts": "2026-12-12T15:00:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "NSRGY",
-    "VXUS"
-   ],
-   "sum": "Nestle confirmed that an unauthorized third party accessed some internal data. A hacking group reportedly wants about $80 million paid in bitcoin and Monero. The incident adds to a wave of corporate cyberattacks this month across banks, retailers and airlines.",
-   "pts": [
-    "Nestle confirms unauthorized data access",
-    "Reported ransom demand about $80M in crypto",
-    "Part of a broad December wave of breaches"
-   ],
-   "why": "Nestle is a large weight in international funds like VXUS, and rising cyber costs are becoming a sector-wide risk."
-  },
-  {
-   "id": "ukraine-holiday-ceasefire",
-   "h": "Ukraine and Russia both back US plan for holiday ceasefires and a big prisoner swap",
-   "s": "BBC News",
-   "u": "https://worldnews.whatfinger.com/2026/12/12/ukraine-and-russia-signal-support-for-christmas-and-new-year-ceasefires-bbc-news/",
-   "ts": "2026-12-12T13:00:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "VXUS",
-    "VGK"
-   ],
-   "sum": "Both Kyiv and Moscow have now signaled support for short ceasefires over the New Year and Orthodox Christmas after separate calls with President Trump. The Kremlin says the idea came from Putin, while Zelenskyy backed the US proposal without confirming a final deal. The sides also plan to swap 1,702 prisoners each around Dec. 15-16, even as fighting stayed intense this week.",
-   "pts": [
-    "Truces planned for Dec. 31-Jan. 2 and Jan. 6-8",
-    "Zelenskyy supports but hasn't confirmed a deal",
-    "3,404-person prisoner exchange expected mid-December"
-   ],
-   "why": "Any de-escalation in Ukraine could ease European energy and risk premiums, a modest plus for international stock funds like VXUS."
-  },
-  {
-   "id": "week-ahead-dec14",
-   "h": "Week ahead: ECB, Bank of England and BOJ decisions, plus Oracle, Micron and US retail sales",
-   "s": "MLQ.ai",
-   "u": "https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/",
-   "ts": "2026-12-12T02:30:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "ORCL",
-    "MU",
-    "NKE",
-    "FXE",
-    "FXY"
-   ],
-   "sum": "Next week brings three major central bank meetings, with the ECB and Bank of England deciding on Thursday and the Bank of Japan on Friday; all three are widely expected to raise rates. Oracle reports Monday after the close, and Micron and Nike follow on Thursday. US data includes November producer prices on Tuesday and retail sales on Wednesday, which analysts expect to be flat. University of Michigan sentiment closes the week on Friday.",
-   "pts": [
-    "ECB and BoE decide Dec 17; BOJ Dec 18",
-    "Oracle Dec 14, Micron and Nike Dec 17",
-    "Retail sales Dec 16, PPI Dec 15"
-   ],
-   "why": "A wave of global hikes would weigh on international stock and bond funds, while Micron and Oracle results are key tests for the AI trade that drives NVDA."
-  },
-  {
-   "id": "weekly-bond-rally-dec11",
-   "h": "Bonds rally on the week as oil slides; 10-year near 4.9%, dollar posts 7th straight weekly gain",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/economy/policy/articles/weekly-spread-oil-slide-ai-004434270.html",
-   "ts": "2026-12-12T00:44:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "SHY",
-    "DXY"
-   ],
-   "sum": "Treasuries ended a volatile week higher, with the 10-year yield down about 10 basis points to roughly 4.9% and the 2-year near 4.77%. Falling crude and nervousness about AI stocks pushed investors toward bonds even after the Fed's quarter-point hike. The dollar edged up again, its seventh weekly gain in a row and its longest such run since late 2024. Futures pricing now gives roughly 83% odds of another quarter-point Fed hike in January.",
-   "pts": [
-    "10-year yield fell about 10 bp on the week to ~4.9%",
-    "Long-bond ETF TLT gained about 1.5%",
-    "Markets price ~83% odds of a January hike"
-   ],
-   "why": "Lower long yields cushion bond funds, but high odds of another hike keep pressure on rate-sensitive stocks and a strong dollar trims returns on international funds like VXUS."
-  },
-  {
-   "id": "openai-hardware-delay",
-   "h": "OpenAI pushes back its consumer AI device reveal; no unveiling in 2026",
-   "s": "Fortune",
-   "u": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen",
-   "ts": "2026-12-12T00:17:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "AAPL",
-    "MSFT"
-   ],
-   "sum": "OpenAI will not show off its long-awaited consumer hardware device this year as it had planned, according to Fortune. The gadget, developed with former Apple designer Jony Ive, was already not expected to go on sale until 2027. Sam Altman asked reporters on a press call to let the company surprise people and warned that leaks may begin to appear. OpenAI is also in a trade-secrets fight with Apple, and a court filing says one supplier walked away over fears of losing Apple business.",
-   "pts": [
-    "Device reveal slips out of 2026; sales were already slated for 2027",
-    "Built with Jony Ive's team",
-    "Supply-chain friction tied to its legal dispute with Apple"
-   ],
-   "why": "A slower hardware push from OpenAI eases a near-term threat to Apple's devices and shows how hard it is for AI firms to turn models into new consumer revenue."
-  },
-  {
-   "id": "huntington-breach-claim",
-   "h": "Huntington Bancshares sinks 6.6% to 52-week low after hackers claim data breach",
-   "s": "Unusual Whales",
-   "u": "https://unusualwhales.com/news/huntington-bancshares-falls-on-heavy-volume-after-hackers-claim-data-breach-2026-12-11",
-   "ts": "2026-12-11T21:58:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "HBAN",
-    "KRE"
-   ],
-   "sum": "Huntington Bancshares closed Friday at $12.64, down 6.6% and at a 52-week low, on volume more than five times normal. A hacking group claimed it took over a terabyte of loan records, customer data and transaction histories. The bank says it is investigating with outside experts, has not confirmed a breach and sees no impact on operations or customer accounts so far. The drop added to a rough week for bank stocks.",
-   "pts": [
-    "Shares close at $12.64, a 52-week low",
-    "Volume about 5.6 times the 30-day average",
-    "Bank has not confirmed any breach"
-   ],
-   "why": "Repeated cyber scares add to pressure on bank stocks, a meaningful slice of broad index funds like VTI."
-  },
-  {
-   "id": "big-banks-bear-market",
-   "h": "Eight of the 10 largest US banks are now in bear-market territory",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
-   "ts": "2026-12-11T21:13:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "COF",
-    "GS",
-    "BAC",
-    "XLF"
-   ],
-   "sum": "Most of the biggest US bank stocks have now fallen 20% or more from their highs as the Fed's rate hikes and fears about credit quality weigh on the group. Capital One has dropped about 35%, Goldman Sachs about 31% and Bank of America about 30%. The slide came even as the Fed this week eased capital rules for big lenders. Financials are a large slice of broad market funds, so the weakness has added to the S&P 500's slump.",
-   "pts": [
-    "Capital One down ~35%, Goldman ~31%, BofA ~30% from highs",
-    "8 of the 10 largest banks are in bear markets"
-   ],
-   "why": "Banks are a major weight in VTI and other broad funds, and deep bank losses can signal credit stress that spills into bond markets."
-  },
-  {
-   "id": "us-stocks-close-dec11",
-   "h": "Nasdaq closes up 1.1% as chips rebound; S&P 500 ends up 0.3% at 7,066, Dow dips 0.3%",
-   "s": "TheStreet Pro",
-   "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
-   "ts": "2026-12-11T21:05:00Z",
-   "imp": "h",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "QQQ",
-    "DIA",
-    "VTI",
-    "NVDA",
-    "AVGO"
-   ],
-   "sum": "Stocks finished Friday mixed after giving back much of a stronger midday advance. The Nasdaq gained about 1.1% to near 23,588 and the S&P 500 added 0.3% to about 7,066, while the Dow slipped 0.3% to roughly 48,994. Chipmakers and airlines led on a sharp drop in crude, but energy shares and AI-infrastructure lenders and builders lagged.",
-   "pts": [
-    "S&P 500 rose about 0.3% to 7,066",
-    "Nasdaq +1.1%; Dow -0.3% to about 48,994",
-    "Semiconductor index climbed about 4.2%"
-   ],
-   "why": "A partial bounce after Thursday's near-3% drop keeps broad funds like VTI just shy of correction territory heading into next week."
-  },
-  {
-   "id": "oil-falls-dec11",
-   "h": "Oil plunges about 6%: WTI settles near $77, Brent near $85, lowest since August",
-   "s": "TheStreet Pro",
-   "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
-   "ts": "2026-12-11T20:30:00Z",
-   "imp": "h",
-   "cat": "Commodities",
-   "rel": [
-    "CL=F",
-    "BZ=F",
-    "XLE"
-   ],
-   "sum": "Crude prices fell sharply Friday, with US benchmark WTI down about 6% to near $77 a barrel and Brent around $85. That is the lowest level since August. Traders cut the war risk premium after Israel installed a new prime minister and the US House voted to restrict military action against Iran.",
-   "pts": [
-    "WTI about -6% to near $77",
-    "Brent near $85",
-    "Iran war risk premium fading"
-   ],
-   "why": "Sharply lower oil eases inflation pressure that has pushed the Fed to hike, which helps bond funds, but hurts energy holdings inside broad stock funds."
   }
  ]
 }
