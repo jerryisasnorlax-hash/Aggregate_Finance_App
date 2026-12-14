@@ -1,6 +1,316 @@
 {
- "updated": "2026-12-14T13:38:52Z",
+ "updated": "2026-12-14T17:50:00Z",
  "items": [
+  {
+   "id": "oil-rebounds-houthi-dec14",
+   "h": "Oil edges higher after Friday's 6% plunge; Brent holds near $85",
+   "s": "TipRanks",
+   "u": "https://tipranks.com/news/u-s-stocks-give-up-early-gains-ahead-of-oracle-earnings",
+   "ts": "2026-12-14T17:20:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "USO",
+    "XLE"
+   ],
+   "sum": "Crude prices recovered a little on Monday after Friday's steep selloff pushed both benchmarks to their lowest since August. Brent traded near $85 a barrel and WTI near $77.60. Worries about further Houthi attacks on Saudi energy sites and mine reports near Hormuz offered support, while the IEA's lower 2027 surplus estimate was also in focus. Prices are still more than 7% lower than a week ago.",
+   "pts": [
+    "Brent about $84.90; WTI about $77.60",
+    "Both hit four-month lows on Friday",
+    "Gulf security risks support prices"
+   ],
+   "why": "Cheaper oil eases inflation pressure, which matters for bond funds and the Fed's hike path."
+  },
+  {
+   "id": "futures-premarket-dec14",
+   "h": "US stocks slip midday as early gains fade before Oracle results",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+   "ts": "2026-12-14T17:00:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "QQQ",
+    "DIA",
+    "VTI",
+    "ORCL"
+   ],
+   "sum": "Wall Street gave back a modest premarket rally on Monday, with the Dow off roughly half a percent near midday and the S&P 500 down about 0.3%. The Nasdaq held up better, slipping only slightly, as chip names steadied. Investors are cautious ahead of Oracle's results after the close and a week packed with central bank decisions and US data. Fresh hawkish Fed commentary added to the hesitancy.",
+   "pts": [
+    "Dow about -0.5% near 48,760 at midday",
+    "S&P 500 near 7,043; Nasdaq roughly flat to slightly lower",
+    "10-year yield eased to about 4.86%"
+   ],
+   "why": "A soft start to a heavy event week keeps broad US funds like VTI under pressure while the AI trade awaits Oracle's verdict."
+  },
+  {
+   "id": "oracle-earnings-dec14",
+   "h": "Oracle climbs nearly 4% ahead of results due after Monday's close",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+   "ts": "2026-12-14T17:00:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "ORCL",
+    "NVDA",
+    "AMZN"
+   ],
+   "sum": "Oracle shares rose close to 4% to around $100 on Monday, bucking a weak tape as investors positioned for its fiscal second-quarter report after the bell. Analysts expect roughly $21.3 billion of revenue and adjusted earnings near $1.89 a share. The print is seen as a key test of whether heavy AI data-center spending and the debt funding it can keep paying off. Its outlook and capital spending plans could set the tone for AI-linked stocks this week.",
+   "pts": [
+    "Shares near $100.8, up about 3.7% midday",
+    "Consensus: ~$21.3B revenue, $1.89 adjusted EPS",
+    "Results land after the US close Monday"
+   ],
+   "why": "Oracle's spending and financing outlook will ripple through AI suppliers like NVDA and cloud rivals like AMZN."
+  },
+  {
+   "id": "anthropic-buy-initiations-lockup",
+   "h": "Anthropic shares rise as Goldman and Morgan Stanley start at Buy before lockup expiry",
+   "s": "TipRanks",
+   "u": "https://tipranks.com/news/u-s-stocks-give-up-early-gains-ahead-of-oracle-earnings",
+   "ts": "2026-12-14T16:30:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "ANT",
+    "NVDA",
+    "AMZN",
+    "GOOGL"
+   ],
+   "sum": "Anthropic stock moved higher Monday after Goldman Sachs and Morgan Stanley, among the banks that led its IPO, began coverage with Buy ratings as the post-listing quiet period ended. The shares had dipped before the open on worries about a lockup expiry on Tuesday that frees about 300 million shares for sale. The company is also set to join the Nasdaq-100 on Dec 21. Amazon and Google are major investors in Anthropic.",
+   "pts": [
+    "Lead IPO banks initiate with Buy ratings",
+    "Lockup expiry Tuesday covers ~300M shares",
+    "Joins Nasdaq-100 on Dec 21"
+   ],
+   "why": "Anthropic's trading affects AMZN, a major backer, and sentiment toward AI chip suppliers like NVDA."
+  },
+  {
+   "id": "coreweave-loan-prices-dec14",
+   "h": "CoreWeave's $4.3B Meta-linked GPU loan prices at about a 7.4% implied yield",
+   "s": "TipRanks",
+   "u": "https://tipranks.com/news/u-s-stocks-give-up-early-gains-ahead-of-oracle-earnings",
+   "ts": "2026-12-14T16:30:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "CRWV",
+    "META",
+    "NVDA"
+   ],
+   "sum": "CoreWeave's roughly $4.3 billion loan backed by its GPUs and tied to a Meta contract priced at an implied yield of around 7.4%, according to market reports Monday. The financing comes amid growing scrutiny of how AI infrastructure firms fund their buildouts. CoreWeave shares have been volatile and the company is being removed from the Nasdaq-100 later this month. The cost of the debt is being watched as a gauge of lender appetite for AI projects.",
+   "pts": [
+    "Loan size about $4.3B, implied yield ~7.4%",
+    "Backed by GPUs and a Meta contract",
+    "Exits Nasdaq-100 on Dec 21"
+   ],
+   "why": "AI financing costs are a key risk signal for NVDA's customers and the broader AI trade."
+  },
+  {
+   "id": "hp-marvell-analyst-moves",
+   "h": "HP falls on JPMorgan downgrade while Marvell gains after BofA upgrade",
+   "s": "TipRanks",
+   "u": "https://tipranks.com/news/u-s-stocks-give-up-early-gains-ahead-of-oracle-earnings",
+   "ts": "2026-12-14T16:30:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "HPQ",
+    "MRVL"
+   ],
+   "sum": "HP shares slid Monday after JPMorgan cut its rating on the PC and printer maker. Marvell Technology moved the other way after Bank of America upgraded the chipmaker. The divergent calls reflect analysts favoring AI-linked semiconductor exposure over hardware makers facing cost pressures. Both moves came on a soft day for the broader market.",
+   "pts": [
+    "JPMorgan downgrades HP",
+    "BofA upgrades Marvell",
+    "Analysts tilt toward AI chip exposure"
+   ],
+   "why": "Analyst rotations show where Wall Street sees AI upside, relevant to chip holdings like NVDA."
+  },
+  {
+   "id": "btc-below-47k-dec14",
+   "h": "Bitcoin drops over 2% below $47,000 as Fed's Musalem calls for more hikes",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/article/bitcoin-hovers-above-46000-as-odds-of-more-rate-hikes-weigh-on-the-crypto-market-150500872.html",
+   "ts": "2026-12-14T15:05:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "MSTR"
+   ],
+   "sum": "Bitcoin fell more than 2% on Monday to about $46,800, giving back part of last week's bounce. The slide came as St. Louis Fed President Musalem said policy is still too loose and further rate increases are needed. Bitcoin briefly topped $50,000 last week after hitting its lowest level in more than two years, but it remains down roughly 46% for the year. Analysts flagged tighter liquidity as a near-term headwind.",
+   "pts": [
+    "BTC near $46,800, down about 2.1%",
+    "Down roughly 46% year to date",
+    "Traders see good odds of two or more Fed hikes in 2027"
+   ],
+   "why": "Rising rate expectations keep pressure on BTC holdings and other risk assets."
+  },
+  {
+   "id": "europe-movers-puma-melrose",
+   "h": "European stocks give back most early gains; Puma sinks 11% on profit warning",
+   "s": "Euronews",
+   "u": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows",
+   "ts": "2026-12-14T15:00:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "VGK"
+   ],
+   "sum": "European shares opened firmer but surrendered most of their gains by mid-afternoon, leaving the Stoxx 600 up only about 0.1%. Telecoms and autos led, while basic resources, health care and travel lagged. Puma tumbled about 11% after warning its operating loss will be bigger than planned because a licensing partner failed to pay. Traders are cautious ahead of expected rate hikes from the ECB and Bank of England on Thursday.",
+   "pts": [
+    "Stoxx 600 roughly +0.1%",
+    "Puma down about 11% on a wider loss outlook",
+    "Autos and telecoms outperformed"
+   ],
+   "why": "Muted European trading ahead of rate hikes matters for international funds like VXUS."
+  },
+  {
+   "id": "dollar-ytd-high-dec14",
+   "h": "Dollar index hits a 2026 high near 105.9; euro at year low, yen nears 162",
+   "s": "Newsquawk via StockNow",
+   "u": "https://stocknow.ai/en/breaking-news/vvaehcw5y8znq06axgw206lw/newsquawk-european-market-wrap-14th-december-2026",
+   "ts": "2026-12-14T15:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "UUP",
+    "VXUS",
+    "FXE",
+    "FXY"
+   ],
+   "sum": "The US dollar extended its rally on Monday, with the dollar index touching a fresh high for the year around 105.9. The euro fell to a year-to-date low near $1.074, and the dollar climbed close to 162 yen, a level that keeps Japanese intervention risk in view. The move reflects expectations that the Fed will keep raising rates. The dollar posted a seventh straight weekly gain last week.",
+   "pts": [
+    "DXY touched ~105.9, a 2026 high",
+    "EUR/USD near 1.074; USD/JPY near 162",
+    "Fed hike bets driving the move"
+   ],
+   "why": "A stronger dollar reduces the US-dollar value of foreign holdings in funds like VXUS."
+  },
+  {
+   "id": "fed-musalem-more-hikes-dec14",
+   "h": "Fed's Musalem says rates still too low; January hike odds near 83%",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/article/bitcoin-hovers-above-46000-as-odds-of-more-rate-hikes-weigh-on-the-crypto-market-150500872.html",
+   "ts": "2026-12-14T14:30:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "SPY",
+    "VTI"
+   ],
+   "sum": "St. Louis Fed President Alberto Musalem said Monday that policy remains too accommodative and more rate increases will be needed to cool inflation. His comments follow last week's quarter-point hike to 4.00-4.25%. Money markets now price roughly an 83% chance of another hike in January and fully price a March move. New York Fed President Williams and Governor Bowman speak later this week.",
+   "pts": [
+    "Musalem: further hikes needed",
+    "~83% odds of a January hike; March fully priced",
+    "Williams speaks Tuesday, Bowman Wednesday"
+   ],
+   "why": "A steeper hiking path weighs on both bond funds and stock valuations."
+  },
+  {
+   "id": "curve-2s10s-two-year-low",
+   "h": "Treasury 2s/10s spread narrows to about 12bp, near its flattest in two years",
+   "s": "Wall Street Journal via Yahoo Finance",
+   "u": "https://finance.yahoo.com/economy/policy/articles/u-two-10-yield-spread-095000016.html",
+   "ts": "2026-12-14T14:06:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "IEF",
+    "BND"
+   ],
+   "sum": "The gap between 2-year and 10-year Treasury yields shrank to around 12 basis points on Monday, close to its narrowest in two years. Short-term yields are being held up by expectations of more Fed hikes, while longer yields have eased as oil prices dropped. The 10-year yield traded near 4.87% and the 2-year near 4.75%. In Europe, Germany's 10-year yield slid to its lowest since early August.",
+   "pts": [
+    "2s/10s spread ~12bp vs two-year low of ~11bp",
+    "10-year ~4.87%, 2-year ~4.75%",
+    "Morgan Stanley expects hikes in Jan, March and April"
+   ],
+   "why": "A flattening curve signals markets expect tighter policy to slow growth, relevant for bond fund returns and recession risk."
+  },
+  {
+   "id": "strategy-buys-500-btc",
+   "h": "Strategy adds 500 bitcoin as crypto futures volumes rise and traders buy downside puts",
+   "s": "Binance News",
+   "u": "https://www.binance.com/en/square/post/12-14-2026-crypto-news-crypto-turns-defensive-after-snapping-nine-week-losing-streak-as-traders-price-january-fed-hike-398831962887728",
+   "ts": "2026-12-14T14:00:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "MSTR",
+    "BTC"
+   ],
+   "sum": "Strategy bought another 500 bitcoin for about $24 million at an average near $47,600, lifting its stash to around 853,500 coins. Crypto futures trading volume rose nearly 18% over 24 hours, while open interest dipped. Options flows leaned toward protective puts at $44,000 to $45,000 strikes. On-chain data show bitcoin trading below the average cost basis of holders, a pattern often seen late in bear markets.",
+   "pts": [
+    "Strategy now holds about 853,500 BTC",
+    "Popular options: Dec and Jan puts at $44K-$45K",
+    "BTC below holders' average cost basis"
+   ],
+   "why": "Continued corporate buying offers some support, but hedging activity signals caution for BTC holders."
+  },
+  {
+   "id": "hormuz-five-tankers-mines",
+   "h": "Iran says more tankers hit mines near Hormuz; US disputes earlier claims",
+   "s": "Newsquawk via StockNow",
+   "u": "https://stocknow.ai/en/breaking-news/vvaehcw5y8znq06axgw206lw/newsquawk-european-market-wrap-14th-december-2026",
+   "ts": "2026-12-14T12:00:00Z",
+   "imp": "h",
+   "cat": "World",
+   "rel": [
+    "USO",
+    "XLE",
+    "VXUS"
+   ],
+   "sum": "Iran's navy said on Monday that four tankers caught fire after striking mines near the Strait of Hormuz, following weekend claims from the Revolutionary Guards that five vessels had been hit. US Central Command has denied the earlier reports, and the new claim could not be independently confirmed. The strait carries a large share of global oil shipments, so any disruption risk keeps a floor under crude. Oil prices recovered modestly on Monday.",
+   "pts": [
+    "Iran's navy claims four tankers ablaze after mine strikes",
+    "US disputed the weekend claim of five ships hit",
+    "Claims unverified; oil firmed modestly"
+   ],
+   "why": "Shipping disruptions in Hormuz could reverse the recent oil slump and revive inflation worries for bond and stock funds."
+  },
+  {
+   "id": "tesla-fsd-china-dec14",
+   "h": "Tesla gains after adding China to its FSD Supervised subscription offering",
+   "s": "TradingKey",
+   "u": "https://tradingkey.com/analysis/stocks/us-stocks/262347816-stock-us-vix-orcl-ant-tsla-trump-djt-tradingkey",
+   "ts": "2026-12-14T12:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "TSLA"
+   ],
+   "sum": "Tesla shares rose about 1.5% in premarket trading Monday to around $354 after the company added China to the list of markets where its Full Self-Driving Supervised subscription is available. China is one of Tesla's biggest markets and access there has been a long-awaited step. The move could lift software revenue over time. The rally faded along with the broader market later in the session.",
+   "pts": [
+    "FSD Supervised subscriptions now offered in China",
+    "Shares about +1.5% premarket",
+    "China is a key Tesla market"
+   ],
+   "why": "Tesla is a large weight in broad US funds like VTI, so its moves affect index returns."
+  },
+  {
+   "id": "djt-tae-merger-vote",
+   "h": "Trump Media shareholders vote Monday on its merger with fusion firm TAE Technologies",
+   "s": "TradingKey",
+   "u": "https://tradingkey.com/analysis/stocks/us-stocks/262347816-stock-us-vix-orcl-ant-tsla-trump-djt-tradingkey",
+   "ts": "2026-12-14T12:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "DJT"
+   ],
+   "sum": "Trump Media & Technology Group held a shareholder vote on Monday on its planned combination with TAE Technologies, a nuclear fusion developer. The deal would shift the company's focus well beyond its social media business. Investors were watching the outcome and any changes to the deal's terms. The stock has been volatile ahead of the vote.",
+   "pts": [
+    "Shareholder vote scheduled Dec 14",
+    "Deal pairs Trump Media with a fusion developer",
+    "Stock volatile into the vote"
+   ],
+   "why": "A niche story with limited impact on broad funds but notable for retail-heavy stocks."
+  },
   {
    "id": "costco-jefferies-downgrade",
    "h": "Jefferies cuts Costco to Hold from Buy with a $1,100 price target",
@@ -24,23 +334,23 @@
   },
   {
    "id": "gold-slides-3700",
-   "h": "Gold drops below $3,700 and silver falls about 3% as rising oil revives rate-hike fears",
-   "s": "Newsquawk (via StockNow)",
-   "u": "https://stocknow.ai/en/breaking-news/nryqgl5eb11khvkwswmmxihp/newsquawk-daily-us-opening-news-14th-december-2026",
-   "ts": "2026-12-14T10:30:00Z",
+   "h": "Gold falls about 1.5% to near $3,680 as the dollar firms on Fed hike bets",
+   "s": "USA Today via Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-gold-falls-111000549.html",
+   "ts": "2026-12-14T11:00:00Z",
    "imp": "m",
    "cat": "Commodities",
    "rel": [
     "GLD",
-    "IAU"
+    "SLV"
    ],
-   "sum": "Spot gold slid under $3,700 an ounce on Monday, touching about $3,688, while silver fell to around $42.70. Firmer oil prices added to worries that inflation will push central banks to keep hiking, and the dollar stayed strong. The ECB, Bank of England and Bank of Japan are all expected to raise rates this week, with US producer prices due Tuesday.",
+   "sum": "Spot gold dropped roughly 1.5% early Monday to around $3,681 an ounce, extending a slide that leaves it about 5% lower than a month ago. The metal swung between roughly $3,676 and $3,748 during the session as the dollar hit a new high for the year. Expectations of further Fed and global rate hikes reduce the appeal of non-yielding assets. Gold now sits about a third below its 52-week high.",
    "pts": [
-    "Gold low near $3,688",
-    "Silver down about 3%",
-    "Three central banks expected to hike this week"
+    "Spot near $3,681, down about $57",
+    "Down about 2.6% from a week ago",
+    "Around 33% below its 52-week peak"
    ],
-   "why": "Gold is a hedge against stock and bond weakness; its slide shows how much rate-hike fears dominate right now."
+   "why": "Gold's slide reflects a strong dollar and rising real rates, the same forces weighing on bond funds and global stocks."
   },
   {
    "id": "senators-nvidia-licence-revoke",
@@ -86,67 +396,25 @@
    "why": "Index changes force buying and selling by QQQ-style funds and show how fast AI names are moving into mainstream benchmarks."
   },
   {
-   "id": "btc-below-47k-dec14",
-   "h": "Bitcoin slips below $47,000 Monday as rate-hike worries weigh on crypto",
-   "s": "Newsquawk (via StockNow)",
-   "u": "https://stocknow.ai/en/breaking-news/nryqgl5eb11khvkwswmmxihp/newsquawk-daily-us-opening-news-14th-december-2026",
-   "ts": "2026-12-14T10:30:00Z",
+   "id": "bayer-bms-stroke-trial",
+   "h": "Bayer rises after rival Bristol Myers' stroke drug trial misses its main goal",
+   "s": "Newsquawk via StockNow",
+   "u": "https://stocknow.ai/en/breaking-news/vvaehcw5y8znq06axgw206lw/newsquawk-european-market-wrap-14th-december-2026",
+   "ts": "2026-12-14T10:00:00Z",
    "imp": "m",
-   "cat": "Crypto",
+   "cat": "Business",
    "rel": [
-    "BTC",
-    "IBIT",
-    "MSTR"
+    "BMY",
+    "JNJ",
+    "BAYRY"
    ],
-   "sum": "Bitcoin fell back below $47,000 on Monday, giving up part of its weekend bounce but staying within last week's range. Analysts noted that an expected ECB hike this week, on top of the Fed's hawkish stance, could keep pressure on risk assets like crypto.",
+   "sum": "Bayer shares gained in Europe on Monday after Bristol Myers Squibb said a late-stage stroke study of its blood thinner, developed with Johnson & Johnson, failed to meet its primary endpoint. The result weakens a competitor to Bayer's own drug in the same class. It is another setback for the Bristol Myers program after an earlier trial was halted. The news weighed on sentiment toward the US drugmaker.",
    "pts": [
-    "Bitcoin back under $47,000",
-    "Still inside last week's range",
-    "Central-bank hikes seen as headwind"
+    "Bristol Myers' Librexia stroke trial missed its primary goal",
+    "Drug developed with J&J",
+    "Bayer gains as a rival falters"
    ],
-   "why": "BTC remains sensitive to global rate expectations, so a week of central-bank hikes is a key risk for the position."
-  },
-  {
-   "id": "oil-rebounds-houthi-dec14",
-   "h": "Oil climbs about 1% from four-month lows on Gulf attacks; OPEC report due",
-   "s": "IC Markets",
-   "u": "https://www.ic.com/blog/u-s-stock-futures-rise-as-wall-street-eyes-recovery-14th-december-2026-ic/",
-   "ts": "2026-12-14T09:30:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "USO",
-    "BNO",
-    "XLE"
-   ],
-   "sum": "Brent rose about 1% to near $85.70 a barrel Monday and WTI traded around $77, bouncing from Friday's four-month lows. New tanker incidents near Hormuz and Houthi claims of strikes on Saudi energy sites added a risk premium. Still, Gulf output is close to pre-war levels and Saudi Arabia, ADNOC and Qatar cut January prices, pointing to ample supply; OPEC's monthly report is due later Monday.",
-   "pts": [
-    "Brent ~$85.70, up about 1%",
-    "Gulf producers cut January selling prices",
-    "OPEC monthly report due Monday"
-   ],
-   "why": "Oil's swings drive inflation expectations, which matter for Fed hikes and for bond funds and broad stock funds."
-  },
-  {
-   "id": "futures-premarket-dec14",
-   "h": "US futures hold modest gains as Oracle results and a week of rate decisions loom",
-   "s": "IC Markets",
-   "u": "https://www.ic.com/blog/u-s-stock-futures-rise-as-wall-street-eyes-recovery-14th-december-2026-ic/",
-   "ts": "2026-12-14T09:30:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "QQQ",
-    "VTI"
-   ],
-   "sum": "Stock index futures were up roughly 0.3% to 0.5% Monday morning as Wall Street tried to recover from a second straight weekly loss. Last week the Dow fell about 3.5%, the S&P 500 about 3.2% and the Nasdaq about 2.5%, leaving the S&P near 10% below its October peak. Nasdaq futures briefly slipped into the red after reports of a new push in Congress to tighten Nvidia chip export licences. Oracle reports after Monday's close.",
-   "pts": [
-    "S&P and Dow futures up about 0.3-0.5%",
-    "S&P 500 sits near 10% below its October high",
-    "Oracle earnings tonight test AI spending story"
-   ],
-   "why": "A shaky open after two losing weeks sets the tone for VTI and other broad US stock funds ahead of key earnings and data."
+   "why": "Big pharma pipeline setbacks matter for health care funds like PRHCX."
   },
   {
    "id": "nscale-anthropic-datacenter-halt",
@@ -170,25 +438,24 @@
    "why": "Signs of strain in AI infrastructure funding are a direct risk for NVDA and for AMZN's cloud-capex story."
   },
   {
-   "id": "europe-movers-puma-melrose",
-   "h": "Europe opens slightly higher; Puma slumps on profit warning, Melrose rises on bid interest",
-   "s": "Newsquawk (via StockNow)",
-   "u": "https://stocknow.ai/en/breaking-news/nryqgl5eb11khvkwswmmxihp/newsquawk-daily-us-opening-news-14th-december-2026",
+   "id": "bmw-barclays-upgrade",
+   "h": "BMW climbs about 2% after a rare double upgrade from Barclays",
+   "s": "Newsquawk via StockNow",
+   "u": "https://stocknow.ai/en/breaking-news/vvaehcw5y8znq06axgw206lw/newsquawk-european-market-wrap-14th-december-2026",
    "ts": "2026-12-14T09:30:00Z",
    "imp": "l",
-   "cat": "Markets",
+   "cat": "Business",
    "rel": [
-    "VGK",
-    "VXUS",
-    "BMWYY"
+    "BMWYY",
+    "VGK"
    ],
-   "sum": "The Stoxx 600 edged up about 0.2% early Monday after falling about 2% last week. Puma dropped roughly 9% after cutting its operating profit outlook on expected receivables write-downs. Melrose rose after a report that Apollo and CVC are separately exploring bids for parts of the company, and BMW gained about 3% after a double upgrade at Barclays.",
+   "sum": "BMW shares rose around 2% on Monday after Barclays lifted its rating on the carmaker by two notches. The upgrade helped autos rank among Europe's better-performing sectors on the day. Continental also gained more than 2%. Auto stocks have been under pressure from tariffs and Chinese competition this year.",
    "pts": [
-    "Stoxx 600 up about 0.2% early",
-    "Puma down ~9% on outlook cut",
-    "Melrose up on reported Apollo and CVC interest"
+    "Barclays double-upgrades BMW",
+    "BMW up about 2%, Continental up over 2%",
+    "Autos among Europe's leading sectors"
    ],
-   "why": "European stock moves feed straight into VXUS performance ahead of this week's ECB and BoE decisions."
+   "why": "European auto sentiment feeds into international funds such as VXUS."
   },
   {
    "id": "vietnam-trade-deal-g20",
@@ -251,6 +518,28 @@
     "Cold snap remains a risk"
    ],
    "why": "Cheaper energy helps Europe's inflation outlook, but low storage keeps a price-spike risk for European stocks in VXUS."
+  },
+  {
+   "id": "central-bank-super-week",
+   "h": "ECB, BoE and BoJ all expected to raise rates this week in a central bank 'super week'",
+   "s": "Investing.com via Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-edge-off-two-084045554.html",
+   "ts": "2026-12-14T08:40:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "VXUS",
+    "EWJ",
+    "VGK",
+    "BNDX"
+   ],
+   "sum": "Markets expect quarter-point rate increases from the European Central Bank and Bank of England on Thursday and from the Bank of Japan on Friday. The ECB and BoJ moves are seen as near-certain, while the Bank of England decision is viewed as closer. Sweden and Norway are expected to hold. The synchronized tightening comes as inflation remains sticky across major economies.",
+   "pts": [
+    "ECB and BoE decide Thursday; BoJ Friday",
+    "BoE call seen as the closest",
+    "Nordic central banks likely on hold"
+   ],
+   "why": "Global hikes affect currency moves and returns for international stock and bond funds like VXUS."
   },
   {
    "id": "china-summons-us-automakers",
@@ -461,6 +750,26 @@
     "Tanker incidents near Hormuz continue"
    ],
    "why": "Escalation risk in the Gulf can lift oil and inflation fears, pressuring both stock and bond funds."
+  },
+  {
+   "id": "sun-pharma-organon-close",
+   "h": "Sun Pharma rises about 3% after completing its $11.75B Organon takeover",
+   "s": "Upstox",
+   "u": "https://upstox.com/news/market-news/stocks/sun-pharma-shares-jump-nearly-4-as-firm-completes-11-75-billion-organon-acquisition/article-204975/",
+   "ts": "2026-12-14T05:27:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "OGN",
+    "VWO"
+   ],
+   "sum": "Shares of India's Sun Pharmaceutical gained as much as 3.5% on Monday after it closed its all-cash purchase of US drugmaker Organon. The deal values Organon at about $11.75 billion including debt, or $14 a share, and Organon will be delisted from the NYSE. Analysts at Citi estimate the combined group will have about $12.7 billion of revenue. The company expects more than $350 million of cost savings over several years.",
+   "pts": [
+    "Deal closed; Organon to leave the NYSE",
+    "$14 per share, ~$11.75B enterprise value",
+    "Cost savings targeted above $350M"
+   ],
+   "why": "Cross-border pharma consolidation is relevant to health care funds like PRHCX and emerging-market holdings."
   },
   {
    "id": "xi-departs-g20-miami",
@@ -750,26 +1059,24 @@
    "why": "A cooling UK housing market could temper BoE hikes, which matters for UK stocks and gilts in international funds."
   },
   {
-   "id": "hormuz-five-tankers-mines",
-   "h": "Iran's Guards say five tankers hit mines in Hormuz in a day; US Central Command denies it",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
-   "ts": "2026-12-13T20:00:00Z",
-   "imp": "h",
-   "cat": "World",
+   "id": "apa-asx-placement",
+   "h": "Australia's APA Group halts trading for a capital raise after a strong 2026 run",
+   "s": "Market Index",
+   "u": "https://www.marketindex.com.au/news/asx-200-live-today-monday-14th-december",
+   "ts": "2026-12-13T22:30:00Z",
+   "imp": "l",
+   "cat": "Markets",
    "rel": [
-    "CL=F",
-    "BZ=F",
-    "XLE",
-    "USO"
+    "VXUS",
+    "EWA"
    ],
-   "sum": "Iran's Revolutionary Guards claimed on Sunday that five tankers struck naval mines in the Strait of Hormuz over the previous 24 hours, up from three they cited earlier in the day. US Central Command rejected the claim. The reports land just after oil fell about 6% on Friday to four-month lows on hopes of de-escalation. Any confirmed damage to shipping in the strait could quickly reverse that slide when energy markets reopen.",
+   "sum": "Pipeline operator APA Group paused trading on the ASX on Monday to raise fresh equity through a share placement. The stock had gained close to 28% this year before the halt. Australian share futures pointed to a modestly higher open after Friday's chip-led rally on Wall Street. Equity raisings often weigh on shares briefly as new stock is priced at a discount.",
    "pts": [
-    "IRGC claim of five mine strikes disputed by CENTCOM",
-    "Oil had just dropped to four-month lows Friday",
-    "Risk of a sharp oil rebound at Sunday/Monday open"
+    "APA halted for a placement",
+    "Stock up ~28% year to date",
+    "ASX futures pointed slightly higher"
    ],
-   "why": "A renewed oil spike would feed inflation fears, pressure bond funds and complicate the Fed outlook already weighing on stocks."
+   "why": "A small but notable move in Australian markets, which form part of international funds like VXUS."
   },
   {
    "id": "us-data-week-ppi-retail",
@@ -854,30 +1161,6 @@
     "Developers aim for initial proposals by end of January"
    ],
    "why": "A credible security upgrade path could ease the quantum fears that helped drive bitcoin to 2024 lows this month."
-  },
-  {
-   "id": "oracle-earnings-dec14",
-   "h": "Oracle reports Monday with Wall Street eyeing about $21.3B revenue and $1.89 EPS",
-   "s": "TipRanks",
-   "u": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-december-13",
-   "ts": "2026-12-13T09:31:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "ORCL",
-    "MU",
-    "NKE",
-    "LEN",
-    "ACN",
-    "CCL"
-   ],
-   "sum": "Oracle reports after the bell Monday, with analysts looking for earnings of about $1.89 a share on roughly $21.3 billion in revenue. The stock has fallen about 60% from its June peak and its credit protection costs now exceed junk-bond levels, so investors will focus on cloud backlog, capital spending and financing plans. The report opens a week that also includes Micron, Nike, Accenture and Lennar.",
-   "pts": [
-    "Consensus: EPS about $1.89, revenue about $21.3B",
-    "Stock down about 60% from June high",
-    "Debt and AI capex plans in focus"
-   ],
-   "why": "Oracle and Micron results are key reads on AI spending that drives NVDA and much of VTI's tech weighting."
   },
   {
    "id": "micron-earnings-preview",
@@ -1019,6 +1302,27 @@
     "Fed officials signal more quarter-point hikes into 2027"
    ],
    "why": "Wider credit spreads raise borrowing costs for AI spenders like Amazon and can weigh on bond funds and growth stocks in VTI."
+  },
+  {
+   "id": "trump-xi-dinner-truce",
+   "h": "White House expects no announcements from Trump-Xi dinner but a trade truce extension is likely",
+   "s": "South China Morning Post",
+   "u": "https://scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says",
+   "ts": "2026-12-12T16:24:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "FXI",
+    "VXUS",
+    "NVDA"
+   ],
+   "sum": "Trump will host Xi Jinping for a small dinner on Tuesday evening on the sidelines of the G20 summit in Miami. The White House said it does not expect any formal announcements from the meeting. A senior US official said the two sides are still likely to extend their existing trade truce. Investors are watching for any shift on tariffs or chip export controls.",
+   "pts": [
+    "Trump-Xi dinner set for Tuesday in Miami",
+    "No formal announcements expected",
+    "Truce extension seen as likely"
+   ],
+   "why": "US-China trade terms affect NVDA's China sales and international fund holdings."
   },
   {
    "id": "oracle-financing-doubts",
@@ -1230,27 +1534,6 @@
     "Iran war risk premium fading"
    ],
    "why": "Sharply lower oil eases inflation pressure that has pushed the Fed to hike, which helps bond funds, but hurts energy holdings inside broad stock funds."
-  },
-  {
-   "id": "fed-dot-plot-2027-hikes",
-   "h": "Fed projections now point to more hikes in 2027, with median year-end rate seen at 4.6%",
-   "s": "FXStreet",
-   "u": "https://www.fxstreet.com/analysis/gold-weekly-forecast-hawkish-fed-outlook-caps-precious-metals-upside-202612111505",
-   "ts": "2026-12-11T15:05:00Z",
-   "imp": "h",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "VTI",
-    "GLD"
-   ],
-   "sum": "Alongside this week's quarter-point increase to a 4.00%-4.25% range, Fed officials lifted their median projection for the end-2027 policy rate to 4.6%, up from 4.1% in September. Half of the 18 policymakers penciled in two more hikes next year and eight saw three, while just one projected a cut. Futures traders put roughly 70% odds on another move in January. The hawkish outlook capped a mid-week gold rally that faded after the CPI release.",
-   "pts": [
-    "Median end-2027 rate forecast raised to 4.6% from 4.1%",
-    "17 of 18 officials see further hikes next year",
-    "About 70% odds priced for a January hike"
-   ],
-   "why": "A higher-for-longer path weighs on bond fund prices and stock valuations, especially richly valued growth names like NVDA and AMZN."
   }
  ]
 }
