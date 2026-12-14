@@ -29,6 +29,16 @@
  },
  "reports": [
   {
+   "id": "2026-12-14",
+   "type": "daily",
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "title": "Monday, Dec 14, 2026",
+   "headline": "Early rally fades; S&P 500 falls 1.2% back into correction on hawkish Fed talk",
+   "path": "news-archive/2026/12/2026-12-14.md",
+   "bytes": 4615
+  },
+  {
    "id": "2026-12-11",
    "type": "daily",
    "start": "2026-12-11",
@@ -91,16 +101,16 @@
  ],
  "log": [],
  "storage": {
-  "bytes": 26941,
+  "bytes": 31556,
   "budgetBytes": 5242880,
-  "ratio": 0.00514,
+  "ratio": 0.00602,
   "tier": "Relaxed",
   "byType": {
    "daily": {
-    "count": 6,
-    "bytes": 26941
+    "count": 7,
+    "bytes": 31556
    }
   },
-  "measured": "2026-12-11T22:00:28Z"
+  "measured": "2026-12-14T21:53:38Z"
  }
 }
