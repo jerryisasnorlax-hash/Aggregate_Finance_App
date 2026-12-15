@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:40:00Z",
+ "updated": "2026-12-15T02:44:49Z",
  "items": [
   {
    "id": "sportsmans-warehouse-bass-pro",
@@ -143,6 +143,25 @@
     "Financials sector fund off about 1.2%"
    ],
    "why": "Banks are a large slice of VTI and value funds, so a rate-driven slide in financials weighs on broad holdings."
+  },
+  {
+   "id": "djt-tae-merger-vote",
+   "h": "Trump Media shareholders approve TAE Technologies merger; deal set to close by Dec 18",
+   "s": "SEC filing (Trump Media 8-K)",
+   "u": "https://www.sec.gov/Archives/edgar/data/0001849635/000143774926039730/ex_1057909.htm",
+   "ts": "2026-12-14T21:30:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "DJT"
+   ],
+   "sum": "Trump Media & Technology Group said its shareholders backed the proposed merger with fusion energy developer TAE Technologies at a special meeting on Monday. Roughly 98.8% of votes cast supported both the share issuance to TAE holders and a charter change that adds authorized shares and removes certain lock-up provisions. TAE's own stockholders have also approved the deal, and the company expects it to close no later than Dec 18. Shareholders also re-elected directors including Donald Trump Jr. at the annual meeting.",
+   "pts": [
+    "About 98.8% of votes cast in favor",
+    "TAE holders also approved",
+    "Closing expected by Dec 18"
+   ],
+   "why": "A niche deal with little effect on broad funds, but it turns a retail-favorite stock into a fusion-energy bet."
   },
   {
    "id": "oracle-earnings-dec14",
@@ -830,25 +849,6 @@
    "why": "Tesla is a large weight in broad US funds like VTI, so its moves affect index returns."
   },
   {
-   "id": "djt-tae-merger-vote",
-   "h": "Trump Media shareholders vote Monday on its merger with fusion firm TAE Technologies",
-   "s": "TradingKey",
-   "u": "https://tradingkey.com/analysis/stocks/us-stocks/262347816-stock-us-vix-orcl-ant-tsla-trump-djt-tradingkey",
-   "ts": "2026-12-14T12:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "DJT"
-   ],
-   "sum": "Trump Media & Technology Group held a shareholder vote on Monday on its planned combination with TAE Technologies, a nuclear fusion developer. The deal would shift the company's focus well beyond its social media business. Investors were watching the outcome and any changes to the deal's terms. The stock has been volatile ahead of the vote.",
-   "pts": [
-    "Shareholder vote scheduled Dec 14",
-    "Deal pairs Trump Media with a fusion developer",
-    "Stock volatile into the vote"
-   ],
-   "why": "A niche story with limited impact on broad funds but notable for retail-heavy stocks."
-  },
-  {
    "id": "senators-nvidia-licence-revoke",
    "h": "Bipartisan senators to press Lutnick to pull Nvidia's China and Southeast Asia chip licences",
    "s": "Newsquawk (via StockNow)",
@@ -1413,10 +1413,31 @@
    "why": "Baker Hughes is a sizable energy holding in broad index funds like VTI, and the deal sharpens its focus on gas and power technology."
   },
   {
+   "id": "boj-hike-15-kyodo",
+   "h": "BOJ signals to Tokyo it will lift rates to 1.5% this week, Kyodo reports",
+   "s": "investingLive",
+   "u": "https://investinglive.com/central-banks/boj-tells-tokyo-it-will-lift-rates-to-1-5-next-week-with-2-in-sight-by-june/",
+   "ts": "2026-12-13T23:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "EWJ",
+    "VXUS",
+    "USDJPY"
+   ],
+   "sum": "The Bank of Japan has told the government it plans to raise its policy rate a quarter point to 1.5% at its Dec 17-18 meeting, according to Kyodo and Reuters reports. That would make the move all but certain after hawkish signals from Governor Kazuo Ueda. Many traders expect the rate to reach 1.75% or even 2% by June as high producer costs, food inflation, a weak yen and heavy government spending push prices up. With the Fed also tightening, the US-Japan rate gap may not shrink much.",
+   "pts": [
+    "Hike to 1.5% from 1.25% expected Friday",
+    "Rate could reach 1.75%-2% by June",
+    "Weak yen near 162 adds pressure"
+   ],
+   "why": "Higher Japanese rates can lift global bond yields and move the yen, affecting international stock funds like VXUS and the carry trade behind risk assets."
+  },
+  {
    "id": "us-data-week-ppi-retail",
-   "h": "Big data week: producer prices Tuesday and retail sales Wednesday test the Fed's hike path",
-   "s": "24/7 Wall St. via Yahoo Finance",
-   "u": "https://finance.yahoo.com/economy/policy/articles/fed-just-raised-rates-5-155543522.html",
+   "h": "Data-heavy week: US PPI Tuesday, retail sales Wednesday, then ECB, BoE and BoJ decisions",
+   "s": "Newsquawk",
+   "u": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation",
    "ts": "2026-12-13T15:55:00Z",
    "imp": "m",
    "cat": "Economy",
@@ -1426,13 +1447,13 @@
     "BND",
     "TLT"
    ],
-   "sum": "After last week's quarter-point Fed hike to 4.00%-4.25%, investors face five key US reports. November producer prices arrive Tuesday, with annual wholesale inflation expected to cool to about 5.8% from 6.5%. Retail sales and industrial production follow Wednesday, then housing starts Thursday and final consumer sentiment Friday. Consumer prices were up 3.7% from a year earlier in November.",
+   "sum": "November producer prices are due Tuesday morning after October's wholesale inflation ran at 6.5% a year, followed by retail sales and industrial output on Wednesday. Abroad, the ECB is expected to raise its deposit rate to 2.75% on Thursday, while the Bank of England looks split between a hike and a hold at 4.00%. The Bank of Japan decides Friday, with markets pricing about a 93% chance of a hike, and China's November activity data also lands Tuesday. Together the releases will shape odds of another Fed hike in January.",
    "pts": [
-    "PPI Tue, retail sales and output Wed",
-    "Wholesale inflation seen easing to ~5.8%",
-    "Results will shape January hike odds"
+    "US PPI Tue, retail sales Wed",
+    "ECB expected to hike Thu; BoE a close call",
+    "BoJ hike ~93% priced for Friday"
    ],
-   "why": "Hot inflation or spending data would raise odds of more Fed hikes, pressuring bond funds and stock valuations."
+   "why": "Hot US data or hawkish central banks abroad would push yields up, weighing on bond funds, VXUS and richly valued tech like NVDA and AMZN."
   },
   {
    "id": "strategy-btc-underwater",
@@ -1596,23 +1617,6 @@
     "Aimed at year-end funding stability"
    ],
    "why": "Bill buying supports short-term funding markets, while the curve inversion hints at slower growth ahead for bond and stock funds."
-  },
-  {
-   "id": "senate-cr-test-vote",
-   "h": "Trump signs stopgap funding bill, averting a shutdown and funding government to March 19",
-   "s": "MarketPro (citing CNBC)",
-   "u": "https://www.marketpro.live/global-markets-daily-brief-december-13-2026.html",
-   "ts": "2026-12-12T22:00:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [],
-   "sum": "President Trump signed the stopgap spending bill that cleared the Senate 82-14 and the House 344-74, removing the threat of a government shutdown. The measure funds most agencies through March 19, 2027. Lawmakers now have about three months to agree on full-year spending.",
-   "pts": [
-    "Bill signed into law",
-    "Funds most agencies to March 19, 2027",
-    "Shutdown risk removed until spring"
-   ],
-   "why": "Avoiding a shutdown keeps economic data flowing and removes one source of year-end volatility for stock and bond funds."
   },
   {
    "id": "ai-credit-spreads-dec12",
