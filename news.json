@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-15T13:41:10Z",
+ "updated": "2026-12-15T17:43:39Z",
  "items": [
+  {
+   "id": "europe-stocks-slip-dec15",
+   "h": "European stocks fall about 1% to near three-week lows as AI doubts and US PPI weigh",
+   "s": "Trading Economics",
+   "u": "https://tradingeconomics.com/euro-area/stock-market/news/609877",
+   "ts": "2026-12-15T14:00:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "FACGX",
+    "ASML",
+    "SIE",
+    "TTE"
+   ],
+   "sum": "Selling in Europe deepened through Tuesday, with the STOXX 600 down roughly 1.1% and the STOXX 50 off about 0.9%, leaving both close to three-week lows. Investors fretted over whether the AI rally can last after Oracle's backlog dip and Nvidia's halt of China chip shipments, while the US producer price report reinforced the view that the Fed will stay restrictive. Industrials, energy and chip names led losses, though defense stocks bucked the trend.",
+   "pts": [
+    "Siemens down about 3%, TotalEnergies down nearly 3%",
+    "ASML and AstraZeneca also lower; Rheinmetall up about 4%",
+    "ECB, BoE and BoJ hikes expected later this week"
+   ],
+   "why": "A broad European pullback hits the international stock exposure in VXUS and FACGX ahead of three big central bank decisions."
+  },
   {
    "id": "ppi-nov-cools-dec15",
    "h": "November producer prices cool to 5.7% a year, softer than forecast; core runs hot",
@@ -186,24 +209,42 @@
    "why": "Cheaper oil eases inflation pressure that has pushed central banks to hike, a support for bond funds."
   },
   {
-   "id": "europe-stocks-slip-dec15",
-   "h": "European shares slip as chipmakers and banks drag after Oracle results",
-   "s": "Yahoo Finance (Reuters)",
-   "u": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-open-lower-tech-082326480.html",
-   "ts": "2026-12-15T10:06:00Z",
-   "imp": "m",
-   "cat": "Markets",
+   "id": "zama-bnb-confidential-tokens",
+   "h": "Zama brings confidential tokens to BNB Chain, eyes 2027 mainnet",
+   "s": "The Block",
+   "u": "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
+   "ts": "2026-12-15T11:00:00Z",
+   "imp": "l",
+   "cat": "Crypto",
    "rel": [
-    "VXUS",
-    "ASML"
+    "BNB",
+    "ETH"
    ],
-   "sum": "The STOXX 600 fell about 0.4% to near 639.6 in morning trade, with semiconductor names leading losses. Soitec dropped almost 7% while ASML, Infineon and STMicro fell 2% to 3%. Banks lost about 1%, and Puma extended Monday's plunge after an RBC downgrade. Autos and healthcare edged higher.",
+   "sum": "Encryption startup Zama is expanding beyond Ethereum by offering confidential token technology on BNB Chain. The company is aiming for a mainnet launch there in 2027. Privacy-preserving tokens are a growing niche as institutions explore on-chain finance.",
    "pts": [
-    "STOXX 600 down about 0.4%",
-    "Soitec, ASML, Infineon and STMicro lead declines",
-    "ECB and BoE both expected to hike Thursday"
+    "Expansion from Ethereum to BNB Chain",
+    "Mainnet targeted for 2027"
    ],
-   "why": "Shows the AI-spending worry spreading to European chip stocks, which weigh on international funds like VXUS."
+   "why": "Niche crypto infrastructure news with minimal portfolio impact."
+  },
+  {
+   "id": "circle-quantum-safe-2027",
+   "h": "Circle sets March 2027 target to make USDC and core keys quantum-safe",
+   "s": "The Block",
+   "u": "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
+   "ts": "2026-12-15T10:17:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "CRCL",
+    "USDC"
+   ],
+   "sum": "Stablecoin issuer Circle has set itself a March 2027 deadline to move USDC and its core product signing keys to quantum-resistant cryptography. The move reflects growing concern across crypto that future quantum computers could break today's encryption. It is a security upgrade rather than a change to how USDC works for users.",
+   "pts": [
+    "Deadline is March 2027",
+    "Covers USDC and core product keys"
+   ],
+   "why": "Shows the crypto industry hardening infrastructure, a minor long-term positive for confidence in stablecoins and BTC."
   },
   {
    "id": "german-zew-dec15",
@@ -225,6 +266,29 @@
    "why": "Softer German sentiment with hot prices is a stagflation signal for European holdings in international funds."
   },
   {
+   "id": "btc-45k-dec15",
+   "h": "Bitcoin slides toward $44,000 on equity selloff, tax-loss selling and ETF outflows",
+   "s": "The Block",
+   "u": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+   "ts": "2026-12-15T08:37:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "ETH",
+    "IBIT",
+    "COIN",
+    "MSTR"
+   ],
+   "sum": "Bitcoin extended its slide to around $44,000 early Tuesday, weighed down by the broader risk-off move in stocks. Year-end tax-loss harvesting and continued outflows from spot bitcoin ETFs added to the pressure. Ether also fell, trading well under $1,400 on tracking sites.",
+   "pts": [
+    "Bitcoin near $44K, down from about $46K on Monday",
+    "Spot ETF outflows and tax-loss selling cited",
+    "Ether trading below $1,400"
+   ],
+   "why": "Bitcoin holders are seeing fresh lows as crypto trades like a high-beta risk asset alongside weak tech stocks."
+  },
+  {
    "id": "trump-xi-dinner-g20-close",
    "h": "Trump hosts Xi for trade talks and dinner as G20 wraps with tariff truce near expiry",
    "s": "Jerusalem Post (Reuters)",
@@ -243,6 +307,24 @@
     "Chip export controls a live issue"
    ],
    "why": "An extension of the truce would ease tariff risk for global stocks; a breakdown would hit Chinese and US multinational shares."
+  },
+  {
+   "id": "vitalik-160-bit-security",
+   "h": "Vitalik Buterin proposes a 160-bit security target to make Ethereum 'AI-proof'",
+   "s": "The Block",
+   "u": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+   "ts": "2026-12-15T07:19:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "ETH"
+   ],
+   "sum": "Ethereum co-founder Vitalik Buterin floated raising the network's cryptographic security goal to a 160-bit level. He argues stronger margins are needed as AI tools make attacks cheaper and faster to find. It is a proposal for discussion, not an adopted upgrade.",
+   "pts": [
+    "Proposal targets 160-bit security",
+    "Framed as protection against AI-driven attacks"
+   ],
+   "why": "A long-range Ethereum security debate with little near-term market impact."
   },
   {
    "id": "uk-unemployment-4-7",
@@ -339,28 +421,6 @@
     "UniCredit upgraded to A by S&P"
    ],
    "why": "Asset-manager tie-ups can reshape fees and services for fund investors."
-  },
-  {
-   "id": "btc-45k-dec15",
-   "h": "Bitcoin falls below $45,000 as ether drops 6% in broad crypto selloff",
-   "s": "FinFly",
-   "u": "https://finfly.news/en/crypto/crypto-prices-2026-12-15",
-   "ts": "2026-12-15T05:10:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "IBIT",
-    "MSTR",
-    "COIN"
-   ],
-   "sum": "Bitcoin traded near $44,700 early Tuesday, down about 5.4% over 24 hours, while ether fell around 6% to roughly $1,380. Solana, XRP and BNB also posted losses of 3.5% to 5.5%. The decline tracked the selloff in tech stocks and a stronger dollar. Crypto sentiment gauges are at extreme-fear levels.",
-   "pts": [
-    "BTC ~$44,700, -5.4% in 24h",
-    "ETH ~$1,380, -6%",
-    "Losses broad across major tokens"
-   ],
-   "why": "BTC holders face continued drawdowns while the Fed is tightening and risk appetite is weak."
   },
   {
    "id": "asia-chip-rout-dec15",
@@ -543,6 +603,25 @@
     "Valuation down ~80% from peak"
    ],
    "why": "A soft IPO in Japan is a small signal on risk appetite in international markets."
+  },
+  {
+   "id": "nyc-council-polymarket-subpoena",
+   "h": "NYC Council threatens to subpoena Polymarket at heated prediction-market hearing",
+   "s": "The Block",
+   "u": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
+   "ts": "2026-12-14T23:58:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "HOOD",
+    "CME"
+   ],
+   "sum": "New York City Council members threatened to subpoena Polymarket during a contentious hearing on prediction markets. The clash highlights mounting local and state pressure on betting-style event contracts. Regulators are still sorting out where such markets fit under gambling and securities rules.",
+   "pts": [
+    "Subpoena threat aimed at Polymarket",
+    "Part of wider scrutiny of prediction markets"
+   ],
+   "why": "Regulatory heat on prediction markets could affect brokers expanding into event contracts."
   },
   {
    "id": "sportsmans-warehouse-bass-pro",
@@ -854,6 +933,26 @@
    "why": "Shows Nvidia continuing to invest in its own customers, a pattern investors watch for circular AI financing."
   },
   {
+   "id": "occ-stablecoin-license-window",
+   "h": "OCC opens stablecoin license window ahead of GENIUS Act deadline",
+   "s": "The Block",
+   "u": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+   "ts": "2026-12-14T20:31:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "CRCL",
+    "COIN",
+    "USDC"
+   ],
+   "sum": "The Office of the Comptroller of the Currency has opened its application window for federal stablecoin licenses under the GENIUS Act framework. Issuers face a tight, holiday-season timeline to get filings in. The step moves the US closer to a formal regime for dollar-backed stablecoins.",
+   "pts": [
+    "Federal licensing path now open",
+    "Issuers face a year-end filing crunch"
+   ],
+   "why": "Clearer US stablecoin rules support crypto market structure and firms like Coinbase and Circle."
+  },
+  {
    "id": "cma-meta-whatsapp-ai",
    "h": "UK regulator orders Meta to let rival AI agents operate on WhatsApp",
    "s": "The Next Web",
@@ -1071,6 +1170,24 @@
    "why": "Minor for broad portfolios; relevant mainly to small-cap biotech exposure."
   },
   {
+   "id": "kashkari-crypto-no-use-case",
+   "h": "Fed's Kashkari says crypto still lacks a real use case, unlike AI",
+   "s": "The Block",
+   "u": "https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323",
+   "ts": "2026-12-14T17:00:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC"
+   ],
+   "sum": "Minneapolis Fed President Neel Kashkari repeated his skepticism of crypto, saying he still sees no real use case for it. He contrasted that with AI, which he views as having genuine economic value despite bubble talk. His comments came as bitcoin trades near multi-month lows.",
+   "pts": [
+    "Kashkari dismisses crypto's usefulness",
+    "Sees AI as more substantive"
+   ],
+   "why": "Official skepticism adds to the gloomy mood around bitcoin but does not change policy."
+  },
+  {
    "id": "mbs-hormuz-g20-aramco",
    "h": "Saudi crown prince urges G20 to secure Hormuz; Aramco slashes January oil price",
    "s": "ROIC AI",
@@ -1155,24 +1272,40 @@
    "why": "Analyst rotations show where Wall Street sees AI upside, relevant to chip holdings like NVDA."
   },
   {
-   "id": "tesla-rebounds-spacex-fallout",
-   "h": "Tesla bounces about 4% but remains down about 11% since SpaceX merger talks collapsed",
-   "s": "24/7 Wall St.",
-   "u": "https://247wallst.com/investing/2026/12/14/tesla-makes-great-cars-says-elon-musk-the-stock-just-climbed-4-but-its-still-down-11-in-a-week-after-the-spacex-merger-talks-collapsed/",
-   "ts": "2026-12-14T16:00:00Z",
+   "id": "tether-froze-7-2b-2026",
+   "h": "Tether froze more than 3,800 wallets holding $7.2 billion of USDT in 2026",
+   "s": "The Block",
+   "u": "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
+   "ts": "2026-12-14T16:05:00Z",
    "imp": "l",
-   "cat": "Business",
+   "cat": "Crypto",
    "rel": [
-    "TSLA",
-    "SPCX"
+    "USDT"
    ],
-   "sum": "Tesla shares recovered some ground on Monday, climbing around 4%, helped by the expansion of its driver-assist subscription to China. The stock is still roughly 11% lower than a week ago, when talks to combine Tesla with SpaceX ended over disagreements about valuation. Elon Musk has dismissed reports of a renewed merger.",
+   "sum": "Tether disclosed that it froze over 3,800 wallets this year, covering about $7.2 billion worth of its USDT stablecoin. Freezes typically follow law-enforcement requests tied to fraud, hacks or sanctions. The figure underlines how centralized control remains a feature of major stablecoins.",
    "pts": [
-    "Up about 4% Monday",
-    "Still down about 11% over a week",
-    "Merger talks ended over price"
+    "3,800+ wallets frozen",
+    "About $7.2B of USDT affected"
    ],
-   "why": "Tesla is a top-10 weight in US index funds like VTI, so its swings move the broad market."
+   "why": "Highlights compliance and counterparty aspects of stablecoins rather than a market-moving event."
+  },
+  {
+   "id": "azure-front-door-outage-dec14",
+   "h": "Microsoft confirms Azure Front Door routing issue hitting Microsoft 365 in West Europe",
+   "s": "Newsquawk",
+   "u": "https://www.newsquawk.com/headlines/microsoft-msft-confirms-an-issue-affecting-the-azure-front-door-network-routing-layer-in-west-europe-impacting-multiple-microsoft-365-services",
+   "ts": "2026-12-14T16:04:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "MSFT"
+   ],
+   "sum": "Microsoft acknowledged a problem in the network routing layer of its Azure Front Door service in West Europe. The fault disrupted several Microsoft 365 services for users in the region. It came the same day reports surfaced of hackers exploiting Microsoft server flaws at US agencies.",
+   "pts": [
+    "Routing fault in Azure Front Door, West Europe",
+    "Multiple Microsoft 365 services affected"
+   ],
+   "why": "Cloud reliability issues are a minor reputational risk for a top VTI holding and AWS's main rival."
   },
   {
    "id": "ai-cyberattacks-us-agencies",
@@ -1301,26 +1434,6 @@
    "why": "A flattening curve signals markets expect tighter policy to slow growth, relevant for bond fund returns and recession risk."
   },
   {
-   "id": "strategy-buys-500-btc",
-   "h": "Strategy adds 500 bitcoin as crypto futures volumes rise and traders buy downside puts",
-   "s": "Binance News",
-   "u": "https://www.binance.com/en/square/post/12-14-2026-crypto-news-crypto-turns-defensive-after-snapping-nine-week-losing-streak-as-traders-price-january-fed-hike-398831962887728",
-   "ts": "2026-12-14T14:00:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "MSTR",
-    "BTC"
-   ],
-   "sum": "Strategy bought another 500 bitcoin for about $24 million at an average near $47,600, lifting its stash to around 853,500 coins. Crypto futures trading volume rose nearly 18% over 24 hours, while open interest dipped. Options flows leaned toward protective puts at $44,000 to $45,000 strikes. On-chain data show bitcoin trading below the average cost basis of holders, a pattern often seen late in bear markets.",
-   "pts": [
-    "Strategy now holds about 853,500 BTC",
-    "Popular options: Dec and Jan puts at $44K-$45K",
-    "BTC below holders' average cost basis"
-   ],
-   "why": "Continued corporate buying offers some support, but hedging activity signals caution for BTC holders."
-  },
-  {
    "id": "baidu-nvidia-b300-reports",
    "h": "Deleted reports suggest Baidu trained an AI model on restricted Nvidia chips",
    "s": "The Neuron",
@@ -1339,25 +1452,6 @@
     "Adds to Senate scrutiny of chip exports"
    ],
    "why": "More export-control scrutiny raises regulatory risk for NVDA's sales in China and Asia."
-  },
-  {
-   "id": "atlanticus-axiom-bank",
-   "h": "Atlanticus to buy Axiom Bank in all-stock deal and become a bank holding company",
-   "s": "Kalkine Media",
-   "u": "https://kalkine.com/news/announcements/atlanticus-to-acquire-axiom-bank-in-stock-for-stock-deal",
-   "ts": "2026-12-14T13:42:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "ATLC"
-   ],
-   "sum": "Consumer lender Atlanticus Holdings agreed to acquire Florida-based Axiom Bancshares in a stock swap priced at Axiom's book value. Both companies are largely controlled by the same family. After closing, Atlanticus would become a Fed-supervised bank holding company and move its credit card business to Axiom Bank, pending regulatory and shareholder approvals.",
-   "pts": [
-    "Stock-for-stock at 1.0x book value",
-    "Needs OCC, Fed and shareholder approval",
-    "Credit cards to be issued by Axiom"
-   ],
-   "why": "A small deal, but another example of fintechs seeking bank charters."
   },
   {
    "id": "canada-cpi-miss-dec14",
@@ -1380,48 +1474,6 @@
    "why": "A weaker Canadian dollar reduces the US-dollar value of Canadian stocks held in international funds like VXUS."
   },
   {
-   "id": "biotech-ash-movers-dec14",
-   "h": "Legend Biotech and Oruka jump on strong trial data; Brighthouse rises on sale plan",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026",
-   "ts": "2026-12-14T13:10:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "LEGN",
-    "ORKA",
-    "BHF",
-    "CRMD"
-   ],
-   "sum": "Several smaller names rallied before the open on Monday. Legend Biotech climbed about 15% after early blood cancer data at the ASH meeting showed complete responses in all patients at one dose level, and Oruka gained about 16% on long-term psoriasis results. Insurer Brighthouse Financial rose about 7% after saying it is pursuing a sale of the company following the end of an earlier merger deal.",
-   "pts": [
-    "Legend +15% on ASH data",
-    "Oruka +16%, Phase 3 planned early 2027",
-    "CorMedix +14% on Medicare coverage deal"
-   ],
-   "why": "Shows biotech catalysts still drive big single-stock moves that can lift health care funds."
-  },
-  {
-   "id": "nvidia-2027-growth-cut-call",
-   "h": "Analyst says Nvidia may need to cut 2027 growth outlook before chips can rally",
-   "s": "Benzinga",
-   "u": "https://benzinga.com/markets/tech/26/12/64111265/nvidia-may-need-to-deliver-bad-news-before-chip-stocks-can-rally-again",
-   "ts": "2026-12-14T12:38:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "SMH"
-   ],
-   "sum": "One fund manager argues Nvidia's 2027 revenue growth expectations may need to come down to about 55%-60% from around 75% before chip stocks can find a floor. He notes the shares already trade at a low forward earnings multiple and well below their 200-day average after a death-cross pattern formed in November. Wall Street's consensus rating remains Buy with an average target near $215.",
-   "pts": [
-    "2027 growth view could drop to 55%-60% from 75%",
-    "NVDA about 36% below its 200-day average",
-    "Average analyst target about $215"
-   ],
-   "why": "Frames the debate for NVDA holders: valuation looks cheap, but estimate cuts may come first."
-  },
-  {
    "id": "hormuz-five-tankers-mines",
    "h": "Iran says more tankers hit mines near Hormuz; US disputes earlier claims",
    "s": "Newsquawk via StockNow",
@@ -1441,25 +1493,6 @@
     "Claims unverified; oil firmed modestly"
    ],
    "why": "Shipping disruptions in Hormuz could reverse the recent oil slump and revive inflation worries for bond and stock funds."
-  },
-  {
-   "id": "tesla-fsd-china-dec14",
-   "h": "Tesla gains after adding China to its FSD Supervised subscription offering",
-   "s": "TradingKey",
-   "u": "https://tradingkey.com/analysis/stocks/us-stocks/262347816-stock-us-vix-orcl-ant-tsla-trump-djt-tradingkey",
-   "ts": "2026-12-14T12:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "TSLA"
-   ],
-   "sum": "Tesla shares rose about 1.5% in premarket trading Monday to around $354 after the company added China to the list of markets where its Full Self-Driving Supervised subscription is available. China is one of Tesla's biggest markets and access there has been a long-awaited step. The move could lift software revenue over time. The rally faded along with the broader market later in the session.",
-   "pts": [
-    "FSD Supervised subscriptions now offered in China",
-    "Shares about +1.5% premarket",
-    "China is a key Tesla market"
-   ],
-   "why": "Tesla is a large weight in broad US funds like VTI, so its moves affect index returns."
   },
   {
    "id": "senators-nvidia-licence-revoke",
@@ -1503,26 +1536,6 @@
     "Effective December 21"
    ],
    "why": "Index changes force buying and selling by QQQ-style funds and show how fast AI names are moving into mainstream benchmarks."
-  },
-  {
-   "id": "india-flat-oyo-ipo",
-   "h": "Indian stocks end flat as IPO wave including OYO draws investors",
-   "s": "Business Standard",
-   "u": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html",
-   "ts": "2026-12-14T10:30:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "INDA",
-    "VXUS"
-   ],
-   "sum": "India's Sensex and Nifty finished Monday little changed, with the Nifty near 25,930, as pharma and realty gains offset weakness in consumer staples and state-run banks. An early rise driven by lower oil prices faded. Several IPOs are open for bids, including OYO parent Oravel Stays, and traders think the central bank's recent large hike may mark the end of its tightening.",
-   "pts": [
-    "Nifty near 25,930, Sensex near 84,600",
-    "Pharma and realty up about 1%",
-    "OYO IPO in day two of bidding"
-   ],
-   "why": "India is a growing part of emerging-market exposure inside VXUS."
   },
   {
    "id": "nscale-anthropic-datacenter-halt",
@@ -1586,26 +1599,6 @@
     "M2 up 7.1% year on year"
    ],
    "why": "Weak Chinese credit demand points to a sluggish economy, a drag on emerging-market and commodity exposure in VXUS."
-  },
-  {
-   "id": "eu-gas-two-month-low",
-   "h": "European gas falls to a two-month low even as storage runs well below normal",
-   "s": "Newsquawk (via StockNow)",
-   "u": "https://stocknow.ai/en/breaking-news/nryqgl5eb11khvkwswmmxihp/newsquawk-daily-us-opening-news-14th-december-2026",
-   "ts": "2026-12-14T09:00:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "UNG",
-    "VGK"
-   ],
-   "sum": "Dutch TTF gas for January slipped to around 71 to 72 euros per megawatt-hour, its lowest in more than two months. EU storage is only about 58% full, compared with a five-year average near 78% for this time of year, leaving the region exposed if winter turns cold.",
-   "pts": [
-    "TTF near two-month low around 72 euros",
-    "EU storage ~58% full vs ~78% normal",
-    "Cold snap remains a risk"
-   ],
-   "why": "Cheaper energy helps Europe's inflation outlook, but low storage keeps a price-spike risk for European stocks in VXUS."
   },
   {
    "id": "central-bank-super-week",
