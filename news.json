@@ -1,6 +1,249 @@
 {
- "updated": "2026-12-16T02:38:46Z",
+ "updated": "2026-12-16T05:40:38Z",
  "items": [
+  {
+   "id": "india-sensex-dec16",
+   "h": "Indian stocks fall as Sensex drops about 650 points early; rupee weakens past 92",
+   "s": "Business Standard",
+   "u": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html",
+   "ts": "2026-12-16T05:30:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "INDA",
+    "VXUS"
+   ],
+   "sum": "India's Sensex fell as much as about 0.8% in morning trade on Wednesday before trimming losses, with the Nifty 50 hovering near 25,750-25,800. The rupee slipped to about 92.1 per dollar. InCred Holdings debuted slightly below its IPO price. Bank of Maharashtra slid more than 10% after a state farm relief package.",
+   "pts": [
+    "Sensex down ~490-650 points in morning trade",
+    "Rupee near 92.1 per dollar",
+    "InCred lists just below IPO price"
+   ],
+   "why": "India's market weakness and a soft rupee trim returns in emerging-market slices of international funds."
+  },
+  {
+   "id": "gold-dips-asia-dec16",
+   "h": "Gold slips back toward $3,650-3,700 in Asia as January Fed hike bets firm",
+   "s": "FXStreet",
+   "u": "https://www.fxstreet.com/news/gold-drifts-lower-as-fed-hike-bets-and-geopolitical-risks-revive-usd-demand-202612160417",
+   "ts": "2026-12-16T04:17:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD"
+   ],
+   "sum": "Gold drifted lower in Asian trading on Wednesday, giving back part of Tuesday's rebound above $3,700. A firmer dollar and rising odds of another Fed hike in January weighed on the metal. Futures imply better than an 80% chance of a January move. Analysts see resistance near $3,700 and support around $3,600.",
+   "pts": [
+    "Gold eases after Tuesday rebound",
+    "80%+ odds of January Fed hike",
+    "Support near $3,600"
+   ],
+   "why": "Gold's struggle despite market stress shows how strongly rate-hike expectations are driving all assets."
+  },
+  {
+   "id": "hang-seng-below-22000-dec16",
+   "h": "Hang Seng slips below 22,000 by midday as tech stocks lead losses",
+   "s": "The Standard (HK)",
+   "u": "https://www.thestandard.com.hk/finance/article/351519/Hang-Seng-falls-below-22000-points-by-noon-on-Wednesday",
+   "ts": "2026-12-16T04:00:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "FXI",
+    "VXUS"
+   ],
+   "sum": "Hong Kong's Hang Seng fell about 0.8% to roughly 21,943 by the Wednesday midday break, extending a slide toward three-week lows. The Hang Seng Tech index dropped about 1.1%. Mainland markets held up better, with Shanghai slightly higher and Shenzhen up about 0.8%. Weak Chinese data and doubts over AI spending have weighed on the market this week.",
+   "pts": [
+    "Hang Seng ~21,943 at midday, down 0.8%",
+    "Tech index down 1.1%",
+    "Shanghai and Shenzhen edged higher"
+   ],
+   "why": "China and Hong Kong are a meaningful slice of international funds like VXUS."
+  },
+  {
+   "id": "meta-muse-india",
+   "h": "Meta launches its paid Muse AI agent in India days after cutting rivals from WhatsApp",
+   "s": "Crypto Briefing",
+   "u": "https://cryptobriefing.com/meta-launches-muse-ai-agent-india",
+   "ts": "2026-12-16T03:46:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "META"
+   ],
+   "sum": "Meta rolled out its Muse AI agent in India on December 16, starting on iPhone with Android to come later. Paid tiers run from about 1,799 rupees to 8,999 rupees a month. The launch comes just after rival agents lost access to WhatsApp, a move UK regulators have pushed back on. Muse has expanded to 10 markets since its September US debut.",
+   "pts": [
+    "Muse live in India, iOS first",
+    "Two paid tiers priced in rupees",
+    "Follows removal of rival agents from WhatsApp"
+   ],
+   "why": "Meta's push to monetize AI agents in big markets matters for the mega-cap tech weight inside VTI."
+  },
+  {
+   "id": "oruka-800m-offering",
+   "h": "Oruka Therapeutics prices upsized $800 million stock sale at $100 a share",
+   "s": "Stock Titan",
+   "u": "https://www.stocktitan.net/news/ORKA/oruka-therapeutics-announces-pricing-of-upsized-800-million-suy7yd6r2sjm.html",
+   "ts": "2026-12-16T03:40:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "ORKA"
+   ],
+   "sum": "Biotech Oruka Therapeutics priced 8 million shares at $100 each, raising about $800 million before fees. The offering was enlarged from a planned $500 million announced a day earlier. Underwriters including Jefferies and Goldman Sachs can buy 1.2 million more shares. The deal is expected to close around December 17.",
+   "pts": [
+    "8M shares at $100, ~$800M raised",
+    "Upsized from $500M",
+    "Close expected around Dec. 17"
+   ],
+   "why": "Strong demand for a biotech raise shows investors still fund promising drug developers despite the selloff."
+  },
+  {
+   "id": "asia-selloff-dec16",
+   "h": "Asian stocks slide to lowest since April as AI and Fed-hike fears spread; Taiwan drops 3%",
+   "s": "Business Standard (Reuters)",
+   "u": "https://www.business-standard.com/markets/news/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-126121600101_1.html",
+   "ts": "2026-12-16T03:06:00Z",
+   "imp": "h",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "NVDA",
+    "TSM",
+    "EWJ",
+    "EWY"
+   ],
+   "sum": "Asia-Pacific shares fell hard on Wednesday after Wall Street's slide, with MSCI's broad regional index down about 1.9% to its weakest level since April. Japan's Nikkei and South Korea's Kospi each lost more than 2% early, and Taiwan's benchmark sank around 3%. Nasdaq futures slipped about 0.7% and European futures pointed more than 1% lower. Traders now see roughly an 81% chance the Fed hikes again in January.",
+   "pts": [
+    "MSCI Asia-Pacific ex-Japan down ~1.9%, lowest since April",
+    "Taiwan -3%; Nikkei and Kospi each down 2%+ early",
+    "Futures point lower for Nasdaq and Europe"
+   ],
+   "why": "International stock funds like VXUS carry heavy Japan, Korea and Taiwan exposure, so a broad Asian chip rout hits them directly."
+  },
+  {
+   "id": "dollar-ytd-high-dec14",
+   "h": "Dollar holds near 21-month high around 105.9 as hot core PPI firms January hike bets",
+   "s": "FXStreet",
+   "u": "https://www.fxstreet.com/news/united-states-dollar-index-gains-as-hot-core-inflation-reinforces-fed-rate-hike-bets-202612160225",
+   "ts": "2026-12-16T02:25:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "UUP",
+    "FXE",
+    "FXY",
+    "VXUS"
+   ],
+   "sum": "The dollar index traded near 105.9 in Asia on Wednesday, close to Tuesday's 21-month high above 106. November core producer prices rose 0.4% on the month, double forecasts, reinforcing bets on further Fed tightening. Futures put roughly an 81% chance on a quarter-point hike at the January 27 meeting. Technical gauges show the dollar is now overbought.",
+   "pts": [
+    "DXY near 105.9, close to 21-month high",
+    "~81% odds of Jan. 27 Fed hike",
+    "RSI signals overbought"
+   ],
+   "why": "A strong dollar reduces the value of foreign holdings in VXUS for US investors and weighs on bitcoin."
+  },
+  {
+   "id": "nvidia-jetson-military-wsj",
+   "h": "WSJ: Chinese military demand puts Nvidia's robot chips at the center of export debate",
+   "s": "investingLive (WSJ)",
+   "u": "https://investinglive.com/stocks/wsj-chinese-military-demand-puts-nvidia-s-robot-chips-at-centre-of-us-export-debate/",
+   "ts": "2026-12-16T02:18:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA"
+   ],
+   "sum": "A Wall Street Journal report, citing Georgetown research, says Chinese military-linked buyers sought restricted Nvidia data center chips at least 79 times since mid-2023. Attention is now turning to Nvidia's Jetson modules for robots and drones, which fall below current export thresholds and are widely sold in China. Officials have discussed restricting them, but no decision has been reported. China and Hong Kong customers generated about $11 billion of Nvidia revenue last quarter, up from roughly $3 billion a year earlier.",
+   "pts": [
+    "79 military-linked requests for restricted chips since mid-2023",
+    "Jetson robot chips could face new curbs",
+    "Commerce's Lutnick testifies to Senate on Thursday"
+   ],
+   "why": "More China restrictions would add to pressure on NVDA, already at an 18-month low after this week's shipment pause."
+  },
+  {
+   "id": "oil-steady-asia-dec15",
+   "h": "Oil hits four-month low near $83 Brent even as Iran orders strikes on US warships",
+   "s": "investingLive",
+   "u": "https://investinglive.com/commodities/oil-hits-four-month-low-even-as-iran-orders-forces-to-target-us-warships/",
+   "ts": "2026-12-16T00:15:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "USO",
+    "XLE",
+    "BP"
+   ],
+   "sum": "Brent settled about 1.9% lower at roughly $83.17 on Tuesday, a four-month low, while WTI ended near $76.08, its weakest since early August. A senior Iranian security official said forces had been told to strike US warships that come too close, calling it a step to break the US naval blockade. No attack had been reported, and traders focused instead on oversupply. The EIA estimates global inventories are growing by over 1 million barrels a day this quarter.",
+   "pts": [
+    "Brent ~$83.17, WTI ~$76.08",
+    "Iran orders forces to target US warships",
+    "EIA sees stockpiles rising 1M+ bpd"
+   ],
+   "why": "Cheaper oil eases inflation pressure that is driving Fed hikes, but a US-Iran naval clash could reverse that fast."
+  },
+  {
+   "id": "blackrock-overweight-us-stocks",
+   "h": "BlackRock returns to overweight on US stocks, betting AI gains shift from builders to users",
+   "s": "investingLive",
+   "u": "https://investinglive.com/stock-market-update/blackrock-looks-beyond-ai-builders-as-it-returns-to-overweight-on-us-stocks/",
+   "ts": "2026-12-16T00:01:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VTI",
+    "SPY",
+    "AMZN",
+    "MSFT",
+    "GOOGL"
+   ],
+   "sum": "BlackRock moved back to an overweight stance on US equities, saying the payoff from AI is starting to spread from chip and cloud builders to companies that use the technology. It notes consensus capex estimates through 2030 for seven big tech and cloud firms have roughly tripled in a year to near $6 trillion. Only a small set of S&P 500 companies report material AI benefits so far, though. A BofA survey found 56% of fund managers expect a major AI spender to announce cuts within six months.",
+   "pts": [
+    "BlackRock back to overweight US stocks",
+    "Big-tech capex estimates through 2030 near $6 trillion",
+    "56% of managers expect an AI spending cut within 6 months"
+   ],
+   "why": "A major asset manager leaning into US stocks during the selloff is a supportive signal for VTI holders, while capex-cut fears are a risk for AMZN and NVDA."
+  },
+  {
+   "id": "google-mercor-pause",
+   "h": "Google reportedly pauses work with $20B AI data firm Mercor after a cyberattack",
+   "s": "Crypto Briefing (Forbes)",
+   "u": "https://cryptobriefing.com/google-pauses-mercor-cyberattack",
+   "ts": "2026-12-15T23:44:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "GOOGL"
+   ],
+   "sum": "Google has reportedly stopped working with AI training-data supplier Mercor following a cyberattack that may have touched data tied to Google and OpenAI. The full scope of the breach has not been confirmed. Mercor was most recently valued at $20 billion and reported about a $3 billion annual revenue run rate. Its CEO denied claims that it supplied data to Chinese labs and said China is under 1% of revenue.",
+   "pts": [
+    "Google pauses Mercor work after breach",
+    "Exposure of Google/OpenAI data not confirmed",
+    "Mercor valued at $20B"
+   ],
+   "why": "Security lapses at AI suppliers are a growing operational risk for big tech names held in broad US funds."
+  },
+  {
+   "id": "praxis-relutrigine-crl",
+   "h": "Praxis Precision gets FDA rejection letter for its rare epilepsy drug",
+   "s": "Stock Titan",
+   "u": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-regulatory-and-clinical-gp8acjm5rl1p.html",
+   "ts": "2026-12-15T23:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "PRAX"
+   ],
+   "sum": "Praxis Precision Medicines said the FDA issued a complete response letter for relutrigine, its treatment for rare genetic epilepsies. That means the drug cannot be approved as submitted. The company expects results from another study, EMERALD, in the first quarter of 2027. The setback adds to a string of biotech disappointments this week.",
+   "pts": [
+    "FDA complete response letter for relutrigine",
+    "EMERALD data due Q1 2027",
+    "Another biotech regulatory setback"
+   ],
+   "why": "Biotech regulatory misses add volatility to health care funds like PRHCX."
+  },
   {
    "id": "unitedhealth-outlook-dec15",
    "h": "UnitedHealth projects adjusted earnings above consensus ahead of investor day",
@@ -56,6 +299,67 @@
     "Topline data pushed to Q3 2027"
    ],
    "why": "A small biotech setback; minor for diversified health care funds."
+  },
+  {
+   "id": "uk-cpi-boe-preview-dec16",
+   "h": "Pound hits 20-month low before UK inflation data and Thursday's expected BoE hike",
+   "s": "FXStreet",
+   "u": "https://www.fxstreet.com/news/pound-sets-a-new-low-on-doubtful-pay-data-ahead-of-the-boe-202612152225",
+   "ts": "2026-12-15T22:25:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "EWU",
+    "VXUS",
+    "FXB"
+   ],
+   "sum": "Sterling dropped to just above $1.28, its weakest since April 2025, after softer UK pay data and a jump in unemployment to 4.7%. A data glitch may have understated wage growth slightly. UK November inflation is due Wednesday morning, expected around 3.7%. The Bank of England is still forecast to raise rates by a quarter point to 4.25% on Thursday, possibly in a tight 5-4 vote.",
+   "pts": [
+    "GBP/USD near 1.28, a 20-month low",
+    "UK CPI due Wed., seen ~3.7%",
+    "BoE hike to 4.25% expected Thursday"
+   ],
+   "why": "A weaker pound and higher UK rates affect returns on UK holdings inside international funds."
+  },
+  {
+   "id": "merck-tulisokibart-ph3",
+   "h": "Merck's tulisokibart meets main goals in a late-stage ulcerative colitis trial",
+   "s": "Stock Titan",
+   "u": "https://www.stocktitan.net/news/MRK/merck-s-tulisokibart-met-primary-and-ranked-secondary-endpoints-in-ub7o02oy2v9o.html",
+   "ts": "2026-12-15T22:00:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "MRK",
+    "PRHCX"
+   ],
+   "sum": "Merck said its experimental drug tulisokibart hit its primary and key secondary endpoints in a Phase 3 ulcerative colitis study. About 25% of patients on the high dose and 21% on the low dose reached remission at week 12, versus about 8% on placebo. It is a key part of Merck's plan to replace revenue as Keytruda's patents expire.",
+   "pts": [
+    "Week-12 remission ~25% high dose vs ~8% placebo",
+    "Primary and key secondary goals met",
+    "Supports Merck's post-Keytruda pipeline"
+   ],
+   "why": "Positive big-pharma trial data is relevant for health care funds like PRHCX, which often hold Merck."
+  },
+  {
+   "id": "ms-jpm-sp500-targets",
+   "h": "Morgan Stanley says buy the dip while JPMorgan cuts its 2027 S&P 500 target to 7,700",
+   "s": "investingLive",
+   "u": "https://investinglive.com/stock-market-update/morgan-stanley-says-buy-the-dip-jpmorgan-cuts-its-target-one-fed-two-s-p-500-views",
+   "ts": "2026-12-15T21:57:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "VTI"
+   ],
+   "sum": "Two big banks reached opposite conclusions after the S&P 500 fell 1.3% on Tuesday to around 6,893, just under its November closing low. Morgan Stanley argues the Fed's December meeting marked peak hawkishness and keeps an 8,700 end-2027 target. JPMorgan trimmed its target to 7,700 from 8,200 and names the Fed as the main risk. The VIX climbed to about 25 and every S&P sector closed lower.",
+   "pts": [
+    "S&P 500 closes near 6,893, below its Nov. 20 low",
+    "MS end-2027 target 8,700; JPM cut to 7,700",
+    "VIX near 25; all 11 sectors fell"
+   ],
+   "why": "The split shows how much of the 2027 outlook for broad funds like VTI hinges on whether the Fed keeps hiking."
   },
   {
    "id": "btc-45k-dec15",
@@ -123,6 +427,25 @@
    "why": "A modest energy-sector deal with limited impact on broad funds."
   },
   {
+   "id": "heico-record-q4",
+   "h": "HEICO posts record quarter as profit jumps 33% on aerospace demand",
+   "s": "Stock Titan",
+   "u": "https://www.stocktitan.net/news/HEI/heico-corporation-reports-record-net-income-up-33-on-record-g1zbjuxybqor.html",
+   "ts": "2026-12-15T21:15:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "HEI"
+   ],
+   "sum": "Aerospace parts maker HEICO reported record fiscal fourth-quarter results after Tuesday's close. Net income rose about 33% to roughly $250 million and sales grew about 21% to near $1.46 billion. Operating income climbed about 35%. The results point to continued strength in aftermarket aircraft parts.",
+   "pts": [
+    "Net income ~$250M, +33%",
+    "Sales ~$1.46B, +21%",
+    "Operating income +35%"
+   ],
+   "why": "Strong aerospace results stand out against a weak tape and support industrial holdings in broad funds."
+  },
+  {
    "id": "us-futures-edge-up-dec15",
    "h": "Dow sinks 786 points as Dow and Nasdaq turn negative for 2026 after hot core PPI",
    "s": "The Company Chronicle",
@@ -143,6 +466,26 @@
     "Dow and Nasdaq now down for 2026; S&P barely positive"
    ],
    "why": "Broad US funds like VTI are now roughly flat for the year, and rate-hike fears are the main driver to watch."
+  },
+  {
+   "id": "rocket-lab-iridium-fcc",
+   "h": "FCC approves Rocket Lab's purchase of Iridium; deal set to close around Dec. 17",
+   "s": "Stock Titan",
+   "u": "https://www.stocktitan.net/news/RKLB/fcc-approves-rocket-lab-s-acquisition-of-iridium-olctr0mn8hyk.html",
+   "ts": "2026-12-15T21:10:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "RKLB",
+    "IRDM"
+   ],
+   "sum": "Rocket Lab received approval from the Federal Communications Commission for its acquisition of satellite operator Iridium. The company expects the deal to close on or about December 17. The combination gives Rocket Lab a large operating satellite network alongside its launch business. Shares of both companies will be watched as the deal closes.",
+   "pts": [
+    "FCC clears Rocket Lab-Iridium deal",
+    "Close expected around Dec. 17",
+    "Adds satellite network to launch business"
+   ],
+   "why": "Space consolidation shows deal flow continuing in small and mid-cap growth names."
   },
   {
    "id": "nvidia-2026-low-dec15",
@@ -201,6 +544,25 @@
     "2027 EPS guide $2.70-$2.90, below estimates"
    ],
    "why": "Big pharma weakness matters for a health care fund like PRHCX, which holds large drugmakers."
+  },
+  {
+   "id": "trimble-tl-sale-2-2b",
+   "h": "Trimble sells its transportation and logistics unit for $2.2 billion",
+   "s": "Stock Titan",
+   "u": "https://www.stocktitan.net/news/TRMB/trimble-accelerates-growth-as-a-global-construction-technology-4otwl7y51y3d.html",
+   "ts": "2026-12-15T21:05:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "TRMB"
+   ],
+   "sum": "Trimble agreed to sell its transportation and logistics segment for about $2.2 billion. The move sharpens its focus on construction technology. The announcement came after Tuesday's close.",
+   "pts": [
+    "$2.2B divestiture of transportation unit",
+    "Refocus on construction tech",
+    "Announced after the bell"
+   ],
+   "why": "Portfolio reshaping deals like this are common in mid-cap holdings inside broad US funds."
   },
   {
    "id": "treasury-10y-483-dec15",
@@ -278,27 +640,6 @@
     "Hormuz shipping risks persist"
    ],
    "why": "Any escalation could spike oil and hit stocks, while a deal could lower energy prices and inflation."
-  },
-  {
-   "id": "oil-steady-asia-dec15",
-   "h": "Oil settles about 2% lower; WTI ends near $76 and Brent near $83",
-   "s": "investingLive",
-   "u": "https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/",
-   "ts": "2026-12-15T19:30:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "USO",
-    "XLE",
-    "BP"
-   ],
-   "sum": "Crude prices fell for the day, with WTI settling at about $76.08 a barrel, down $1.44 or roughly 1.9%. Brent hovered near $83.24, its weakest level since early August. Oversupply concerns and soft Chinese data outweighed ongoing tanker risks around the Gulf. Energy was the worst-performing S&P sector, down about 2.3%.",
-   "pts": [
-    "WTI settles $76.08, -1.9%",
-    "Brent near $83.24, lowest since August",
-    "Energy sector -2.3%"
-   ],
-   "why": "Cheaper oil eases inflation pressure over time but hurts energy stocks held in VTI and VXUS."
   },
   {
    "id": "anthropic-sydney-datacenter",
@@ -540,6 +881,25 @@
    "why": "A strong dollar drags on VXUS returns in dollar terms; a reversal would help international funds."
   },
   {
+   "id": "venture-global-petrochina-lng",
+   "h": "Venture Global signs 20-year LNG supply deal with PetroChina",
+   "s": "Stock Titan",
+   "u": "https://www.stocktitan.net/news/VG/venture-global-and-petro-china-announce-20-year-lng-sales-and-jd3ggnos4n80.html",
+   "ts": "2026-12-15T14:00:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "VG"
+   ],
+   "sum": "US LNG exporter Venture Global agreed to supply PetroChina's trading arm with 1 million tonnes a year of liquefied natural gas for 20 years starting in 2030. The deal is a notable sign of US-China energy trade continuing despite tensions. It comes as the two countries try to extend a tariff truce that expires January 10. Long-term contracts like this underpin financing for new export plants.",
+   "pts": [
+    "1 million tonnes/year for 20 years from 2030",
+    "US-China energy trade ties",
+    "Comes ahead of Jan. 10 truce deadline"
+   ],
+   "why": "US-China commercial deals hint at easing trade friction, which would help global stock funds."
+  },
+  {
    "id": "ppi-nov-cools-dec15",
    "h": "November producer prices cool to 5.7% a year, softer than forecast; core runs hot",
    "s": "FXStreet",
@@ -579,22 +939,44 @@
    "why": "Firm activity data supports the hawkish Fed view that weighs on bond prices."
   },
   {
-   "id": "gm-leadership-dec15",
-   "h": "GM names Mark Reuss vice chair and Sterling Anderson president",
-   "s": "Everhint",
-   "u": "https://www.everhint.com/stock-market-news-december-15-2026-morning-update-last-12-hours-pacific-time/",
-   "ts": "2026-12-15T13:00:00Z",
+   "id": "atticor-spac-2-6b",
+   "h": "Law-firm services platform Atticor to go public via $2.6B SPAC merger",
+   "s": "Investing.com (Reuters)",
+   "u": "https://www.investing.com/news/company-news/atticor-to-go-public-via-spac-deal-at-26b-valuation-93CH-5087412",
+   "ts": "2026-12-15T13:12:00Z",
    "imp": "l",
    "cat": "Business",
    "rel": [
-    "GM"
+    "IACQ"
    ],
-   "sum": "General Motors reshuffled its top ranks, elevating Mark Reuss to vice chair and naming Sterling Anderson, a self-driving technology veteran, as president. The move comes days before GM joins the Nasdaq-100.",
+   "sum": "Atticor, which provides technology and services to law firms, agreed to merge with blank-check company Irenic Acquisition at an enterprise value of about $2.6 billion. The deal could raise up to about $402 million, including a $150 million private placement. The combined company plans to trade on Nasdaq as ATCR, with closing expected in the second quarter of 2027. The valuation is about 8.3 times projected 2027 adjusted EBITDA.",
    "pts": [
-    "Reuss becomes vice chair",
-    "Anderson named president"
+    "EV about $2.6B; ticker ATCR",
+    "Up to ~$402M in proceeds incl. $150M PIPE",
+    "Closing expected Q2 2027"
    ],
-   "why": "Signals GM's push on autonomy and software as it enters the Nasdaq-100."
+   "why": "SPAC and IPO activity is a gauge of risk appetite even as markets wobble."
+  },
+  {
+   "id": "amazon-now-300-communities",
+   "h": "Amazon's 30-minute delivery service expands to more than 300 US communities",
+   "s": "GeekWire",
+   "u": "https://geekwire.com/2026/amazons-30-minute-delivery-service-reaches-300-u-s-communities-in-race-against-walmart-and-doordash",
+   "ts": "2026-12-15T13:00:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "AMZN",
+    "WMT",
+    "DASH"
+   ],
+   "sum": "Amazon Now, the company's ultra-fast delivery service, now reaches over 300 US cities and towns in 18 states, up from a few dozen earlier this year. Prime members get free delivery on orders over $25 in most areas through year-end. Amazon says some orders arrived in about eight minutes and that items ordered worldwide through the service grew tenfold. The expansion steps up competition with Walmart and DoorDash, which is buying Instacart.",
+   "pts": [
+    "Amazon Now in 300+ communities across 18 states",
+    "Free delivery for Prime on $25+ orders through year-end",
+    "Competes with Walmart and DoorDash-Instacart"
+   ],
+   "why": "Faster delivery could help AMZN defend retail share, though it adds costs while investors watch spending closely."
   },
   {
    "id": "cloudflare-8-6b-ai-deal",
@@ -678,27 +1060,6 @@
    "why": "Large pharma deals support valuations across health-care funds such as PRHCX that hold mid-size biotechs."
   },
   {
-   "id": "retail-sales-preview-dec16",
-   "h": "November retail sales due Wednesday; economists expect flat spending",
-   "s": "World Online (CNBC)",
-   "u": "https://www.wol.com/2026/12/15/treasury-yields-steady-as-traders-brace-for-wholesale-inflation-data/",
-   "ts": "2026-12-15T12:00:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "XRT",
-    "AMZN",
-    "SPY"
-   ],
-   "sum": "The government's November retail sales report arrives Wednesday morning, with forecasters expecting no change after a 0.2% rise in October. Mortgage rate data is also due, after the 30-year rate climbed to about 7.35%. The figures will help show whether high rates and energy costs are cooling consumers before the holidays.",
-   "pts": [
-    "Retail sales due Wed 8:30 a.m. ET",
-    "Consensus flat vs +0.2% prior",
-    "Mortgage rates near 7.35%"
-   ],
-   "why": "Consumer spending drives Amazon's retail business and US earnings broadly."
-  },
-  {
    "id": "nvidia-china-shipments-halt",
    "h": "Nvidia pauses China shipments of export-compliant AI chips amid Washington scrutiny",
    "s": "Tom's Hardware",
@@ -713,7 +1074,7 @@
    "pts": [
     "Halt covers chips that comply with US export rules",
     "December RTX Pro 5500 server deliveries reportedly cancelled",
-    "Follows Senate pressure over chips reaching China"
+    "Halted models reportedly include L20 and RTX Pro 5000/5500/6000D"
    ],
    "why": "China has been a meaningful revenue source for Nvidia, so a voluntary halt adds downside risk to NVDA estimates and to chip-heavy index funds."
   },
@@ -738,102 +1099,6 @@
    "why": "Lockup selling can pressure a large new index member, and Amazon is a major Anthropic backer, linking the stock to AMZN sentiment."
   },
   {
-   "id": "zama-bnb-confidential-tokens",
-   "h": "Zama brings confidential tokens to BNB Chain, eyes 2027 mainnet",
-   "s": "The Block",
-   "u": "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
-   "ts": "2026-12-15T11:00:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BNB",
-    "ETH"
-   ],
-   "sum": "Encryption startup Zama is expanding beyond Ethereum by offering confidential token technology on BNB Chain. The company is aiming for a mainnet launch there in 2027. Privacy-preserving tokens are a growing niche as institutions explore on-chain finance.",
-   "pts": [
-    "Expansion from Ethereum to BNB Chain",
-    "Mainnet targeted for 2027"
-   ],
-   "why": "Niche crypto infrastructure news with minimal portfolio impact."
-  },
-  {
-   "id": "circle-quantum-safe-2027",
-   "h": "Circle sets March 2027 target to make USDC and core keys quantum-safe",
-   "s": "The Block",
-   "u": "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
-   "ts": "2026-12-15T10:17:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "CRCL",
-    "USDC"
-   ],
-   "sum": "Stablecoin issuer Circle has set itself a March 2027 deadline to move USDC and its core product signing keys to quantum-resistant cryptography. The move reflects growing concern across crypto that future quantum computers could break today's encryption. It is a security upgrade rather than a change to how USDC works for users.",
-   "pts": [
-    "Deadline is March 2027",
-    "Covers USDC and core product keys"
-   ],
-   "why": "Shows the crypto industry hardening infrastructure, a minor long-term positive for confidence in stablecoins and BTC."
-  },
-  {
-   "id": "eth-1376-dec15",
-   "h": "Ether drops about 6% to near $1,376, down roughly 72% from its 2025 high",
-   "s": "crypto.news",
-   "u": "https://crypto.news/ethereum-price-prediction-high-leverage-1300-support/",
-   "ts": "2026-12-15T10:03:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "ETH",
-    "BTC"
-   ],
-   "sum": "Ether fell more than 6% in 24 hours to about $1,376, with an intraday low near $1,354. Total crypto market value slipped to about $1.64 trillion. Traders are watching the $1,300 area as key support, while spot ether ETFs saw modest outflows last week after heavy withdrawals in November.",
-   "pts": [
-    "ETH about $1,376, down 6%",
-    "Crypto market cap near $1.64T",
-    "Support eyed near $1,300"
-   ],
-   "why": "Broad crypto weakness adds pressure to bitcoin and crypto-linked stocks."
-  },
-  {
-   "id": "german-zew-dec15",
-   "h": "German investor morale falls more than expected to 24.0 in December",
-   "s": "Yahoo Finance (Reuters)",
-   "u": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-open-lower-tech-082326480.html",
-   "ts": "2026-12-15T10:00:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "The ZEW survey of German investor sentiment dropped to 24.0 in December, a bigger decline than forecast. Separate data showed German wholesale prices up 8% from a year earlier in November. Spain's harmonized inflation eased to 4.1%. The mix of weaker sentiment and high prices complicates the ECB's planned hike.",
-   "pts": [
-    "ZEW expectations at 24.0, below forecast",
-    "German wholesale prices +8% y/y",
-    "Spain HICP eases to 4.1%"
-   ],
-   "why": "Softer German sentiment with hot prices is a stagflation signal for European holdings in international funds."
-  },
-  {
-   "id": "uk-motor-finance-fca",
-   "h": "Lloyds falls about 3% as UK regulator drops defence of motor-finance scheme",
-   "s": "Everhint",
-   "u": "https://www.everhint.com/stock-market-news-december-15-2026-morning-update-last-12-hours-pacific-time/",
-   "ts": "2026-12-15T09:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "LYG",
-    "VXUS"
-   ],
-   "sum": "Britain's Financial Conduct Authority stopped defending its car-finance compensation scheme in a legal challenge, reviving uncertainty for lenders. Lloyds dropped about 2.8% and Close Brothers fell around 2.4%. The issue has already cost UK banks billions in provisions.",
-   "pts": [
-    "FCA dropped its legal defence",
-    "Lloyds -2.8%, Close Brothers -2.4%"
-   ],
-   "why": "UK banks are part of international funds like VXUS."
-  },
-  {
    "id": "trump-xi-dinner-g20-close",
    "h": "Trump hosts Xi for trade talks and dinner as G20 wraps with tariff truce near expiry",
    "s": "Jerusalem Post (Reuters)",
@@ -852,24 +1117,6 @@
     "Chip export controls a live issue"
    ],
    "why": "An extension of the truce would ease tariff risk for global stocks; a breakdown would hit Chinese and US multinational shares."
-  },
-  {
-   "id": "vitalik-160-bit-security",
-   "h": "Vitalik Buterin proposes a 160-bit security target to make Ethereum 'AI-proof'",
-   "s": "The Block",
-   "u": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
-   "ts": "2026-12-15T07:19:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "ETH"
-   ],
-   "sum": "Ethereum co-founder Vitalik Buterin floated raising the network's cryptographic security goal to a 160-bit level. He argues stronger margins are needed as AI tools make attacks cheaper and faster to find. It is a proposal for discussion, not an adopted upgrade.",
-   "pts": [
-    "Proposal targets 160-bit security",
-    "Framed as protection against AI-driven attacks"
-   ],
-   "why": "A long-range Ethereum security debate with little near-term market impact."
   },
   {
    "id": "uk-unemployment-4-7",
@@ -910,101 +1157,6 @@
     "Big tech capex expected to outrun free cash flow by 2027"
    ],
    "why": "Directly ties NVDA's revenue quality to AMZN's capex financing, two of the holdings most exposed to AI spending sentiment."
-  },
-  {
-   "id": "sk-hynix-japan-fab",
-   "h": "SK Hynix plans its first chip fab in Japan, costing several hundred billion yen",
-   "s": "Newsquawk via StockNow",
-   "u": "https://stocknow.ai/en/breaking-news/t022aph8f4fi3ee1ht2bzis1/newsquawk-daily-european-equity-opening-news-15th-december-2026",
-   "ts": "2026-12-15T06:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "VXUS"
-   ],
-   "sum": "SK Hynix is planning its first semiconductor plant in Japan, according to the Nikkei, with spending of several hundred billion yen. The memory maker supplies high-bandwidth memory used in Nvidia AI chips. The news came as SK Hynix shares fell about 3% in Seoul.",
-   "pts": [
-    "First SK Hynix fab in Japan",
-    "Investment of several hundred billion yen"
-   ],
-   "why": "Memory capacity plans affect AI chip supply and Korean and Japanese holdings in international funds."
-  },
-  {
-   "id": "pernod-india-ipo",
-   "h": "Pernod Ricard weighs confidential filing for an up to $1 billion India unit IPO",
-   "s": "Newsquawk via StockNow",
-   "u": "https://stocknow.ai/en/breaking-news/t022aph8f4fi3ee1ht2bzis1/newsquawk-daily-european-equity-opening-news-15th-december-2026",
-   "ts": "2026-12-15T06:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "French spirits group Pernod Ricard may file confidentially to list its Indian business, which could raise up to $1 billion, Bloomberg reported. India's IPO market has been busy. Separately, Armani is reportedly restructuring ahead of selling a 15% stake.",
-   "pts": [
-    "India unit IPO could raise up to $1B",
-    "Part of a busy India listings pipeline"
-   ],
-   "why": "Adds to the run of large Indian listings that matter for emerging-market exposure in international funds."
-  },
-  {
-   "id": "ubs-state-street-talks",
-   "h": "UBS and State Street may explore joint ventures, FT reports",
-   "s": "Newsquawk via StockNow",
-   "u": "https://stocknow.ai/en/breaking-news/t022aph8f4fi3ee1ht2bzis1/newsquawk-daily-european-equity-opening-news-15th-december-2026",
-   "ts": "2026-12-15T06:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "UBS",
-    "STT"
-   ],
-   "sum": "UBS and State Street could look at joint ventures, according to the Financial Times, though no formal approach has been made. Separately, S&P upgraded UniCredit to A with a stable outlook. HSBC's Asia and Middle East asset management chief is leaving to join State Street.",
-   "pts": [
-    "No formal approach yet",
-    "UniCredit upgraded to A by S&P"
-   ],
-   "why": "Asset-manager tie-ups can reshape fees and services for fund investors."
-  },
-  {
-   "id": "nvidia-lt-india-stake",
-   "h": "Nvidia invests about Rs 219 crore in L&T compute unit to build Indian AI infrastructure",
-   "s": "Analytics India Magazine",
-   "u": "https://analyticsindiamag.com/ai-news/nvidia-invests-2186-crore-in-lt-subsidiary-to-build-ai-infrastructure-in-india",
-   "ts": "2026-12-15T05:31:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "INDA"
-   ],
-   "sum": "Nvidia is putting about 218.6 crore rupees into LTN Compute, a Larsen & Toubro-linked unit building AI data center capacity in India. After the deal Nvidia will hold roughly a 14% stake. The investment deepens Nvidia's push into sovereign AI projects outside the US and China. India has been courting chipmakers and AI infrastructure investment.",
-   "pts": [
-    "Nvidia takes about 14% of LTN Compute",
-    "Part of India AI infrastructure push"
-   ],
-   "why": "New markets like India could partly offset lost China sales for NVDA."
-  },
-  {
-   "id": "google-gemini-agent-dec15",
-   "h": "Google rolls out a free Gemini agent and Gemini 4 Live as AI race heats up",
-   "s": "The Neuron",
-   "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
-   "ts": "2026-12-15T05:05:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "GOOGL",
-    "MSFT",
-    "AMZN"
-   ],
-   "sum": "Google launched a new Gemini agent, initially free for eligible users in the US, Canada, Australia and South Korea, alongside Gemini 4 Live. OpenAI separately unveiled Skydive, a faster tool that lets its assistant control a Mac. The launches show big tech still racing to ship AI agents despite investor doubts about spending.",
-   "pts": [
-    "Gemini agent free in four countries at launch",
-    "OpenAI's Skydive targets Mac control"
-   ],
-   "why": "AI product competition shapes the payoff from the huge capex by megacaps in broad funds."
   },
   {
    "id": "houthi-riyadh-missile-dec15",
@@ -1067,62 +1219,6 @@
     "Nifty touched 26,050 then turned lower"
    ],
    "why": "Easing US-India trade friction is a plus for emerging-market holdings in VXUS."
-  },
-  {
-   "id": "openai-chinese-ad-firms",
-   "h": "OpenAI turns to Chinese ad firms to lift revenue ahead of planned IPO",
-   "s": "Bloomberg",
-   "u": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
-   "ts": "2026-12-15T04:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "MSFT"
-   ],
-   "sum": "OpenAI is working with Chinese advertising agencies to grow its ad business as it prepares for a stock market listing next year. The push reflects pressure to show diversified revenue beyond subscriptions. Advertising is a newer line for the company.",
-   "pts": [
-    "Ad revenue push ahead of 2027 IPO",
-    "Chinese agencies brought in as partners"
-   ],
-   "why": "An OpenAI IPO next year would be a major AI listing that could shift money among AI-exposed stocks."
-  },
-  {
-   "id": "ixigo-yatra-deal",
-   "h": "India's ixigo agrees to buy control of Yatra in deal worth up to about Rs 1,081 crore",
-   "s": "Business Today",
-   "u": "https://www.businesstoday.in/markets/stocks/story/le-travenues-shares-in-focus-as-ixigo-strikes-rs-1081-crore-deal-to-acquire-yatra-573260-2026-12-15",
-   "ts": "2026-12-15T03:15:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "IXIGO",
-    "YTRA"
-   ],
-   "sum": "Le Travenues, which runs travel app ixigo, will buy up to about 63% of rival Yatra in two tranches for up to roughly Rs 1,081 crore. The deal triggers a mandatory open offer for up to 26% more of Yatra at Rs 110 a share. Yatra brings a large corporate travel client base and tens of thousands of hotel listings.",
-   "pts": [
-    "First tranche buys about 55.6% of Yatra",
-    "Open offer at Rs 110 per share",
-    "Consolidates India's online travel sector"
-   ],
-   "why": "A minor deal, but part of an active Indian M&A and IPO market."
-  },
-  {
-   "id": "renesas-sharp-kameyama",
-   "h": "Renesas to buy Sharp's Kameyama plant for 85 billion yen to make power chips for AI",
-   "s": "AI News Brief",
-   "u": "https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-15-openai-beals-conjecture-proof-anthropic-agent-teams-renesas-fab/",
-   "ts": "2026-12-15T03:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "Renesas Electronics agreed to acquire Sharp's Kameyama Plant No. 2 for about 85 billion yen. The former LCD panel factory will be converted to make power semiconductors, initially for AI data centers. The deal gives Sharp cash from a legacy asset.",
-   "pts": [
-    "Price about ¥85B",
-    "Former LCD site to make power chips"
-   ],
-   "why": "Another sign AI data center demand is pulling in Japanese industrial and chip spending."
   },
   {
    "id": "oracle-guidance-chip-rule",
@@ -1188,46 +1284,6 @@
    "why": "Private AI funding remains strong, a support for long-term chip demand at NVDA even as its stock slides."
   },
   {
-   "id": "coinbase-wells-fargo-cut",
-   "h": "Wells Fargo slashes Coinbase target 39% as crypto fear gauge sinks to 6",
-   "s": "BigGo Finance",
-   "u": "https://finance.biggo.com/news/c063520e-9ad9-4dcd-a2f8-bfc3aec6b91f",
-   "ts": "2026-12-15T00:36:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "COIN",
-    "HOOD",
-    "BTC",
-    "ETH"
-   ],
-   "sum": "Wells Fargo cut its Coinbase price target to $106 from $174 and also lowered targets on Robinhood and Bullish, citing the crypto downturn. A widely watched crypto sentiment index fell to 6, deep in extreme fear territory. Ether dropped about 6% to near $1,385 while bitcoin slipped back into the $46,000 range.",
-   "pts": [
-    "Coinbase target cut to $106 from $174",
-    "Robinhood target trimmed to $78",
-    "Ether down about 6% near $1,385"
-   ],
-   "why": "Analyst cuts show the crypto slump is hitting exchange earnings, not just coin prices."
-  },
-  {
-   "id": "smartnews-tokyo-debut",
-   "h": "SmartNews falls on its Tokyo debut after IPO cut its valuation 80% from peak",
-   "s": "Bloomberg",
-   "u": "https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation",
-   "ts": "2026-12-15T00:20:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "News app maker SmartNews slid in its first day of trading in Tokyo. The company priced its IPO at a valuation about 80% below its private-market peak. The weak debut adds to signs of cooling appetite for tech listings.",
-   "pts": [
-    "Trades below IPO price on debut",
-    "Valuation down ~80% from peak"
-   ],
-   "why": "A soft IPO in Japan is a small signal on risk appetite in international markets."
-  },
-  {
    "id": "oracle-cash-burn-backlog",
    "h": "Oracle burns $24B of free cash in a quarter as backlog slips and debt climbs",
    "s": "FinanceFeeds",
@@ -1268,46 +1324,6 @@
     "ETFs saw about $571M of weekly inflows"
    ],
    "why": "BTC holders face continued pressure while the Fed signals more hikes and risk assets sell off."
-  },
-  {
-   "id": "dollar-ytd-high-dec14",
-   "h": "Dollar index closes near 105.9, a 21-month high; Aussie falls 1% and euro slides",
-   "s": "Babypips",
-   "u": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14",
-   "ts": "2026-12-14T22:20:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "UUP",
-    "FXE",
-    "FXY",
-    "VXUS"
-   ],
-   "sum": "The US dollar index rose about 0.4% to roughly 105.9, its strongest level in about 21 months, as Fed hike expectations stayed high. The euro dropped to around $1.0745, the pound lost about 0.6% and the Australian dollar fell about 1%. The yen weakened to near 161.8 per dollar ahead of an expected Bank of Japan hike Friday.",
-   "pts": [
-    "DXY about 105.9, up 0.4%",
-    "EUR/USD near 1.0745; USD/JPY near 161.8",
-    "AUD/USD down about 1%"
-   ],
-   "why": "A strong dollar shrinks the US-dollar value of foreign stock returns in VXUS and other international funds."
-  },
-  {
-   "id": "cma-meta-whatsapp-agents",
-   "h": "UK regulator orders Meta to let rival AI agents keep running on WhatsApp",
-   "s": "Reuters",
-   "u": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/",
-   "ts": "2026-12-14T22:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "META"
-   ],
-   "sum": "Britain's Competition and Markets Authority issued an interim order requiring Meta to allow competing AI assistants to keep operating on WhatsApp while it investigates. The move blocks Meta from favoring its own AI tools on the messaging platform during the probe. Regulators in several regions are scrutinizing how big platforms bundle AI. Meta can still contest the final outcome.",
-   "pts": [
-    "Interim order covers rival AI agents on WhatsApp",
-    "Investigation ongoing"
-   ],
-   "why": "Growing AI regulation in Europe is a risk for megacap tech held in VTI and growth funds."
   },
   {
    "id": "jpmorgan-banks-slide-dec14",
