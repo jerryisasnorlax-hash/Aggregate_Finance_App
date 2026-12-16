@@ -29,6 +29,16 @@
  },
  "reports": [
   {
+   "id": "2026-12-16",
+   "type": "daily",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "title": "Wednesday, Dec 16, 2026",
+   "headline": "Chip rally lifts S&P 500 1.2% and ends Dow's 5-day slide; 10-year yield rises to 4.90%",
+   "path": "news-archive/2026/12/2026-12-16.md",
+   "bytes": 4986
+  },
+  {
    "id": "2026-12-15",
    "type": "daily",
    "start": "2026-12-15",
@@ -111,16 +121,16 @@
  ],
  "log": [],
  "storage": {
-  "bytes": 36445,
+  "bytes": 41431,
   "budgetBytes": 5242880,
-  "ratio": 0.00695,
+  "ratio": 0.0079,
   "tier": "Relaxed",
   "byType": {
    "daily": {
-    "count": 8,
-    "bytes": 36445
+    "count": 9,
+    "bytes": 41431
    }
   },
-  "measured": "2026-12-15T21:54:30Z"
+  "measured": "2026-12-16T22:00:01Z"
  }
 }
