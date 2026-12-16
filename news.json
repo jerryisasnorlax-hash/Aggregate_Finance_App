@@ -1,6 +1,322 @@
 {
- "updated": "2026-12-16T13:45:14Z",
+ "updated": "2026-12-16T17:50:00Z",
  "items": [
+  {
+   "id": "treasury-10y-488-dec16",
+   "h": "10-year Treasury yield rebounds to about 4.88% from a three-month low",
+   "s": "Trading Economics",
+   "u": "https://tradingeconomics.com/united-states/government-bond-yield",
+   "ts": "2026-12-16T15:30:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "BND",
+    "IEF"
+   ],
+   "sum": "The 10-year Treasury yield rose about 5 basis points to near 4.88% on Wednesday, bouncing from its lowest level since September. The move followed retail sales data showing firm underlying spending. Futures pricing still implies a high probability, above 80% by CME's tool, of another Fed hike at the January meeting after last week's increase.",
+   "pts": [
+    "10-year ~4.88%, up ~5bp",
+    "Previous session hit lowest since September",
+    "Markets lean toward a January Fed hike"
+   ],
+   "why": "Rising yields hurt bond fund prices and pressure stock valuations, especially for growth names."
+  },
+  {
+   "id": "states-sue-ai-labs",
+   "h": "Four states sue Anthropic, OpenAI, Google, Meta and SpaceX to halt frontier AI work",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/technology/article/anthropic-stock-falls-as-states-sue-to-halt-advanced-ai-development-162547644.html",
+   "ts": "2026-12-16T15:30:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "ANT",
+    "GOOGL",
+    "META",
+    "AMZN",
+    "NVDA"
+   ],
+   "sum": "A group of four state attorneys general led by New Mexico filed suit to stop the training of the most powerful AI models, citing catastrophic safety risks. Defendants include Anthropic, OpenAI, Alphabet's Google, Meta and SpaceX, with Chinese AI developers also named. Anthropic shares, which had been up early, slipped after the news. The case adds a new legal overhang to AI spending plans.",
+   "pts": [
+    "New Mexico leads four-state suit",
+    "Seeks to halt frontier model training",
+    "Anthropic stock turned lower"
+   ],
+   "why": "Legal risk to AI development could weigh on the AI capex story that supports Nvidia and Amazon's cloud business."
+  },
+  {
+   "id": "oil-jumps-iran-blockade-dec16",
+   "h": "Oil rises about 3% as Iran threatens action against the US naval blockade",
+   "s": "Newsquawk",
+   "u": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---16th-december-2026",
+   "ts": "2026-12-16T15:20:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "USO",
+    "XLE",
+    "BP"
+   ],
+   "sum": "Crude prices climbed on Wednesday, with WTI up around 3% and Brent gaining nearly $2.50, rebounding from four-month lows. An Iranian general warned of a possible pre-emptive move against US ships if the naval blockade continues, and more tanker incidents were reported near Hormuz, Basra and Fujairah. An industry report also showed an unexpected draw in US crude stocks.",
+   "pts": [
+    "WTI up ~3%, Brent +~$2.50",
+    "Iran warns over US blockade",
+    "API showed a crude inventory draw"
+   ],
+   "why": "Higher oil feeds inflation and rate-hike fears, a headwind for both stocks and bonds."
+  },
+  {
+   "id": "europe-stocks-dec16",
+   "h": "European stocks slip again after weak flash PMIs; Riksbank holds at 2%",
+   "s": "Newsquawk",
+   "u": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---16th-december-2026",
+   "ts": "2026-12-16T15:20:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "VGK",
+    "EWU"
+   ],
+   "sum": "The Stoxx 600 fell about 0.6% on Wednesday, extending a losing streak, as most euro-area flash PMI readings missed forecasts. Sweden's Riksbank kept rates at 2.00% with a dovish tilt. Sterling dipped after UK inflation came in slightly cooler than expected. Investors are positioning ahead of rate decisions from the ECB and Bank of England on Thursday.",
+   "pts": [
+    "Stoxx 600 about -0.6%",
+    "Riksbank holds at 2.00%",
+    "ECB and BoE decide Thursday"
+   ],
+   "why": "Continued weakness in Europe drags on international funds like VXUS."
+  },
+  {
+   "id": "us-flash-pmi-dec-9mo-low",
+   "h": "US flash PMI drops to a nine-month low of 51.3 as factory output shrinks",
+   "s": "StockAnalysis",
+   "u": "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/",
+   "ts": "2026-12-16T14:45:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "SPY",
+    "VTI"
+   ],
+   "sum": "S&P Global's early December survey showed US private-sector growth slowing sharply, with the composite index falling to 51.3 from 53.7. Both services and manufacturing came in well below forecasts, and factory output contracted for the first time in over a year and a half. Respondents blamed higher prices and tariff-related uncertainty for softer demand. The index has still stayed in expansion territory for 47 straight months.",
+   "pts": [
+    "Composite 51.3 vs 53.7 in November",
+    "Services 51.7 vs 54.5 expected; manufacturing 52.2 vs 54.0",
+    "Factory output fell for the first time in 1.5+ years"
+   ],
+   "why": "A cooling economy alongside high inflation raises stagflation risk, a tough mix for both broad stock funds and bonds."
+  },
+  {
+   "id": "us-stocks-rebound-dec16",
+   "h": "US stocks try to bounce as chipmakers rally after S&P 500 hit its lowest since April",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html",
+   "ts": "2026-12-16T14:30:00Z",
+   "imp": "h",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "QQQ",
+    "VTI",
+    "NVDA",
+    "MU",
+    "AMD"
+   ],
+   "sum": "US stocks attempted a recovery on Wednesday after a bruising Tuesday that left the S&P 500 at its lowest close since April and pushed the Dow negative for 2026. Tech led early gains, with Nvidia, Micron, AMD and Broadcom higher and Nasdaq-100 futures up about 1% before the open. The S&P 500 has shed roughly $4 trillion in value so far in December. The VIX volatility gauge remained elevated in the mid-20s.",
+   "pts": [
+    "Nasdaq-100 futures up ~1% premarket",
+    "S&P 500 lost ~$4T in December through Tuesday",
+    "Record 74-session streak of more 52-week lows than highs"
+   ],
+   "why": "Whether this bounce holds will set the tone for VTI and growth-heavy holdings like NVDA heading into year-end."
+  },
+  {
+   "id": "us-industrial-output-nov-dec16",
+   "h": "US industrial output slips 0.1% in November; homebuilder sentiment falls to 24",
+   "s": "MLQ.ai",
+   "u": "https://mlq.ai/news/us-industrial-output-slips-01-in-november-as-builder-confidence-hits-24/",
+   "ts": "2026-12-16T14:15:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "XLI",
+    "XHB",
+    "LEN"
+   ],
+   "sum": "Federal Reserve data showed industrial production edged down 0.1% in November after falling in October, missing expectations for a small gain. Manufacturing output dropped 0.2% and capacity use slipped to 76.7%, well below its long-run average. Separately, the NAHB homebuilder confidence index fell to 24, with many builders cutting prices by the most in four years.",
+   "pts": [
+    "Industrial production -0.1% vs +0.1% expected",
+    "Capacity utilization 76.7%",
+    "NAHB index 24; average builder price cut 7%"
+   ],
+   "why": "Weak factory and housing data point to slowing growth that could eventually cap how far the Fed tightens."
+  },
+  {
+   "id": "us-retail-sales-nov-flat",
+   "h": "US retail sales flat in November as cheaper gas offsets solid holiday spending",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/economy/article/retail-sales-were-flat-in-november-but-not-for-holiday-shoppers-152307551.html",
+   "ts": "2026-12-16T13:30:00Z",
+   "imp": "h",
+   "cat": "Economy",
+   "rel": [
+    "XRT",
+    "AMZN",
+    "VTI"
+   ],
+   "sum": "US retail sales were essentially unchanged in November at about $748.7 billion, matching forecasts. Lower gasoline prices dragged the headline number, as gas-station receipts fell sharply. Stripping out autos and gas, sales rose 0.7%, the strongest gain in nearly three years, with hobby, electronics, clothing and restaurant spending all up. Adobe data showed record online spending over the Thanksgiving-to-Cyber Monday stretch.",
+   "pts": [
+    "Headline sales 0.0% m/m, in line",
+    "Ex-autos and gas +0.7%, best since early 2023",
+    "Gas-station sales fell about 5%"
+   ],
+   "why": "Underlying consumer strength supports earnings for retailers like Amazon but also keeps pressure on the Fed to keep hiking, which weighs on bond funds."
+  },
+  {
+   "id": "micron-apple-8-5b",
+   "h": "Apple signs $8.5 billion deal to buy US-made memory chips from Micron",
+   "s": "Tom's Hardware",
+   "u": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
+   "ts": "2026-12-16T13:00:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "MU",
+    "AAPL"
+   ],
+   "sum": "Apple and Micron announced an $8.5 billion agreement under which Apple will buy advanced memory made in Micron's US plants, with supply starting in 2028 and running past 2030. The deal centers on low-power LPDDR5X memory. It expands an existing partnership and supports the push to bring chip production onshore. The news lands a day before Micron's quarterly results.",
+   "pts": [
+    "$8.5B long-term supply pact",
+    "US-made LPDDR5X from 2028",
+    "Micron reports earnings Thursday"
+   ],
+   "why": "Long-term demand commitments support the memory and semiconductor names inside broad US stock funds."
+  },
+  {
+   "id": "stmicro-aws-laser-deal",
+   "h": "STMicro jumps on second multibillion-dollar AWS laser deal; Amazon gets warrants",
+   "s": "StockAnalysis",
+   "u": "https://stockanalysis.com/news/stmicro-amazon-laser-chip-deal-warrants/",
+   "ts": "2026-12-16T12:36:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "STM",
+    "AMZN"
+   ],
+   "sum": "STMicroelectronics signed a second multiyear, multibillion-dollar agreement to supply Amazon Web Services with lasers for optical links in AI data centers. As part of the deal, Amazon received warrants to buy up to 13.6 million ST shares, about 1.5% of the company, over seven years. ST shares rose roughly 6-8% before the US open. ST also announced plans to expand laser capacity in France.",
+   "pts": [
+    "Second AWS laser supply deal this year",
+    "Amazon warrants for ~1.5% of ST",
+    "ST up ~7% premarket"
+   ],
+   "why": "Shows Amazon locking in AI data-center supply and taking equity upside in suppliers, relevant to AMZN and VXUS."
+  },
+  {
+   "id": "btc-below-44k-dec16",
+   "h": "Bitcoin falls below $44,000, down about a third in a month",
+   "s": "Fortune",
+   "u": "https://fortune.com/article/price-of-bitcoin-12-16-2026/",
+   "ts": "2026-12-16T11:45:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "ETH",
+    "MSTR",
+    "COIN"
+   ],
+   "sum": "Bitcoin traded just under $44,000 on Wednesday morning, down about 3% from a day earlier. The token has lost roughly 32% over the past month and about half its value from a year ago. Ether fell to near $1,375. Sticky inflation, expected Fed hikes and a strong dollar continue to weigh on crypto sentiment.",
+   "pts": [
+    "BTC ~$43,950, -2.9% day over day",
+    "Down ~32% in a month",
+    "Ether near $1,375"
+   ],
+   "why": "Continued declines hit BTC holdings directly and pressure crypto-linked stocks."
+  },
+  {
+   "id": "huang-more-affairs-testimony",
+   "h": "Nvidia's Huang reportedly disclosed more foreign affairs to House intelligence panel",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting",
+   "ts": "2026-12-16T10:50:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA"
+   ],
+   "sum": "Reports say Nvidia CEO Jensen Huang told a closed-door House Intelligence Committee hearing that he had relationships with additional foreign women beyond those previously known. Nvidia said his testimony was accurate and that there were no such relationships after 2023. The disclosures add to security concerns around the company as it faces scrutiny over China. Nvidia shares closed Tuesday near $119, roughly half their October record.",
+   "pts": [
+    "Closed-door testimony to House Intelligence Committee",
+    "Nvidia says testimony was accurate",
+    "Stock about 50% below its Oct. 6 peak"
+   ],
+   "why": "Leadership and governance risk at Nvidia directly affects a top holding and a heavyweight in VTI."
+  },
+  {
+   "id": "gold-dips-dollar-dec16",
+   "h": "Gold falls about 1% to near $3,655 as the dollar index tops 106",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/markets/equities/26/12/64194215/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-backs-jensen-huang-amid-china-chip-probe-hei-ndsn-prax-in-focus",
+   "ts": "2026-12-16T10:00:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD",
+    "SLV"
+   ],
+   "sum": "Spot gold slid about 1% to around $3,655 an ounce as the US dollar strengthened, with the dollar index above 106. Rising odds of a January Fed hike make non-yielding metals less attractive. Silver also fell. Gold had rallied the previous day.",
+   "pts": [
+    "Gold near $3,655, about -1%",
+    "Dollar index ~106.2",
+    "Fed hike odds above 80%"
+   ],
+   "why": "A strong dollar and higher rates weigh on gold and on the dollar value of international holdings."
+  },
+  {
+   "id": "premarket-movers-dec16",
+   "h": "Praxis sinks 20%, Heico slips despite beat, Nordson rises on upbeat guidance",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/markets/equities/26/12/64194215/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-backs-jensen-huang-amid-china-chip-probe-hei-ndsn-prax-in-focus",
+   "ts": "2026-12-16T10:00:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "PRAX",
+    "HEI",
+    "NDSN",
+    "LEN"
+   ],
+   "sum": "Praxis Precision Medicines fell about 20% before the open following its FDA setback and a quiet period into early 2027. Heico dropped about 4% even after beating quarterly estimates, while Nordson rose roughly 2.5% on results and guidance above forecasts. Lennar is due to report after the close.",
+   "pts": [
+    "PRAX about -20% premarket",
+    "HEI about -4% despite beat",
+    "Lennar reports after the bell"
+   ],
+   "why": "Mostly stock-specific moves; Lennar's results will offer a read on the weak housing market."
+  },
+  {
+   "id": "uk-cpi-boe-preview-dec16",
+   "h": "UK inflation unexpectedly holds at 3.6%, but BoE still seen hiking Thursday",
+   "s": "Reuters via WTVB",
+   "u": "https://wtvbam.com/2026/12/16/uk-inflation-unexpectedly-holds-at-3-6-in-november/",
+   "ts": "2026-12-16T07:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "EWU",
+    "GBPUSD",
+    "VXUS"
+   ],
+   "sum": "UK consumer price inflation stayed at 3.6% in November, below the 3.7% economists expected, helped by cheaper petrol. Services inflation eased to 3.7% and core inflation held at 2.8%, both softer than forecast. The Bank of England is still widely expected to raise rates for a second straight month on Thursday, as energy tariffs are set to jump more than 25% in January. Sterling slipped slightly after the release.",
+   "pts": [
+    "CPI 3.6% vs 3.7% expected",
+    "Core 2.8%, services 3.7%",
+    "BoE hike still expected Thursday"
+   ],
+   "why": "UK rate moves affect European stocks and bonds held in international funds like VXUS."
+  },
   {
    "id": "india-sensex-dec16",
    "h": "Indian stocks fall as Sensex drops about 650 points early; rupee weakens past 92",
@@ -20,6 +336,28 @@
     "InCred lists just below IPO price"
    ],
    "why": "India's market weakness and a soft rupee trim returns in emerging-market slices of international funds."
+  },
+  {
+   "id": "asia-selloff-dec16",
+   "h": "Asia ends mixed: Nikkei falls 1.3% while Taiwan and Korea bounce",
+   "s": "AP via WSLS",
+   "u": "https://www.wsls.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/",
+   "ts": "2026-12-16T04:28:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "EWJ",
+    "EWT",
+    "EWY"
+   ],
+   "sum": "Asian markets were mixed on Wednesday after another tech-led drop on Wall Street. Japan's Nikkei fell 1.3% with chip names like Kioxia and Advantest lower, and Australia's ASX 200 dropped 1.7%. Taiwan's Taiex rose about 1.5% and South Korea's Kospi gained 0.6% to back above 5,000. Hong Kong's Hang Seng slipped below 22,000.",
+   "pts": [
+    "Nikkei -1.3%, ASX -1.7%",
+    "Taiex +1.5%, Kospi +0.6%",
+    "Hang Seng -0.9%"
+   ],
+   "why": "Asian tech and Japanese stocks are a big part of VXUS, so their swings feed directly into international fund returns."
   },
   {
    "id": "gold-dips-asia-dec16",
@@ -99,29 +437,6 @@
    "why": "Strong demand for a biotech raise shows investors still fund promising drug developers despite the selloff."
   },
   {
-   "id": "asia-selloff-dec16",
-   "h": "Asian stocks slide to lowest since April as AI and Fed-hike fears spread; Taiwan drops 3%",
-   "s": "Business Standard (Reuters)",
-   "u": "https://www.business-standard.com/markets/news/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-126121600101_1.html",
-   "ts": "2026-12-16T03:06:00Z",
-   "imp": "h",
-   "cat": "Markets",
-   "rel": [
-    "VXUS",
-    "NVDA",
-    "TSM",
-    "EWJ",
-    "EWY"
-   ],
-   "sum": "Asia-Pacific shares fell hard on Wednesday after Wall Street's slide, with MSCI's broad regional index down about 1.9% to its weakest level since April. Japan's Nikkei and South Korea's Kospi each lost more than 2% early, and Taiwan's benchmark sank around 3%. Nasdaq futures slipped about 0.7% and European futures pointed more than 1% lower. Traders now see roughly an 81% chance the Fed hikes again in January.",
-   "pts": [
-    "MSCI Asia-Pacific ex-Japan down ~1.9%, lowest since April",
-    "Taiwan -3%; Nikkei and Kospi each down 2%+ early",
-    "Futures point lower for Nasdaq and Europe"
-   ],
-   "why": "International stock funds like VXUS carry heavy Japan, Korea and Taiwan exposure, so a broad Asian chip rout hits them directly."
-  },
-  {
    "id": "dollar-ytd-high-dec14",
    "h": "Dollar holds near 21-month high around 105.9 as hot core PPI firms January hike bets",
    "s": "FXStreet",
@@ -161,6 +476,25 @@
     "Commerce's Lutnick testifies to Senate on Thursday"
    ],
    "why": "More China restrictions would add to pressure on NVDA, already at an 18-month low after this week's shipment pause."
+  },
+  {
+   "id": "trump-backs-huang-xi",
+   "h": "Trump defends Jensen Huang and says he raised the Nvidia allegations with Xi",
+   "s": "Quartz",
+   "u": "https://qz.com/trump-warns-jensen-huang-china-nvidia-xi-121626",
+   "ts": "2026-12-16T02:00:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA"
+   ],
+   "sum": "President Trump publicly backed Nvidia's CEO, warning that treating Huang badly could push him toward working for China. Trump said he discussed the accusations against Huang with Chinese leader Xi Jinping during their meeting and argued the dispute had hurt the US economy. US stock futures rose after the remarks.",
+   "pts": [
+    "Trump called Huang far ahead of rivals",
+    "Raised the issue with Xi at their dinner",
+    "Helped lift premarket futures"
+   ],
+   "why": "White House support may ease worst-case fears about Nvidia's leadership and China exposure."
   },
   {
    "id": "oil-steady-asia-dec15",
@@ -299,27 +633,6 @@
     "Topline data pushed to Q3 2027"
    ],
    "why": "A small biotech setback; minor for diversified health care funds."
-  },
-  {
-   "id": "uk-cpi-boe-preview-dec16",
-   "h": "Pound hits 20-month low before UK inflation data and Thursday's expected BoE hike",
-   "s": "FXStreet",
-   "u": "https://www.fxstreet.com/news/pound-sets-a-new-low-on-doubtful-pay-data-ahead-of-the-boe-202612152225",
-   "ts": "2026-12-15T22:25:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "EWU",
-    "VXUS",
-    "FXB"
-   ],
-   "sum": "Sterling dropped to just above $1.28, its weakest since April 2025, after softer UK pay data and a jump in unemployment to 4.7%. A data glitch may have understated wage growth slightly. UK November inflation is due Wednesday morning, expected around 3.7%. The Bank of England is still forecast to raise rates by a quarter point to 4.25% on Thursday, possibly in a tight 5-4 vote.",
-   "pts": [
-    "GBP/USD near 1.28, a 20-month low",
-    "UK CPI due Wed., seen ~3.7%",
-    "BoE hike to 4.25% expected Thursday"
-   ],
-   "why": "A weaker pound and higher UK rates affect returns on UK holdings inside international funds."
   },
   {
    "id": "merck-tulisokibart-ph3",
@@ -1079,105 +1392,6 @@
    "why": "China has been a meaningful revenue source for Nvidia, so a voluntary halt adds downside risk to NVDA estimates and to chip-heavy index funds."
   },
   {
-   "id": "anthropic-lockup-expiry-dec15",
-   "h": "Anthropic's first lockup expires, freeing up to 303 million shares; stock steady premarket",
-   "s": "TradingKey",
-   "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262349594-stock-ppi-orcl-spacex-pre-ant-tsla-tradingkey",
-   "ts": "2026-12-15T11:43:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "ANT",
-    "AMZN"
-   ],
-   "sum": "From Tuesday, early Anthropic investors can sell up to about 303 million shares as the first post-IPO lockup ends. The stock was little changed before the open, near $123.5. Anthropic also signed a 15-year lease worth over A$3 billion with Macquarie Technology for a 55-megawatt Sydney data center. It joins the Nasdaq-100 on Dec 21.",
-   "pts": [
-    "Up to ~303M shares eligible for sale",
-    "Shares flat premarket near $123.5",
-    "A$3B+ Sydney data center lease signed"
-   ],
-   "why": "Lockup selling can pressure a large new index member, and Amazon is a major Anthropic backer, linking the stock to AMZN sentiment."
-  },
-  {
-   "id": "trump-xi-dinner-g20-close",
-   "h": "Trump hosts Xi for trade talks and dinner as G20 wraps with tariff truce near expiry",
-   "s": "Jerusalem Post (Reuters)",
-   "u": "https://www.jpost.com/international/article-918242",
-   "ts": "2026-12-15T07:31:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "VXUS",
-    "FXI"
-   ],
-   "sum": "Trump and Xi meet for talks and a private dinner on Tuesday as the G20 summit in Florida closes, their fourth meeting this year. The US-China trade truce covering tariffs and critical minerals expires Jan 10, and Trump has predicted it will be extended. The meeting comes amid a political storm over Nvidia chips reaching China and calls for tighter export controls. Trump struck trade deals with India and Vietnam on day one.",
-   "pts": [
-    "US-China truce expires Jan 10",
-    "Fourth Trump-Xi meeting of 2026",
-    "Chip export controls a live issue"
-   ],
-   "why": "An extension of the truce would ease tariff risk for global stocks; a breakdown would hit Chinese and US multinational shares."
-  },
-  {
-   "id": "uk-unemployment-4-7",
-   "h": "UK unemployment unexpectedly rises to 4.7% ahead of Bank of England decision",
-   "s": "Kuwait Times (AFP)",
-   "u": "https://kuwaittimes.com/article/55587/world/uk-unemployment-unexpectedly-rises-ahead-of-bank-of-england-rate-decision/",
-   "ts": "2026-12-15T07:00:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "Britain's jobless rate edged up to 4.7% in the three months to October, from 4.6%, against expectations of no change. Private-sector pay growth slowed and job vacancies stayed weak, after the economy showed no growth in October. The Bank of England is still expected to lift rates a quarter point to 4.25% on Thursday because of energy-driven inflation. Some economists think the hiking cycle may end soon after.",
-   "pts": [
-    "Unemployment 4.7% vs 4.6% prior",
-    "Wage growth slowing; October GDP flat",
-    "BoE seen hiking to 4.25% Thursday"
-   ],
-   "why": "A softening UK labor market could shorten the BoE's hiking cycle, relevant to UK stocks and gilts in global funds."
-  },
-  {
-   "id": "nvidia-amazon-payment-terms",
-   "h": "Nvidia gives Amazon up to a year to pay for top AI chips, FT reports",
-   "s": "Business Standard",
-   "u": "https://business-standard.com/technology/tech-news/nvidia-offers-amazon-nearly-a-year-to-pay-for-its-advanced-ai-chip-orders-126121500410_1.html",
-   "ts": "2026-12-15T06:14:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "AMZN",
-    "META"
-   ],
-   "sum": "Nvidia has reportedly let Amazon take up to 364 days to pay for tens of billions of dollars of its most advanced GPUs, while Meta got 90-day terms. The arrangement lets Nvidia still book the sales as 2026 revenue. Nvidia's receivables have more than doubled since January and its days sales outstanding rose to 64 from 51. The report adds to questions about how the AI build-out is being financed.",
-   "pts": [
-    "Amazon gets up to 364 days to pay; Meta 90 days",
-    "Nvidia receivables more than doubled since January",
-    "Big tech capex expected to outrun free cash flow by 2027"
-   ],
-   "why": "Directly ties NVDA's revenue quality to AMZN's capex financing, two of the holdings most exposed to AI spending sentiment."
-  },
-  {
-   "id": "houthi-riyadh-missile-dec15",
-   "h": "Houthi missile aimed at Riyadh intercepted as Iran war passes day 286",
-   "s": "Gulf News",
-   "u": "https://gulfnews.com/world/mena/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-15-2026-1.500784089",
-   "ts": "2026-12-15T05:04:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "USO",
-    "XLE"
-   ],
-   "sum": "Saudi forces intercepted a Houthi ballistic missile fired at Riyadh early Tuesday, a day after thwarting a drone attack in the capital. The US-Israel war with Iran is in its 286th day with no diplomatic breakthrough. At the G20, President Trump said wars must end but that Iran cannot have nuclear weapons.",
-   "pts": [
-    "Missile at Riyadh intercepted",
-    "No breakthrough after 286 days"
-   ],
-   "why": "Gulf security risks can quickly reverse the current slide in oil prices."
-  },
-  {
    "id": "asia-chip-rout-dec15",
    "h": "Kospi sinks over 4% below 5,000 as chip stocks drag Asia to a three-week low",
    "s": "investingLive",
@@ -1201,258 +1415,6 @@
    "why": "The chip-led selloff in Asia hits VXUS directly and signals continued pressure on NVDA and the AI trade."
   },
   {
-   "id": "india-us-interim-trade-deal",
-   "h": "India and US sign interim trade deal at G20; proposed US tariff on Indian goods set at 17%",
-   "s": "IANS",
-   "u": "https://ianslive.in/indian-stock-markets-cheer-us-trade-deal-sensex-jumps-300-points--20261215093237",
-   "ts": "2026-12-15T04:06:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "INDA",
-    "VXUS"
-   ],
-   "sum": "India and the US signed an interim trade agreement on the sidelines of the G20 in Miami, with a proposed 17% US tariff on eligible Indian goods and exemptions for more than 1,850 product categories. Indian stocks opened higher on the news, with the Nifty briefly topping 26,000, before slipping into the red as weak Asian markets weighed. Textiles, leather, gems and pharmaceuticals are among sectors seen benefiting.",
-   "pts": [
-    "Proposed 17% US tariff with broad exemptions",
-    "Exemptions cover about $16B of exports",
-    "Nifty touched 26,050 then turned lower"
-   ],
-   "why": "Easing US-India trade friction is a plus for emerging-market holdings in VXUS."
-  },
-  {
-   "id": "oracle-guidance-chip-rule",
-   "h": "Oracle guides 36%-40% growth; US chip-access rule wiped contracts from its backlog",
-   "s": "Crypto Briefing",
-   "u": "https://cryptobriefing.com/oracle-backlog-falls-ai-chip-rule/",
-   "ts": "2026-12-15T02:57:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "ORCL",
-    "NVDA",
-    "GOOGL",
-    "META"
-   ],
-   "sum": "Oracle said its contracted backlog shrank to $638 billion from $664 billion mainly because some deals were removed under a new Commerce Department rule requiring licenses for remote access to advanced AI chips by Chinese customers. It still signed about $42 billion of new contracts, with Google and Meta among clients, and guided to 36% to 40% revenue growth next quarter, above expectations. Management said about 15% of the backlog should turn into revenue within a year.",
-   "pts": [
-    "Backlog $638B, down from $664B, still up $115B y/y",
-    "About $42B of new deals signed",
-    "Next-quarter growth guided to 36%-40%"
-   ],
-   "why": "Shows US export rules can directly cut AI cloud revenue pipelines, a risk for NVDA and other AI holdings."
-  },
-  {
-   "id": "china-nov-data-preview",
-   "h": "China's November data misses across the board; retail sales grow just 0.5%",
-   "s": "investingLive",
-   "u": "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/",
-   "ts": "2026-12-15T02:09:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "FXI",
-    "MCHI",
-    "VXUS"
-   ],
-   "sum": "China's November activity figures came in below forecasts on every major measure. Retail sales rose only 0.5% from a year earlier versus about 0.7% expected, and industrial output slowed to 4.6% growth against a 5.0% forecast. Fixed-asset investment shrank 8.9% for the year to date and property investment fell about 22%, underlining a deep housing slump even as exports keep booming.",
-   "pts": [
-    "Retail sales +0.5% y/y vs ~0.7% expected",
-    "Industrial output +4.6% vs 5.0% forecast",
-    "Property investment down about 22% year to date"
-   ],
-   "why": "Weak Chinese demand weighs on commodities and on the emerging-market share of VXUS, and raises odds of more Beijing stimulus."
-  },
-  {
-   "id": "perplexity-35b-nvidia",
-   "h": "Perplexity reveals Nvidia-backed funding at a $35 billion valuation",
-   "s": "SiliconANGLE",
-   "u": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
-   "ts": "2026-12-15T01:34:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "GOOGL"
-   ],
-   "sum": "AI search startup Perplexity disclosed a new funding round that values it at about $35 billion, with Nvidia among the backers. Its chief executive said annual revenue has grown about 4.5 times while cash burn fell by nearly half. More than half of revenue now comes from usage-based pricing. The raise shows private investors still funding AI challengers despite the public-market selloff.",
-   "pts": [
-    "Valuation about $35 billion",
-    "Revenue up about 4.5x, burn down 47%",
-    "Nvidia participated"
-   ],
-   "why": "Private AI funding remains strong, a support for long-term chip demand at NVDA even as its stock slides."
-  },
-  {
-   "id": "oracle-cash-burn-backlog",
-   "h": "Oracle burns $24B of free cash in a quarter as backlog slips and debt climbs",
-   "s": "FinanceFeeds",
-   "u": "https://financefeeds.com/oracle-stock-jumps-5-after-2-04-eps-22-1b-revenue/",
-   "ts": "2026-12-14T22:30:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "ORCL",
-    "NVDA"
-   ],
-   "sum": "Behind Oracle's earnings beat, capital spending reached about $30.8 billion in the quarter and free cash flow was roughly negative $24.4 billion. Its contracted backlog fell about $26 billion from the prior quarter to $638 billion even after about $42 billion of new cloud deals, and borrowings rose to around $135 billion. The company kept its $90 billion to $95 billion capex plan, says it is fully funded through fiscal 2030 and expects cash flow to turn positive in the second half of fiscal 2028.",
-   "pts": [
-    "Quarterly capex about $30.8B; free cash flow about -$24.4B",
-    "Backlog down about $26B sequentially to $638B",
-    "Raised about $20B in new stock and bonds"
-   ],
-   "why": "Oracle's heavy borrowing is a bellwether for AI credit risk that can spill into bond funds and AI-linked stocks."
-  },
-  {
-   "id": "btc-below-47k-dec14",
-   "h": "Bitcoin slides about 3% to near $46,300 as risk-off mood and liquidations hit crypto",
-   "s": "The Motley Fool",
-   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/14/crypto-market-today-dec-14-crypto-slides-as-risk-off-mood-prevails/",
-   "ts": "2026-12-14T22:22:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "IBIT"
-   ],
-   "sum": "Bitcoin dropped roughly 2.5% to 3% on Monday to about $46,300, after trading near $48,000 overnight, as stocks fell and Fed hike expectations firmed. Ether lost about 3% to near $1,425 and more than $320 million of leveraged crypto positions were liquidated in a day. Sentiment gauges remain in extreme fear, even though bitcoin ETFs took in about $571 million last week to snap six weeks of outflows.",
-   "pts": [
-    "BTC about $46,300; day range roughly $46,200-$48,000",
-    "Over $320M of liquidations in 24 hours",
-    "ETFs saw about $571M of weekly inflows"
-   ],
-   "why": "BTC holders face continued pressure while the Fed signals more hikes and risk assets sell off."
-  },
-  {
-   "id": "jpmorgan-banks-slide-dec14",
-   "h": "Banks lead the decline as JPMorgan falls about 3% on rate-hike growth worries",
-   "s": "The Company Chronicle",
-   "u": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026",
-   "ts": "2026-12-14T21:43:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "JPM",
-    "XLF",
-    "VTI"
-   ],
-   "sum": "Bank shares were among the biggest weights on Monday's market as investors worried that further Fed rate increases could slow the economy and hurt loan demand. JPMorgan Chase fell about 2.9% and is now close to 19% below its August record. Financial stocks broadly declined about 1.2%.",
-   "pts": [
-    "JPMorgan down about 2.9%",
-    "JPM roughly 19% below its August peak",
-    "Financials sector fund off about 1.2%"
-   ],
-   "why": "Banks are a large slice of VTI and value funds, so a rate-driven slide in financials weighs on broad holdings."
-  },
-  {
-   "id": "futures-premarket-dec14",
-   "h": "S&P 500 falls 1.2% and closes back in correction territory as early rally fades",
-   "s": "AP via Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html",
-   "ts": "2026-12-14T21:22:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "QQQ",
-    "VTI",
-    "DIA",
-    "IWM"
-   ],
-   "sum": "Wall Street reversed a morning gain of nearly 1% and ended Monday broadly lower. The S&P 500 shed about 1.2% to roughly 6,985, the Dow lost close to 500 points and the Nasdaq also fell about 1.2%. The S&P 500 now sits more than 10% under its October record, putting it back in a correction, with banks and communication stocks among the heaviest drags.",
-   "pts": [
-    "S&P 500 about 6,985; Dow about 48,500; Nasdaq about 23,309",
-    "S&P 500 roughly 10.7% below its Oct. 6 record",
-    "Nine of 11 sector funds fell; utilities rose"
-   ],
-   "why": "A renewed correction hits VTI and broad US stock funds directly and raises the odds of further volatility into year end."
-  },
-  {
-   "id": "usdjpy-162-boj",
-   "h": "Yen slides past 161.9 per dollar even as a BoJ hike to 1.5% looks nearly certain",
-   "s": "TradingNEWS",
-   "u": "https://www.tradingnews.com/news/usd-jpy-hits-162-a-4-5-month-high-boj-150-hike-leaves-275-bp-gap-and-163-usd-in-reach",
-   "ts": "2026-12-14T21:03:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "FXY",
-    "EWJ",
-    "VXUS"
-   ],
-   "sum": "The dollar touched 162 yen, a four-and-a-half-month high, as the wide gap between US and Japanese rates keeps pressure on the yen. Markets put the odds of a Bank of Japan hike to 1.5% on Friday at nearly 97%, helped by the strongest Tankan factory survey since 1991. Analysts flag the 162-164 range as a zone where Tokyo could intervene.",
-   "pts": [
-    "USD/JPY near 162, a 4.5-month high",
-    "BoJ hike to 1.5% priced at about 97%",
-    "Intervention risk flagged at 162-164"
-   ],
-   "why": "A weak yen cuts dollar returns on Japanese stocks in VXUS and raises the risk of sudden currency swings."
-  },
-  {
-   "id": "occ-stablecoin-license-window",
-   "h": "OCC opens stablecoin license window ahead of GENIUS Act deadline",
-   "s": "The Block",
-   "u": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
-   "ts": "2026-12-14T20:31:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "CRCL",
-    "COIN",
-    "USDC"
-   ],
-   "sum": "The Office of the Comptroller of the Currency has opened its application window for federal stablecoin licenses under the GENIUS Act framework. Issuers face a tight, holiday-season timeline to get filings in. The step moves the US closer to a formal regime for dollar-backed stablecoins.",
-   "pts": [
-    "Federal licensing path now open",
-    "Issuers face a year-end filing crunch"
-   ],
-   "why": "Clearer US stablecoin rules support crypto market structure and firms like Coinbase and Circle."
-  },
-  {
-   "id": "bayer-bms-stroke-trial",
-   "h": "Bristol Myers sinks about 9% after its stroke drug misses; Bayer gains",
-   "s": "Kalkine Media",
-   "u": "https://kalkine.com/news/general-news/which-of-the-top-4-monday-drops-with-a-confirmed-catalyst-did-the-most-damage-to-the-outlook-rh-nyserh-hims-hers-health-nysehims-vanda-pharmaceuticals-nasdaqvnda-or-bristol-myers-squibb-nysebmy",
-   "ts": "2026-12-14T19:30:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "BMY",
-    "JNJ",
-    "BAYRY",
-    "PRHCX"
-   ],
-   "sum": "Bristol Myers Squibb shares dropped roughly 9% on Monday, one of their worst days in at least a year, after a late-stage trial of its blood thinner milvexian in stroke patients failed to meet its main goal. The drug, developed with Johnson & Johnson, did not raise major bleeding risk, and a separate atrial fibrillation study is due in early 2027. Bayer, which has a rival drug in the same class, rose in Europe on the news.",
-   "pts": [
-    "BMY down about 9% to near $54",
-    "Partner J&J; AF trial readout due Q1 2027",
-    "Bayer rallied on reduced competitive threat"
-   ],
-   "why": "BMY is a large pharma name commonly held in health care funds like PRHCX, so the setback can dent fund returns."
-  },
-  {
-   "id": "lisa-cook-hearing-dec14",
-   "h": "White House holds closed-door hearing on firing Fed Governor Cook; she refuses to attend",
-   "s": "ABC News",
-   "u": "https://abcnews.com/Politics/white-house-holds-hearing-fed-governor-lisa-cook/story?id=138906359",
-   "ts": "2026-12-14T18:50:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "SPY"
-   ],
-   "sum": "The White House held a private hearing on Monday on President Trump's effort to remove Federal Reserve Governor Lisa Cook over allegations about how she listed homes on mortgage applications. Cook denies wrongdoing and declined to take part, with her lawyer calling the process unfair. A panel of three administration officials is expected to send Trump a written recommendation, and the White House said there is no active criminal probe of her.",
-   "pts": [
-    "Panel: Hassett, Sonderling and Lucas",
-    "Cook calls the hearing unfair and skips it",
-    "A June Supreme Court ruling required notice before any for-cause removal"
-   ],
-   "why": "A successful removal would raise questions about Fed independence, which could push up long-term yields and the risk premium on US assets."
-  },
-  {
    "id": "hormuz-five-tankers-mines",
    "h": "Iran says six tankers hit mines and caught fire near Hormuz in a single day; US disputes mine claims",
    "s": "Iran International",
@@ -1473,154 +1435,6 @@
     "A Qatari LNG tanker was also reported damaged"
    ],
    "why": "Threats to Hormuz shipping can quickly spike oil prices, feeding inflation and rate-hike fears that hit stocks and bonds."
-  },
-  {
-   "id": "boe-hike-goldman-dec17",
-   "h": "Goldman now expects a Bank of England hike on Thursday; markets price about 74% odds",
-   "s": "Khaleej Times (Reuters)",
-   "u": "https://www.khaleejtimes.com/business/goldman-sachs-expects-boe-to-hike-rates-this-week-hold-likely-in-2027-2",
-   "ts": "2026-12-14T13:18:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "GBP",
-    "VXUS"
-   ],
-   "sum": "Goldman Sachs switched its call and now expects the Bank of England to raise rates by a quarter point on December 17, after previously forecasting a hold. Money markets put the chance of a hike at roughly three in four. Goldman says persistent inflation and the energy shock justify the move, but it expects rates to stay flat through 2027 unless data surprise to the upside. Saxo separately called the decision a close one, likely a split vote.",
-   "pts": [
-    "Goldman flips from hold to a 25bp hike",
-    "Markets price roughly 74% odds of a move",
-    "A second straight hike after November's first in three years"
-   ],
-   "why": "A BoE hike adds to the global tightening wave that is weighing on international stocks and bond prices."
-  },
-  {
-   "id": "micron-earnings-week-preview",
-   "h": "Micron earnings, PPI and Friday's triple witching set up a volatile week after two weekly losses",
-   "s": "CoinCentral",
-   "u": "https://coincentral.com/stock-market-today-oracle-micron-and-triple-witching-test-wall-street-after-rough-week/",
-   "ts": "2026-12-14T10:54:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "MU",
-    "NVDA",
-    "SPY",
-    "VTI"
-   ],
-   "sum": "Wall Street entered the week after back-to-back weekly declines, with the Dow down 3.5% and the S&P 500 down 3.2% last week. Micron's results later this week are seen as a key test of the memory and AI hardware boom; analysts expect sharply higher earnings, and the stock is down about a third since its last report. Quarterly options expiration on Friday could amplify swings. Nvidia fell more than 8% last week on worries about financing for the AI build-out.",
-   "pts": [
-    "Dow -3.5%, S&P 500 -3.2% last week",
-    "Micron report a test for AI hardware demand",
-    "Triple witching Friday may add volatility"
-   ],
-   "why": "Micron's results will move chip stocks like NVDA, which carry heavy weight in VTI and growth funds."
-  },
-  {
-   "id": "anthropic-nasdaq100-astra",
-   "h": "Anthropic joins the Nasdaq-100 on Dec. 21 as rival OpenAI's GPT-6.3 Astra and a stalled data center weigh",
-   "s": "Stock Analysis",
-   "u": "https://stockanalysis.com/news/anthropic-falls-ahead-of-lockup-expiry/",
-   "ts": "2026-12-14T09:06:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "ANT",
-    "QQQ",
-    "MSFT",
-    "AMZN",
-    "GOOGL"
-   ],
-   "sum": "Anthropic is set to enter the Nasdaq-100 before the open on December 21, which will force index funds to buy the stock. Shares slipped in overnight trading this week as investors weighed the first lockup release plus further unlocks due January 5 and 19. OpenAI's new GPT-6.3 Astra model drew praise for matching top rivals at much lower cost per task. Separately, Nscale paused building a West Virginia data center for Anthropic while it seeks financing.",
-   "pts": [
-    "Nasdaq-100 inclusion before Dec. 21 open",
-    "More lockup releases on Jan. 5 and Jan. 19",
-    "Competition from OpenAI's cheaper Astra model"
-   ],
-   "why": "Index inclusion and lockups drive flows in QQQ and Amazon-linked AI names, and Amazon is a major Anthropic backer."
-  },
-  {
-   "id": "trump-eisenkot-iran-veto",
-   "h": "Trump says Israel's new PM shares Netanyahu's Iran views and vows to veto limits on US operations",
-   "s": "Turkiye Today",
-   "u": "https://www.turkiyetoday.com/region/trump-says-new-israeli-pm-eisenkots-views-on-iran-similar-to-netanyahus-3234477",
-   "ts": "2026-12-14T06:44:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "USO",
-    "XLE",
-    "GLD"
-   ],
-   "sum": "Speaking in Miami before the G20, Trump said new Israeli Prime Minister Gadi Eisenkot holds views on Iran similar to his predecessor's, and left any decision on Israeli strikes to Israel. He signaled the US could resume offensive operations and said he would veto a defense bill that restricts them. Trump also suggested Saudi Arabia could join the Abraham Accords, though Riyadh wants a path to a Palestinian state. The remarks came days after markets had read Eisenkot's rise as lowering the odds of new strikes.",
-   "pts": [
-    "Trump frames Eisenkot as aligned with Netanyahu on Iran",
-    "Threatens to veto curbs on US military action",
-    "Undercuts the view that Israel's leadership change cools tensions"
-   ],
-   "why": "Renewed escalation risk can lift oil and gold and hit stocks, a key swing factor for broad equity funds."
-  },
-  {
-   "id": "btc-mcap-843b-etf-outflows",
-   "h": "Bitcoin has lost about $843 billion in market value in a year after record ETF outflows in November",
-   "s": "Crypto Briefing",
-   "u": "https://cryptobriefing.com/bitcoin-market-cap-falls-843-billion-kalshi/",
-   "ts": "2026-12-14T01:36:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "IBIT",
-    "COIN",
-    "MSTR"
-   ],
-   "sum": "Bitcoin's market capitalization is down roughly $843 billion from a year ago, and the coin has dipped below a $1 trillion total value several times this month. US spot bitcoin ETFs saw record monthly net outflows in November of close to 80,000 BTC. The total crypto market slipped under $2 trillion for the first time in about two years. Bitcoin remains far below its October 2025 peak above $126,000.",
-   "pts": [
-    "Record ETF outflows of nearly 80,000 BTC in November",
-    "Bitcoin market value repeatedly below $1 trillion",
-    "Total crypto market under $2 trillion"
-   ],
-   "why": "Sustained ETF selling shows institutional demand for BTC is fading, which matters for any bitcoin holding."
-  },
-  {
-   "id": "g20-no-declaration-risk",
-   "h": "G20 at Doral risked its first summit without a joint declaration as China and Brazil resist US trade text",
-   "s": "South China Morning Post",
-   "u": "https://www.scmp.com/news/china/diplomacy/article/3377924/g20-risks-first-summit-without-joint-declaration-china-developing-nations-defy-us",
-   "ts": "2026-12-14T00:00:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "VXUS",
-    "FXI"
-   ],
-   "sum": "Negotiators at the G20 summit hosted at Trump's Doral resort struggled to agree on a joint leaders' statement, which would be a first failure since the group began meeting in 2008. China, Brazil and other developing countries objected to US-drafted trade language that would loosen core WTO rules, and Brazil formally objected to the energy section. Without consensus the US would issue only a chair's statement. Bloomberg separately reported that hopes for big trade or AI deals at the summit were fading.",
-   "pts": [
-    "No joint statement would be a first since 2008",
-    "Dispute centers on WTO trade rules and energy wording",
-    "Raises questions about the US-China tariff truce"
-   ],
-   "why": "A fractured G20 signals more trade friction, a risk for global supply chains and international stock funds."
-  },
-  {
-   "id": "ecb-third-hike-preview",
-   "h": "ECB expected to end 2026 with a third rate hike on Thursday, lifting its key rate to 2.75%",
-   "s": "Malay Mail (AFP)",
-   "u": "https://www.malaymail.com/news/money/2026/12/14/ecb-set-to-close-tumultuous-year-with-third-rate-hike/247044",
-   "ts": "2026-12-13T23:00:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "VXUS",
-    "EUR"
-   ],
-   "sum": "The European Central Bank is widely expected to raise rates by a quarter point at its meeting this Thursday, which would take its benchmark to 2.75%, the highest since early 2025. Eurozone inflation cooled to 3.7% in November but is still far above the 2% target, largely because of the energy shock tied to the Iran war. The bank will also publish new growth and inflation projections. It will be one of Christine Lagarde's last press conferences before Pablo Hernandez de Cos takes over in February.",
-   "pts": [
-    "A 25bp hike would be the ECB's third this cycle",
-    "Euro-area inflation was 3.7% in November",
-    "New staff forecasts due alongside the decision"
-   ],
-   "why": "Higher European rates pressure European stocks in VXUS and bond funds while supporting the euro against the dollar."
   }
  ]
 }
