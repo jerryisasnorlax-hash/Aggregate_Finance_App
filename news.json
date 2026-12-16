@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:40:38Z",
+ "updated": "2026-12-16T13:45:14Z",
  "items": [
   {
    "id": "india-sensex-dec16",
@@ -1370,27 +1370,6 @@
    "why": "A renewed correction hits VTI and broad US stock funds directly and raises the odds of further volatility into year end."
   },
   {
-   "id": "g20-opens-trump-saudi",
-   "h": "G20 opens at Trump's Doral resort with Iran war and trade topping the agenda",
-   "s": "The National",
-   "u": "https://www.thenationalnews.com/news/us/2026/12/14/trump-opens-g20-summit-at-miami-golf-resort-amid-iran-war-and-saudi-nuclear-deal-questions/",
-   "ts": "2026-12-14T21:04:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "SPY",
-    "VXUS",
-    "USO"
-   ],
-   "sum": "The G20 summit began Monday at Trump National Doral near Miami, with trade, AI, the Iran war and China relations on the agenda. Trump scheduled meetings with France's Macron and Turkey's Erdogan, and called the Iran conflict still unresolved, saying it is up to Israel whether to resume strikes. He also pressed Saudi Arabia again to join the Abraham Accords without committing on its nuclear deal.",
-   "pts": [
-    "Summit runs through Tuesday's Trump-Xi dinner",
-    "Trump says Iran war is unresolved",
-    "Saudi nuclear deal tied loosely to Israel ties"
-   ],
-   "why": "Summit outcomes on trade and the Iran conflict could move oil, the dollar and global stock funds this week."
-  },
-  {
    "id": "usdjpy-162-boj",
    "h": "Yen slides past 161.9 per dollar even as a BoJ hike to 1.5% looks nearly certain",
    "s": "TradingNEWS",
@@ -1412,49 +1391,6 @@
    "why": "A weak yen cuts dollar returns on Japanese stocks in VXUS and raises the risk of sudden currency swings."
   },
   {
-   "id": "memory-chips-rebound-dec14",
-   "h": "Chip stocks give back big gains late: Micron and Broadcom flip from sharp rallies to losses",
-   "s": "The Company Chronicle",
-   "u": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026",
-   "ts": "2026-12-14T21:00:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "MU",
-    "AVGO",
-    "NVDA",
-    "QQQ"
-   ],
-   "sum": "An early rebound in semiconductor and data-center names collapsed in the final hours of trading. Micron went from a gain of about 6.6% to a loss of about 2.3%, while Broadcom swung from up 4.4% to down 0.8%. Technology and communication sector funds each finished nearly 2% lower.",
-   "pts": [
-    "Micron swung from +6.6% to -2.3%",
-    "Broadcom from +4.4% to -0.8%",
-    "Tech and communications sectors down about 1.9% each"
-   ],
-   "why": "Fading rallies in chip stocks show fragile sentiment toward AI, which matters for NVDA and growth-heavy funds ahead of Micron's results Thursday."
-  },
-  {
-   "id": "oil-rebounds-houthi-dec14",
-   "h": "Oil gives up early gains; Brent ends near $84.80 as oversupply offsets Gulf attacks",
-   "s": "The Company Chronicle",
-   "u": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026",
-   "ts": "2026-12-14T21:00:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "USO",
-    "BNO",
-    "XLE"
-   ],
-   "sum": "Crude prices jumped more than 1% early Monday on Houthi claims of attacks on Saudi targets and fresh reports of tanker strikes near Hormuz, but the rally faded. Brent finished roughly flat near $84.80 a barrel and WTI around $77.80. Analysts say worries about a global supply surplus are outweighing the conflict premium after last week's drop of more than 7%.",
-   "pts": [
-    "Brent near $84.78, about flat",
-    "WTI near $77.80",
-    "Crude fell over 7% last week to its lowest since August"
-   ],
-   "why": "Steady oil helps keep inflation expectations in check, which matters for bond funds and Fed hike odds."
-  },
-  {
    "id": "occ-stablecoin-license-window",
    "h": "OCC opens stablecoin license window ahead of GENIUS Act deadline",
    "s": "The Block",
@@ -1473,25 +1409,6 @@
     "Issuers face a year-end filing crunch"
    ],
    "why": "Clearer US stablecoin rules support crypto market structure and firms like Coinbase and Circle."
-  },
-  {
-   "id": "take-two-gta-online-delay",
-   "h": "Take-Two drops about 8% on a report that GTA VI's online mode may slip to 2027",
-   "s": "Unusual Whales",
-   "u": "https://unusualwhales.com/news/take-two-stock-falls-gta-vi-online-timing-report-2026-12-14",
-   "ts": "2026-12-14T20:12:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "TTWO"
-   ],
-   "sum": "Take-Two Interactive shares slid roughly 8% to 9% on Monday after an unconfirmed report suggested the online multiplayer part of Grand Theft Auto VI might not launch until summer 2027 or later. Ongoing in-game spending makes up most of the company's bookings, so a delay could push back a key revenue stream. A weak broader market added to the pressure.",
-   "pts": [
-    "Stock down about 8%-9%, near $210-$213",
-    "Report says GTA VI online could arrive mid-2027 or later",
-    "Recurrent spending was 81% of recent net bookings"
-   ],
-   "why": "A large S&P 500 decliner, but the impact on broad funds is small."
   },
   {
    "id": "bayer-bms-stroke-trial",
@@ -1536,89 +1453,174 @@
    "why": "A successful removal would raise questions about Fed independence, which could push up long-term yields and the risk premium on US assets."
   },
   {
-   "id": "treasuries-rally-dec14",
-   "h": "Treasuries firm as 10-year yield slips to about 4.85% despite hawkish Fed talk",
-   "s": "Eurasia Business News",
-   "u": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/",
-   "ts": "2026-12-14T18:30:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "IEF",
-    "BND"
-   ],
-   "sum": "US government bonds gained on Monday, with the 10-year yield falling about 5 basis points to around 4.85% and the 30-year to about 5.23%. The 2-year yield eased only slightly to roughly 4.74%, keeping the curve unusually flat. The move came even as St. Louis Fed President Musalem argued that more rate increases will be needed, suggesting buyers are betting tighter policy will slow growth.",
-   "pts": [
-    "10-year near 4.85%, 30-year near 5.23%",
-    "2-year near 4.74%, curve stays very flat",
-    "Producer prices due Tuesday morning"
-   ],
-   "why": "Lower long-term yields help bond fund prices, though a flat curve signals markets expect the Fed's hikes to cool the economy."
-  },
-  {
-   "id": "mbs-hormuz-g20-aramco",
-   "h": "Saudi crown prince urges G20 to secure Hormuz; Aramco slashes January oil price",
-   "s": "ROIC AI",
-   "u": "https://www.roic.ai/news/saudi-crown-prince-calls-for-securing-strait-of-hormuz-navigation-at-g20-12-14-2026",
-   "ts": "2026-12-14T16:39:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "USO",
-    "BNO",
-    "XLE"
-   ],
-   "sum": "Saudi Crown Prince Mohammed bin Salman addressed the G20 by video from Riyadh and called for safe passage through the Strait of Hormuz, where dozens of vessels have been hit since October. Oil flows through the strait are running near 10.5 million barrels a day this month, well below prewar levels. Saudi Aramco also cut its January Arab Light price for Asia to the deepest discount since at least 2003, a sign of ample supply.",
-   "pts": [
-    "At least 66 vessels hit near Hormuz since October",
-    "Hormuz flows about 10.5M bpd in December",
-    "Aramco Asia price cut to the lowest since 2003"
-   ],
-   "why": "Shipping risk and a Saudi price war pull oil in opposite directions, affecting energy stocks and inflation expectations."
-  },
-  {
-   "id": "anthropic-buy-initiations-lockup",
-   "h": "Anthropic shares rise as Goldman and Morgan Stanley start at Buy before lockup expiry",
-   "s": "TipRanks",
-   "u": "https://tipranks.com/news/u-s-stocks-give-up-early-gains-ahead-of-oracle-earnings",
-   "ts": "2026-12-14T16:30:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "ANT",
-    "NVDA",
-    "AMZN",
-    "GOOGL"
-   ],
-   "sum": "Anthropic stock moved higher Monday after Goldman Sachs and Morgan Stanley, among the banks that led its IPO, began coverage with Buy ratings as the post-listing quiet period ended. The shares had dipped before the open on worries about a lockup expiry on Tuesday that frees about 300 million shares for sale. The company is also set to join the Nasdaq-100 on Dec 21. Amazon and Google are major investors in Anthropic.",
-   "pts": [
-    "Lockup on about 303 million shares ends Tuesday",
-    "Underwriters forecast roughly $60B of cash burn next year",
-    "Joins Nasdaq-100 on Dec 21"
-   ],
-   "why": "Anthropic's trading affects AMZN, a major backer, and sentiment toward AI chip suppliers like NVDA."
-  },
-  {
    "id": "hormuz-five-tankers-mines",
-   "h": "Iran says more tankers hit mines near Hormuz; US disputes earlier claims",
-   "s": "Newsquawk via StockNow",
-   "u": "https://stocknow.ai/en/breaking-news/vvaehcw5y8znq06axgw206lw/newsquawk-european-market-wrap-14th-december-2026",
-   "ts": "2026-12-14T12:00:00Z",
+   "h": "Iran says six tankers hit mines and caught fire near Hormuz in a single day; US disputes mine claims",
+   "s": "Iran International",
+   "u": "https://www.iranintl.com/en/202612149615",
+   "ts": "2026-12-14T17:25:00Z",
    "imp": "h",
    "cat": "World",
    "rel": [
     "USO",
     "XLE",
+    "BNO",
+    "GLD"
+   ],
+   "sum": "Iran's navy said six tankers struck mines and caught fire in the eastern Strait of Hormuz on Monday, without naming the ships or their flags. The UK maritime agency separately reported a tanker set ablaze by an unidentified projectile off Oman, and a Qatari LNG carrier was also reported damaged. US Central Command had rejected earlier Iranian claims, saying the shipping lanes are clear of mines. An Iranian official said forces are ordered to strike US ships that come too close.",
+   "pts": [
+    "Iran claims six tanker strikes in one day",
+    "US says shipping lanes are free of mines",
+    "A Qatari LNG tanker was also reported damaged"
+   ],
+   "why": "Threats to Hormuz shipping can quickly spike oil prices, feeding inflation and rate-hike fears that hit stocks and bonds."
+  },
+  {
+   "id": "boe-hike-goldman-dec17",
+   "h": "Goldman now expects a Bank of England hike on Thursday; markets price about 74% odds",
+   "s": "Khaleej Times (Reuters)",
+   "u": "https://www.khaleejtimes.com/business/goldman-sachs-expects-boe-to-hike-rates-this-week-hold-likely-in-2027-2",
+   "ts": "2026-12-14T13:18:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "GBP",
     "VXUS"
    ],
-   "sum": "Iran's navy said on Monday that four tankers caught fire after striking mines near the Strait of Hormuz, following weekend claims from the Revolutionary Guards that five vessels had been hit. US Central Command has denied the earlier reports, and the new claim could not be independently confirmed. The strait carries a large share of global oil shipments, so any disruption risk keeps a floor under crude. Oil prices recovered modestly on Monday.",
+   "sum": "Goldman Sachs switched its call and now expects the Bank of England to raise rates by a quarter point on December 17, after previously forecasting a hold. Money markets put the chance of a hike at roughly three in four. Goldman says persistent inflation and the energy shock justify the move, but it expects rates to stay flat through 2027 unless data surprise to the upside. Saxo separately called the decision a close one, likely a split vote.",
    "pts": [
-    "Iran's navy claims four tankers ablaze after mine strikes",
-    "US disputed the weekend claim of five ships hit",
-    "Claims unverified; oil firmed modestly"
+    "Goldman flips from hold to a 25bp hike",
+    "Markets price roughly 74% odds of a move",
+    "A second straight hike after November's first in three years"
    ],
-   "why": "Shipping disruptions in Hormuz could reverse the recent oil slump and revive inflation worries for bond and stock funds."
+   "why": "A BoE hike adds to the global tightening wave that is weighing on international stocks and bond prices."
+  },
+  {
+   "id": "micron-earnings-week-preview",
+   "h": "Micron earnings, PPI and Friday's triple witching set up a volatile week after two weekly losses",
+   "s": "CoinCentral",
+   "u": "https://coincentral.com/stock-market-today-oracle-micron-and-triple-witching-test-wall-street-after-rough-week/",
+   "ts": "2026-12-14T10:54:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "MU",
+    "NVDA",
+    "SPY",
+    "VTI"
+   ],
+   "sum": "Wall Street entered the week after back-to-back weekly declines, with the Dow down 3.5% and the S&P 500 down 3.2% last week. Micron's results later this week are seen as a key test of the memory and AI hardware boom; analysts expect sharply higher earnings, and the stock is down about a third since its last report. Quarterly options expiration on Friday could amplify swings. Nvidia fell more than 8% last week on worries about financing for the AI build-out.",
+   "pts": [
+    "Dow -3.5%, S&P 500 -3.2% last week",
+    "Micron report a test for AI hardware demand",
+    "Triple witching Friday may add volatility"
+   ],
+   "why": "Micron's results will move chip stocks like NVDA, which carry heavy weight in VTI and growth funds."
+  },
+  {
+   "id": "anthropic-nasdaq100-astra",
+   "h": "Anthropic joins the Nasdaq-100 on Dec. 21 as rival OpenAI's GPT-6.3 Astra and a stalled data center weigh",
+   "s": "Stock Analysis",
+   "u": "https://stockanalysis.com/news/anthropic-falls-ahead-of-lockup-expiry/",
+   "ts": "2026-12-14T09:06:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "ANT",
+    "QQQ",
+    "MSFT",
+    "AMZN",
+    "GOOGL"
+   ],
+   "sum": "Anthropic is set to enter the Nasdaq-100 before the open on December 21, which will force index funds to buy the stock. Shares slipped in overnight trading this week as investors weighed the first lockup release plus further unlocks due January 5 and 19. OpenAI's new GPT-6.3 Astra model drew praise for matching top rivals at much lower cost per task. Separately, Nscale paused building a West Virginia data center for Anthropic while it seeks financing.",
+   "pts": [
+    "Nasdaq-100 inclusion before Dec. 21 open",
+    "More lockup releases on Jan. 5 and Jan. 19",
+    "Competition from OpenAI's cheaper Astra model"
+   ],
+   "why": "Index inclusion and lockups drive flows in QQQ and Amazon-linked AI names, and Amazon is a major Anthropic backer."
+  },
+  {
+   "id": "trump-eisenkot-iran-veto",
+   "h": "Trump says Israel's new PM shares Netanyahu's Iran views and vows to veto limits on US operations",
+   "s": "Turkiye Today",
+   "u": "https://www.turkiyetoday.com/region/trump-says-new-israeli-pm-eisenkots-views-on-iran-similar-to-netanyahus-3234477",
+   "ts": "2026-12-14T06:44:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "USO",
+    "XLE",
+    "GLD"
+   ],
+   "sum": "Speaking in Miami before the G20, Trump said new Israeli Prime Minister Gadi Eisenkot holds views on Iran similar to his predecessor's, and left any decision on Israeli strikes to Israel. He signaled the US could resume offensive operations and said he would veto a defense bill that restricts them. Trump also suggested Saudi Arabia could join the Abraham Accords, though Riyadh wants a path to a Palestinian state. The remarks came days after markets had read Eisenkot's rise as lowering the odds of new strikes.",
+   "pts": [
+    "Trump frames Eisenkot as aligned with Netanyahu on Iran",
+    "Threatens to veto curbs on US military action",
+    "Undercuts the view that Israel's leadership change cools tensions"
+   ],
+   "why": "Renewed escalation risk can lift oil and gold and hit stocks, a key swing factor for broad equity funds."
+  },
+  {
+   "id": "btc-mcap-843b-etf-outflows",
+   "h": "Bitcoin has lost about $843 billion in market value in a year after record ETF outflows in November",
+   "s": "Crypto Briefing",
+   "u": "https://cryptobriefing.com/bitcoin-market-cap-falls-843-billion-kalshi/",
+   "ts": "2026-12-14T01:36:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT",
+    "COIN",
+    "MSTR"
+   ],
+   "sum": "Bitcoin's market capitalization is down roughly $843 billion from a year ago, and the coin has dipped below a $1 trillion total value several times this month. US spot bitcoin ETFs saw record monthly net outflows in November of close to 80,000 BTC. The total crypto market slipped under $2 trillion for the first time in about two years. Bitcoin remains far below its October 2025 peak above $126,000.",
+   "pts": [
+    "Record ETF outflows of nearly 80,000 BTC in November",
+    "Bitcoin market value repeatedly below $1 trillion",
+    "Total crypto market under $2 trillion"
+   ],
+   "why": "Sustained ETF selling shows institutional demand for BTC is fading, which matters for any bitcoin holding."
+  },
+  {
+   "id": "g20-no-declaration-risk",
+   "h": "G20 at Doral risked its first summit without a joint declaration as China and Brazil resist US trade text",
+   "s": "South China Morning Post",
+   "u": "https://www.scmp.com/news/china/diplomacy/article/3377924/g20-risks-first-summit-without-joint-declaration-china-developing-nations-defy-us",
+   "ts": "2026-12-14T00:00:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VXUS",
+    "FXI"
+   ],
+   "sum": "Negotiators at the G20 summit hosted at Trump's Doral resort struggled to agree on a joint leaders' statement, which would be a first failure since the group began meeting in 2008. China, Brazil and other developing countries objected to US-drafted trade language that would loosen core WTO rules, and Brazil formally objected to the energy section. Without consensus the US would issue only a chair's statement. Bloomberg separately reported that hopes for big trade or AI deals at the summit were fading.",
+   "pts": [
+    "No joint statement would be a first since 2008",
+    "Dispute centers on WTO trade rules and energy wording",
+    "Raises questions about the US-China tariff truce"
+   ],
+   "why": "A fractured G20 signals more trade friction, a risk for global supply chains and international stock funds."
+  },
+  {
+   "id": "ecb-third-hike-preview",
+   "h": "ECB expected to end 2026 with a third rate hike on Thursday, lifting its key rate to 2.75%",
+   "s": "Malay Mail (AFP)",
+   "u": "https://www.malaymail.com/news/money/2026/12/14/ecb-set-to-close-tumultuous-year-with-third-rate-hike/247044",
+   "ts": "2026-12-13T23:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "VXUS",
+    "EUR"
+   ],
+   "sum": "The European Central Bank is widely expected to raise rates by a quarter point at its meeting this Thursday, which would take its benchmark to 2.75%, the highest since early 2025. Eurozone inflation cooled to 3.7% in November but is still far above the 2% target, largely because of the energy shock tied to the Iran war. The bank will also publish new growth and inflation projections. It will be one of Christine Lagarde's last press conferences before Pablo Hernandez de Cos takes over in February.",
+   "pts": [
+    "A 25bp hike would be the ECB's third this cycle",
+    "Euro-area inflation was 3.7% in November",
+    "New staff forecasts due alongside the decision"
+   ],
+   "why": "Higher European rates pressure European stocks in VXUS and bond funds while supporting the euro against the dollar."
   }
  ]
 }
