@@ -1,6 +1,126 @@
 {
-  "updated": "2026-12-17T17:40:21Z",
+  "updated": "2026-12-17T20:40:00Z",
   "items": [
+    {
+      "id": "nvda-surges-lutnick-hearing",
+      "h": "Nvidia soars about 12% as Lutnick's Senate testimony eases China worries",
+      "s": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "ts": "2026-12-17T20:05:00Z",
+      "imp": "h",
+      "cat": "Tech",
+      "rel": [
+        "NVDA",
+        "QQQ"
+      ],
+      "sum": "Nvidia shares climbed roughly 12% to around $138 on Thursday, their sharpest gain in a long while after hitting the lowest level since May 2025 earlier in the week. Investors took Commerce Secretary Lutnick's Senate testimony as lifting some pressure off the chipmaker, and reports that Anthropic may spend about $17 billion on Nvidia hardware added support. The stock remains far below its October record.",
+      "pts": [
+        "NVDA up about 12% near $138",
+        "Earlier this week it hit its lowest since May 2025",
+        "Anthropic chip-buying talks add support"
+      ],
+      "why": "Nvidia is a direct holding and a heavy weight in VTI, so a double-digit move shifts the portfolio noticeably."
+    },
+    {
+      "id": "us-futures-chips-dec17",
+      "h": "S&P 500 jumps about 3% and Nasdaq over 4% in a broad chip-led rally",
+      "s": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "ts": "2026-12-17T19:45:00Z",
+      "imp": "h",
+      "cat": "Markets",
+      "rel": [
+        "SPY",
+        "QQQ",
+        "VTI",
+        "NVDA"
+      ],
+      "sum": "US stocks extended their rebound through Thursday afternoon, with the S&P 500 up roughly 3.1% near 7,190 and the Nasdaq up about 4.2%. The Dow gained around 2.1%, putting it on course to turn positive for the year, and the Russell 2000 rose about 2.3%. All 11 S&P sectors were higher, led by technology, while the VIX volatility gauge fell nearly 15% to about 20.",
+      "pts": [
+        "S&P 500 about +3.1%, Nasdaq +4.2%, Dow +2.1%",
+        "Every S&P sector up; VIX near 20",
+        "10-year yield still rose to about 4.97%"
+      ],
+      "why": "A broad rally like this lifts VTI and growth-heavy holdings directly, though rising yields remain a headwind for bond funds."
+    },
+    {
+      "id": "gold-dips-dollar-dec16",
+      "h": "Gold jumps about 2.5% toward $3,730 and silver gains as the dollar eases",
+      "s": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "ts": "2026-12-17T19:45:00Z",
+      "imp": "l",
+      "cat": "Commodities",
+      "rel": [
+        "GLD",
+        "SLV"
+      ],
+      "sum": "Gold bounced back from a two-week low hit on Wednesday, with futures up about 2.5% to around $3,730 an ounce by Thursday afternoon. Silver, platinum and palladium also rose as the dollar slipped from a 21-month high. The rebound came even as Treasury yields climbed and traders kept pricing a likely January Fed hike.",
+      "pts": [
+        "Gold futures near $3,730, up about 2.5%",
+        "Silver up around 2%",
+        "Dollar backs off a 21-month high"
+      ],
+      "why": "Gold's rebound signals some hedging demand amid geopolitical risk, a useful read on overall market nerves."
+    },
+    {
+      "id": "oil-jumps-iran-blockade-dec16",
+      "h": "Oil climbs about 3% to near $81 as tanker attacks spread and US stockpiles fall",
+      "s": "Quartz",
+      "u": "https://qz.com/oil-prices-tanker-attacks-middle-east-supply-121726",
+      "ts": "2026-12-17T19:30:00Z",
+      "imp": "m",
+      "cat": "Commodities",
+      "rel": [
+        "USO",
+        "XOM"
+      ],
+      "sum": "Crude prices rose for a second straight day, with US oil trading around $80 to $81 and Brent above $88. Iran's Revolutionary Guards claimed several tankers were burning in the Strait of Hormuz, and drones hit tankers near Basra and off the UAE. Government data also showed US crude inventories unexpectedly fell by about 2.1 million barrels last week, adding to supply worries.",
+      "pts": [
+        "WTI near $81, Brent above $88",
+        "Attacks reported near Hormuz, Basra and Fujairah",
+        "US crude stocks fell 2.1 million barrels vs an expected rise"
+      ],
+      "why": "Higher oil feeds inflation fears that push yields up, which weighs on bond funds and supports Fed hike bets."
+    },
+    {
+      "id": "robinhood-bank-charter",
+      "h": "Robinhood jumps about 10% after seeking a national trust bank charter",
+      "s": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "ts": "2026-12-17T19:00:00Z",
+      "imp": "m",
+      "cat": "Business",
+      "rel": [
+        "HOOD"
+      ],
+      "sum": "Robinhood shares rose roughly 10% after it became public that the brokerage applied to the OCC for a national trust bank charter. The filing, dated December 8, came to light on Wednesday. A charter would let the company offer more banking-style and custody services directly.",
+      "pts": [
+        "HOOD up about 10%",
+        "Applied to the OCC for a trust bank charter",
+        "Could expand custody and crypto services"
+      ],
+      "why": "Shows fintech and crypto platforms pushing deeper into regulated banking, relevant for crypto-adjacent sentiment."
+    },
+    {
+      "id": "lutnick-senate-hearing-thu",
+      "h": "Lutnick says Nvidia chip smuggling to China is certain, deflects blame in Senate grilling",
+      "s": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "ts": "2026-12-17T18:30:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "NVDA"
+      ],
+      "sum": "Commerce Secretary Howard Lutnick faced more than three hours of questions from the Senate Banking Committee about Nvidia chips reaching China. He conceded that smuggling is happening but pointed senators toward Treasury and the US Trade Representative, which several lawmakers called deflection. He also said he expects a former Megaspeed executive to be charged soon, while the attorney general said he knew of no imminent charges. The White House continued to back him.",
+      "pts": [
+        "Lutnick grilled for over three hours",
+        "Says some chip smuggling to China is certain",
+        "Expects charges against ex-Megaspeed executive"
+      ],
+      "why": "Export-control politics directly shapes Nvidia's China sales and sentiment toward AI chip stocks."
+    },
     {
       "id": "treasury-10y-488-dec16",
       "h": "10-year Treasury yield rises toward 4.97% as strong claims data feed hike bets",
@@ -45,51 +165,6 @@
       "why": "Gains across Europe lift international stock funds like VXUS."
     },
     {
-      "id": "us-futures-chips-dec17",
-      "h": "S&P 500 surges about 2.7% and Nasdaq 3.6% as Nvidia leads a powerful chip rebound",
-      "s": "Yahoo Finance",
-      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-      "ts": "2026-12-17T16:55:00Z",
-      "imp": "h",
-      "cat": "Markets",
-      "rel": [
-        "SPY",
-        "QQQ",
-        "VTI",
-        "NVDA",
-        "AMD",
-        "ARM"
-      ],
-      "sum": "US stocks extended Wednesday's rebound into a broad rally on Thursday, with the S&P 500 up roughly 2.7% near 7,160 and the Nasdaq Composite up about 3.6% by midday. The Dow gained close to 1.9%, putting it on track to turn positive for 2026, while the VIX fell more than 12%. Nvidia jumped around 9-10%, with Arm, AMD, Credo and Astera Labs also posting big gains as investors watched Commerce Secretary Lutnick's Senate testimony on chip exports.",
-      "pts": [
-        "S&P 500 ~+2.7%, Nasdaq ~+3.6%, Dow ~+1.9% midday",
-        "Nvidia up about 10%; chip names lead",
-        "VIX down over 12%; Micron reports after the close"
-      ],
-      "why": "A broad, tech-led rally lifts VTI and NVDA sharply and partly reverses this month's AI-driven selloff."
-    },
-    {
-      "id": "oil-jumps-iran-blockade-dec16",
-      "h": "US crude jumps nearly 4% to about $81 as Gulf tanker attacks continue",
-      "s": "Yahoo Finance",
-      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-      "ts": "2026-12-17T16:55:00Z",
-      "imp": "m",
-      "cat": "Commodities",
-      "rel": [
-        "CL",
-        "XLE",
-        "XOM"
-      ],
-      "sum": "Oil prices extended their rebound on Thursday, with US crude up nearly 4% to around $81 a barrel by midday. The gain follows a surprise drop in US inventories and a fresh wave of attacks on tankers near Hormuz, Iraq and Saudi Arabia. Prices had touched four-month lows earlier in the week on surplus worries.",
-      "pts": [
-        "WTI up ~3.8% near $81",
-        "Tanker attacks and a US stock draw drive gains",
-        "Bounce from four-month lows"
-      ],
-      "why": "Higher energy prices could keep inflation sticky, supporting the case for more central bank hikes."
-    },
-    {
       "id": "amazon-nyc-delivery-bill",
       "h": "NYC council votes on delivery bill; Jassy says Amazon would likely move operations out",
       "s": "GeekWire",
@@ -107,6 +182,25 @@
         "Chicago weighing a similar law"
       ],
       "why": "Regulation of Amazon's delivery model could raise its costs in big cities."
+    },
+    {
+      "id": "jassy-aws-1-trillion",
+      "h": "Jassy says AWS could top $1 trillion in yearly revenue within 10 to 20 years",
+      "s": "TipRanks / The Fly",
+      "u": "https://www.tipranks.com/news/the-fly/midday-fly-by-nvidia-micron-advances-help-boost-markets-thefly-news",
+      "ts": "2026-12-17T16:30:00Z",
+      "imp": "m",
+      "cat": "Tech",
+      "rel": [
+        "AMZN"
+      ],
+      "sum": "Amazon shares rose after CEO Andy Jassy said its cloud unit AWS could eventually generate more than $1 trillion in annual revenue, on a 10 to 20 year horizon. The comment comes as Amazon faces a fight with New York City over delivery rules and deepens AI hardware deals with suppliers like STMicro. It signals management's confidence that AI demand will keep cloud growth strong for years.",
+      "pts": [
+        "Jassy sees AWS potentially above $1 trillion a year",
+        "Timeline of 10 to 20 years",
+        "Amazon shares rose on the remarks"
+      ],
+      "why": "AWS drives most of Amazon's profit, so a bold long-term target matters directly for an AMZN holder."
     },
     {
       "id": "btc-below-44k-dec16",
@@ -149,6 +243,26 @@
         "Micron reports earnings after the bell"
       ],
       "why": "More US AI memory capacity supports the chip supply chain that NVDA depends on."
+    },
+    {
+      "id": "galaxy-iren-data-centers",
+      "h": "Galaxy Digital and Iren rise on data center power and capacity milestones",
+      "s": "TipRanks / The Fly",
+      "u": "https://www.tipranks.com/news/the-fly/midday-fly-by-nvidia-micron-advances-help-boost-markets-thefly-news",
+      "ts": "2026-12-17T16:00:00Z",
+      "imp": "l",
+      "cat": "Crypto",
+      "rel": [
+        "GLXY",
+        "IREN"
+      ],
+      "sum": "Galaxy Digital gained after Texas grid operator ERCOT confirmed a favorable power classification for its Helios data center campus. Iren rose after its first managed-services capacity came online at its Mackenzie site. Both former bitcoin miners are pivoting toward AI computing.",
+      "pts": [
+        "ERCOT classification boosts Galaxy's Helios",
+        "Iren brings new capacity online",
+        "Miners keep shifting to AI hosting"
+      ],
+      "why": "Bitcoin miners' pivot to AI ties crypto-linked stocks more closely to the AI trade."
     },
     {
       "id": "cleanspark-sells-btc-ercot",
@@ -252,6 +366,26 @@
       "why": "Any credible threat to crypto signatures would be a major long-term risk for BTC."
     },
     {
+      "id": "spacex-400b-debt-evercore",
+      "h": "Evercore estimates SpaceX could carry a $400 billion debt load",
+      "s": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "ts": "2026-12-17T15:15:00Z",
+      "imp": "m",
+      "cat": "Business",
+      "rel": [
+        "SPCX",
+        "AVGO"
+      ],
+      "sum": "A new analysis from Evercore ISI projects that SpaceX could face debt of around $400 billion as it funds its expansion. The firm estimates annual free cash flow burn of about $160 billion in 2027 and 2028. The report lands as SpaceX is linked to a custom AI chip effort with Broadcom.",
+      "pts": [
+        "Projected debt near $400 billion",
+        "About $160 billion yearly cash burn seen in 2027-28",
+        "Raises questions on AI build-out financing"
+      ],
+      "why": "Huge debt-funded AI spending is a key risk to the AI trade that powers NVDA and large-cap indexes."
+    },
+    {
       "id": "spacex-broadcom-ai-chip",
       "h": "Broadcom jumps about 6% on SpaceX chip report despite Musk's denial",
       "s": "Investing.com",
@@ -293,6 +427,44 @@
       "why": "Security failures remain a key risk factor for crypto holdings like BTC."
     },
     {
+      "id": "meta-ai-token-budgets",
+      "h": "Meta to give employees monthly AI token budgets to control costs",
+      "s": "TipRanks / The Fly",
+      "u": "https://www.tipranks.com/news/the-fly/midday-fly-by-nvidia-micron-advances-help-boost-markets-thefly-news",
+      "ts": "2026-12-17T15:00:00Z",
+      "imp": "l",
+      "cat": "Tech",
+      "rel": [
+        "META"
+      ],
+      "sum": "Meta plans to cap how much AI computing its full-time staff can use each month starting in January, according to The Information. The move aims to rein in fast-rising internal AI costs. It is a small sign that even the biggest AI spenders are watching expenses.",
+      "pts": [
+        "Monthly AI token caps for staff from January",
+        "Aimed at curbing internal AI costs",
+        "Reported by The Information"
+      ],
+      "why": "Signs of cost discipline at big AI spenders are worth watching for future chip demand."
+    },
+    {
+      "id": "shopify-slides-valuation",
+      "h": "Shopify drops nearly 7% on profit-taking after a strong monthly run",
+      "s": "Finexus",
+      "u": "https://api.finexus.net/api/news/earnings/139132/html",
+      "ts": "2026-12-17T14:36:00Z",
+      "imp": "l",
+      "cat": "Tech",
+      "rel": [
+        "SHOP"
+      ],
+      "sum": "Shopify shares slid almost 7% early Thursday even as the broad market rallied. Traders locked in gains after a roughly 14% climb over the past month, helped by a bullish JPMorgan call and an integration with Meta's AI shopping agent. Some analysts now view the stock as fully valued at a steep earnings multiple.",
+      "pts": [
+        "SHOP down about 7% to near $157",
+        "Follows a roughly 14% monthly rally",
+        "Valuation concerns resurface"
+      ],
+      "why": "Shows investors still selling richly valued software names even on strong market days."
+    },
+    {
       "id": "cintas-raises-fy27",
       "h": "Cintas beats estimates and raises its full-year outlook",
       "s": "Investing.com via Yahoo Finance",
@@ -312,24 +484,23 @@
       "why": "Steady services demand is a sign of resilience in the broader US economy."
     },
     {
-      "id": "gold-dips-dollar-dec16",
-      "h": "Gold climbs toward $3,700 as the dollar weakens after strong jobless claims data",
-      "s": "Kitco",
-      "u": "https://www.kitco.com/news/article/2026-12-17/gold-price-nears-3700oz-after-us-weekly-jobless-claims-fall-181k",
+      "id": "schwab-thinkorswim-outage",
+      "h": "Schwab's thinkorswim trading platform outage stretches into a second day",
+      "s": "EverHint",
+      "u": "https://www.everhint.com/stock-market-news-december-17-2026-morning-update-last-9-hours-pacific-time/",
       "ts": "2026-12-17T14:00:00Z",
-      "imp": "l",
-      "cat": "Commodities",
+      "imp": "m",
+      "cat": "Business",
       "rel": [
-        "GLD",
-        "GC"
+        "SCHW"
       ],
-      "sum": "Gold rose close to 2% on Thursday to about $3,700 an ounce as the dollar eased and bargain hunters returned. The metal briefly pulled back after a weak Philadelphia Fed survey and lower jobless claims, then held firm. Hawkish expectations for further Fed hikes continue to limit how far gold can climb.",
+      "sum": "Charles Schwab's thinkorswim platform remained disrupted for a second day, frustrating active traders. Estimates put lost fees at several million dollars a day. Long outages can push customers toward rival brokers.",
       "pts": [
-        "Gold near $3,700, up about 1.8%",
-        "Dollar retreats as risk appetite improves",
-        "Fed hike bets cap upside"
+        "Outage enters day two",
+        "Millions in daily fees at risk",
+        "Reputational risk for Schwab"
       ],
-      "why": "Gold's rebound offers some diversification but the hawkish Fed keeps pressure on non-yielding assets."
+      "why": "A reminder that brokerage operational risk can hit both a company's shares and its customers' access."
     },
     {
       "id": "philly-fed-dec-2-3",
@@ -393,6 +564,26 @@
       "why": "Tighter euro-area policy affects European stocks and bonds held in VXUS and international bond funds."
     },
     {
+      "id": "goldman-ai-spend-stocks-risk",
+      "h": "Goldman warns slower AI spending would hurt stocks more than the economy",
+      "s": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "ts": "2026-12-17T12:51:00Z",
+      "imp": "l",
+      "cat": "Markets",
+      "rel": [
+        "SPY",
+        "NVDA"
+      ],
+      "sum": "A Goldman Sachs strategist argued that a slowdown in AI capital spending would likely hit stock prices harder than overall economic growth. The concern reflects how much of recent market gains came from a small group of AI-linked companies. It echoes similar warnings from Treasury Secretary Bessent this week.",
+      "pts": [
+        "AI capex slowdown seen as bigger risk for stocks",
+        "Market gains concentrated in AI names",
+        "Echoes Bessent's warning"
+      ],
+      "why": "Concentration in AI names means index funds like VTI carry more exposure to this risk than many realize."
+    },
+    {
       "id": "central-bank-super-week",
       "h": "Bank of England surprises with a 5-4 vote to hold rates at 4%; pound slides",
       "s": "FXStreet",
@@ -414,25 +605,63 @@
       "why": "A softer-than-expected BoE helps UK equities and gilts in international funds like VXUS but weakens the pound."
     },
     {
-      "id": "lutnick-senate-hearing-thu",
-      "h": "Lutnick faces bipartisan Senate grilling over Nvidia chip exports to China",
-      "s": "Yahoo Finance",
-      "u": "https://finance.yahoo.com/technology/live/lutnick-hearing-live-updates-commerce-secretary-to-face-bipartisan-grilling-over-nvidia-chip-scandal-120000792.html",
-      "ts": "2026-12-17T12:04:00Z",
-      "imp": "m",
-      "cat": "World",
+      "id": "micron-wells-downgrade",
+      "h": "Wells Fargo downgrades Micron to Equal Weight ahead of results",
+      "s": "TipRanks / The Fly",
+      "u": "https://www.tipranks.com/news/the-fly/midday-fly-by-nvidia-micron-advances-help-boost-markets-thefly-news",
+      "ts": "2026-12-17T12:30:00Z",
+      "imp": "l",
+      "cat": "Tech",
       "rel": [
-        "NVDA",
-        "AMD",
-        "SOXX"
+        "MU"
       ],
-      "sum": "Commerce Secretary Howard Lutnick appears before the Senate Banking Committee on Thursday to answer questions on Nvidia AI chip sales to China and to Singapore-based Megaspeed. Lawmakers from both parties have pushed to revoke or suspend Nvidia's licenses for China and Southeast Asia, and the committee had authorized a subpoena if he did not appear. Lutnick says his department has sharply stepped up export-control penalties.",
+      "sum": "Wells Fargo cut its rating on Micron to Equal Weight and sharply lowered its price target just before the chipmaker's quarterly report. The stock still rose about 5% on Thursday after announcing a $25 billion New York packaging site. Micron has more than doubled this year on surging memory prices.",
       "pts": [
-        "Senate Banking hearing on Nvidia exports",
-        "Lawmakers seek to pull Nvidia China licenses",
-        "Subpoena was authorized in advance"
+        "Wells Fargo moves MU to Equal Weight",
+        "Stock still up about 5% on the day",
+        "Results due after the close"
       ],
-      "why": "The hearing could swing NVDA and chip stocks depending on whether export rules tighten or loosen."
+      "why": "Micron's report is a key read on AI memory demand that also affects Nvidia and the broader chip sector."
+    },
+    {
+      "id": "general-mills-carmax-results",
+      "h": "General Mills reaffirms outlook and CarMax beats estimates",
+      "s": "TipRanks / The Fly",
+      "u": "https://www.tipranks.com/news/the-fly/midday-fly-by-nvidia-micron-advances-help-boost-markets-thefly-news",
+      "ts": "2026-12-17T12:00:00Z",
+      "imp": "l",
+      "cat": "Business",
+      "rel": [
+        "GIS",
+        "KMX"
+      ],
+      "sum": "General Mills posted mixed quarterly results but kept its fiscal 2027 targets. CarMax reported third-quarter earnings and revenue above forecasts. FactSet also called its quarter a strong start to the fiscal year.",
+      "pts": [
+        "General Mills keeps FY27 targets",
+        "CarMax tops Q3 estimates",
+        "FactSet reports a solid quarter"
+      ],
+      "why": "Steady consumer-company results help gauge whether spending holds up as rates rise."
+    },
+    {
+      "id": "ups-boeing-777-freighters",
+      "h": "UPS orders 20 Boeing 777 freighters",
+      "s": "EverHint",
+      "u": "https://www.everhint.com/stock-market-news-december-17-2026-morning-update-last-9-hours-pacific-time/",
+      "ts": "2026-12-17T12:00:00Z",
+      "imp": "l",
+      "cat": "Business",
+      "rel": [
+        "UPS",
+        "BA"
+      ],
+      "sum": "UPS placed an order for 20 Boeing 777 cargo jets to update its air fleet. The deal adds to Boeing's freighter backlog. It suggests UPS expects steady demand for air shipping.",
+      "pts": [
+        "20 Boeing 777 freighters ordered",
+        "Boosts Boeing's backlog",
+        "Signals confidence in air cargo"
+      ],
+      "why": "Big aircraft orders support Boeing, an industrial weight in broad US funds."
     },
     {
       "id": "accenture-q1-beat-dec17",
@@ -454,6 +683,25 @@
       "why": "A read on whether corporate IT and AI consulting spending is holding up."
     },
     {
+      "id": "google-gemini-personal-agent",
+      "h": "Google launches a Gemini personal agent",
+      "s": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "ts": "2026-12-17T11:00:00Z",
+      "imp": "l",
+      "cat": "Tech",
+      "rel": [
+        "GOOGL"
+      ],
+      "sum": "Google rolled out a personal AI agent built on Gemini that can carry out tasks on behalf of users. The launch adds to a busy month of AI agent releases from big tech firms. It comes a day after Google agreed to pay $1 billion to settle FTC children's privacy charges.",
+      "pts": [
+        "New Gemini-based personal agent",
+        "Part of a wave of agent launches",
+        "Follows $1 billion FTC settlement"
+      ],
+      "why": "Agent launches show how big tech plans to monetize AI spending, which underpins demand for Nvidia chips."
+    },
+    {
       "id": "nike-earnings-thu",
       "h": "Nike reports after the bell, testing whether its reset outlook has found a floor",
       "s": "Finviz",
@@ -471,6 +719,25 @@
         "Focus on whether revenue is bottoming"
       ],
       "why": "Nike is a bellwether for consumer spending and China demand, both relevant to broad stock funds."
+    },
+    {
+      "id": "trainline-uk-fare-cap",
+      "h": "Trainline falls about 15% after the UK caps long-distance rail fares",
+      "s": "EverHint",
+      "u": "https://www.everhint.com/stock-market-news-december-17-2026-morning-update-last-9-hours-pacific-time/",
+      "ts": "2026-12-17T10:30:00Z",
+      "imp": "l",
+      "cat": "World",
+      "rel": [
+        "TRN.L"
+      ],
+      "sum": "Shares of UK ticketing firm Trainline dropped about 15% after the government announced a cap on long-distance rail ticket prices. Investors worry lower fares will cut the company's commissions. The move is part of a wider UK push on living costs.",
+      "pts": [
+        "Trainline down about 15%",
+        "UK caps long-distance fares",
+        "Commission revenue at risk"
+      ],
+      "why": "Policy shocks to UK stocks matter for international funds like VXUS."
     },
     {
       "id": "cgi-aubay-takeover",
@@ -509,6 +776,23 @@
         "Exxon took over as operator earlier this year"
       ],
       "why": "New LNG supply matters for global energy prices and for energy names in broad index funds."
+    },
+    {
+      "id": "eu-fines-tiktok-record",
+      "h": "EU fines TikTok a record €1.91 billion over addictive design",
+      "s": "EverHint",
+      "u": "https://www.everhint.com/stock-market-news-december-17-2026-morning-update-last-9-hours-pacific-time/",
+      "ts": "2026-12-17T10:00:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [],
+      "sum": "European regulators fined TikTok about €1.91 billion, around $2 billion, saying its app design encourages addictive use. It is the largest penalty of its kind against the platform. The case signals tougher EU enforcement against big tech platforms.",
+      "pts": [
+        "Record fine of about €1.91 billion",
+        "Focus on addictive app design",
+        "Signals stricter EU tech enforcement"
+      ],
+      "why": "Tougher EU enforcement is a growing cost risk for US tech giants held in broad stock funds."
     },
     {
       "id": "google-ftc-kids-privacy-1b",
@@ -1308,246 +1592,6 @@
         "Gas-station sales fell about 5%"
       ],
       "why": "Underlying consumer strength supports earnings for retailers like Amazon but also keeps pressure on the Fed to keep hiking, which weighs on bond funds."
-    },
-    {
-      "id": "nvidia-ny-ag-probe",
-      "h": "WSJ: New York attorney general probing Nvidia over Huang and Megaspeed dealings",
-      "s": "Newsquawk",
-      "u": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news---16th-december-2026",
-      "ts": "2026-12-16T13:30:00Z",
-      "imp": "m",
-      "cat": "Tech",
-      "rel": [
-        "NVDA"
-      ],
-      "sum": "The New York attorney general has opened an investigation into Nvidia tied to CEO Jensen Huang’s personal affairs and the company’s dealings with Megaspeed, according to the Wall Street Journal. The probe adds to federal scrutiny that has already led Nvidia to pause some China shipments. Separately, Nvidia was reported to have finalized a roughly $15.7 billion supplier-financed equipment arrangement with Oracle. Nvidia shares still rose with the chip rally.",
-      "pts": [
-        "NY AG investigation reported by WSJ",
-        "Adds to federal scrutiny over Megaspeed",
-        "~$15.7B equipment deal with Oracle reported"
-      ],
-      "why": "Mounting legal and regulatory risk is a key overhang on NVDA, which is about half its peak value."
-    },
-    {
-      "id": "micron-apple-8-5b",
-      "h": "Apple signs $8.5 billion deal to buy US-made memory chips from Micron",
-      "s": "Tom's Hardware",
-      "u": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
-      "ts": "2026-12-16T13:00:00Z",
-      "imp": "m",
-      "cat": "Business",
-      "rel": [
-        "MU",
-        "AAPL"
-      ],
-      "sum": "Apple and Micron announced an $8.5 billion agreement under which Apple will buy advanced memory made in Micron's US plants, with supply starting in 2028 and running past 2030. The deal centers on low-power LPDDR5X memory. It expands an existing partnership and supports the push to bring chip production onshore. Micron shares rose about 8% to near $802 on Wednesday, a day before its quarterly results.",
-      "pts": [
-        "$8.5B long-term supply pact",
-        "US-made LPDDR5X from 2028",
-        "Micron +7.9%; earnings due Thursday"
-      ],
-      "why": "Long-term demand commitments support the memory and semiconductor names inside broad US stock funds."
-    },
-    {
-      "id": "oracle-refund-13b",
-      "h": "FT: Oracle to refund about $13 billion after dropping deals hit by new chip export rules",
-      "s": "Newsquawk",
-      "u": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news---16th-december-2026",
-      "ts": "2026-12-16T13:00:00Z",
-      "imp": "m",
-      "cat": "Tech",
-      "rel": [
-        "ORCL",
-        "NVDA"
-      ],
-      "sum": "Oracle plans to return roughly $13.3 billion to customers after abandoning contracts that ran into new US export rules for AI chips, the Financial Times reported. The company also lined up a delayed-draw term loan of up to about $15.7 billion. The news follows a near 10% post-earnings jump on Tuesday, and KeyBanc nearly doubled its price target to $300.",
-      "pts": [
-        "~$13.3B in customer refunds reported",
-        "Up to ~$15.7B term loan secured",
-        "KeyBanc target raised to $300 from $165"
-      ],
-      "why": "Export rules are now reshaping AI cloud contracts, a risk that also touches NVDA’s customer base."
-    },
-    {
-      "id": "jabil-q1-beat",
-      "h": "Jabil soars about 17% on a big beat and raised outlook fueled by AI demand",
-      "s": "Newsquawk",
-      "u": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news---16th-december-2026",
-      "ts": "2026-12-16T13:00:00Z",
-      "imp": "m",
-      "cat": "Business",
-      "rel": [
-        "JBL"
-      ],
-      "sum": "Contract manufacturer Jabil jumped before the open after fiscal first-quarter results far ahead of forecasts. Adjusted earnings were $4.96 a share against about $4.05 expected, and revenue reached roughly $12.5 billion versus $11 billion expected. It also raised its full-year targets to about $22.25 a share and $50.4 billion in revenue, with AI-related sales up roughly 92%.",
-      "pts": [
-        "Q1 adj. EPS $4.96 vs ~$4.05 est.",
-        "Revenue ~$12.5B vs ~$11.0B est.",
-        "AI-related revenue up ~92%"
-      ],
-      "why": "Strong AI hardware demand at suppliers supports the earnings case for NVDA and the AI build-out in VTI."
-    },
-    {
-      "id": "stmicro-aws-laser-deal",
-      "h": "STMicro jumps on second multibillion-dollar AWS laser deal; Amazon gets warrants",
-      "s": "StockAnalysis",
-      "u": "https://stockanalysis.com/news/stmicro-amazon-laser-chip-deal-warrants/",
-      "ts": "2026-12-16T12:36:00Z",
-      "imp": "m",
-      "cat": "Tech",
-      "rel": [
-        "STM",
-        "AMZN"
-      ],
-      "sum": "STMicroelectronics signed a second multiyear, multibillion-dollar agreement to supply Amazon Web Services with lasers for optical links in AI data centers. As part of the deal, Amazon received warrants to buy up to 13.6 million ST shares, about 1.5% of the company, over seven years. ST shares rose roughly 6-8% before the US open. ST also announced plans to expand laser capacity in France.",
-      "pts": [
-        "Second AWS laser supply deal this year",
-        "Amazon warrants for ~1.5% of ST",
-        "ST up ~7% premarket"
-      ],
-      "why": "Shows Amazon locking in AI data-center supply and taking equity upside in suppliers, relevant to AMZN and VXUS."
-    },
-    {
-      "id": "databricks-4b-raise",
-      "h": "WSJ: Databricks raising $4 billion at a $236 billion valuation",
-      "s": "Newsquawk",
-      "u": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news---16th-december-2026",
-      "ts": "2026-12-16T12:30:00Z",
-      "imp": "m",
-      "cat": "Tech",
-      "rel": [
-        "MSFT",
-        "AMZN"
-      ],
-      "sum": "Data and AI software company Databricks is raising about $4 billion at a valuation of roughly $236 billion, up around 24% since August, the Wall Street Journal reported. Its annual revenue run rate is said to exceed $8 billion. Other private fintech and AI names are also drawing high valuations, with Ramp reported at $78 billion and Fireworks near $32 billion.",
-      "pts": [
-        "~$4B raise at ~$236B valuation",
-        "Run-rate revenue above $8B",
-        "Ramp ~$78B; Fireworks near $32B"
-      ],
-      "why": "Private AI valuations keep climbing even as public tech stocks slide, a gap that could affect future IPO supply."
-    },
-    {
-      "id": "tsmc-texas-22-6b",
-      "h": "TSMC picks Texas site for a $22.6 billion chip campus",
-      "s": "TradingKey",
-      "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262351172-stock-ai-chip-nvda-intc-tsm-skhy-sndk-tradingkey",
-      "ts": "2026-12-16T12:00:00Z",
-      "imp": "m",
-      "cat": "Tech",
-      "rel": [
-        "TSM",
-        "NVDA",
-        "AMD"
-      ],
-      "sum": "Taiwan Semiconductor Manufacturing chose Brazos County, Texas, for a new campus worth about $22.6 billion, supported by more than $261 million in state incentives. The first phase is expected to create around 2,100 jobs. Separately, banks including Bank of America and JPMorgan were reported to be helping finance a US chip factory, part of a wider push to make advanced chips in America.",
-      "pts": [
-        "~$22.6B Texas campus in Brazos County",
-        "$261M+ in state subsidies",
-        "~2,100 jobs in phase one"
-      ],
-      "why": "More US chip capacity lowers supply-chain risk for NVDA and AMZN’s AI data centers."
-    },
-    {
-      "id": "lilly-orforglipron-ec",
-      "h": "EU clears Lilly’s once-daily weight-loss pill orforglipron",
-      "s": "Newsquawk",
-      "u": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news---16th-december-2026",
-      "ts": "2026-12-16T12:00:00Z",
-      "imp": "m",
-      "cat": "Business",
-      "rel": [
-        "LLY",
-        "PRHCX"
-      ],
-      "sum": "The European Commission approved Eli Lilly’s orforglipron, sold as Foundayo, for weight management and type 2 diabetes. It is the first once-daily GLP-1 pill that is not a peptide, which may make it easier to produce at scale than injectable drugs. Merck and Pfizer also reported regulatory or trial progress on the same day.",
-      "pts": [
-        "EC approval for Foundayo (orforglipron)",
-        "First non-peptide daily GLP-1 pill",
-        "For obesity and type 2 diabetes"
-      ],
-      "why": "Lilly is a top holding in health-care funds like PRHCX, and an oral GLP-1 widens its obesity market."
-    },
-    {
-      "id": "xenon-azetukalner-ph3",
-      "h": "Xenon's azetukalner meets goal in a Phase 3 depression trial, but dropouts are high",
-      "s": "Stock Titan",
-      "u": "https://www.stocktitan.net/news/2026-12-16/",
-      "ts": "2026-12-16T12:00:00Z",
-      "imp": "m",
-      "cat": "Business",
-      "rel": [
-        "PRHCX",
-        "XBI"
-      ],
-      "sum": "Xenon Pharmaceuticals said its drug azetukalner reduced depression scores significantly more than placebo after six weeks in a 357-patient Phase 3 study. The gap on the standard depression scale was about 3.9 points. However, about 20% of patients on the drug stopped treatment compared with under 2% on placebo, which could raise tolerability questions. The company will discuss next steps with regulators.",
-      "pts": [
-        "Met primary goal at week six",
-        "About 3.9-point improvement vs placebo",
-        "Discontinuations near 20% vs 1.7% on placebo"
-      ],
-      "why": "Mid-cap biotech trial readouts like this drive returns in health care funds such as PRHCX."
-    },
-    {
-      "id": "huang-more-affairs-testimony",
-      "h": "Nvidia's Huang reportedly disclosed more foreign affairs to House intelligence panel",
-      "s": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting",
-      "ts": "2026-12-16T10:50:00Z",
-      "imp": "m",
-      "cat": "Tech",
-      "rel": [
-        "NVDA"
-      ],
-      "sum": "Reports say Nvidia CEO Jensen Huang told a closed-door House Intelligence Committee hearing that he had relationships with additional foreign women beyond those previously known. Nvidia said his testimony was accurate and that there were no such relationships after 2023. The disclosures add to security concerns around the company as it faces scrutiny over China. Nvidia shares closed Tuesday near $119, roughly half their October record.",
-      "pts": [
-        "Closed-door testimony to House Intelligence Committee",
-        "Nvidia says testimony was accurate",
-        "Stock about 50% below its Oct. 6 peak"
-      ],
-      "why": "Leadership and governance risk at Nvidia directly affects a top holding and a heavyweight in VTI."
-    },
-    {
-      "id": "uk-cpi-boe-preview-dec16",
-      "h": "UK inflation unexpectedly holds at 3.6%, but BoE still seen hiking Thursday",
-      "s": "Reuters via WTVB",
-      "u": "https://wtvbam.com/2026/12/16/uk-inflation-unexpectedly-holds-at-3-6-in-november/",
-      "ts": "2026-12-16T07:00:00Z",
-      "imp": "m",
-      "cat": "Economy",
-      "rel": [
-        "EWU",
-        "GBPUSD",
-        "VXUS"
-      ],
-      "sum": "UK consumer price inflation stayed at 3.6% in November, below the 3.7% economists expected, helped by cheaper petrol. Services inflation eased to 3.7% and core inflation held at 2.8%, both softer than forecast. The Bank of England is still widely expected to raise rates for a second straight month on Thursday, as energy tariffs are set to jump more than 25% in January. Sterling slipped slightly after the release.",
-      "pts": [
-        "CPI 3.6% vs 3.7% expected",
-        "Core 2.8%, services 3.7%",
-        "BoE hike still expected Thursday"
-      ],
-      "why": "UK rate moves affect European stocks and bonds held in international funds like VXUS."
-    },
-    {
-      "id": "amazon-now-300-cities",
-      "h": "Amazon's 30-minute delivery service expands to over 300 US communities",
-      "s": "GeekWire",
-      "u": "https://www.geekwire.com/2026/amazons-30-minute-delivery-service-reaches-300-u-s-communities-in-race-against-walmart-and-doordash/",
-      "ts": "2026-12-15T13:00:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "AMZN",
-        "WMT",
-        "DASH"
-      ],
-      "sum": "Amazon said its ultra-fast Amazon Now service now reaches more than 300 cities and towns in 18 states, up from a few dozen earlier this year. The push puts it in direct competition with Walmart's 30-minute delivery and DoorDash, which is buying Instacart. Groceries and everyday essentials have been among Amazon's fastest-growing categories.",
-      "pts": [
-        "300+ communities in 18 states",
-        "Competes with Walmart and DoorDash",
-        "Prime members get free delivery on $25+ orders through year-end"
-      ],
-      "why": "Faster delivery could boost Amazon's grocery share, a key growth driver for AMZN."
     },
     {
       "id": "nvidia-china-shipments-halt",
