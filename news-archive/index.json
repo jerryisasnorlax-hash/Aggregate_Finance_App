@@ -29,6 +29,16 @@
  },
  "reports": [
   {
+   "id": "2026-12-17",
+   "type": "daily",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "title": "Thursday, Dec 17, 2026",
+   "headline": "Nvidia soars 12% as chip rally lifts S&P 500 3.2%; Dow turns positive for 2026",
+   "path": "news-archive/2026/12/2026-12-17.md",
+   "bytes": 4766
+  },
+  {
    "id": "2026-12-16",
    "type": "daily",
    "start": "2026-12-16",
@@ -121,16 +131,16 @@
  ],
  "log": [],
  "storage": {
-  "bytes": 41431,
+  "bytes": 46197,
   "budgetBytes": 5242880,
-  "ratio": 0.0079,
+  "ratio": 0.00881,
   "tier": "Relaxed",
   "byType": {
    "daily": {
-    "count": 9,
-    "bytes": 41431
+    "count": 10,
+    "bytes": 46197
    }
   },
-  "measured": "2026-12-16T22:00:01Z"
+  "measured": "2026-12-17T21:59:02Z"
  }
 }
