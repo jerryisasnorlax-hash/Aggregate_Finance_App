@@ -1,6 +1,280 @@
 {
-  "updated": "2026-12-17T05:50:00Z",
+  "updated": "2026-12-17T13:44:15Z",
   "items": [
+    {
+      "id": "us-futures-chips-dec17",
+      "h": "Nasdaq futures jump about 2% as chip rally extends ahead of Micron results",
+      "s": "Reuters",
+      "u": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
+      "ts": "2026-12-17T12:39:00Z",
+      "imp": "h",
+      "cat": "Markets",
+      "rel": [
+        "QQQ",
+        "VTI",
+        "NVDA",
+        "MU",
+        "AMD"
+      ],
+      "sum": "US stock futures pushed higher before Thursday's open, extending Wednesday's chip-led rebound. Nasdaq 100 futures were up roughly 2% and S&P 500 futures about 1.3%, while the VIX eased toward 22. Traders are also weighing ECB and Bank of England decisions, weekly jobless claims and the Philadelphia Fed survey, with Micron and Nike reporting after the close.",
+      "pts": [
+        "Nasdaq 100 futures near 27,000, up about 2%",
+        "Jobless claims seen near 194K; Philly Fed index expected around 12",
+        "Micron and Nike report after the bell"
+      ],
+      "why": "A second straight tech-led gain would help VTI and NVDA recover recent losses, but a hot data print could revive Fed-hike worries."
+    },
+    {
+      "id": "gold-dips-dollar-dec16",
+      "h": "Gold rebounds about 1.8% to near $3,700 as the dollar eases",
+      "s": "Finviz",
+      "u": "https://finviz.com/?a=624090384",
+      "ts": "2026-12-17T12:38:00Z",
+      "imp": "l",
+      "cat": "Commodities",
+      "rel": [
+        "GLD",
+        "SLV"
+      ],
+      "sum": "Gold futures climbed about 1.8% to roughly $3,703 an ounce on Thursday morning, recovering from Wednesday's two-week low near $3,640. The dollar slipped against the euro and yen ahead of ECB and Bank of England decisions. Fed rate-hike bets remain a headwind for the metal.",
+      "pts": [
+        "Gold near $3,703, up about 1.8%",
+        "Bounce from two-week low near $3,640"
+      ],
+      "why": "Gold's swings show how a hawkish Fed and strong dollar are pressuring traditional hedges."
+    },
+    {
+      "id": "btc-below-44k-dec16",
+      "h": "Bitcoin edges up toward $45,600 as risk appetite improves",
+      "s": "Finviz",
+      "u": "https://finviz.com/?a=624090384",
+      "ts": "2026-12-17T12:38:00Z",
+      "imp": "m",
+      "cat": "Crypto",
+      "rel": [
+        "BTC",
+        "IBIT",
+        "COIN",
+        "MSTR"
+      ],
+      "sum": "Bitcoin traded around $45,600 on Thursday morning, up about 1.6%, after sliding toward $42,500 earlier in the week. The bounce tracked a broader rebound in tech stocks and a softer dollar. Prices remain far below their highs as Fed hike expectations weigh on speculative assets.",
+      "pts": [
+        "BTC near $45,600, up about 1.6%",
+        "Rebound from about $42,500 low"
+      ],
+      "why": "Bitcoin is breaking lower apart from stocks, deepening losses for BTC holders and crypto-linked shares."
+    },
+    {
+      "id": "lutnick-senate-hearing-thu",
+      "h": "Lutnick faces bipartisan Senate grilling over Nvidia chip exports to China",
+      "s": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/technology/live/lutnick-hearing-live-updates-commerce-secretary-to-face-bipartisan-grilling-over-nvidia-chip-scandal-120000792.html",
+      "ts": "2026-12-17T12:04:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "NVDA",
+        "AMD",
+        "SOXX"
+      ],
+      "sum": "Commerce Secretary Howard Lutnick appears before the Senate Banking Committee on Thursday to answer questions on Nvidia AI chip sales to China and to Singapore-based Megaspeed. Lawmakers from both parties have pushed to revoke or suspend Nvidia's licenses for China and Southeast Asia, and the committee had authorized a subpoena if he did not appear. Lutnick says his department has sharply stepped up export-control penalties.",
+      "pts": [
+        "Senate Banking hearing on Nvidia exports",
+        "Lawmakers seek to pull Nvidia China licenses",
+        "Subpoena was authorized in advance"
+      ],
+      "why": "The hearing could swing NVDA and chip stocks depending on whether export rules tighten or loosen."
+    },
+    {
+      "id": "nike-earnings-thu",
+      "h": "Nike reports after the bell, testing whether its reset outlook has found a floor",
+      "s": "Finviz",
+      "u": "https://finviz.com/news/432799/nikes-first-quarter-under-its-reset-guidance-tests-whether-the-floor-holds",
+      "ts": "2026-12-17T11:00:00Z",
+      "imp": "m",
+      "cat": "Business",
+      "rel": [
+        "NKE",
+        "VTI"
+      ],
+      "sum": "Nike releases quarterly results after Thursday's close, the first report measured against its lowered guidance. Investors want signs that inventory cleanup and its brand turnaround are stabilizing sales. The report comes alongside Micron, making Thursday evening a busy one for earnings.",
+      "pts": [
+        "Results due after the close Thursday",
+        "Focus on whether revenue is bottoming"
+      ],
+      "why": "Nike is a bellwether for consumer spending and China demand, both relevant to broad stock funds."
+    },
+    {
+      "id": "cgi-aubay-takeover",
+      "h": "Canada's CGI agrees to buy French IT firm Aubay for €80 a share; Aubay jumps over 39%",
+      "s": "RTTNews",
+      "u": "https://www.rttnews.com/3723975/cgi-to-buy-aubay-for-eur-80-share-in-cash-aubay-shares-up-over-39.aspx?type=bn",
+      "ts": "2026-12-17T10:09:00Z",
+      "imp": "l",
+      "cat": "Business",
+      "rel": [
+        "GIB",
+        "VXUS"
+      ],
+      "sum": "CGI plans an all-cash tender offer for Aubay at 80 euros per share, sending the French digital services company's stock up more than 39%. The deal extends CGI's push into European IT consulting. It adds to a busy stretch of European mid-cap takeovers.",
+      "pts": [
+        "All-cash offer at €80 per share",
+        "Aubay shares rose over 39%"
+      ],
+      "why": "Another sign of active European M&A, which can support small and mid-cap holdings inside VXUS."
+    },
+    {
+      "id": "exxon-papua-lng-fid",
+      "h": "ExxonMobil gives final go-ahead to the Papua LNG project",
+      "s": "RTTNews",
+      "u": "https://www.rttnews.com/3723973/exxonmobil-announces-final-investment-decision-for-papua-lng-project.aspx?type=bn",
+      "ts": "2026-12-17T10:08:00Z",
+      "imp": "m",
+      "cat": "Commodities",
+      "rel": [
+        "XOM",
+        "TTE"
+      ],
+      "sum": "ExxonMobil reached a final investment decision on Papua LNG in Papua New Guinea. The plan builds a gas processing plant in Gulf Province and pipes the gas to the existing PNG LNG liquefaction site for export. Earlier reports put the project's cost around $14 billion.",
+      "pts": [
+        "Gas processed in Gulf Province, then exported via PNG LNG",
+        "Exxon took over as operator earlier this year"
+      ],
+      "why": "New LNG supply matters for global energy prices and for energy names in broad index funds."
+    },
+    {
+      "id": "oil-jumps-iran-blockade-dec16",
+      "h": "Brent climbs 1.7% to about $87.60 on Gulf attacks and a surprise US crude draw",
+      "s": "RTTNews",
+      "u": "https://www.rttnews.com/3723965/oil-extends-gains-on-supply-concerns.aspx?type=bn",
+      "ts": "2026-12-17T09:50:00Z",
+      "imp": "m",
+      "cat": "Commodities",
+      "rel": [
+        "USO",
+        "XLE",
+        "BNO"
+      ],
+      "sum": "Oil rose for a second straight day, with Brent futures gaining about 1.7% to around $87.64 a barrel. Attacks on shipping around the Gulf and Iran's order to break the US naval blockade kept supply fears high. A surprise drop in US crude inventories added support, and WTI traded near $80.",
+      "pts": [
+        "Brent near $87.64, up 1.7%",
+        "Second straight daily gain",
+        "US crude stocks fell unexpectedly"
+      ],
+      "why": "Higher oil feeds inflation worries that keep pressure on bond funds and support Fed hike bets."
+    },
+    {
+      "id": "google-ftc-kids-privacy-1b",
+      "h": "Google to pay $1 billion to settle FTC children's privacy charges",
+      "s": "RTTNews",
+      "u": "https://www.rttnews.com/3723945/google-to-pay-1-bln-to-settle-ftc-children-s-privacy-charges-agrees-for-ai-free-search.aspx?type=bn",
+      "ts": "2026-12-17T08:41:00Z",
+      "imp": "m",
+      "cat": "Tech",
+      "rel": [
+        "GOOGL",
+        "VTI"
+      ],
+      "sum": "Google agreed to pay $1 billion to resolve Federal Trade Commission allegations that it violated children's privacy rules. As part of the deal, the company will let parents and schools use its search engine without the AI mode switched on. The payment is small relative to Alphabet's cash flow, but the AI-related condition is a notable regulatory precedent.",
+      "pts": [
+        "$1 billion settlement with the FTC",
+        "Parents and schools get an AI-free search option"
+      ],
+      "why": "Alphabet is a top weight in VTI, and new limits on AI features signal rising regulatory friction for big tech."
+    },
+    {
+      "id": "novartis-cosentyx-eu-teens",
+      "h": "Novartis wins EU approval for Cosentyx in teens with a chronic skin disease",
+      "s": "RTTNews",
+      "u": "https://www.rttnews.com/list/breaking-news.aspx?Id=1556549&SM=1",
+      "ts": "2026-12-17T07:43:00Z",
+      "imp": "l",
+      "cat": "Business",
+      "rel": [
+        "NVS",
+        "VXUS"
+      ],
+      "sum": "European regulators approved Novartis's Cosentyx for adolescents with hidradenitis suppurativa, a painful inflammatory skin condition. The label expansion widens the market for one of Novartis's top-selling drugs. It is an incremental positive rather than a major growth driver.",
+      "pts": [
+        "Label expanded to adolescent patients in Europe"
+      ],
+      "why": "Small plus for a large pharma holding common in international and health-care funds."
+    },
+    {
+      "id": "imperial-brands-sweetened-bid",
+      "h": "Imperial Brands rejects latest Altria and Japan Tobacco takeover proposal",
+      "s": "RTTNews",
+      "u": "https://www.rttnews.com/3723926/imperial-brands-rejects-proposal-from-altria-japan-tobacco.aspx?type=bn",
+      "ts": "2026-12-17T07:31:00Z",
+      "imp": "m",
+      "cat": "Business",
+      "rel": [
+        "MO",
+        "2914.T",
+        "IMB.L",
+        "VXUS"
+      ],
+      "sum": "Imperial Brands confirmed it received another non-binding, conditional cash proposal from Altria and Japan Tobacco on December 16 and turned it down. The sweetened approach, worth about £28.5 billion, followed earlier rejected offers. The bidders have until December 24 under UK takeover rules to make a firm offer or walk away.",
+      "pts": [
+        "Imperial rejects the sweetened proposal",
+        "Firm-offer deadline is December 24",
+        "Plan would split Imperial between Altria and JT"
+      ],
+      "why": "A big cross-border deal touches holdings in both VTI (Altria) and VXUS (Imperial, Japan Tobacco) and signals healthy M&A appetite."
+    },
+    {
+      "id": "optimum-debt-restructuring",
+      "h": "Optimum Communications strikes deal with creditors to cut its debt by about 70%",
+      "s": "RTTNews",
+      "u": "https://www.rttnews.com/3723898/optimum-communications-enters-restructuring-support-agreement-to-reduce-debt-by-70.aspx?type=bn",
+      "ts": "2026-12-17T06:14:00Z",
+      "imp": "m",
+      "cat": "Business",
+      "rel": [
+        "OPTU"
+      ],
+      "sum": "Cable operator Optimum Communications, formerly Altice USA, signed a restructuring support agreement with creditors. The plan would shrink funded debt from more than $25 billion to about $7.4 billion. Holders of over two-thirds of its roughly $22 billion of funded debt back the deal.",
+      "pts": [
+        "Debt falls from over $25B to about $7.4B",
+        "Backed by more than two-thirds of debt holders"
+      ],
+      "why": "One of the largest US corporate debt restructurings this year, relevant to high-yield exposure in bond funds."
+    },
+    {
+      "id": "kodiak-upsized-offering",
+      "h": "Kodiak Sciences prices an upsized $438 million stock offering",
+      "s": "RTTNews",
+      "u": "https://www.rttnews.com/list/breaking-news.aspx?Id=1556549&SM=1",
+      "ts": "2026-12-17T05:32:00Z",
+      "imp": "l",
+      "cat": "Business",
+      "rel": [
+        "KOD"
+      ],
+      "sum": "Biotech Kodiak Sciences sold about $438.3 million of shares in an offering that was larger than first planned. Damora Therapeutics separately priced a $250 million offering. Strong demand for biotech share sales points to healthier funding conditions for drug developers.",
+      "pts": [
+        "Kodiak raised about $438M",
+        "Damora priced a $250M offering"
+      ],
+      "why": "Healthy biotech funding is a tailwind for health-care funds like PRHCX."
+    },
+    {
+      "id": "autozone-1-5b-buyback",
+      "h": "AutoZone adds $1.5 billion to its share buyback plan",
+      "s": "RTTNews",
+      "u": "https://www.rttnews.com/list/breaking-news.aspx?Id=1556549&SM=1",
+      "ts": "2026-12-17T05:31:00Z",
+      "imp": "l",
+      "cat": "Business",
+      "rel": [
+        "AZO"
+      ],
+      "sum": "AutoZone's board approved an extra $1.5 billion for share repurchases. The auto parts retailer has long relied on buybacks to boost per-share earnings. The move signals confidence in cash generation heading into 2027.",
+      "pts": [
+        "Additional $1.5B repurchase authorization"
+      ],
+      "why": "Steady buybacks from large US retailers support per-share earnings growth across broad US funds."
+    },
     {
       "id": "asia-rally-dec17",
       "h": "Nikkei climbs 2.7% toward 59,600 on chip rebound; Kospi gives back early gains",
@@ -21,47 +295,6 @@
         "Shanghai -0.1%, Hang Seng -0.3%"
       ],
       "why": "Japan and Korea are big weights in VXUS, so a chip-led rebound there helps international fund returns after a rough week."
-    },
-    {
-      "id": "gold-dips-dollar-dec16",
-      "h": "Gold bounces to about $3,680 in Asia after hitting a two-week low",
-      "s": "investingLive",
-      "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
-      "ts": "2026-12-17T04:31:00Z",
-      "imp": "l",
-      "cat": "Commodities",
-      "rel": [
-        "GLD",
-        "SLV"
-      ],
-      "sum": "Gold slid to a two-week low on Wednesday as the dollar index hit its strongest level since March 2025 and Treasury yields rose. The metal then recovered in Thursday's Asian session, gaining roughly 0.7% to around $3,680 an ounce. Copper also climbed as much as 2% early in the day. Central bank decisions in Britain, Europe and Japan are the next tests.",
-      "pts": [
-        "Two-week low on Wednesday amid a firm dollar",
-        "Up about 0.7% near $3,680 Thursday",
-        "Copper up as much as 2% in early trade"
-      ],
-      "why": "Gold's swings show how a hawkish Fed and strong dollar are pressuring traditional hedges."
-    },
-    {
-      "id": "oil-jumps-iran-blockade-dec16",
-      "h": "Brent pushes toward $88 in Asia after a 3.6% jump on Gulf tanker attacks",
-      "s": "investingLive",
-      "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
-      "ts": "2026-12-17T04:31:00Z",
-      "imp": "m",
-      "cat": "Commodities",
-      "rel": [
-        "USO",
-        "XLE",
-        "BNO"
-      ],
-      "sum": "Oil kept climbing in Asian trading Thursday, with Brent up around 2% near $88 a barrel and US crude close to $79.50. That follows Wednesday's roughly 3.6% gain to a $86.18 Brent settlement, driven by a run of tanker attacks around the Strait of Hormuz and a surprise drop of about 2 million barrels in US crude stocks. Before this week's escalation, oil had been stuck in a $70 to $80 range.",
-      "pts": [
-        "Brent near $88, WTI near $79.50 in Asia",
-        "Wednesday settle: Brent $86.18, WTI $78.34",
-        "EIA showed an unexpected 2M-barrel crude draw"
-      ],
-      "why": "Higher oil feeds inflation worries that keep pressure on bond funds and support Fed hike bets."
     },
     {
       "id": "banxico-decision-dec17",
@@ -168,28 +401,6 @@
       "why": "A widening shipping war risks a sustained oil spike that would lift inflation and hurt both stock and bond funds."
     },
     {
-      "id": "btc-below-44k-dec16",
-      "h": "Bitcoin bounces back to about $45,000 in Asia after sliding toward $42,500",
-      "s": "Bloomberg via Swissinfo",
-      "u": "https://www.swissinfo.ch/eng/asian-stocks-rally-on-wave-of-ai-deals,-oil-climbs:-markets-wrap/92556389",
-      "ts": "2026-12-17T01:30:00Z",
-      "imp": "m",
-      "cat": "Crypto",
-      "rel": [
-        "BTC",
-        "IBIT",
-        "COIN",
-        "MSTR"
-      ],
-      "sum": "Bitcoin recovered to roughly $45,000 in early Asian trading Thursday, up about 2.6%, after briefly sliding toward $42,500 on Wednesday. The earlier drop triggered more than $480 million in liquidations of leveraged positions, and spot bitcoin ETFs have seen heavy outflows in recent days. Ether also rebounded about 3% to near $1,390. The bounce follows the broader risk rally in stocks.",
-      "pts": [
-        "Back near $45,000 after a dip toward $42,500",
-        "Liquidations topped $480M on the slide",
-        "Ether up about 3% to near $1,390"
-      ],
-      "why": "Bitcoin is breaking lower apart from stocks, deepening losses for BTC holders and crypto-linked shares."
-    },
-    {
       "id": "samsung-us-133b-fabs",
       "h": "Samsung plans up to $133 billion of US chip spending, including three more fabs",
       "s": "Bloomberg via Swissinfo",
@@ -271,28 +482,6 @@
         "Financial impact not yet quantified"
       ],
       "why": "A small VXUS holding, but another reminder that cyberattacks are becoming a material business risk."
-    },
-    {
-      "id": "imperial-brands-sweetened-bid",
-      "h": "Altria and Japan Tobacco sweeten Imperial Brands bid to about £28.5 billion",
-      "s": "Bloomberg via Swissinfo",
-      "u": "https://www.swissinfo.ch/eng/asian-stocks-rally-on-wave-of-ai-deals,-oil-climbs:-markets-wrap/92556389",
-      "ts": "2026-12-17T00:30:00Z",
-      "imp": "m",
-      "cat": "Business",
-      "rel": [
-        "MO",
-        "2914.T",
-        "IMB.L",
-        "VXUS"
-      ],
-      "sum": "Altria and Japan Tobacco have lifted their joint takeover offer for UK tobacco group Imperial Brands to roughly £28.5 billion, or about $36 billion. The new bid follows two earlier proposals that Imperial's board rejected. The pressure is now on the board to engage or explain why the price still falls short. It would be one of the largest European deals of the year.",
-      "pts": [
-        "New offer about £28.5B ($36.3B)",
-        "Two earlier bids were rejected",
-        "Joint bid by Altria and Japan Tobacco"
-      ],
-      "why": "A big cross-border deal touches holdings in both VTI (Altria) and VXUS (Imperial, Japan Tobacco) and signals healthy M&A appetite."
     },
     {
       "id": "australia-jobs-nov-miss",
@@ -769,27 +958,6 @@
       "why": "A Brazilian tax on US tech firms would be a small earnings drag for companies like AMZN and a sign of escalating trade friction."
     },
     {
-      "id": "lutnick-senate-hearing-thu",
-      "h": "Lutnick heads to Senate Thursday for grilling on Nvidia chip exports to China",
-      "s": "Christian Science Monitor",
-      "u": "https://www.csmonitor.com/USA/Politics/2026/1216/lutnick-hearing-nvidia-chips-china",
-      "ts": "2026-12-16T18:00:00Z",
-      "imp": "m",
-      "cat": "World",
-      "rel": [
-        "NVDA",
-        "AMD",
-        "SOXX"
-      ],
-      "sum": "Commerce Secretary Howard Lutnick is set to testify Thursday before the Senate Banking Committee in a hearing on oversight of US export controls. Senators want to know how advanced Nvidia chips reached China. The hearing comes as Nvidia has paused some China shipments and as the White House signals openness to more chip sales. Its outcome could shape new export rules.",
-      "pts": [
-        "Senate Banking hearing on export controls Thursday",
-        "Focus on how Nvidia chips reached China",
-        "Could influence new chip rules"
-      ],
-      "why": "The hearing could swing NVDA and chip stocks depending on whether export rules tighten or loosen."
-    },
-    {
       "id": "pla-nvidia-procurement",
       "h": "Report: China's military sought Nvidia chips in over 300 procurement projects",
       "s": "CBS News via AI Weekly",
@@ -876,6 +1044,27 @@
       "why": "A strong dollar trims the US-dollar value of foreign holdings in VXUS and tends to weigh on bitcoin and gold."
     },
     {
+      "id": "asml-china-euv-report",
+      "h": "ASML drops 4% on report that China has built an EUV chip-tool prototype",
+      "s": "Trading Economics",
+      "u": "https://tradingeconomics.com/euro-area/stock-market/news/510790",
+      "ts": "2026-12-16T16:34:00Z",
+      "imp": "m",
+      "cat": "Tech",
+      "rel": [
+        "ASML",
+        "VXUS",
+        "NVDA"
+      ],
+      "sum": "Shares of Dutch chip-equipment maker ASML fell about 4% after a Reuters report said a prototype extreme ultraviolet lithography machine had been built in Shenzhen. EUV tools are the one area where ASML has had no competitor. The Euro Stoxx 50 slipped about 0.7%, with Siemens and Schneider Electric also lower.",
+      "pts": [
+        "ASML down about 4%",
+        "Euro Stoxx 50 off about 0.7%",
+        "Energy shares gained as oil rose"
+      ],
+      "why": "A credible Chinese EUV effort would threaten ASML's monopoly, a large VXUS holding, and could reshape the chip supply chain."
+    },
+    {
       "id": "mstr-52wk-low-dec15",
       "h": "Strategy drops about 8% toward $52 as paper losses on its bitcoin top its market value",
       "s": "KuCoin",
@@ -894,6 +1083,45 @@
         "Bought only ~500 BTC last week"
       ],
       "why": "Strain at the biggest bitcoin treasury company can add selling pressure to BTC if sentiment worsens further."
+    },
+    {
+      "id": "us-homebuilder-mood-dec16",
+      "h": "US homebuilder confidence slips to near a 15-year low; factory output edges down",
+      "s": "RTTNews",
+      "u": "https://www.rttnews.com/list/breaking-news.aspx?Id=1556549&SM=1",
+      "ts": "2026-12-16T16:06:00Z",
+      "imp": "l",
+      "cat": "Economy",
+      "rel": [
+        "LEN",
+        "DHI",
+        "VTI"
+      ],
+      "sum": "A gauge of US homebuilder sentiment fell to its weakest level in almost 15 years in December as high mortgage rates hurt demand. Industrial production also dipped slightly in November. The data follow Lennar's weak delivery outlook and point to a cooling housing sector.",
+      "pts": [
+        "Builder confidence near a 15-year low",
+        "Industrial output edged lower in November"
+      ],
+      "why": "A weak housing market can slow growth and eventually ease inflation pressure, which matters for bond funds."
+    },
+    {
+      "id": "germany-defence-50b",
+      "h": "German budget committee clears over €50 billion of defense contracts",
+      "s": "Trading Economics",
+      "u": "https://tradingeconomics.com/euro-area/stock-market/news/510790",
+      "ts": "2026-12-16T16:00:00Z",
+      "imp": "l",
+      "cat": "World",
+      "rel": [
+        "RHM",
+        "VXUS"
+      ],
+      "sum": "Germany's parliamentary budget committee approved more than 50 billion euros of defense purchases. Rheinmetall rose nearly 2% and Safran edged higher on the news. The approvals support Europe's multiyear rearmament spending.",
+      "pts": [
+        "Over €50B of contracts approved",
+        "Rheinmetall up about 1.7%"
+      ],
+      "why": "European defense spending is a key earnings driver for industrial stocks within VXUS."
     },
     {
       "id": "states-sue-ai-labs",
@@ -1178,6 +1406,25 @@
         "Discontinuations near 20% vs 1.7% on placebo"
       ],
       "why": "Mid-cap biotech trial readouts like this drive returns in health care funds such as PRHCX."
+    },
+    {
+      "id": "first-majestic-endeavour",
+      "h": "First Majestic agrees to buy Endeavour Silver for $2.6 billion",
+      "s": "RTTNews",
+      "u": "https://www.rttnews.com/list/breaking-news.aspx?Id=1556549&SM=1",
+      "ts": "2026-12-16T11:32:00Z",
+      "imp": "l",
+      "cat": "Commodities",
+      "rel": [
+        "AG",
+        "EXK"
+      ],
+      "sum": "First Majestic Silver plans to acquire Endeavour Silver in a deal valued at about $2.6 billion. The combination creates a larger Mexico-focused silver producer. Miners are consolidating even as precious metals have pulled back from their highs.",
+      "pts": [
+        "Deal valued around $2.6B",
+        "Builds scale in Mexican silver mining"
+      ],
+      "why": "Mining M&A signals confidence in precious metals despite recent price weakness."
     },
     {
       "id": "huang-more-affairs-testimony",
