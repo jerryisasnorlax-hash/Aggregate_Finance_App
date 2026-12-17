@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-17T02:38:30Z",
+  "updated": "2026-12-17T05:50:00Z",
   "items": [
     {
       "id": "asia-rally-dec17",
-      "h": "Asia rebounds: Nikkei jumps 2.3% and Kospi near 1.9% as chip rally spreads",
-      "s": "Kaohoon International",
-      "u": "https://www.kaohooninternational.com/markets/596594",
-      "ts": "2026-12-17T02:25:00Z",
+      "h": "Nikkei climbs 2.7% toward 59,600 on chip rebound; Kospi gives back early gains",
+      "s": "investingLive",
+      "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
+      "ts": "2026-12-17T04:31:00Z",
       "imp": "m",
       "cat": "Markets",
       "rel": [
@@ -14,13 +14,94 @@
         "EWJ",
         "EWY"
       ],
-      "sum": "Asian markets opened Thursday higher, following Wall Street's chip-led rebound. Japan's Nikkei 225 climbed about 2.3% to near 59,400 and South Korea's Kospi rose close to 1.9%. Australia edged up while Hong Kong's Hang Seng slipped and mainland China was flat. Traders are also positioning ahead of the Bank of Japan decision due Friday.",
+      "sum": "Japanese stocks extended their rally through Thursday's session, with the Nikkei up about 2.7% near 59,600 as chipmakers tracked the 6% surge in US semiconductor shares. South Korea's Kospi opened roughly 3% higher but trimmed the advance to about 1.7% as foreign investors turned net sellers. Chinese and Hong Kong shares lagged slightly, with Shanghai and the Hang Seng both marginally lower. Traders are positioning for the Bank of Japan decision on Friday.",
       "pts": [
-        "Nikkei +2.3%, Kospi +1.9%, ASX +0.3%",
-        "Hang Seng down about 0.8%",
-        "BoJ meeting runs Dec 17-18"
+        "Nikkei +2.7%, Kospi +1.7% after a 3% open",
+        "Foreign selling capped Korea's gains",
+        "Shanghai -0.1%, Hang Seng -0.3%"
       ],
-      "why": "Japan and Korea are big weights in VXUS, so a tech-led rebound there helps international fund returns after a rough week."
+      "why": "Japan and Korea are big weights in VXUS, so a chip-led rebound there helps international fund returns after a rough week."
+    },
+    {
+      "id": "gold-dips-dollar-dec16",
+      "h": "Gold bounces to about $3,680 in Asia after hitting a two-week low",
+      "s": "investingLive",
+      "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
+      "ts": "2026-12-17T04:31:00Z",
+      "imp": "l",
+      "cat": "Commodities",
+      "rel": [
+        "GLD",
+        "SLV"
+      ],
+      "sum": "Gold slid to a two-week low on Wednesday as the dollar index hit its strongest level since March 2025 and Treasury yields rose. The metal then recovered in Thursday's Asian session, gaining roughly 0.7% to around $3,680 an ounce. Copper also climbed as much as 2% early in the day. Central bank decisions in Britain, Europe and Japan are the next tests.",
+      "pts": [
+        "Two-week low on Wednesday amid a firm dollar",
+        "Up about 0.7% near $3,680 Thursday",
+        "Copper up as much as 2% in early trade"
+      ],
+      "why": "Gold's swings show how a hawkish Fed and strong dollar are pressuring traditional hedges."
+    },
+    {
+      "id": "oil-jumps-iran-blockade-dec16",
+      "h": "Brent pushes toward $88 in Asia after a 3.6% jump on Gulf tanker attacks",
+      "s": "investingLive",
+      "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
+      "ts": "2026-12-17T04:31:00Z",
+      "imp": "m",
+      "cat": "Commodities",
+      "rel": [
+        "USO",
+        "XLE",
+        "BNO"
+      ],
+      "sum": "Oil kept climbing in Asian trading Thursday, with Brent up around 2% near $88 a barrel and US crude close to $79.50. That follows Wednesday's roughly 3.6% gain to a $86.18 Brent settlement, driven by a run of tanker attacks around the Strait of Hormuz and a surprise drop of about 2 million barrels in US crude stocks. Before this week's escalation, oil had been stuck in a $70 to $80 range.",
+      "pts": [
+        "Brent near $88, WTI near $79.50 in Asia",
+        "Wednesday settle: Brent $86.18, WTI $78.34",
+        "EIA showed an unexpected 2M-barrel crude draw"
+      ],
+      "why": "Higher oil feeds inflation worries that keep pressure on bond funds and support Fed hike bets."
+    },
+    {
+      "id": "banxico-decision-dec17",
+      "h": "Mexico's central bank decides Thursday, with a hold at 6.25% expected",
+      "s": "The Rio Times",
+      "u": "https://www.riotimesonline.com/global-economy-briefing-december-17-2026",
+      "ts": "2026-12-17T04:19:00Z",
+      "imp": "l",
+      "cat": "World",
+      "rel": [
+        "VXUS",
+        "EWW"
+      ],
+      "sum": "Banco de Mexico announces its rate decision on Thursday, with economists expecting it to keep its benchmark at 6.25%. A hawkish Fed and a strong dollar make further Mexican cuts harder. The decision lands on a crowded day that also includes the Bank of England and European Central Bank. Brazil's central bank held its Selic rate at 13.75% last week.",
+      "pts": [
+        "Consensus: hold at 6.25%",
+        "Strong dollar limits room to cut",
+        "Same day as BoE and ECB decisions"
+      ],
+      "why": "Emerging-market rate moves affect the Latin American slice of international stock funds."
+    },
+    {
+      "id": "yen-intervention-boj-eve",
+      "h": "Yen firms near 162 per dollar as Tokyo warns of intervention before BoJ",
+      "s": "FXStreet",
+      "u": "https://fxstreet.com/news/japanese-yen-strengthens-as-intervention-fears-persist-ahead-of-boj-rate-decision-202612170249",
+      "ts": "2026-12-17T02:49:00Z",
+      "imp": "m",
+      "cat": "Markets",
+      "rel": [
+        "VXUS",
+        "EWJ"
+      ],
+      "sum": "The yen edged up to around 162.15 per dollar in Asian trading as Finance Minister Satsuki Katayama repeated that Japan is ready to act to support the currency. The Bank of Japan is widely expected to raise its policy rate a quarter point to 1.5% on Friday, its third hike of 2026. The yen is close to July's weak point near 164, which prompted large coordinated buying with the US. Japan's 10-year yield sits near 2.66%.",
+      "pts": [
+        "BoJ expected to hike to 1.5% on Friday",
+        "Officials signal readiness to defend the yen",
+        "USD/JPY near July's low point for the yen"
+      ],
+      "why": "Yen moves and a BoJ hike affect returns on Japanese holdings in VXUS and can ripple into global bond yields."
     },
     {
       "id": "central-bank-super-week",
@@ -66,6 +147,27 @@
       "why": "Micron's results are a read-through for AI hardware demand, which drives NVDA and a big slice of VTI's recent gains."
     },
     {
+      "id": "iran-nine-ships-four-days",
+      "h": "Iran-linked attacks hit at least nine ships around Hormuz in four days",
+      "s": "Seoul Economic Daily",
+      "u": "https://en.sedaily.com/world/2026/12/17/iran-steps-up-hormuz-attacks-hitting-at-least-9-ships-in",
+      "ts": "2026-12-17T01:45:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "USO",
+        "XLE",
+        "VXUS"
+      ],
+      "sum": "At least nine vessels, many of them oil tankers, were attacked in and around the Strait of Hormuz between Dec 13 and Dec 16, citing Financial Times reporting. Two tankers were struck on Dec 16 alone, one inside the strait and one off Fujairah in the UAE. Incidents are also spreading to Iraqi waters and the Gulf of Aden near Djibouti. Analysts see the escalation as Iran seeking leverage in ceasefire talks with Washington.",
+      "pts": [
+        "Nine ships hit from Dec 13 to Dec 16",
+        "Attacks spreading to Iraqi waters and the Gulf of Aden",
+        "Seen as leverage in US ceasefire talks"
+      ],
+      "why": "A widening shipping war risks a sustained oil spike that would lift inflation and hurt both stock and bond funds."
+    },
+    {
       "id": "btc-below-44k-dec16",
       "h": "Bitcoin bounces back to about $45,000 in Asia after sliding toward $42,500",
       "s": "Bloomberg via Swissinfo",
@@ -107,6 +209,26 @@
         "Shares up about 2%"
       ],
       "why": "Samsung is a top VXUS holding, and more US memory capacity matters for AI supply chains that drive NVDA and AMZN's cloud spending."
+    },
+    {
+      "id": "pboc-stronger-yuan-fix",
+      "h": "China's central bank sets a surprisingly strong yuan fix to slow its slide",
+      "s": "investingLive",
+      "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
+      "ts": "2026-12-17T01:15:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "VXUS",
+        "FXI"
+      ],
+      "sum": "The People's Bank of China set its daily yuan reference rate at 6.7087 per dollar, notably stronger than the roughly 6.7241 that markets expected. It was the first such stronger-than-forecast signal since March. The yuan had been on track for an 11th straight daily decline as the dollar surges on Fed hike bets. The move suggests Beijing wants to lean against rapid depreciation.",
+      "pts": [
+        "Fix at 6.7087 vs about 6.7241 expected",
+        "First strong-side surprise since March",
+        "Yuan headed for 11th straight daily loss"
+      ],
+      "why": "A managed yuan limits currency shocks for Chinese stocks in international funds like VXUS."
     },
     {
       "id": "spacex-broadcom-ai-chip",
@@ -173,6 +295,66 @@
       "why": "A big cross-border deal touches holdings in both VTI (Altria) and VXUS (Imperial, Japan Tobacco) and signals healthy M&A appetite."
     },
     {
+      "id": "australia-jobs-nov-miss",
+      "h": "Australia adds fewer jobs than expected as full-time roles fall",
+      "s": "investingLive",
+      "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
+      "ts": "2026-12-17T00:30:00Z",
+      "imp": "l",
+      "cat": "Economy",
+      "rel": [
+        "VXUS",
+        "EWA"
+      ],
+      "sum": "Australia's economy added about 17,900 jobs in November, short of the roughly 25,000 forecast. Full-time employment dropped by about 41,800 while part-time work rose. The jobless rate still slipped to 4.8% from 4.9%. The mixed report gives the Reserve Bank of Australia some reason for caution.",
+      "pts": [
+        "Jobs +17,900 vs 25,000 expected",
+        "Full-time jobs down about 41,800",
+        "Unemployment ticks down to 4.8%"
+      ],
+      "why": "Softer Australian hiring is a small signal of cooling global demand for international stock funds."
+    },
+    {
+      "id": "fed-jan-hike-odds-80",
+      "h": "Futures price about 80% odds of another Fed hike in January",
+      "s": "FXStreet",
+      "u": "https://www.fxstreet.com/news/gold-tumbles-to-near-3-650-as-hawkish-fed-bets-pressure-bullion-202612162325",
+      "ts": "2026-12-16T23:25:00Z",
+      "imp": "m",
+      "cat": "Economy",
+      "rel": [
+        "VTI",
+        "BND",
+        "TLT"
+      ],
+      "sum": "Fed funds futures now imply roughly an 80% chance that the Federal Reserve raises rates by a quarter point at its Jan 27 meeting. New York Fed President John Williams said more hikes are likely next year and pushed back his forecast for reaching 2% inflation to 2029. St. Louis Fed President Alberto Musalem also backed further tightening, pointing to core inflation near 3.5%. The shift has lifted the dollar and pressured gold.",
+      "pts": [
+        "CME FedWatch: about 80% odds of a January hike",
+        "Williams sees 2% inflation only by 2029",
+        "Musalem also favors more hikes"
+      ],
+      "why": "More expected hikes weigh on bond fund prices and stock valuations, especially rate-sensitive growth names."
+    },
+    {
+      "id": "rba-gold-sales",
+      "h": "Reserve Bank of Australia sold about 36 tonnes of gold in recent months",
+      "s": "FXStreet",
+      "u": "https://www.fxstreet.com/news/gold-tumbles-to-near-3-650-as-hawkish-fed-bets-pressure-bullion-202612162325",
+      "ts": "2026-12-16T23:00:00Z",
+      "imp": "l",
+      "cat": "Commodities",
+      "rel": [
+        "GLD"
+      ],
+      "sum": "Australia's central bank has sold roughly 36 tonnes of gold in recent months, cutting its holdings to about 40 tonnes, according to ING analysis cited by FXStreet. The sales raised about A$7.2 billion. It is a rare example of a central bank trimming gold while many others have been buyers. The news adds to pressure on a metal already weighed down by a strong dollar.",
+      "pts": [
+        "About 36 tonnes sold, 40 tonnes left",
+        "Proceeds around A$7.2 billion",
+        "Contrasts with broad central-bank buying"
+      ],
+      "why": "Central bank selling is a modest headwind for gold as a portfolio hedge."
+    },
+    {
       "id": "millerknoll-guidance-cut",
       "h": "MillerKnoll sinks 18% after hours as it cuts its full-year forecast",
       "s": "The Company Chronicle",
@@ -234,26 +416,6 @@
       "why": "More Fed hikes would keep bond yields high and weigh on stock valuations."
     },
     {
-      "id": "gold-dips-dollar-dec16",
-      "h": "Gold touches a two-week low near $3,613 as dollar and yields climb, then steadies",
-      "s": "FXBrokerTrust",
-      "u": "https://www.fxbrokertrust.com/insights/17-december-financial-morning-dollar-and-yields-weigh-on-gold-gulf-attack-lifts-oil",
-      "ts": "2026-12-16T22:01:00Z",
-      "imp": "l",
-      "cat": "Commodities",
-      "rel": [
-        "GLD",
-        "SLV"
-      ],
-      "sum": "Gold slid to its lowest level in about two weeks on Wednesday, touching roughly $3,613 an ounce. A stronger dollar near yearly highs and rising Treasury yields reduced the appeal of the non-yielding metal. Prices recovered slightly in early Asian trading to around $3,670. Traders are watching central bank decisions in Europe and Japan this week.",
-      "pts": [
-        "Two-week low around $3,613",
-        "Strong dollar and higher yields weighed",
-        "Steadied near $3,670 in Asia"
-      ],
-      "why": "Gold's slide shows how a hawkish Fed and strong dollar are pressuring traditional hedges."
-    },
-    {
       "id": "openai-gpt62-delay-ipo",
       "h": "Report: Lutnick concerns delay OpenAI model release; IPO filing could surface by late February",
       "s": "The Information via Newsquawk",
@@ -297,6 +459,45 @@
         "S&P 500 still ~11% below its Oct. 6 record"
       ],
       "why": "A chip-led rebound helps VTI and NVDA, but rising yields and a strong dollar mean the December slide may not be over."
+    },
+    {
+      "id": "nz-q3-gdp-miss",
+      "h": "New Zealand's economy grows just 0.3% in Q3, missing forecasts",
+      "s": "investingLive",
+      "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
+      "ts": "2026-12-16T21:45:00Z",
+      "imp": "l",
+      "cat": "Economy",
+      "rel": [
+        "VXUS"
+      ],
+      "sum": "New Zealand's gross domestic product rose 0.3% in the third quarter, below the 0.5% economists expected. Second-quarter growth was revised down to zero. The figures point to a sluggish recovery as global rates stay high. The kiwi dollar remained under pressure from the strong US dollar.",
+      "pts": [
+        "Q3 GDP +0.3% vs 0.5% expected",
+        "Q2 revised to flat",
+        "Adds to signs of weak global growth"
+      ],
+      "why": "A minor data point, but it fits a pattern of slowing growth outside the US."
+    },
+    {
+      "id": "terawulf-5-25b-notes",
+      "h": "TeraWulf delivers a 168 MW AI data center and prices $5.25 billion of notes",
+      "s": "Stock Titan",
+      "u": "https://www.stocktitan.net/news/2026-12-16/",
+      "ts": "2026-12-16T21:40:00Z",
+      "imp": "l",
+      "cat": "Tech",
+      "rel": [
+        "VTI",
+        "NVDA"
+      ],
+      "sum": "Former bitcoin miner TeraWulf said it delivered a 168-megawatt AI data center building that carries about $320 million a year in contracted rent. The company also priced $5.25 billion of senior secured notes to fund further growth. The moves highlight how crypto miners are pivoting to host AI computing. Heavy borrowing to build AI capacity is drawing more scrutiny from bond investors.",
+      "pts": [
+        "168 MW facility with about $320M yearly rent",
+        "$5.25 billion senior secured notes priced",
+        "Another miner pivoting to AI hosting"
+      ],
+      "why": "Debt-funded AI build-outs support demand for Nvidia chips but add credit risk to the AI trade."
     },
     {
       "id": "lennar-q4-miss-2027",
@@ -546,27 +747,6 @@
       "why": "Better trade ties between Europe and India support earnings for international companies held in VXUS."
     },
     {
-      "id": "oil-jumps-iran-blockade-dec16",
-      "h": "Brent settles up about 3.6% near $86 on Gulf attacks and a surprise US crude draw",
-      "s": "Kaohoon International",
-      "u": "https://www.kaohooninternational.com/markets/596594",
-      "ts": "2026-12-16T19:45:00Z",
-      "imp": "m",
-      "cat": "Commodities",
-      "rel": [
-        "USO",
-        "XLE",
-        "BNO"
-      ],
-      "sum": "Oil prices jumped Wednesday, with Brent settling around $86 a barrel and WTI near $78. Reports of more tanker attacks around the Gulf and Iran's threats against the US blockade drove the gains. Government data also showed an unexpected drop in US crude stockpiles of about 2 million barrels. Prices edged higher again in early Asian trading Thursday.",
-      "pts": [
-        "Brent near $86, WTI near $78",
-        "EIA showed a surprise crude draw of about 2M barrels",
-        "Extended gains in Asia on Thursday"
-      ],
-      "why": "Higher oil feeds inflation worries that keep pressure on bond funds and support Fed hike bets."
-    },
-    {
       "id": "brazil-big-tech-tax-threat",
       "h": "Brazil weighs big-tech taxes and rare-earth curbs to retaliate for US tariffs",
       "s": "CNN Brasil via Newsquawk",
@@ -716,45 +896,6 @@
       "why": "Strain at the biggest bitcoin treasury company can add selling pressure to BTC if sentiment worsens further."
     },
     {
-      "id": "fervo-doe-4-8b",
-      "h": "Energy Department offers Fervo up to $4.8 billion loan for Utah geothermal project",
-      "s": "EverHint",
-      "u": "https://www.everhint.com/global-business-news-december-16-2026-morning-update-last-12-hours-pacific-time/",
-      "ts": "2026-12-16T16:00:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "FRVO"
-      ],
-      "sum": "The US Department of Energy issued a conditional commitment for a loan of up to $4.8 billion to Fervo Energy to build a geothermal power project in Utah. Geothermal is drawing interest as tech companies hunt for around-the-clock clean power for data centers. Other deals in the day’s roundup included Harmony Biosciences buying Neurelis for $585 million.",
-      "pts": [
-        "Up to $4.8B conditional DOE loan",
-        "Utah geothermal project",
-        "Data-center power demand is a driver"
-      ],
-      "why": "New power supply is a bottleneck for AI data centers, including AMZN’s."
-    },
-    {
-      "id": "openai-beal-proof-claim",
-      "h": "OpenAI claims an AI-assisted proof of the $1 million Beal Conjecture",
-      "s": "The Neuron",
-      "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
-      "ts": "2026-12-16T16:00:00Z",
-      "imp": "l",
-      "cat": "Tech",
-      "rel": [
-        "MSFT",
-        "NVDA"
-      ],
-      "sum": "OpenAI said its systems produced a proof of Beal's Conjecture, a famous number-theory problem that carries a $1 million prize. An MIT mathematician said formal checks on the work passed, though whether it qualifies for the prize is still under review. If it holds, it would be a landmark for AI in mathematics. Wider expert review is still to come.",
-      "pts": [
-        "Claims proof of a $1M prize problem",
-        "Formal checks reportedly passed",
-        "Prize eligibility still under review"
-      ],
-      "why": "Mostly symbolic, but advances like this support the long-term AI investment case behind NVDA's valuation."
-    },
-    {
       "id": "states-sue-ai-labs",
       "h": "Four states sue Anthropic, OpenAI, Google, Meta and SpaceX to halt frontier AI work",
       "s": "Yahoo Finance",
@@ -799,44 +940,6 @@
       "why": "Continued weakness in Europe drags on international funds like VXUS."
     },
     {
-      "id": "florida-ag-meta-muse",
-      "h": "Florida attorney general subpoenas Meta over its Muse AI agent's data collection",
-      "s": "Gizmodo",
-      "u": "https://gizmodo.com/florida-ag-issues-subpoena-to-meta-over-ai-agent-muse-data-collection-2000852858",
-      "ts": "2026-12-16T15:00:00Z",
-      "imp": "l",
-      "cat": "Tech",
-      "rel": [
-        "META"
-      ],
-      "sum": "Florida's attorney general issued a subpoena to Meta over how its Muse AI agent collects user data. The allegations are still under investigation. It adds to a growing list of state-level actions against AI developers. Meta has not been reported to have responded publicly.",
-      "pts": [
-        "Subpoena targets Muse AI agent data practices",
-        "Investigation at an early stage",
-        "Part of a wave of state AI actions"
-      ],
-      "why": "State probes add legal risk for big tech names that make up a large share of VTI."
-    },
-    {
-      "id": "tesla-first-annual-drop",
-      "h": "Tesla heads for its first yearly stock decline in four years",
-      "s": "GuruFocus",
-      "u": "https://www.gurufocus.com/news/9259500/tesla-tsla-stock-heads-for-first-annual-decline-in-four-years",
-      "ts": "2026-12-16T14:51:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "TSLA"
-      ],
-      "sum": "Tesla's market value is more than 25% below its record from a year ago, putting the stock on course for its first annual loss since 2022. Shares traded around $364, against a record close near $490 last December. The stock still trades at a very high multiple of earnings. Talks over a possible tie-up with SpaceX reportedly fell apart.",
-      "pts": [
-        "Stock >25% below its Dec. 2025 record",
-        "Trades near $364",
-        "SpaceX deal talks reportedly collapsed"
-      ],
-      "why": "Tesla is a large weight in US index funds, so its slump drags on VTI returns."
-    },
-    {
       "id": "us-flash-pmi-dec-9mo-low",
       "h": "US flash PMI drops to a nine-month low of 51.3 as factory output shrinks",
       "s": "StockAnalysis",
@@ -855,47 +958,6 @@
         "Factory output fell for the first time in 1.5+ years"
       ],
       "why": "A cooling economy alongside high inflation raises stagflation risk, a tough mix for both broad stock funds and bonds."
-    },
-    {
-      "id": "russell-2000-36wk-low",
-      "h": "Russell 2000 small-cap index sinks to its lowest since April",
-      "s": "Trading Economics",
-      "u": "https://tradingeconomics.com/united-states/stock-market/news/561557",
-      "ts": "2026-12-16T14:45:00Z",
-      "imp": "l",
-      "cat": "Markets",
-      "rel": [
-        "IWM",
-        "VTI"
-      ],
-      "sum": "The Russell 2000 slid to about 2,577 early Wednesday, its weakest level in 36 weeks. Small caps have dropped roughly 4.6% over four weeks as rate-hike expectations and slowing growth weigh on companies that rely on floating-rate debt. The index is still modestly higher than a year ago.",
-      "pts": [
-        "Russell 2000 ~2,577, 36-week low",
-        "~-4.6% over four weeks",
-        "Still ~+3.4% over 12 months"
-      ],
-      "why": "Small-cap weakness drags on total-market funds like VTI and signals investors fear tighter credit."
-    },
-    {
-      "id": "us-industrial-output-nov-dec16",
-      "h": "US industrial output slips 0.1% in November; homebuilder sentiment falls to 24",
-      "s": "MLQ.ai",
-      "u": "https://mlq.ai/news/us-industrial-output-slips-01-in-november-as-builder-confidence-hits-24/",
-      "ts": "2026-12-16T14:15:00Z",
-      "imp": "l",
-      "cat": "Economy",
-      "rel": [
-        "XLI",
-        "XHB",
-        "LEN"
-      ],
-      "sum": "Federal Reserve data showed industrial production edged down 0.1% in November after falling in October, missing expectations for a small gain. Manufacturing output dropped 0.2% and capacity use slipped to 76.7%, well below its long-run average. Separately, the NAHB homebuilder confidence index fell to 24, with many builders cutting prices by the most in four years.",
-      "pts": [
-        "Industrial production -0.1% vs +0.1% expected",
-        "Capacity utilization 76.7%",
-        "NAHB index 24; average builder price cut 7%"
-      ],
-      "why": "Weak factory and housing data point to slowing growth that could eventually cap how far the Fed tightens."
     },
     {
       "id": "unitedhealth-outlook-dec15",
@@ -1057,26 +1119,6 @@
       "why": "Private AI valuations keep climbing even as public tech stocks slide, a gap that could affect future IPO supply."
     },
     {
-      "id": "applovin-criteo",
-      "h": "AppLovin weighs buying Criteo for about $1.5 billion in cash",
-      "s": "Newsquawk",
-      "u": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news---16th-december-2026",
-      "ts": "2026-12-16T12:15:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "APP",
-        "CRTO"
-      ],
-      "sum": "AppLovin has considered acquiring ad-tech firm Criteo at $27.50 a share in cash, valuing its equity around $1.5 billion. Criteo rose about 4% and AppLovin about 1.6% in early trading. Some reports describe the approach as a firm offer, while others say it is still under consideration.",
-      "pts": [
-        "$27.50/share cash, ~$1.5B equity value",
-        "CRTO ~+4%, APP ~+1.6% premarket",
-        "Status of offer reported differently"
-      ],
-      "why": "A small ad-tech deal; relevant mainly as a sign that M&A appetite persists despite the selloff."
-    },
-    {
       "id": "tsmc-texas-22-6b",
       "h": "TSMC picks Texas site for a $22.6 billion chip campus",
       "s": "TradingKey",
@@ -1118,25 +1160,24 @@
       "why": "Lilly is a top holding in health-care funds like PRHCX, and an oral GLP-1 widens its obesity market."
     },
     {
-      "id": "coreweave-4-3b-loan",
-      "h": "CoreWeave lines up a $4.3 billion loan to buy about 60,000 Nvidia GPUs for Meta",
-      "s": "TradingKey",
-      "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262351172-stock-ai-chip-nvda-intc-tsm-skhy-sndk-tradingkey",
-      "ts": "2026-12-16T11:30:00Z",
-      "imp": "l",
-      "cat": "Tech",
+      "id": "xenon-azetukalner-ph3",
+      "h": "Xenon's azetukalner meets goal in a Phase 3 depression trial, but dropouts are high",
+      "s": "Stock Titan",
+      "u": "https://www.stocktitan.net/news/2026-12-16/",
+      "ts": "2026-12-16T12:00:00Z",
+      "imp": "m",
+      "cat": "Business",
       "rel": [
-        "CRWV",
-        "NVDA",
-        "META"
+        "PRHCX",
+        "XBI"
       ],
-      "sum": "AI cloud provider CoreWeave arranged a $4.3 billion loan to fund roughly 60,000 Nvidia graphics processors for a Meta data center in Georgia. The debt amortizes over six years. The deal shows how much of the AI build-out is being financed with borrowing, an issue central banks have started to flag.",
+      "sum": "Xenon Pharmaceuticals said its drug azetukalner reduced depression scores significantly more than placebo after six weeks in a 357-patient Phase 3 study. The gap on the standard depression scale was about 3.9 points. However, about 20% of patients on the drug stopped treatment compared with under 2% on placebo, which could raise tolerability questions. The company will discuss next steps with regulators.",
       "pts": [
-        "$4.3B loan, six-year amortization",
-        "~60,000 Nvidia GPUs",
-        "For Meta’s Georgia data center"
+        "Met primary goal at week six",
+        "About 3.9-point improvement vs placebo",
+        "Discontinuations near 20% vs 1.7% on placebo"
       ],
-      "why": "Debt-funded GPU demand supports NVDA sales but raises questions about AI financing risk."
+      "why": "Mid-cap biotech trial readouts like this drive returns in health care funds such as PRHCX."
     },
     {
       "id": "huang-more-affairs-testimony",
@@ -1158,26 +1199,6 @@
       "why": "Leadership and governance risk at Nvidia directly affects a top holding and a heavyweight in VTI."
     },
     {
-      "id": "iea-surplus-forecast-cut",
-      "h": "IEA trims its 2027 oil surplus forecast to 2.5 million barrels a day",
-      "s": "The Circuitry",
-      "u": "https://thecircuitry.to/article/brent-settles-at-8618-and-wti-at-7834-after-tanker-attacks",
-      "ts": "2026-12-16T09:00:00Z",
-      "imp": "l",
-      "cat": "Commodities",
-      "rel": [
-        "USO",
-        "XLE"
-      ],
-      "sum": "The International Energy Agency lowered its estimate of next year's global oil surplus to about 2.5 million barrels a day, from about 3.8 million before. A smaller glut leaves less cushion if Middle East supply is disrupted. The agency still expects supply to outpace demand. The revision helped support prices on Wednesday.",
-      "pts": [
-        "Surplus forecast cut to ~2.5M bpd",
-        "Previously ~3.8M bpd",
-        "Less cushion against supply shocks"
-      ],
-      "why": "A thinner oil surplus raises the odds of energy-driven inflation surprises."
-    },
-    {
       "id": "uk-cpi-boe-preview-dec16",
       "h": "UK inflation unexpectedly holds at 3.6%, but BoE still seen hiking Thursday",
       "s": "Reuters via WTVB",
@@ -1197,328 +1218,6 @@
         "BoE hike still expected Thursday"
       ],
       "why": "UK rate moves affect European stocks and bonds held in international funds like VXUS."
-    },
-    {
-      "id": "copper-drc-export-curbs",
-      "h": "Copper briefly hits a one-year low as Congo restricts exports from 45 producers",
-      "s": "Saxo",
-      "u": "https://www.home.saxo/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026",
-      "ts": "2026-12-16T06:50:00Z",
-      "imp": "l",
-      "cat": "Commodities",
-      "rel": [
-        "HG=F",
-        "FCX"
-      ],
-      "sum": "London copper dipped to about $11,480 a ton, its lowest in a year, as worries about global growth deepened. The Democratic Republic of Congo temporarily restricted exports from 45 producers, a supply shock that could later support prices. US copper futures traded around $5.25 to $5.35 a pound.",
-      "pts": [
-        "LME copper briefly ~$11,480, a 1-year low",
-        "DRC curbs exports from 45 producers",
-        "COMEX ~$5.25-5.35/lb"
-      ],
-      "why": "Copper is a growth barometer; its slump echoes recession worries that also weigh on stocks."
-    },
-    {
-      "id": "high-yield-spreads-cycle-high",
-      "h": "US junk-bond spreads widen to a new cycle high near 382 basis points",
-      "s": "Saxo",
-      "u": "https://www.home.saxo/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026",
-      "ts": "2026-12-16T06:45:00Z",
-      "imp": "l",
-      "cat": "Markets",
-      "rel": [
-        "HYG",
-        "BND"
-      ],
-      "sum": "The extra yield investors demand to hold US high-yield bonds over Treasuries rose another 4 basis points to about 382, the widest since early 2025. Widening spreads point to growing concern about corporate credit as rates rise and growth slows. Copper also briefly hit a one-year low in London.",
-      "pts": [
-        "High-yield spread ~382bp, cycle high",
-        "Widest since early 2025",
-        "Signals rising credit stress"
-      ],
-      "why": "Wider credit spreads are an early warning sign for both bond funds and stocks."
-    },
-    {
-      "id": "asia-selloff-dec16",
-      "h": "Asia ends mixed: Nikkei falls 1.3% while Taiwan and Korea bounce",
-      "s": "AP via WSLS",
-      "u": "https://www.wsls.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/",
-      "ts": "2026-12-16T04:28:00Z",
-      "imp": "m",
-      "cat": "Markets",
-      "rel": [
-        "VXUS",
-        "EWJ",
-        "EWT",
-        "EWY"
-      ],
-      "sum": "Asian markets were mixed on Wednesday after another tech-led drop on Wall Street. Japan's Nikkei fell 1.3% with chip names like Kioxia and Advantest lower, and Australia's ASX 200 dropped 1.7%. Taiwan's Taiex rose about 1.5% and South Korea's Kospi gained 0.6% to back above 5,000. Hong Kong's Hang Seng slipped below 22,000.",
-      "pts": [
-        "Nikkei -1.3%, ASX -1.7%",
-        "Taiex +1.5%, Kospi +0.6%",
-        "Hang Seng -0.9%"
-      ],
-      "why": "Asian tech and Japanese stocks are a big part of VXUS, so their swings feed directly into international fund returns."
-    },
-    {
-      "id": "goodfire-200m-raise",
-      "h": "AI interpretability startup Goodfire raises $200 million at about a $2.1 billion valuation",
-      "s": "The Neuron",
-      "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
-      "ts": "2026-12-16T04:08:00Z",
-      "imp": "l",
-      "cat": "Tech",
-      "rel": [],
-      "sum": "Goodfire, a startup focused on understanding how AI models work internally, raised about $200 million at a reported valuation near $2.1 billion. The round adds to a heavy stream of private AI funding this month. Investors continue to back tools aimed at making AI systems safer and more controllable. Terms were reported by Semafor.",
-      "pts": [
-        "~$200M raised",
-        "Valuation ~$2.1B",
-        "Focus on AI model interpretability"
-      ],
-      "why": "Private AI funding remains strong, supporting the spending cycle behind chipmakers like NVDA."
-    },
-    {
-      "id": "pentagon-50b-ai-compute",
-      "h": "Washington Post: Pentagon seeks about $50 billion for AI computing",
-      "s": "The Neuron",
-      "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
-      "ts": "2026-12-16T04:00:00Z",
-      "imp": "m",
-      "cat": "Tech",
-      "rel": [
-        "NVDA",
-        "AMZN",
-        "MSFT"
-      ],
-      "sum": "The Defense Department is seeking roughly $50 billion for artificial-intelligence computing capacity, according to a Washington Post report. If funded, it would be one of the largest government AI infrastructure commitments to date. The same digest noted Trump rejected a global AI regulator at the G20 while leaving room for narrower safety talks with China.",
-      "pts": [
-        "~$50B sought for AI compute",
-        "Would be a major federal AI spend",
-        "Trump rejected a global AI regulator at G20"
-      ],
-      "why": "Government AI spending adds another demand source for chips and cloud capacity from NVDA and AMZN."
-    },
-    {
-      "id": "anthropic-economic-index-dec",
-      "h": "Anthropic study finds faster productivity gains in the most AI-exposed industries",
-      "s": "The Neuron",
-      "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
-      "ts": "2026-12-16T04:00:00Z",
-      "imp": "l",
-      "cat": "Economy",
-      "rel": [
-        "ANT"
-      ],
-      "sum": "A new Anthropic Economic Index report found productivity growth sped up more in industries most exposed to AI than elsewhere. It estimated AI has added roughly 0.3 to 1 percentage point a year to US labor productivity growth since 2025. The findings feed the debate on whether AI can ease inflation over time. The estimates come from the company itself and have not been independently confirmed.",
-      "pts": [
-        "AI-exposed sectors saw faster productivity growth",
-        "Est. +0.3 to 1 pt a year to US productivity",
-        "Company research, not independent"
-      ],
-      "why": "Stronger productivity could eventually help cool inflation and support corporate margins."
-    },
-    {
-      "id": "trump-backs-huang-xi",
-      "h": "Trump defends Jensen Huang and says he raised the Nvidia allegations with Xi",
-      "s": "Quartz",
-      "u": "https://qz.com/trump-warns-jensen-huang-china-nvidia-xi-121626",
-      "ts": "2026-12-16T02:00:00Z",
-      "imp": "m",
-      "cat": "Tech",
-      "rel": [
-        "NVDA"
-      ],
-      "sum": "President Trump publicly backed Nvidia's CEO, warning that treating Huang badly could push him toward working for China. Trump said he discussed the accusations against Huang with Chinese leader Xi Jinping during their meeting and argued the dispute had hurt the US economy. US stock futures rose after the remarks.",
-      "pts": [
-        "Trump called Huang far ahead of rivals",
-        "Raised the issue with Xi at their dinner",
-        "Helped lift premarket futures"
-      ],
-      "why": "White House support may ease worst-case fears about Nvidia's leadership and China exposure."
-    },
-    {
-      "id": "blackrock-overweight-us-stocks",
-      "h": "BlackRock returns to overweight on US stocks, betting AI gains shift from builders to users",
-      "s": "investingLive",
-      "u": "https://investinglive.com/stock-market-update/blackrock-looks-beyond-ai-builders-as-it-returns-to-overweight-on-us-stocks/",
-      "ts": "2026-12-16T00:01:00Z",
-      "imp": "m",
-      "cat": "Markets",
-      "rel": [
-        "VTI",
-        "SPY",
-        "AMZN",
-        "MSFT",
-        "GOOGL"
-      ],
-      "sum": "BlackRock moved back to an overweight stance on US equities, saying the payoff from AI is starting to spread from chip and cloud builders to companies that use the technology. It notes consensus capex estimates through 2030 for seven big tech and cloud firms have roughly tripled in a year to near $6 trillion. Only a small set of S&P 500 companies report material AI benefits so far, though. A BofA survey found 56% of fund managers expect a major AI spender to announce cuts within six months.",
-      "pts": [
-        "BlackRock back to overweight US stocks",
-        "Big-tech capex estimates through 2030 near $6 trillion",
-        "56% of managers expect an AI spending cut within 6 months"
-      ],
-      "why": "A major asset manager leaning into US stocks during the selloff is a supportive signal for VTI holders, while capex-cut fears are a risk for AMZN and NVDA."
-    },
-    {
-      "id": "merck-tulisokibart-ph3",
-      "h": "Merck's tulisokibart meets main goals in a late-stage ulcerative colitis trial",
-      "s": "Stock Titan",
-      "u": "https://www.stocktitan.net/news/MRK/merck-s-tulisokibart-met-primary-and-ranked-secondary-endpoints-in-ub7o02oy2v9o.html",
-      "ts": "2026-12-15T22:00:00Z",
-      "imp": "m",
-      "cat": "Business",
-      "rel": [
-        "MRK",
-        "PRHCX"
-      ],
-      "sum": "Merck said its experimental drug tulisokibart hit its primary and key secondary endpoints in a Phase 3 ulcerative colitis study. About 25% of patients on the high dose and 21% on the low dose reached remission at week 12, versus about 8% on placebo. It is a key part of Merck's plan to replace revenue as Keytruda's patents expire.",
-      "pts": [
-        "Week-12 remission ~25% high dose vs ~8% placebo",
-        "Primary and key secondary goals met",
-        "Supports Merck's post-Keytruda pipeline"
-      ],
-      "why": "Positive big-pharma trial data is relevant for health care funds like PRHCX, which often hold Merck."
-    },
-    {
-      "id": "cloudflare-8-6b-compute",
-      "h": "Cloudflare signs $8.6 billion seven-year compute deal with an unnamed AI lab",
-      "s": "AI Weekly",
-      "u": "https://aiweekly.co/alerts/cloudflare-signs-86b-seven-year-cpu-compute-deal-with-unnamed-us-ai-lab",
-      "ts": "2026-12-15T22:00:00Z",
-      "imp": "m",
-      "cat": "Tech",
-      "rel": [
-        "NET",
-        "AMZN"
-      ],
-      "sum": "Cloudflare agreed to provide about $8.6 billion of computing capacity over seven years to a US AI lab it did not name. The deal is focused on general-purpose processor capacity rather than GPUs. It is one of the biggest contracts in Cloudflare's history. The agreement shows AI labs spreading spending beyond the largest cloud providers.",
-      "pts": [
-        "$8.6B over seven years",
-        "Customer is an unnamed US AI lab",
-        "Centered on CPU, not GPU, capacity"
-      ],
-      "why": "Signals more competition for AI workloads, relevant to AMZN's AWS, while showing AI spending keeps broadening."
-    },
-    {
-      "id": "ms-jpm-sp500-targets",
-      "h": "Morgan Stanley says buy the dip while JPMorgan cuts its 2027 S&P 500 target to 7,700",
-      "s": "investingLive",
-      "u": "https://investinglive.com/stock-market-update/morgan-stanley-says-buy-the-dip-jpmorgan-cuts-its-target-one-fed-two-s-p-500-views",
-      "ts": "2026-12-15T21:57:00Z",
-      "imp": "m",
-      "cat": "Markets",
-      "rel": [
-        "SPY",
-        "VTI"
-      ],
-      "sum": "Two big banks reached opposite conclusions after the S&P 500 fell 1.3% on Tuesday to around 6,893, just under its November closing low. Morgan Stanley argues the Fed's December meeting marked peak hawkishness and keeps an 8,700 end-2027 target. JPMorgan trimmed its target to 7,700 from 8,200 and names the Fed as the main risk. The VIX climbed to about 25 and every S&P sector closed lower.",
-      "pts": [
-        "S&P 500 closes near 6,893, below its Nov. 20 low",
-        "MS end-2027 target 8,700; JPM cut to 7,700",
-        "VIX near 25; all 11 sectors fell"
-      ],
-      "why": "The split shows how much of the 2027 outlook for broad funds like VTI hinges on whether the Fed keeps hiking."
-    },
-    {
-      "id": "oracle-earnings-dec14",
-      "h": "Oracle closes up nearly 10% at about $108 after cloud beat and raised outlook",
-      "s": "The Company Chronicle",
-      "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026",
-      "ts": "2026-12-15T21:05:00Z",
-      "imp": "m",
-      "cat": "Tech",
-      "rel": [
-        "ORCL"
-      ],
-      "sum": "Oracle shares jumped about 9.9% to close near $108.32, bucking a weak market after fiscal second-quarter results beat forecasts. Cloud infrastructure revenue surged about 146% from a year earlier and the company lifted its outlook. Investors looked past a roughly $24 billion free-cash burn on AI data centers, which Oracle says should ease as customers prepay. It was one of the few large stocks to rise on Tuesday.",
-      "pts": [
-        "ORCL +9.9% to about $108.32",
-        "Cloud infrastructure revenue +146% y/y",
-        "Heavy AI capex burn expected to slow"
-      ],
-      "why": "Strong AI cloud demand at Oracle is a positive read-through for AWS at AMZN and for AI chip demand at NVDA."
-    },
-    {
-      "id": "anthropic-russia-recruitment",
-      "h": "Anthropic, OpenAI and Meta expose a Russian military recruitment scheme using AI",
-      "s": "Anthropic",
-      "u": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "ts": "2026-12-15T20:00:00Z",
-      "imp": "l",
-      "cat": "Tech",
-      "rel": [
-        "META",
-        "GOOGL"
-      ],
-      "sum": "Anthropic said it banned at least a dozen accounts tied to a Moscow-based software firm running a deceptive recruitment campaign for Russian military service. OpenAI and Meta flagged the same operation on their platforms. The companies shared findings to disrupt the scheme. It is one more case of AI misuse that labs are disclosing publicly.",
-      "pts": [
-        "At least 12 accounts banned",
-        "Linked to a Moscow-registered firm",
-        "OpenAI and Meta flagged the same campaign"
-      ],
-      "why": "Low market impact, but AI misuse disclosures feed into the regulatory debate around AI companies."
-    },
-    {
-      "id": "fed-williams-2027-tightening",
-      "h": "Fed's Williams says inflation is far too high and more tightening likely in 2027",
-      "s": "investingLive",
-      "u": "https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/",
-      "ts": "2026-12-15T19:00:00Z",
-      "imp": "m",
-      "cat": "Economy",
-      "rel": [
-        "TLT",
-        "SPY"
-      ],
-      "sum": "New York Fed President John Williams said inflation remains well above target and signaled that some further rate increases will probably be appropriate next year. He expects inflation to ease to about 2.5% in 2027 but not to reach the Fed's 2% goal until 2029. His comments came a week after the Fed lifted its target range to 4%-4.25%. Futures still price roughly an 80% chance of a hike at the late-January meeting.",
-      "pts": [
-        "Williams sees further tightening likely in 2027",
-        "Inflation seen at 2.5% next year, 2% only by 2029",
-        "Jan hike odds near 80%"
-      ],
-      "why": "A Fed still leaning toward hikes is a headwind for bond funds and for richly valued growth stocks like NVDA and AMZN."
-    },
-    {
-      "id": "ppi-nov-cools-dec15",
-      "h": "November producer prices cool to 5.7% a year, softer than forecast; core runs hot",
-      "s": "FXStreet",
-      "u": "https://www.fxstreet.com/news/us-producer-price-index-rises-57-yoy-in-november-vs-59-expected-202612151335",
-      "ts": "2026-12-15T13:30:00Z",
-      "imp": "m",
-      "cat": "Economy",
-      "rel": [
-        "VTI",
-        "SPY",
-        "TLT"
-      ],
-      "sum": "US wholesale inflation eased in November, with the producer price index up 5.7% from a year earlier versus forecasts near 5.9% and October's 6.5%. Prices slipped 0.1% on the month, slightly less of a drop than expected. Core producer prices, which strip out food and energy, rose 0.4% on the month, double the forecast, though the annual core rate eased to 4.9%. The dollar barely moved on the release.",
-      "pts": [
-        "Headline PPI 5.7% y/y vs 5.9% expected; -0.1% m/m",
-        "Core PPI +0.4% m/m vs +0.2% expected; 4.9% y/y",
-        "Retail sales follow on Wednesday"
-      ],
-      "why": "Cooling headline but sticky core pipeline prices keep a January Fed hike in play, which matters for bond funds and rate-sensitive stocks."
-    },
-    {
-      "id": "astrazeneca-rhythm-10b",
-      "h": "AstraZeneca agrees to buy obesity drugmaker Rhythm for about $10.1 billion",
-      "s": "AstraZeneca (SEC filing)",
-      "u": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426010534/a3226h.htm",
-      "ts": "2026-12-15T12:00:00Z",
-      "imp": "m",
-      "cat": "Business",
-      "rel": [
-        "AZN",
-        "RYTM",
-        "PRHCX"
-      ],
-      "sum": "AstraZeneca will pay $128 a share in cash for Rhythm Pharmaceuticals, plus a contingent right worth up to $14 a share tied to a regulatory milestone. The upfront equity value is about $10.1 billion, with up to about $1.1 billion more from the contingent payments. The price is about 48% above Rhythm's close before deal reports first surfaced in early November. AstraZeneca will fund it with new debt and expects closing in the first half of 2027.",
-      "pts": [
-        "$128 per share cash plus up to $14 CVR",
-        "About $10.1B upfront equity value",
-        "Expected to close in 1H 2027"
-      ],
-      "why": "Large pharma deals support valuations across health-care funds such as PRHCX that hold mid-size biotechs."
     },
     {
       "id": "nvidia-china-shipments-halt",
