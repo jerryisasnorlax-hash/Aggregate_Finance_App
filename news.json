@@ -1,13 +1,243 @@
 {
-  "updated": "2026-12-17T20:40:00Z",
+  "updated": "2026-12-17T23:55:00Z",
   "items": [
+    {
+      "id": "crypto-sec-defi-rebound",
+      "h": "Bitcoin rises 4.5% near $46,000 and Ether jumps nearly 10% after SEC DeFi guidance",
+      "s": "The Motley Fool",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/",
+      "ts": "2026-12-17T22:44:00Z",
+      "imp": "m",
+      "cat": "Crypto",
+      "rel": [
+        "BTC",
+        "ETH",
+        "IBIT",
+        "ETHA",
+        "SOL"
+      ],
+      "sum": "Bitcoin climbed about 4.5% to roughly $45,960 and Ether gained about 9.6% to near $1,489, with Solana up close to 7%. The lift came after SEC staff said some permissionless DeFi lending using non-security tokens does not count as securities transactions. The statement is non-binding and limited in scope. Spot bitcoin ETFs still saw outflows despite the price bounce.",
+      "pts": [
+        "BTC +4.5% to ~$45,960; ETH +9.6%",
+        "SEC staff: some DeFi lending not securities",
+        "ETF outflows continued"
+      ],
+      "why": "A friendlier regulatory signal supports BTC holders, though flows into bitcoin funds remain weak."
+    },
+    {
+      "id": "boj-decision-fri",
+      "h": "Bank of Japan decides Friday with a hike to 1.50% widely expected",
+      "s": "Babypips",
+      "u": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17",
+      "ts": "2026-12-17T22:30:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "EWJ",
+        "FXY"
+      ],
+      "sum": "The Bank of Japan announces its policy decision early Friday Asian time, and forecasters expect a quarter-point increase to 1.50% from 1.25%. Japanese bond yields have been climbing, with the 10-year near 2.64%. The yen has been weak near 161-162 per dollar, adding pressure on policymakers to tighten.",
+      "pts": [
+        "Hike to 1.50% expected",
+        "Yen near 161.5 per dollar",
+        "JGB 10-year ~2.64%"
+      ],
+      "why": "A BoJ hike could move the yen and global bond yields, affecting Japanese stocks in VXUS."
+    },
+    {
+      "id": "treasury-10y-488-dec16",
+      "h": "10-year Treasury yield nears 5% as 30-year climbs to about 5.37%",
+      "s": "Babypips",
+      "u": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17",
+      "ts": "2026-12-17T22:18:00Z",
+      "imp": "m",
+      "cat": "Economy",
+      "rel": [
+        "TLT",
+        "IEF",
+        "BND"
+      ],
+      "sum": "Treasury yields rose for a second day, with the 10-year up about 8 to 9 basis points to near 4.98-5.0% and the 30-year around 5.37%. Strong jobless claims, hotter import prices and higher oil fed expectations of further Fed hikes. Cleveland Fed President Hammack said a few more increases may be needed next year. The two-year yield sat near 4.8%.",
+      "pts": [
+        "10-year ~4.98-5.0%, up ~9 bp",
+        "30-year ~5.37%",
+        "Hike bets rise on data and oil"
+      ],
+      "why": "Yields near 5% weigh on existing bond fund prices and raise the bar for stock valuations."
+    },
+    {
+      "id": "dollar-ytd-high-dec14",
+      "h": "Dollar eases about 0.5% from a 21-month high as euro gains after ECB hike",
+      "s": "Babypips",
+      "u": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17",
+      "ts": "2026-12-17T22:18:00Z",
+      "imp": "l",
+      "cat": "Markets",
+      "rel": [
+        "UUP",
+        "FXE",
+        "FXY"
+      ],
+      "sum": "The dollar index slipped about half a percent to near 106.0 after touching 106.65, its highest in about 21 months. The euro rose about 0.55% to around 1.073 after the ECB raised rates, and the yen firmed to about 161.5 per dollar ahead of the Bank of Japan decision. Commodity currencies like the Australian dollar gained about 1%.",
+      "pts": [
+        "DXY ~106.0, off 106.65 peak",
+        "EUR/USD ~1.073 after ECB hike",
+        "USD/JPY ~161.5 before BoJ"
+      ],
+      "why": "A softer dollar helps the dollar value of international holdings such as VXUS."
+    },
+    {
+      "id": "iran-nine-ships-four-days",
+      "h": "Iran hits at least eight tankers in a day, the most violent stretch of the Gulf war",
+      "s": "Time News",
+      "u": "https://time.news/iran-strikes-eight-oil-tankers-in-most-violent-day-since-war-began/",
+      "ts": "2026-12-17T21:41:00Z",
+      "imp": "h",
+      "cat": "World",
+      "rel": [
+        "USO",
+        "XLE",
+        "CL=F"
+      ],
+      "sum": "At least eight oil tankers were struck in the 24 hours to Thursday, the heaviest day of attacks since the conflict began, including vessels near Basra, Fujairah and the Strait of Hormuz. Iran's Revolutionary Guard called it a new phase in which ships must seek Iranian approval to transit. US Central Command disputed some of Iran's claims and said it has escorted thousands of ships. Washington signaled it is not seeking a deal with Tehran.",
+      "pts": [
+        "8+ tankers struck in 24 hours",
+        "Iran demands ships seek its transit approval",
+        "US says strategy continues; no deal sought"
+      ],
+      "why": "Escalating Gulf attacks keep oil and inflation risk elevated, which pressures bonds and adds volatility to stock funds."
+    },
+    {
+      "id": "nike-earnings-thu",
+      "h": "Nike misses Q2 forecasts as sales drop 11% and Greater China falls 29%",
+      "s": "StockAnalysis",
+      "u": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss",
+      "ts": "2026-12-17T21:38:00Z",
+      "imp": "m",
+      "cat": "Business",
+      "rel": [
+        "NKE"
+      ],
+      "sum": "Nike's fiscal second-quarter revenue fell 11% to about $11.0 billion, a bit short of estimates, and earnings of $0.37 a share missed the $0.39 consensus. Every region shrank, with Greater China down 29% and North America down 8%. The company kept its full-year outlook for a high-single-digit revenue decline and adjusted earnings of $1.15 to $1.35 a share. Shares slipped about 2% after hours.",
+      "pts": [
+        "Revenue -11% to ~$11.0B; EPS $0.37 vs $0.39 expected",
+        "Greater China -29%, all regions lower",
+        "Full-year outlook reaffirmed"
+      ],
+      "why": "Nike's slump shows soft consumer demand, especially in China, which matters for consumer names inside broad US and international funds."
+    },
+    {
+      "id": "us-futures-chips-dec17",
+      "h": "S&P 500 closes up about 3.2% and Nasdaq 4.1% in one of the year's best days",
+      "s": "The Motley Fool",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+      "ts": "2026-12-17T21:10:00Z",
+      "imp": "h",
+      "cat": "Markets",
+      "rel": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "NVDA",
+        "ARM",
+        "AMD",
+        "VTI"
+      ],
+      "sum": "US stocks finished sharply higher, with the S&P 500 up roughly 3.2% near 7,196, the Nasdaq Composite up about 4.1% to 24,420 and the Dow up about 2.2% to 48,974. Chipmakers led, with Nvidia up nearly 12%, Arm almost 13% and AMD close to 12%, adding around $900 billion in chip market value. The move followed reports of a large Anthropic chip purchase and eased worries about US export policy. It built on Wednesday's rebound, making it a strong two-day recovery.",
+      "pts": [
+        "S&P 500 +3.2%, Nasdaq +4.1%, Dow +2.2%",
+        "Nvidia +11.75%, Arm +12.8%, AMD +11.6%",
+        "Second straight big up day after the AI sell-off"
+      ],
+      "why": "A two-day surge of this size lifts VTI and AI-heavy holdings like NVDA sharply, though gains this concentrated can reverse quickly."
+    },
+    {
+      "id": "general-mills-carmax-results",
+      "h": "CarMax soars about 14% after beating estimates; General Mills holds outlook",
+      "s": "The Motley Fool",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+      "ts": "2026-12-17T21:10:00Z",
+      "imp": "l",
+      "cat": "Business",
+      "rel": [
+        "KMX",
+        "GIS"
+      ],
+      "sum": "CarMax shares jumped close to 14% after quarterly earnings came in stronger than analysts expected. General Mills reaffirmed its full-year outlook earlier in the day. Both reports offered a read on consumer spending heading into the holidays.",
+      "pts": [
+        "CarMax +13.9% on earnings beat",
+        "General Mills keeps guidance"
+      ],
+      "why": "Small direct impact, but adds to the mixed picture of US consumer health."
+    },
+    {
+      "id": "t1-energy-offering-plunge",
+      "h": "T1 Energy plunges about 28% after pricing an $80 million stock and warrant sale",
+      "s": "The Motley Fool",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+      "ts": "2026-12-17T21:10:00Z",
+      "imp": "l",
+      "cat": "Business",
+      "rel": [
+        "TE"
+      ],
+      "sum": "Solar manufacturer T1 Energy dropped nearly 28% after selling about $80 million of new shares and warrants. The discounted offering dilutes existing shareholders. It was one of the few big losers on a day of sharp market gains.",
+      "pts": [
+        "Stock -28%",
+        "$80M equity and warrant offering"
+      ],
+      "why": "Small-cap dilution story with little effect on broad funds."
+    },
+    {
+      "id": "micron-earnings-preview-thu",
+      "h": "Micron posts record $63.6B quarter and guides to $68B, yet shares slip after hours",
+      "s": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/micron-sinks-6-record-quarter-224900508.html",
+      "ts": "2026-12-17T21:05:00Z",
+      "imp": "h",
+      "cat": "Tech",
+      "rel": [
+        "MU",
+        "NVDA",
+        "SPY"
+      ],
+      "sum": "Micron reported fiscal first-quarter revenue of about $63.6 billion and adjusted earnings of $39.93 a share, both ahead of forecasts, and guided next quarter to roughly $68 billion with gross margins near 87%. The board added $36 billion to the buyback. Shares still fell around 5-6% in late trading after the CEO flagged unspecified factors weighing on the demand outlook, mainly for NAND, while saying DRAM supply stays very tight. Customers have also posted about $26.6 billion in deposits to lock in supply for years ahead.",
+      "pts": [
+        "Revenue ~$63.6B; next-quarter guide ~$68B",
+        "$36B added to buyback",
+        "CEO cites demand-outlook factors, NAND hit hardest"
+      ],
+      "why": "Micron is a bellwether for AI memory demand, so a cautious tone can ripple into Nvidia and the chip-heavy weight of VTI after today's huge rally."
+    },
+    {
+      "id": "oil-jumps-iran-blockade-dec16",
+      "h": "Oil jumps about 3-4% as WTI tops $81 and Brent nears $89 on tanker attacks",
+      "s": "Stocks and News",
+      "u": "https://stocksandnews.com/market-update/2026/12/17/thurs-dec-17-2026/",
+      "ts": "2026-12-17T20:30:00Z",
+      "imp": "m",
+      "cat": "Commodities",
+      "rel": [
+        "USO",
+        "XLE",
+        "CL=F",
+        "BZ=F"
+      ],
+      "sum": "Crude extended its rebound from a four-month low earlier in the week, with US crude settling a little above $81 and Brent near $89. The jump followed Iran's most aggressive wave of attacks on commercial ships since the war began. Heating oil futures have also climbed over the past two days. Analysts note forecasts of a 2027 supply surplus are being tempered by the shipping disruptions.",
+      "pts": [
+        "WTI ~ $81, Brent ~ $89",
+        "Rebound from $76 low two sessions ago",
+        "Shipping attacks offset glut forecasts"
+      ],
+      "why": "Higher oil feeds inflation fears and Fed hike bets, a headwind for bond funds like those inside a balanced portfolio."
+    },
     {
       "id": "nvda-surges-lutnick-hearing",
       "h": "Nvidia soars about 12% as Lutnick's Senate testimony eases China worries",
       "s": "Yahoo Finance",
       "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
       "ts": "2026-12-17T20:05:00Z",
-      "imp": "h",
+      "imp": "m",
       "cat": "Tech",
       "rel": [
         "NVDA",
@@ -20,28 +250,6 @@
         "Anthropic chip-buying talks add support"
       ],
       "why": "Nvidia is a direct holding and a heavy weight in VTI, so a double-digit move shifts the portfolio noticeably."
-    },
-    {
-      "id": "us-futures-chips-dec17",
-      "h": "S&P 500 jumps about 3% and Nasdaq over 4% in a broad chip-led rally",
-      "s": "Yahoo Finance",
-      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-      "ts": "2026-12-17T19:45:00Z",
-      "imp": "h",
-      "cat": "Markets",
-      "rel": [
-        "SPY",
-        "QQQ",
-        "VTI",
-        "NVDA"
-      ],
-      "sum": "US stocks extended their rebound through Thursday afternoon, with the S&P 500 up roughly 3.1% near 7,190 and the Nasdaq up about 4.2%. The Dow gained around 2.1%, putting it on course to turn positive for the year, and the Russell 2000 rose about 2.3%. All 11 S&P sectors were higher, led by technology, while the VIX volatility gauge fell nearly 15% to about 20.",
-      "pts": [
-        "S&P 500 about +3.1%, Nasdaq +4.2%, Dow +2.1%",
-        "Every S&P sector up; VIX near 20",
-        "10-year yield still rose to about 4.97%"
-      ],
-      "why": "A broad rally like this lifts VTI and growth-heavy holdings directly, though rising yields remain a headwind for bond funds."
     },
     {
       "id": "gold-dips-dollar-dec16",
@@ -62,26 +270,6 @@
         "Dollar backs off a 21-month high"
       ],
       "why": "Gold's rebound signals some hedging demand amid geopolitical risk, a useful read on overall market nerves."
-    },
-    {
-      "id": "oil-jumps-iran-blockade-dec16",
-      "h": "Oil climbs about 3% to near $81 as tanker attacks spread and US stockpiles fall",
-      "s": "Quartz",
-      "u": "https://qz.com/oil-prices-tanker-attacks-middle-east-supply-121726",
-      "ts": "2026-12-17T19:30:00Z",
-      "imp": "m",
-      "cat": "Commodities",
-      "rel": [
-        "USO",
-        "XOM"
-      ],
-      "sum": "Crude prices rose for a second straight day, with US oil trading around $80 to $81 and Brent above $88. Iran's Revolutionary Guards claimed several tankers were burning in the Strait of Hormuz, and drones hit tankers near Basra and off the UAE. Government data also showed US crude inventories unexpectedly fell by about 2.1 million barrels last week, adding to supply worries.",
-      "pts": [
-        "WTI near $81, Brent above $88",
-        "Attacks reported near Hormuz, Basra and Fujairah",
-        "US crude stocks fell 2.1 million barrels vs an expected rise"
-      ],
-      "why": "Higher oil feeds inflation fears that push yields up, which weighs on bond funds and supports Fed hike bets."
     },
     {
       "id": "robinhood-bank-charter",
@@ -122,27 +310,6 @@
       "why": "Export-control politics directly shapes Nvidia's China sales and sentiment toward AI chip stocks."
     },
     {
-      "id": "treasury-10y-488-dec16",
-      "h": "10-year Treasury yield rises toward 4.97% as strong claims data feed hike bets",
-      "s": "investingLive",
-      "u": "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/",
-      "ts": "2026-12-17T17:14:00Z",
-      "imp": "m",
-      "cat": "Markets",
-      "rel": [
-        "TLT",
-        "BND",
-        "IEF"
-      ],
-      "sum": "Treasury yields climbed on Thursday, with the 10-year up about 8 basis points to roughly 4.97% and the 2-year near 4.80%. Lower-than-expected jobless claims and a hawkish ECB outlook reinforced bets on another Fed rate hike in January, which futures price at over 80%. The 10-year is now close to the 5% threshold watched by equity investors.",
-      "pts": [
-        "10-year ~4.97%, up ~8 bp",
-        "2-year ~4.80%",
-        "Over 80% odds of a January Fed hike"
-      ],
-      "why": "Rising yields weigh on bond fund prices and raise the bar for stock valuations."
-    },
-    {
       "id": "europe-stocks-close-dec17",
       "h": "European stocks rally as the ECB hikes and the BoE holds; DAX up 1.4%",
       "s": "investingLive",
@@ -163,6 +330,25 @@
         "Euro Stoxx 50 up about 1%"
       ],
       "why": "Gains across Europe lift international stock funds like VXUS."
+    },
+    {
+      "id": "anthropic-claude-conjectures",
+      "h": "Anthropic opens a catalog of AI-generated biology ideas and offers up to $100M in grants",
+      "s": "Fortune",
+      "u": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/",
+      "ts": "2026-12-17T17:00:00Z",
+      "imp": "l",
+      "cat": "Tech",
+      "rel": [
+        "ANT"
+      ],
+      "sum": "Anthropic said teams of Claude agents produced tens of thousands of candidate biology findings in about two months, and published them as an open catalog called Claude Conjectures. It will fund outside scientists to test them with up to $100 million in grants plus model credits. The company says its own lab has early support for a handful, but most are unverified and some may be wrong.",
+      "pts": [
+        "Open catalog of AI-generated biology hypotheses",
+        "Up to $100M in grants for testing",
+        "Most ideas not yet lab-validated"
+      ],
+      "why": "Shows AI labs reaching into drug discovery, a long-run theme for health funds like PRHCX."
     },
     {
       "id": "amazon-nyc-delivery-bill",
@@ -285,6 +471,28 @@
       "why": "Miner selling adds supply pressure on BTC while showing the pivot of crypto miners to AI hosting."
     },
     {
+      "id": "us-housing-starts-nov",
+      "h": "US housing starts drop 7.1% and permits hit the lowest level since April 2020",
+      "s": "StockAnalysis",
+      "u": "https://stockanalysis.com/news/us-housing-starts-november-2026/",
+      "ts": "2026-12-17T15:54:00Z",
+      "imp": "m",
+      "cat": "Economy",
+      "rel": [
+        "XHB",
+        "ITB",
+        "LEN",
+        "DHI"
+      ],
+      "sum": "Housing starts fell 7.1% in November to a 1.191 million annual pace, and building permits slid 8.2% to the same level, the weakest since spring 2020. Single-family starts dropped 6.5%, reaching their lowest in about six and a half years. October was also revised lower. High mortgage rates tied to rising Treasury yields are weighing on builders.",
+      "pts": [
+        "Starts -7.1% to 1.191M pace",
+        "Permits lowest since April 2020",
+        "Single-family starts at 6.5-year low"
+      ],
+      "why": "A sliding housing market is a drag on growth and on homebuilder stocks within broad US funds."
+    },
+    {
       "id": "moderna-cancer-vaccine-jump",
       "h": "Moderna soars over 20% on early bladder cancer data for its personalized vaccine",
       "s": "Investing.com",
@@ -304,27 +512,6 @@
         "Analysts remain divided on valuation"
       ],
       "why": "Biotech breakthroughs matter for health-care funds like PRHCX that may hold Moderna or Merck."
-    },
-    {
-      "id": "iran-nine-ships-four-days",
-      "h": "Iran declares a 'new phase' for Hormuz as attacks on ships reach 10 since Sunday",
-      "s": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like",
-      "ts": "2026-12-17T15:43:00Z",
-      "imp": "m",
-      "cat": "World",
-      "rel": [
-        "CL",
-        "BZ",
-        "XLE"
-      ],
-      "sum": "Iran's Revolutionary Guard navy announced a new phase in how it manages the Strait of Hormuz and claimed four tankers were set ablaze, a claim the US military disputed. UK maritime authorities have logged about 10 attacks on vessels in the region since Sunday, most of them on oil tankers. Analysts think Tehran may be moving from closing the strait toward controlling and disrupting traffic, while Gulf exports have recovered to roughly 80% of prewar levels.",
-      "pts": [
-        "About 10 ship attacks since Sunday, 8 on tankers",
-        "IRGC says four tankers caught fire; US disputes",
-        "Gulf exports near 80% of prewar levels"
-      ],
-      "why": "Persistent shipping disruption keeps an oil risk premium in place that can hit inflation and stocks."
     },
     {
       "id": "bullish-equiniti-approved",
@@ -427,61 +614,24 @@
       "why": "Security failures remain a key risk factor for crypto holdings like BTC."
     },
     {
-      "id": "meta-ai-token-budgets",
-      "h": "Meta to give employees monthly AI token budgets to control costs",
-      "s": "TipRanks / The Fly",
-      "u": "https://www.tipranks.com/news/the-fly/midday-fly-by-nvidia-micron-advances-help-boost-markets-thefly-news",
+      "id": "us-import-prices-pending-homes",
+      "h": "US import prices jump 0.8% versus an expected decline; pending home sales fall",
+      "s": "Babypips",
+      "u": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17",
       "ts": "2026-12-17T15:00:00Z",
-      "imp": "l",
-      "cat": "Tech",
+      "imp": "m",
+      "cat": "Economy",
       "rel": [
-        "META"
+        "TLT",
+        "BND"
       ],
-      "sum": "Meta plans to cap how much AI computing its full-time staff can use each month starting in January, according to The Information. The move aims to rein in fast-rising internal AI costs. It is a small sign that even the biggest AI spenders are watching expenses.",
+      "sum": "Import prices rose 0.8% in the latest month when economists had expected a small drop, adding to inflation worries. Pending home sales fell 0.6% instead of the gain forecasters wanted. Together with strong jobless claims and a weak Philadelphia Fed survey, the data painted a mixed picture of hot prices and a cooling factory and housing sector.",
       "pts": [
-        "Monthly AI token caps for staff from January",
-        "Aimed at curbing internal AI costs",
-        "Reported by The Information"
+        "Import prices +0.8% vs -0.3% forecast",
+        "Pending home sales -0.6%",
+        "Mixed data adds to stagflation worries"
       ],
-      "why": "Signs of cost discipline at big AI spenders are worth watching for future chip demand."
-    },
-    {
-      "id": "shopify-slides-valuation",
-      "h": "Shopify drops nearly 7% on profit-taking after a strong monthly run",
-      "s": "Finexus",
-      "u": "https://api.finexus.net/api/news/earnings/139132/html",
-      "ts": "2026-12-17T14:36:00Z",
-      "imp": "l",
-      "cat": "Tech",
-      "rel": [
-        "SHOP"
-      ],
-      "sum": "Shopify shares slid almost 7% early Thursday even as the broad market rallied. Traders locked in gains after a roughly 14% climb over the past month, helped by a bullish JPMorgan call and an integration with Meta's AI shopping agent. Some analysts now view the stock as fully valued at a steep earnings multiple.",
-      "pts": [
-        "SHOP down about 7% to near $157",
-        "Follows a roughly 14% monthly rally",
-        "Valuation concerns resurface"
-      ],
-      "why": "Shows investors still selling richly valued software names even on strong market days."
-    },
-    {
-      "id": "cintas-raises-fy27",
-      "h": "Cintas beats estimates and raises its full-year outlook",
-      "s": "Investing.com via Yahoo Finance",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/cintas-beats-q2-estimates-raises-141443342.html",
-      "ts": "2026-12-17T14:14:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "CTAS"
-      ],
-      "sum": "Uniform and workplace-services company Cintas posted adjusted quarterly earnings of $1.41 per share on revenue up about 9.5% to $3.07 billion, both ahead of forecasts. It lifted its fiscal 2027 revenue and profit guidance. The company also said it will keep fighting regulators' move to block its proposed UniFirst acquisition.",
-      "pts": [
-        "Adj. EPS $1.41 vs $1.36 expected",
-        "Revenue +9.5% to $3.07B",
-        "Guidance raised; UniFirst deal contested"
-      ],
-      "why": "Steady services demand is a sign of resilience in the broader US economy."
+      "why": "Hotter imported inflation supports more Fed hikes, which is negative for bond funds."
     },
     {
       "id": "schwab-thinkorswim-outage",
@@ -501,26 +651,6 @@
         "Reputational risk for Schwab"
       ],
       "why": "A reminder that brokerage operational risk can hit both a company's shares and its customers' access."
-    },
-    {
-      "id": "philly-fed-dec-2-3",
-      "h": "Philadelphia Fed factory index slumps to 2.3, far below forecasts",
-      "s": "investingLive",
-      "u": "https://investinglive.com/news/philadelphia-fed-business-index-for-december-2-3-vs-12-0-estimate/",
-      "ts": "2026-12-17T13:31:00Z",
-      "imp": "l",
-      "cat": "Economy",
-      "rel": [
-        "XLI",
-        "SPY"
-      ],
-      "sum": "The Philadelphia Fed's manufacturing gauge fell to 2.3 in December from 6.3, well short of the roughly 12 economists expected and its fourth straight decline. Beneath the headline, new orders jumped sharply and shipments held up, while hiring slowed. Price measures eased noticeably, a small positive for the inflation outlook.",
-      "pts": [
-        "Headline 2.3 vs ~12 expected",
-        "New orders jump to 21.5",
-        "Prices paid and received both ease"
-      ],
-      "why": "Mixed factory data and cooling price pressures slightly temper the hawkish read from jobs data."
     },
     {
       "id": "us-jobless-claims-181k-dec17",
@@ -564,26 +694,6 @@
       "why": "Tighter euro-area policy affects European stocks and bonds held in VXUS and international bond funds."
     },
     {
-      "id": "goldman-ai-spend-stocks-risk",
-      "h": "Goldman warns slower AI spending would hurt stocks more than the economy",
-      "s": "Yahoo Finance",
-      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-      "ts": "2026-12-17T12:51:00Z",
-      "imp": "l",
-      "cat": "Markets",
-      "rel": [
-        "SPY",
-        "NVDA"
-      ],
-      "sum": "A Goldman Sachs strategist argued that a slowdown in AI capital spending would likely hit stock prices harder than overall economic growth. The concern reflects how much of recent market gains came from a small group of AI-linked companies. It echoes similar warnings from Treasury Secretary Bessent this week.",
-      "pts": [
-        "AI capex slowdown seen as bigger risk for stocks",
-        "Market gains concentrated in AI names",
-        "Echoes Bessent's warning"
-      ],
-      "why": "Concentration in AI names means index funds like VTI carry more exposure to this risk than many realize."
-    },
-    {
       "id": "central-bank-super-week",
       "h": "Bank of England surprises with a 5-4 vote to hold rates at 4%; pound slides",
       "s": "FXStreet",
@@ -605,158 +715,41 @@
       "why": "A softer-than-expected BoE helps UK equities and gilts in international funds like VXUS but weakens the pound."
     },
     {
-      "id": "micron-wells-downgrade",
-      "h": "Wells Fargo downgrades Micron to Equal Weight ahead of results",
-      "s": "TipRanks / The Fly",
-      "u": "https://www.tipranks.com/news/the-fly/midday-fly-by-nvidia-micron-advances-help-boost-markets-thefly-news",
-      "ts": "2026-12-17T12:30:00Z",
-      "imp": "l",
-      "cat": "Tech",
-      "rel": [
-        "MU"
-      ],
-      "sum": "Wells Fargo cut its rating on Micron to Equal Weight and sharply lowered its price target just before the chipmaker's quarterly report. The stock still rose about 5% on Thursday after announcing a $25 billion New York packaging site. Micron has more than doubled this year on surging memory prices.",
-      "pts": [
-        "Wells Fargo moves MU to Equal Weight",
-        "Stock still up about 5% on the day",
-        "Results due after the close"
-      ],
-      "why": "Micron's report is a key read on AI memory demand that also affects Nvidia and the broader chip sector."
-    },
-    {
-      "id": "general-mills-carmax-results",
-      "h": "General Mills reaffirms outlook and CarMax beats estimates",
-      "s": "TipRanks / The Fly",
-      "u": "https://www.tipranks.com/news/the-fly/midday-fly-by-nvidia-micron-advances-help-boost-markets-thefly-news",
-      "ts": "2026-12-17T12:00:00Z",
+      "id": "micron-apple-partnership",
+      "h": "Micron and Apple expand their partnership with $8.5 billion in commitments",
+      "s": "Newsquawk via StockNow",
+      "u": "https://stocknow.ai/en/breaking-news/a1hvxshw3qx12tnf9xd0xdhs/newsquawk-daily-us-opening-news-17th-december-2026",
+      "ts": "2026-12-17T10:49:00Z",
       "imp": "l",
       "cat": "Business",
       "rel": [
-        "GIS",
-        "KMX"
+        "MU",
+        "AAPL"
       ],
-      "sum": "General Mills posted mixed quarterly results but kept its fiscal 2027 targets. CarMax reported third-quarter earnings and revenue above forecasts. FactSet also called its quarter a strong start to the fiscal year.",
+      "sum": "Micron and Apple broadened their supply relationship, with about $8.5 billion in combined commitments disclosed before Micron's earnings. The deal helps secure memory supply for Apple as AI demand keeps chip markets tight.",
       "pts": [
-        "General Mills keeps FY27 targets",
-        "CarMax tops Q3 estimates",
-        "FactSet reports a solid quarter"
+        "$8.5B in commitments",
+        "Secures memory supply for Apple"
       ],
-      "why": "Steady consumer-company results help gauge whether spending holds up as rates rise."
+      "why": "Long-term memory supply deals underline how tight AI-era chip supply is."
     },
     {
-      "id": "ups-boeing-777-freighters",
-      "h": "UPS orders 20 Boeing 777 freighters",
-      "s": "EverHint",
-      "u": "https://www.everhint.com/stock-market-news-december-17-2026-morning-update-last-9-hours-pacific-time/",
-      "ts": "2026-12-17T12:00:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "UPS",
-        "BA"
-      ],
-      "sum": "UPS placed an order for 20 Boeing 777 cargo jets to update its air fleet. The deal adds to Boeing's freighter backlog. It suggests UPS expects steady demand for air shipping.",
-      "pts": [
-        "20 Boeing 777 freighters ordered",
-        "Boosts Boeing's backlog",
-        "Signals confidence in air cargo"
-      ],
-      "why": "Big aircraft orders support Boeing, an industrial weight in broad US funds."
-    },
-    {
-      "id": "accenture-q1-beat-dec17",
-      "h": "Accenture tops quarterly forecasts with $19.4 billion in revenue",
-      "s": "AP via Yahoo Finance",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/accenture-fiscal-q1-earnings-snapshot-114943299.html",
-      "ts": "2026-12-17T11:49:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "ACN"
-      ],
-      "sum": "Accenture reported adjusted earnings of $4.06 per share for its fiscal first quarter, ahead of estimates near $3.90. Revenue came in at about $19.4 billion, slightly above forecasts. The consulting firm guided for next-quarter revenue between $17.85 billion and $18.5 billion, and the stock is down about 18% this year amid worries about AI disruption.",
-      "pts": [
-        "EPS $4.06 vs ~$3.90 expected",
-        "Revenue $19.44B, slight beat",
-        "Shares down ~18% in 2026"
-      ],
-      "why": "A read on whether corporate IT and AI consulting spending is holding up."
-    },
-    {
-      "id": "google-gemini-personal-agent",
-      "h": "Google launches a Gemini personal agent",
-      "s": "Yahoo Finance",
-      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-      "ts": "2026-12-17T11:00:00Z",
-      "imp": "l",
-      "cat": "Tech",
-      "rel": [
-        "GOOGL"
-      ],
-      "sum": "Google rolled out a personal AI agent built on Gemini that can carry out tasks on behalf of users. The launch adds to a busy month of AI agent releases from big tech firms. It comes a day after Google agreed to pay $1 billion to settle FTC children's privacy charges.",
-      "pts": [
-        "New Gemini-based personal agent",
-        "Part of a wave of agent launches",
-        "Follows $1 billion FTC settlement"
-      ],
-      "why": "Agent launches show how big tech plans to monetize AI spending, which underpins demand for Nvidia chips."
-    },
-    {
-      "id": "nike-earnings-thu",
-      "h": "Nike reports after the bell, testing whether its reset outlook has found a floor",
-      "s": "Finviz",
-      "u": "https://finviz.com/news/432799/nikes-first-quarter-under-its-reset-guidance-tests-whether-the-floor-holds",
-      "ts": "2026-12-17T11:00:00Z",
-      "imp": "m",
-      "cat": "Business",
-      "rel": [
-        "NKE",
-        "VTI"
-      ],
-      "sum": "Nike releases quarterly results after Thursday's close, the first report measured against its lowered guidance. Investors want signs that inventory cleanup and its brand turnaround are stabilizing sales. The report comes alongside Micron, making Thursday evening a busy one for earnings.",
-      "pts": [
-        "Results due after the close Thursday",
-        "Focus on whether revenue is bottoming"
-      ],
-      "why": "Nike is a bellwether for consumer spending and China demand, both relevant to broad stock funds."
-    },
-    {
-      "id": "trainline-uk-fare-cap",
-      "h": "Trainline falls about 15% after the UK caps long-distance rail fares",
-      "s": "EverHint",
-      "u": "https://www.everhint.com/stock-market-news-december-17-2026-morning-update-last-9-hours-pacific-time/",
-      "ts": "2026-12-17T10:30:00Z",
+      "id": "us-colombia-trade-deal",
+      "h": "US and Colombia substantially conclude a reciprocal trade deal",
+      "s": "Newsquawk via StockNow",
+      "u": "https://stocknow.ai/en/breaking-news/a1hvxshw3qx12tnf9xd0xdhs/newsquawk-daily-us-opening-news-17th-december-2026",
+      "ts": "2026-12-17T10:49:00Z",
       "imp": "l",
       "cat": "World",
       "rel": [
-        "TRN.L"
+        "GXG"
       ],
-      "sum": "Shares of UK ticketing firm Trainline dropped about 15% after the government announced a cap on long-distance rail ticket prices. Investors worry lower fares will cut the company's commissions. The move is part of a wider UK push on living costs.",
+      "sum": "Washington and Bogota said they have largely finished a reciprocal trade agreement. Under it, about 81% of Colombia's exports to the US would be exempt from reciprocal tariffs, up from 69%. China's commerce ministry separately said a further US-China trade truce will be put in place.",
       "pts": [
-        "Trainline down about 15%",
-        "UK caps long-distance fares",
-        "Commission revenue at risk"
+        "81% of Colombian exports exempt",
+        "China says US truce to be implemented"
       ],
-      "why": "Policy shocks to UK stocks matter for international funds like VXUS."
-    },
-    {
-      "id": "cgi-aubay-takeover",
-      "h": "Canada's CGI agrees to buy French IT firm Aubay for €80 a share; Aubay jumps over 39%",
-      "s": "RTTNews",
-      "u": "https://www.rttnews.com/3723975/cgi-to-buy-aubay-for-eur-80-share-in-cash-aubay-shares-up-over-39.aspx?type=bn",
-      "ts": "2026-12-17T10:09:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "GIB",
-        "VXUS"
-      ],
-      "sum": "CGI plans an all-cash tender offer for Aubay at 80 euros per share, sending the French digital services company's stock up more than 39%. The deal extends CGI's push into European IT consulting. It adds to a busy stretch of European mid-cap takeovers.",
-      "pts": [
-        "All-cash offer at €80 per share",
-        "Aubay shares rose over 39%"
-      ],
-      "why": "Another sign of active European M&A, which can support small and mid-cap holdings inside VXUS."
+      "why": "Easing trade frictions modestly helps international and emerging market funds."
     },
     {
       "id": "exxon-papua-lng-fid",
@@ -795,6 +788,87 @@
       "why": "Tougher EU enforcement is a growing cost risk for US tech giants held in broad stock funds."
     },
     {
+      "id": "eurozone-cpi-final-nov",
+      "h": "Eurozone inflation confirmed at 3.7% for November, with core at 2.4%",
+      "s": "Babypips",
+      "u": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17",
+      "ts": "2026-12-17T10:00:00Z",
+      "imp": "l",
+      "cat": "Economy",
+      "rel": [
+        "EZU",
+        "FXE"
+      ],
+      "sum": "Final figures confirmed euro-area consumer prices rose 3.7% from a year earlier in November, while core inflation was 2.4%. Energy costs tied to the Gulf conflict are the main driver of the headline rate. The data backed the ECB's decision to raise rates on Thursday.",
+      "pts": [
+        "Headline CPI 3.7%",
+        "Core 2.4%"
+      ],
+      "why": "Elevated European inflation keeps the ECB hiking, which pressures European stocks and bonds."
+    },
+    {
+      "id": "taiwan-cb-hike",
+      "h": "Taiwan's central bank raises rates to 2.125%, its first hike since 2024",
+      "s": "Focus Taiwan",
+      "u": "https://focustaiwan.tw/business/202612170019",
+      "ts": "2026-12-17T09:53:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "EWT",
+        "TSM"
+      ],
+      "sum": "Taiwan's central bank lifted its benchmark rate by 12.5 basis points to 2.125%, ending a long hold and reaching an 18-year high. Inflation ran 2.53% in November, above the bank's 2% alert line for a seventh month. The bank also cited the widening gap with US rates after recent Fed hikes and has been supporting the Taiwan dollar.",
+      "pts": [
+        "Rate up 12.5 bp to 2.125%",
+        "CPI 2.53%, above target for 7 months",
+        "Move follows Fed hikes"
+      ],
+      "why": "Joins a global wave of tightening that pressures international bonds and Asia stocks inside VXUS."
+    },
+    {
+      "id": "arm-anthropic-hardware-standard",
+      "h": "Arm joins Anthropic on an open standard for AI agents to run robots and machines",
+      "s": "StockAnalysis",
+      "u": "https://stockanalysis.com/news/anthropic-arm-ai-agents-devices-standard/",
+      "ts": "2026-12-17T09:36:00Z",
+      "imp": "m",
+      "cat": "Tech",
+      "rel": [
+        "ARM",
+        "ANT",
+        "AMZN",
+        "ORCL",
+        "NXPI",
+        "TER"
+      ],
+      "sum": "Arm is co-developing Anthropic's Model Hardware Standard, meant to let AI agents find and operate robots, sensors and factory gear. AWS, Oracle, Infineon, NXP and Universal Robots are early partners, and the standard is slated to be open-sourced. No financial terms were given. Arm shares rose about 9% Wednesday and nearly 13% more Thursday.",
+      "pts": [
+        "Arm co-develops Anthropic's hardware standard",
+        "AWS and Oracle among partners",
+        "Arm up ~9% Wed, ~13% Thu"
+      ],
+      "why": "AWS's role ties AMZN to the push of AI agents into physical industry, a potential new cloud demand source."
+    },
+    {
+      "id": "norges-bank-hold-dec",
+      "h": "Norway's central bank holds its policy rate at 4.50%, as expected",
+      "s": "Babypips",
+      "u": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17",
+      "ts": "2026-12-17T09:00:00Z",
+      "imp": "l",
+      "cat": "World",
+      "rel": [
+        "NORW"
+      ],
+      "sum": "Norges Bank kept its key rate at 4.50%, in line with forecasts, during a busy day for central banks that also saw the ECB hike and the Bank of England hold. The decision leaves Norway among the higher-rate economies in Europe.",
+      "pts": [
+        "Rate held at 4.50%",
+        "In line with expectations"
+      ],
+      "why": "Minor for US investors, but part of the global rate backdrop."
+    },
+    {
       "id": "google-ftc-kids-privacy-1b",
       "h": "Google to pay $1 billion to settle FTC children's privacy charges",
       "s": "RTTNews",
@@ -812,24 +886,6 @@
         "Parents and schools get an AI-free search option"
       ],
       "why": "Alphabet is a top weight in VTI, and new limits on AI features signal rising regulatory friction for big tech."
-    },
-    {
-      "id": "novartis-cosentyx-eu-teens",
-      "h": "Novartis wins EU approval for Cosentyx in teens with a chronic skin disease",
-      "s": "RTTNews",
-      "u": "https://www.rttnews.com/list/breaking-news.aspx?Id=1556549&SM=1",
-      "ts": "2026-12-17T07:43:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "NVS",
-        "VXUS"
-      ],
-      "sum": "European regulators approved Novartis's Cosentyx for adolescents with hidradenitis suppurativa, a painful inflammatory skin condition. The label expansion widens the market for one of Novartis's top-selling drugs. It is an incremental positive rather than a major growth driver.",
-      "pts": [
-        "Label expanded to adolescent patients in Europe"
-      ],
-      "why": "Small plus for a large pharma holding common in international and health-care funds."
     },
     {
       "id": "imperial-brands-sweetened-bid",
@@ -872,41 +928,6 @@
       "why": "One of the largest US corporate debt restructurings this year, relevant to high-yield exposure in bond funds."
     },
     {
-      "id": "kodiak-upsized-offering",
-      "h": "Kodiak Sciences prices an upsized $438 million stock offering",
-      "s": "RTTNews",
-      "u": "https://www.rttnews.com/list/breaking-news.aspx?Id=1556549&SM=1",
-      "ts": "2026-12-17T05:32:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "KOD"
-      ],
-      "sum": "Biotech Kodiak Sciences sold about $438.3 million of shares in an offering that was larger than first planned. Damora Therapeutics separately priced a $250 million offering. Strong demand for biotech share sales points to healthier funding conditions for drug developers.",
-      "pts": [
-        "Kodiak raised about $438M",
-        "Damora priced a $250M offering"
-      ],
-      "why": "Healthy biotech funding is a tailwind for health-care funds like PRHCX."
-    },
-    {
-      "id": "autozone-1-5b-buyback",
-      "h": "AutoZone adds $1.5 billion to its share buyback plan",
-      "s": "RTTNews",
-      "u": "https://www.rttnews.com/list/breaking-news.aspx?Id=1556549&SM=1",
-      "ts": "2026-12-17T05:31:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "AZO"
-      ],
-      "sum": "AutoZone's board approved an extra $1.5 billion for share repurchases. The auto parts retailer has long relied on buybacks to boost per-share earnings. The move signals confidence in cash generation heading into 2027.",
-      "pts": [
-        "Additional $1.5B repurchase authorization"
-      ],
-      "why": "Steady buybacks from large US retailers support per-share earnings growth across broad US funds."
-    },
-    {
       "id": "asia-rally-dec17",
       "h": "Nikkei climbs 2.7% toward 59,600 on chip rebound; Kospi gives back early gains",
       "s": "investingLive",
@@ -928,26 +949,6 @@
       "why": "Japan and Korea are big weights in VXUS, so a chip-led rebound there helps international fund returns after a rough week."
     },
     {
-      "id": "banxico-decision-dec17",
-      "h": "Mexico's central bank decides Thursday, with a hold at 6.25% expected",
-      "s": "The Rio Times",
-      "u": "https://www.riotimesonline.com/global-economy-briefing-december-17-2026",
-      "ts": "2026-12-17T04:19:00Z",
-      "imp": "l",
-      "cat": "World",
-      "rel": [
-        "VXUS",
-        "EWW"
-      ],
-      "sum": "Banco de Mexico announces its rate decision on Thursday, with economists expecting it to keep its benchmark at 6.25%. A hawkish Fed and a strong dollar make further Mexican cuts harder. The decision lands on a crowded day that also includes the Bank of England and European Central Bank. Brazil's central bank held its Selic rate at 13.75% last week.",
-      "pts": [
-        "Consensus: hold at 6.25%",
-        "Strong dollar limits room to cut",
-        "Same day as BoE and ECB decisions"
-      ],
-      "why": "Emerging-market rate moves affect the Latin American slice of international stock funds."
-    },
-    {
       "id": "yen-intervention-boj-eve",
       "h": "Yen firms near 162 per dollar as Tokyo warns of intervention before BoJ",
       "s": "FXStreet",
@@ -966,27 +967,6 @@
         "USD/JPY near July's low point for the yen"
       ],
       "why": "Yen moves and a BoJ hike affect returns on Japanese holdings in VXUS and can ripple into global bond yields."
-    },
-    {
-      "id": "micron-earnings-preview-thu",
-      "h": "Micron reports Thursday after a 7.9% jump; options imply about an 8% move",
-      "s": "MLQ.ai",
-      "u": "https://mlq.ai/news/what-to-watch-thursday-dec-17-boe-and-ecb-decisions-micron-nike/",
-      "ts": "2026-12-17T02:00:00Z",
-      "imp": "m",
-      "cat": "Tech",
-      "rel": [
-        "MU",
-        "NVDA",
-        "VTI"
-      ],
-      "sum": "Micron closed near $802 on Wednesday, up almost 8%, after its $8.5 billion supply deal with Apple and hopes for looser chip export rules. The memory maker reports fiscal first-quarter results after Thursday's close, with its own guidance pointing to about $61.5 billion in revenue. Options pricing suggests traders expect a move of around 8% either way. The report is seen as a key test of AI-driven memory demand.",
-      "pts": [
-        "Results due after Thursday's close",
-        "Guidance around $61.5B revenue",
-        "Options imply roughly an 8% swing"
-      ],
-      "why": "Micron's results are a read-through for AI hardware demand, which drives NVDA and a big slice of VTI's recent gains."
     },
     {
       "id": "samsung-us-133b-fabs",
@@ -1030,44 +1010,45 @@
       "why": "A managed yuan limits currency shocks for Chinese stocks in international funds like VXUS."
     },
     {
-      "id": "woolworths-cyberattack",
-      "h": "Australia's Woolworths says online services will take weeks to restore after cyberattack",
-      "s": "Bloomberg via Swissinfo",
-      "u": "https://www.swissinfo.ch/eng/asian-stocks-rally-on-wave-of-ai-deals,-oil-climbs:-markets-wrap/92556389",
-      "ts": "2026-12-17T01:00:00Z",
+      "id": "senate-chinese-car-ban",
+      "h": "US Senate passes a ban on Chinese cars lasting until at least 2042",
+      "s": "Hawaii Tribune-Herald",
+      "u": "https://www.hawaiitribune-herald.com/2026/12/17/nation-world-news/us-senate-passes-chinese-car-ban-through-at-least-2042/",
+      "ts": "2026-12-17T00:03:00Z",
       "imp": "l",
-      "cat": "Business",
+      "cat": "World",
       "rel": [
-        "WOW.AX",
-        "VXUS"
+        "TSLA",
+        "GM",
+        "F"
       ],
-      "sum": "Australian supermarket chain Woolworths said it will take several weeks to fully restore its online services after a cyberattack. The outage hits during the busy holiday shopping period. The company did not give a full estimate of the financial impact. It follows a run of AI-linked cyber incidents at large companies.",
+      "sum": "The Senate unanimously approved a bill that would block Chinese-made vehicles from the US market until at least 2042. The House would need to agree on a matching version before it becomes law. It locks in existing restrictions on Chinese connected-car technology for the long term.",
       "pts": [
-        "Online services down for weeks",
-        "Comes in peak holiday season",
-        "Financial impact not yet quantified"
+        "Unanimous Senate vote",
+        "Ban through at least 2042",
+        "House still needs to act"
       ],
-      "why": "A small VXUS holding, but another reminder that cyberattacks are becoming a material business risk."
+      "why": "Shields US automakers from Chinese competition, a small plus for domestic car stocks."
     },
     {
-      "id": "australia-jobs-nov-miss",
-      "h": "Australia adds fewer jobs than expected as full-time roles fall",
-      "s": "investingLive",
-      "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
-      "ts": "2026-12-17T00:30:00Z",
-      "imp": "l",
+      "id": "ecb-president-de-cos",
+      "h": "EU confirms Pablo Hernandez de Cos as the next ECB president from February",
+      "s": "Axios",
+      "u": "https://www.axios.com/2026/12/16/ecb-president-hernandez-de-cos-lagarde",
+      "ts": "2026-12-16T23:32:00Z",
+      "imp": "m",
       "cat": "Economy",
       "rel": [
-        "VXUS",
-        "EWA"
+        "FXE",
+        "EZU"
       ],
-      "sum": "Australia's economy added about 17,900 jobs in November, short of the roughly 25,000 forecast. Full-time employment dropped by about 41,800 while part-time work rose. The jobless rate still slipped to 4.8% from 4.9%. The mixed report gives the Reserve Bank of Australia some reason for caution.",
+      "sum": "European leaders confirmed Pablo Hernandez de Cos, a former Bank of Spain governor who now runs the BIS, to succeed Christine Lagarde early next year. Lagarde is leaving before her term ends. Markus Brunnermeier will become chief economist next June and Laurence Boone will oversee market operations. The change comes as the ECB has just begun hiking rates again.",
       "pts": [
-        "Jobs +17,900 vs 25,000 expected",
-        "Full-time jobs down about 41,800",
-        "Unemployment ticks down to 4.8%"
+        "De Cos takes over in February",
+        "Lagarde leaving early",
+        "New chief economist and markets head named"
       ],
-      "why": "Softer Australian hiring is a small signal of cooling global demand for international stock funds."
+      "why": "Leadership at the ECB shapes euro rates and European stocks held in VXUS."
     },
     {
       "id": "fed-jan-hike-odds-80",
@@ -1089,25 +1070,6 @@
         "Musalem also favors more hikes"
       ],
       "why": "More expected hikes weigh on bond fund prices and stock valuations, especially rate-sensitive growth names."
-    },
-    {
-      "id": "millerknoll-guidance-cut",
-      "h": "MillerKnoll sinks 18% after hours as it cuts its full-year forecast",
-      "s": "The Company Chronicle",
-      "u": "https://thecompanychronicle.com/story/millerknoll-q2-2027-guidance-cut-shares-fall-18-percent",
-      "ts": "2026-12-16T22:53:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "MLKN"
-      ],
-      "sum": "Office furniture maker MillerKnoll tumbled about 18% in late trading after lowering its full-year sales and profit outlook. Quarterly sales slipped about 1.6% to roughly $940 million and gross margin narrowed. The company now expects adjusted earnings of $1.65 to $1.85 a share, down from $1.85 to $2.15. The stock fell below its 52-week low.",
-      "pts": [
-        "FY sales outlook cut to $3.76B-$3.86B",
-        "Adjusted EPS guide lowered to $1.65-$1.85",
-        "Shares -18% after hours"
-      ],
-      "why": "A minor holding for most funds, but another sign of softening business spending."
     },
     {
       "id": "iran-orders-break-blockade",
@@ -1195,6 +1157,24 @@
         "S&P 500 still ~11% below its Oct. 6 record"
       ],
       "why": "A chip-led rebound helps VTI and NVDA, but rising yields and a strong dollar mean the December slide may not be over."
+    },
+    {
+      "id": "nz-gdp-q3-miss",
+      "h": "New Zealand's economy grows just 0.3% in the third quarter, missing forecasts",
+      "s": "Babypips",
+      "u": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17",
+      "ts": "2026-12-16T21:45:00Z",
+      "imp": "l",
+      "cat": "World",
+      "rel": [
+        "ENZL"
+      ],
+      "sum": "New Zealand's GDP rose 0.3% in the third quarter, below the roughly 0.5% expected, for annual growth of 1.7%. The miss points to a sluggish recovery even as global central banks lean toward tighter policy.",
+      "pts": [
+        "Q3 GDP +0.3% vs ~0.5% expected",
+        "1.7% annual growth"
+      ],
+      "why": "Minor for US investors; a small sign of uneven global growth."
     },
     {
       "id": "lennar-q4-miss-2027",
@@ -1362,6 +1342,24 @@
       "why": "Better trade ties between Europe and India support earnings for international companies held in VXUS."
     },
     {
+      "id": "google-schools-ai-search",
+      "h": "Google will let schools switch off AI in Search after its $1B FTC settlement",
+      "s": "TechCrunch",
+      "u": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "ts": "2026-12-16T19:00:00Z",
+      "imp": "l",
+      "cat": "Tech",
+      "rel": [
+        "GOOGL"
+      ],
+      "sum": "Google reversed course and will allow schools to disable AI features in Search, following a record $1 billion settlement with the FTC over children's privacy. The FTC order still needs court approval. The change narrows how Google's AI tools reach younger users.",
+      "pts": [
+        "Schools can turn off AI in Search",
+        "Follows $1B FTC privacy deal"
+      ],
+      "why": "Regulatory pressure on Google's AI rollout is a modest risk for a top index weight."
+    },
+    {
       "id": "pla-nvidia-procurement",
       "h": "Report: China's military sought Nvidia chips in over 300 procurement projects",
       "s": "CBS News via AI Weekly",
@@ -1380,6 +1378,24 @@
         "Adds pressure before Lutnick's Senate session"
       ],
       "why": "Rising political heat over chip diversion could lead to tighter export rules, a direct risk to NVDA's China sales."
+    },
+    {
+      "id": "google-gemini-titanium-cyber",
+      "h": "Google unveils Gemini Titanium, a restricted AI model for cyber defense",
+      "s": "Google",
+      "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "ts": "2026-12-16T18:00:00Z",
+      "imp": "l",
+      "cat": "Tech",
+      "rel": [
+        "GOOGL"
+      ],
+      "sum": "Google introduced Gemini Titanium, an AI model aimed at finding software security flaws, available only to vetted partners. Google says its Chrome team used it to uncover more than 100 previously unknown vulnerabilities. Access is tightly limited because the same skills could help attackers.",
+      "pts": [
+        "Cyber-focused model for vetted partners",
+        "Found 140 unknown flaws in Chrome tests"
+      ],
+      "why": "Shows big tech racing on AI security tools, relevant to megacap tech in broad funds."
     },
     {
       "id": "trump-xi-chip-exports",
@@ -1427,27 +1443,6 @@
       "why": "A large new order supports NVDA's demand outlook as it faces China headwinds."
     },
     {
-      "id": "dollar-ytd-high-dec14",
-      "h": "Dollar index jumps about 0.8% to 106.6 and yen weakens past 162 on Fed hike bets",
-      "s": "Around Prague",
-      "u": "https://aroundprague.cz/en/news/us/why-is-qualcomm-stock-up-today-shares-jump-7-to-156-21-as-the-nasdaq-gains-1-6",
-      "ts": "2026-12-16T16:40:00Z",
-      "imp": "m",
-      "cat": "Markets",
-      "rel": [
-        "DXY",
-        "USDJPY",
-        "VXUS"
-      ],
-      "sum": "The US dollar climbed again on Wednesday, with the dollar index up around 0.8% to near 106.6, its strongest in roughly 21 months. Traders keep pricing more Fed tightening early next year, and soft European data weighed on the euro. The yen slid to a cycle low beyond 162 per dollar even with a Bank of Japan hike expected Friday, and the Australian dollar fell below 0.6415 for the first time since mid-2025.",
-      "pts": [
-        "Dollar index ~106.6, a ~21-month high",
-        "USD/JPY touched ~162.1",
-        "Euro near 1.074; AUD below 0.6415"
-      ],
-      "why": "A strong dollar trims the US-dollar value of foreign holdings in VXUS and tends to weigh on bitcoin and gold."
-    },
-    {
       "id": "asml-china-euv-report",
       "h": "ASML drops 4% on report that China has built an EUV chip-tool prototype",
       "s": "Trading Economics",
@@ -1487,6 +1482,24 @@
         "Bought only ~500 BTC last week"
       ],
       "why": "Strain at the biggest bitcoin treasury company can add selling pressure to BTC if sentiment worsens further."
+    },
+    {
+      "id": "anthropic-economic-index-jobs",
+      "h": "Anthropic study finds no clear hit to jobs or pay from AI yet, but big productivity gains",
+      "s": "Anthropic",
+      "u": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "ts": "2026-12-16T16:00:00Z",
+      "imp": "l",
+      "cat": "Economy",
+      "rel": [
+        "ANT"
+      ],
+      "sum": "Anthropic's latest economic index found no clear link so far between AI exposure and overall unemployment or wages. Productivity in highly exposed industries has grown more than 20% since late 2022, versus about 3% elsewhere. The report adds to the debate about how AI spending will translate into economic gains.",
+      "pts": [
+        "No clear job or pay effect yet",
+        "20%+ productivity gain in exposed sectors"
+      ],
+      "why": "Evidence of real productivity gains supports the AI investment case behind NVDA and AMZN."
     },
     {
       "id": "states-sue-ai-labs",
@@ -1599,7 +1612,7 @@
       "s": "Tom's Hardware",
       "u": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
       "ts": "2026-12-15T11:55:00Z",
-      "imp": "h",
+      "imp": "m",
       "cat": "Tech",
       "rel": [
         "NVDA"
