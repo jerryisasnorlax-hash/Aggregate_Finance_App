@@ -1175,7 +1175,11 @@ function parseP(p){try{const R=JSON.parse(p);return R&&Array.isArray(R.assets)&&
 function unionById(a,b){const m=new Map();for(const x of a||[])if(x&&x.id!=null)m.set(x.id,x);for(const x of b||[])if(x&&x.id!=null)m.set(x.id,x);return[...m.values()]}
 function mergeP(R,L,remoteWins){const W=remoteWins?R:L,O=remoteWins?L:R;const tx=unionById(O.tx,W.tx).sort((a,b)=>(b.d+b.id).localeCompare(a.d+a.id));
  const cats={};for(const src of [O.cats||{},W.cats||{}])for(const k in src)if(Array.isArray(src[k]))cats[k]=[...new Set([...(cats[k]||[]),...src[k]])];
- return{assets:unionById(O.assets,W.assets),accounts:unionById(O.accounts,W.accounts),tx,cats,sched:unionById(O.sched,W.sched),seed:Math.max(+R.seed||0,+L.seed||0),trades:unionById(O.trades,W.trades).sort((a,b)=>(b.d+b.id).localeCompare(a.d+a.id)),taxc:W.taxc||O.taxc||null}}
+ // balances only change through transactions here, so a transaction the winning copy never saw must still move its balance
+ const accounts=unionById(O.accounts,W.accounts).map(a=>({...a})),am=new Map(accounts.map(a=>[a.id,a])),wTx=new Set((W.tx||[]).map(t=>t&&t.id)),wAcc=new Set((W.accounts||[]).map(a=>a&&a.id));
+ const fix=(id,f)=>{const a=am.get(id);if(!a||!wAcc.has(id)||!AT[a.type]||isHold(a)||!isFinite(+f))return;const liab=!!AT[a.type].liab;a.bal=Math.round(((+a.bal||0)+(liab?-f:+f))*100)/100;if(liab&&a.bal<0)a.bal=0};
+ for(const t of O.tx||[])if(t&&t.id!=null&&!wTx.has(t.id)){fix(t.acct,t.flow);if(t.link)fix(t.link,-t.flow)}
+ return{assets:unionById(O.assets,W.assets),accounts,tx,cats,sched:unionById(O.sched,W.sched),seed:Math.max(+R.seed||0,+L.seed||0),trades:unionById(O.trades,W.trades).sort((a,b)=>(b.d+b.id).localeCompare(a.d+a.id)),taxc:W.taxc||O.taxc||null}}
 function applyObj(R){SY.applying=true;try{
  const OLD=new Map((S.assets||[]).map(x=>[x.id,x]));
  S.assets=R.assets.filter(x=>x&&typeof x.sym==='string'&&x.id!=null);S.assets.forEach(a=>{if(!(a.price>0))a.price=a.cost||1;const L=OLD.get(a.id);
