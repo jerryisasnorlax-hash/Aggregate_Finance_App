@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:44:37Z",
+ "updated": "2026-12-18T23:39:34Z",
  "items": [
   {
    "id": "micron-earnings-preview-thu",
@@ -164,6 +164,26 @@
     "Aims to scale faster, cheaper last-mile delivery"
    ],
    "why": "Cheaper, faster delivery could help AMZN widen retail margins over time."
+  },
+  {
+   "id": "europe-stocks-fri-dec18",
+   "h": "European shares close higher Friday but STOXX 600 still posts a 1.6% weekly loss",
+   "s": "Trading Economics",
+   "u": "https://tradingeconomics.com/euro-area/stock-market/news/583271",
+   "ts": "2026-12-18T16:30:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "FEZ"
+   ],
+   "sum": "European stocks rebounded on Friday, with the STOXX 600 rising about 0.5% and the Euro STOXX 50 up about 0.8% a day after the ECB raised rates. Banks such as Santander, BBVA and UniCredit gained close to 2%, chipmaker Infineon rose about 5%, and Intesa Sanpaolo climbed after Rome signaled it would not block its bid for Monte dei Paschi. Even so, the STOXX 600 lost about 1.6% over the week.",
+   "pts": [
+    "STOXX 600 up ~0.5% Friday, down ~1.6% on the week",
+    "Banks and Infineon led gains",
+    "Intesa rises as Italy stays out of its MPS bid"
+   ],
+   "why": "Europe is a large part of international funds like VXUS, and a second weekly loss shows the ECB's hikes are weighing on regional stocks."
   },
   {
    "id": "gm-china-suppliers-slow",
@@ -501,27 +521,6 @@
     "PSU banks top sector gainer"
    ],
    "why": "India is a growing part of emerging-market exposure in international funds, and oil prices are its main risk."
-  },
-  {
-   "id": "europe-stocks-fri-dec18",
-   "h": "European shares edge up after the ECB hike but head for a second weekly loss",
-   "s": "Reuters via Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/european-shares-steady-investors-digest-082742082.html",
-   "ts": "2026-12-18T10:30:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "VGK",
-    "VXUS",
-    "NVO"
-   ],
-   "sum": "The STOXX 600 rose about 0.4% on Friday morning as investors absorbed the ECB's quarter-point rate rise and its higher inflation forecasts. Banks and energy shares led, with oil set for a strong weekly gain, and Novo Nordisk also advanced. The index was nonetheless on course for a second straight weekly decline, and the Bank of France trimmed its growth outlook.",
-   "pts": [
-    "STOXX 600 +0.4% near 639",
-    "Banks +0.8%, energy +1.1%",
-    "Bank of France cut growth forecasts"
-   ],
-   "why": "European stocks are a big part of VXUS, and tighter ECB policy is a headwind for the region's growth."
   },
   {
    "id": "fed-officials-split-bowman",
@@ -1437,26 +1436,6 @@
    "why": "Biotech breakthroughs matter for health-care funds like PRHCX that may hold Moderna or Merck."
   },
   {
-   "id": "spacex-400b-debt-evercore",
-   "h": "Evercore estimates SpaceX could carry a $400 billion debt load",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-   "ts": "2026-12-17T15:15:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "SPCX",
-    "AVGO"
-   ],
-   "sum": "A new analysis from Evercore ISI projects that SpaceX could face debt of around $400 billion as it funds its expansion. The firm estimates annual free cash flow burn of about $160 billion in 2027 and 2028. The report lands as SpaceX is linked to a custom AI chip effort with Broadcom.",
-   "pts": [
-    "Projected debt near $400 billion",
-    "About $160 billion yearly cash burn seen in 2027-28",
-    "Raises questions on AI build-out financing"
-   ],
-   "why": "Huge debt-funded AI spending is a key risk to the AI trade that powers NVDA and large-cap indexes."
-  },
-  {
    "id": "spacex-broadcom-ai-chip",
    "h": "Broadcom jumps about 6% on SpaceX chip report despite Musk's denial",
    "s": "Investing.com",
@@ -1496,25 +1475,6 @@
     "Mixed data adds to stagflation worries"
    ],
    "why": "Hotter imported inflation supports more Fed hikes, which is negative for bond funds."
-  },
-  {
-   "id": "schwab-thinkorswim-outage",
-   "h": "Schwab's thinkorswim trading platform outage stretches into a second day",
-   "s": "EverHint",
-   "u": "https://www.everhint.com/stock-market-news-december-17-2026-morning-update-last-9-hours-pacific-time/",
-   "ts": "2026-12-17T14:00:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "SCHW"
-   ],
-   "sum": "Charles Schwab's thinkorswim platform remained disrupted for a second day, frustrating active traders. Estimates put lost fees at several million dollars a day. Long outages can push customers toward rival brokers.",
-   "pts": [
-    "Outage enters day two",
-    "Millions in daily fees at risk",
-    "Reputational risk for Schwab"
-   ],
-   "why": "A reminder that brokerage operational risk can hit both a company's shares and its customers' access."
   },
   {
    "id": "us-jobless-claims-181k-dec17",
@@ -1599,27 +1559,66 @@
    "why": "A softer-than-expected BoE helps UK equities and gilts in international funds like VXUS but weakens the pound."
   },
   {
-   "id": "anthropic-17b-nvidia-loan",
-   "h": "Anthropic in talks to borrow about $17 billion to buy Nvidia AI chips",
-   "s": "Bloomberg via Yahoo Finance",
-   "u": "https://finance.yahoo.com/technology/ai/articles/anthropic-talks-raise-17-billion-111739973.html",
-   "ts": "2026-12-17T11:17:00Z",
+   "id": "lennar-q4-profit-plunge",
+   "h": "Lennar's quarterly profit collapses 97% and orders fall 20% as housing slumps",
+   "s": "Stock Analysis",
+   "u": "https://stockanalysis.com/news/len-q4-fy2026-earnings-miss/",
+   "ts": "2026-12-16T23:10:00Z",
    "imp": "m",
-   "cat": "Tech",
+   "cat": "Business",
    "rel": [
-    "NVDA",
-    "ANT",
-    "GS",
-    "APO",
-    "BX"
+    "LEN",
+    "VTI"
    ],
-   "sum": "Anthropic is reportedly negotiating roughly $17 billion in debt financing to purchase Nvidia chips, the first deal under Nvidia's $500 billion financing partnership. Apollo, Blackstone and Goldman Sachs are said to be involved, with Nvidia potentially backing part of the deals. Critics point to circular financing risks in the AI build-out.",
+   "sum": "Homebuilder Lennar reported fourth-quarter net income of just $14 million, down from about $490 million a year earlier, with adjusted earnings of $0.79 a share versus roughly $1.43 expected. Revenue slid 18% to about $7.65 billion and new orders dropped 20%. Gross margin on homes sold fell to around 12%, and the company plans about 70,000 deliveries in fiscal 2027, fewer than this year. Shares fell nearly 8% after hours.",
    "pts": [
-    "~$17B chip financing in talks",
-    "First use of Nvidia's $500B financing platform",
-    "Expected to close in the new year"
+    "Adjusted EPS $0.79 vs about $1.43 expected",
+    "New orders down 20%; home gross margin near 12%",
+    "Plans fewer deliveries in fiscal 2027"
    ],
-   "why": "Debt-funded AI chip demand supports Nvidia sales but raises questions about how durable that demand is."
+   "why": "A sharp builder slowdown shows high mortgage rates are hurting housing, a drag on the broad US economy and on stock funds like VTI."
+  },
+  {
+   "id": "staples-longest-losing-streak",
+   "h": "Consumer staples head for longest losing streak since 2010 as health care snaps slide",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/stock-market-today/health-care-etf-on-track-to-snap-its-longest-losing-streak-since-december-2024",
+   "ts": "2026-12-16T20:28:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "XLP",
+    "XLV",
+    "PRHCX"
+   ],
+   "sum": "The S&P 500 consumer staples sector was on track for an eighth straight decline on Tuesday, its longest run of losses since late 2010. The health care sector ETF, by contrast, was set to end a seven-session losing streak in which it fell about 5%. Historically, health care has usually been higher three months after such streaks, though it beat the S&P 500 only about half the time.",
+   "pts": [
+    "Staples on an 8-day losing run, longest since 2010",
+    "Health care ETF ends 7-day slide after ~5% drop",
+    "Past streaks often followed by health care gains"
+   ],
+   "why": "Defensive sectors selling off signals rate fears hitting bond-like stocks, relevant for holders of health care funds such as PRHCX."
+  },
+  {
+   "id": "redbook-holiday-sales-strong",
+   "h": "Big-box holiday sales run at their strongest mid-December pace since 2021",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/stock-market-today/holiday-big-box-sales-keep-up-their-best-pace-since-2021",
+   "ts": "2026-12-16T19:15:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "AMZN",
+    "WMT",
+    "TGT"
+   ],
+   "sum": "Weekly Redbook data showed sales at large general-merchandise chains up 9.8% from a year earlier in the week ending Dec. 12, a touch faster than the prior week. By TheStreet's count that is the strongest mid-December reading since 2021. The figures are not adjusted for inflation, and official November data for general merchandise stores was flat on the month.",
+   "pts": [
+    "Redbook sales up 9.8% year over year",
+    "Best mid-December week since 2021",
+    "Data is nominal, not inflation-adjusted"
+   ],
+   "why": "Solid holiday spending supports retailers like Amazon, but strong demand also keeps pressure on the Fed to keep raising rates."
   }
  ]
 }
