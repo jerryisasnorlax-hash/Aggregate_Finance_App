@@ -1,6 +1,127 @@
 {
-  "updated": "2026-12-17T23:55:00Z",
+  "updated": "2026-12-18T02:55:00Z",
   "items": [
+    {
+      "id": "asia-open-dec18",
+      "h": "Asian stocks climb Friday after Wall Street's tech surge; yen stays weak before BoJ",
+      "s": "Reuters via Investing.com",
+      "u": "https://investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036",
+      "ts": "2026-12-18T01:47:00Z",
+      "imp": "m",
+      "cat": "Markets",
+      "rel": [
+        "VXUS",
+        "NVDA"
+      ],
+      "sum": "Asian markets opened Friday higher, following the big chip-led rally in US stocks on Thursday. Japan's Nikkei gained about 1.3% and a broad MSCI Asia-Pacific gauge rose around 1%, while Korea's Kospi edged up. The yen hovered near 161.6 per dollar, close to its weakest level since July, as traders waited for the Bank of Japan's decision. Nasdaq futures slipped in early Asian hours after Micron's outlook disappointed.",
+      "pts": [
+        "Nikkei up about 1.3%, Kospi up about 0.3%",
+        "Yen near 161.6 per dollar, on course for a fourth weekly loss",
+        "Nasdaq futures down about 0.9% in early Asia trade"
+      ],
+      "why": "Asian equities are a large slice of VXUS, and a weak yen plus a BoJ hike can shift currency returns for international funds."
+    },
+    {
+      "id": "micron-earnings-preview-thu",
+      "h": "Micron posts record $63.6B quarter, but shares drop about 6% after hours on its outlook",
+      "s": "Stocktwits via Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-ease-micron-earnings-002922815.html",
+      "ts": "2026-12-18T00:29:00Z",
+      "imp": "h",
+      "cat": "Tech",
+      "rel": [
+        "MU",
+        "NVDA",
+        "SPY"
+      ],
+      "sum": "Micron reported record quarterly revenue of about $63.6 billion for the period ended Dec. 3, driven by demand for AI memory. Its forecast of roughly $68 billion for the next quarter fell short of the most optimistic estimates, some above $70 billion. Shares fell about 6% in extended trading after a big run-up into the report. The reaction weighed on Nasdaq futures overnight.",
+      "pts": [
+        "Record revenue about $63.6B",
+        "Next-quarter guide about $68B vs top estimates above $70B",
+        "Shares down about 6% after hours"
+      ],
+      "why": "Micron is a bellwether for AI memory demand, so a cautious tone can ripple into Nvidia and the chip-heavy weight of VTI after today's huge rally."
+    },
+    {
+      "id": "us-futures-slip-micron-dec18",
+      "h": "Nasdaq futures ease after Micron's outlook falls short of the highest hopes",
+      "s": "Stocktwits via Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-ease-micron-earnings-002922815.html",
+      "ts": "2026-12-18T00:29:00Z",
+      "imp": "m",
+      "cat": "Markets",
+      "rel": [
+        "VTI",
+        "NVDA",
+        "MU",
+        "AMD"
+      ],
+      "sum": "US stock futures drifted lower Thursday evening after one of the year's strongest sessions. Nasdaq-100 futures fell around 0.7% and S&P 500 futures about 0.3% as Micron's next-quarter revenue guide of roughly $68 billion came in below the most bullish Street forecasts. During the regular session Nvidia and AMD had each climbed nearly 12%, and chip ETFs gained about 9%. Lutnick also told senators that Nvidia holds licenses to sell 127,000 H200 chips to Chinese buyers.",
+      "pts": [
+        "Nasdaq-100 futures about -0.7%, S&P futures about -0.3%",
+        "Micron down over 5% after hours",
+        "Nvidia has licenses for 127,000 H200 chips to China, per Lutnick"
+      ],
+      "why": "A partial giveback after a 3%+ day is normal, but chip sentiment drives a big part of VTI and NVDA returns."
+    },
+    {
+      "id": "boj-decision-fri",
+      "h": "BoJ set to lift rates to a 31-year high of 1.5% on Friday and signal more hikes",
+      "s": "Reuters via Investing.com",
+      "u": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498",
+      "ts": "2026-12-18T00:18:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "EWJ",
+        "FXY"
+      ],
+      "sum": "The Bank of Japan is expected to raise its policy rate to 1.5% from 1.25% when its meeting ends Friday, the highest level since 1995. Japan's core inflation reached 2.6% in November, the fastest pace in a year and above the bank's target. The yen has weakened past 160 per dollar, adding pressure to tighten. Economists polled expect another hike to 1.75% by the end of March.",
+      "pts": [
+        "Hike to 1.5% widely expected",
+        "November core CPI 2.6%, fastest in a year",
+        "Poll sees 1.75% by end-March"
+      ],
+      "why": "A BoJ hike could move the yen and global bond yields, affecting Japanese stocks in VXUS."
+    },
+    {
+      "id": "blackberry-q3-fy27",
+      "h": "BlackBerry beats estimates and raises guidance, but shares slip after hours",
+      "s": "Investing.com",
+      "u": "https://investing.com/news/transcripts/earnings-call-transcript-blackberry-tops-q3-2027-estimates-shares-slip-after-hours-93CH-5093902",
+      "ts": "2026-12-17T23:33:00Z",
+      "imp": "l",
+      "cat": "Tech",
+      "rel": [
+        "BB"
+      ],
+      "sum": "BlackBerry posted fiscal third-quarter revenue of about $164 million, up 15% from a year earlier, and adjusted earnings of 9 cents a share, both above forecasts. Its QNX automotive software unit grew about 35%. The company raised its full-year revenue and profit guidance again. Even so, shares fell in extended trading after a gain during the regular session.",
+      "pts": [
+        "Revenue about $164M, up 15%",
+        "QNX revenue up about 35% to $93M",
+        "Full-year guidance raised to $635M-$643M revenue"
+      ],
+      "why": "A small-cap result with limited portfolio impact, but QNX growth reflects rising software content in cars."
+    },
+    {
+      "id": "progress-software-warning",
+      "h": "Progress Software sinks about 17% after warning of a fourth-quarter revenue shortfall",
+      "s": "TIKR via Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/progress-software-sinks-17-revenue-224943886.html",
+      "ts": "2026-12-17T22:49:00Z",
+      "imp": "l",
+      "cat": "Tech",
+      "rel": [
+        "PRGS"
+      ],
+      "sum": "Progress Software said after Thursday's close that fourth-quarter revenue would come in near $288 million, short of its own guidance and analyst estimates of about $300 million. Its CEO pointed to customers looking harder at their spending. Adjusted earnings should still land above the company's guided range. The stock dropped sharply in after-hours trading.",
+      "pts": [
+        "Q4 revenue seen near $288M vs $297M-$305M guidance",
+        "Non-GAAP EPS about $1.37, above guidance",
+        "Fiscal 2027 outlook due Jan. 19"
+      ],
+      "why": "A sign that some software buyers are tightening budgets, a risk worth watching for tech holdings in broad funds."
+    },
     {
       "id": "crypto-sec-defi-rebound",
       "h": "Bitcoin rises 4.5% near $46,000 and Ether jumps nearly 10% after SEC DeFi guidance",
@@ -23,26 +144,6 @@
         "ETF outflows continued"
       ],
       "why": "A friendlier regulatory signal supports BTC holders, though flows into bitcoin funds remain weak."
-    },
-    {
-      "id": "boj-decision-fri",
-      "h": "Bank of Japan decides Friday with a hike to 1.50% widely expected",
-      "s": "Babypips",
-      "u": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17",
-      "ts": "2026-12-17T22:30:00Z",
-      "imp": "m",
-      "cat": "World",
-      "rel": [
-        "EWJ",
-        "FXY"
-      ],
-      "sum": "The Bank of Japan announces its policy decision early Friday Asian time, and forecasters expect a quarter-point increase to 1.50% from 1.25%. Japanese bond yields have been climbing, with the 10-year near 2.64%. The yen has been weak near 161-162 per dollar, adding pressure on policymakers to tighten.",
-      "pts": [
-        "Hike to 1.50% expected",
-        "Yen near 161.5 per dollar",
-        "JGB 10-year ~2.64%"
-      ],
-      "why": "A BoJ hike could move the yen and global bond yields, affecting Japanese stocks in VXUS."
     },
     {
       "id": "treasury-10y-488-dec16",
@@ -85,6 +186,26 @@
         "USD/JPY ~161.5 before BoJ"
       ],
       "why": "A softer dollar helps the dollar value of international holdings such as VXUS."
+    },
+    {
+      "id": "block-cash-app-964m",
+      "h": "Block agrees to pay $964 million to settle Cash App money-laundering charges",
+      "s": "CoinDesk",
+      "u": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+      "ts": "2026-12-17T21:47:00Z",
+      "imp": "m",
+      "cat": "Business",
+      "rel": [
+        "XYZ",
+        "BTC"
+      ],
+      "sum": "Block, the company behind Cash App, reached a deferred prosecution agreement with the Justice Department and will pay about $964 million in penalties and forfeitures. Prosecutors said it failed to run an effective anti-money-laundering program as federal law requires. The government said criminals used the app to move stolen and laundered funds, including through bitcoin. Block says it has already strengthened its compliance and will keep improving it.",
+      "pts": [
+        "Three-year deferred prosecution agreement with DOJ",
+        "Roughly $964 million in fines and forfeitures",
+        "DOJ flagged heavy bitcoin peer-to-peer flows tied to closed accounts"
+      ],
+      "why": "The deal removes a legal overhang for a major fintech and bitcoin on-ramp, though tighter compliance may slow Cash App's crypto activity."
     },
     {
       "id": "iran-nine-ships-four-days",
@@ -189,47 +310,23 @@
       "why": "Small-cap dilution story with little effect on broad funds."
     },
     {
-      "id": "micron-earnings-preview-thu",
-      "h": "Micron posts record $63.6B quarter and guides to $68B, yet shares slip after hours",
-      "s": "Yahoo Finance",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/micron-sinks-6-record-quarter-224900508.html",
-      "ts": "2026-12-17T21:05:00Z",
-      "imp": "h",
-      "cat": "Tech",
+      "id": "banxico-hold-dec",
+      "h": "Mexico's central bank holds its rate at 6.25% and raises its near-term inflation forecast",
+      "s": "Investing.com",
+      "u": "https://www.investing.com/news/economy-news/banxico-holds-key-rate-at-625-in-41-vote-lifts-nearterm-inflation-view-5093433",
+      "ts": "2026-12-17T20:20:00Z",
+      "imp": "l",
+      "cat": "Economy",
       "rel": [
-        "MU",
-        "NVDA",
-        "SPY"
+        "VXUS"
       ],
-      "sum": "Micron reported fiscal first-quarter revenue of about $63.6 billion and adjusted earnings of $39.93 a share, both ahead of forecasts, and guided next quarter to roughly $68 billion with gross margins near 87%. The board added $36 billion to the buyback. Shares still fell around 5-6% in late trading after the CEO flagged unspecified factors weighing on the demand outlook, mainly for NAND, while saying DRAM supply stays very tight. Customers have also posted about $26.6 billion in deposits to lock in supply for years ahead.",
+      "sum": "Banco de Mexico kept its overnight rate at 6.25% in a 4-1 vote, with one deputy governor favoring a quarter-point hike. Headline inflation picked up to about 3.9% in early November while core inflation eased. The bank raised its headline inflation forecasts for the coming quarters and still expects to hit its 3% target by the end of 2027. It noted upside risks to prices remain.",
       "pts": [
-        "Revenue ~$63.6B; next-quarter guide ~$68B",
-        "$36B added to buyback",
-        "CEO cites demand-outlook factors, NAND hit hardest"
+        "4-1 vote; dissenter wanted a hike to 6.50%",
+        "Headline inflation about 3.9%, core about 3.65%",
+        "Q4 2026 inflation forecast raised to 4.0%"
       ],
-      "why": "Micron is a bellwether for AI memory demand, so a cautious tone can ripple into Nvidia and the chip-heavy weight of VTI after today's huge rally."
-    },
-    {
-      "id": "oil-jumps-iran-blockade-dec16",
-      "h": "Oil jumps about 3-4% as WTI tops $81 and Brent nears $89 on tanker attacks",
-      "s": "Stocks and News",
-      "u": "https://stocksandnews.com/market-update/2026/12/17/thurs-dec-17-2026/",
-      "ts": "2026-12-17T20:30:00Z",
-      "imp": "m",
-      "cat": "Commodities",
-      "rel": [
-        "USO",
-        "XLE",
-        "CL=F",
-        "BZ=F"
-      ],
-      "sum": "Crude extended its rebound from a four-month low earlier in the week, with US crude settling a little above $81 and Brent near $89. The jump followed Iran's most aggressive wave of attacks on commercial ships since the war began. Heating oil futures have also climbed over the past two days. Analysts note forecasts of a 2027 supply surplus are being tempered by the shipping disruptions.",
-      "pts": [
-        "WTI ~ $81, Brent ~ $89",
-        "Rebound from $76 low two sessions ago",
-        "Shipping attacks offset glut forecasts"
-      ],
-      "why": "Higher oil feeds inflation fears and Fed hike bets, a headwind for bond funds like those inside a balanced portfolio."
+      "why": "Emerging-market rate decisions affect currency and bond returns inside international funds like VXUS."
     },
     {
       "id": "nvda-surges-lutnick-hearing",
@@ -252,6 +349,28 @@
       "why": "Nvidia is a direct holding and a heavy weight in VTI, so a double-digit move shifts the portfolio noticeably."
     },
     {
+      "id": "oil-jumps-iran-blockade-dec16",
+      "h": "Oil settles up about 4% as Brent nears $90 on tanker attacks and a US crude draw",
+      "s": "BigGo Finance",
+      "u": "https://finance.biggo.com/news/99060208-2264-4736-82ec-12065c3f5309",
+      "ts": "2026-12-17T19:45:00Z",
+      "imp": "m",
+      "cat": "Commodities",
+      "rel": [
+        "USO",
+        "XLE",
+        "CL=F",
+        "BZ=F"
+      ],
+      "sum": "Brent crude settled near $89.66 a barrel on Thursday and WTI near $81.51, both up about 4% for a second straight strong day. Iran was reported to have hit at least eight tankers in 24 hours, the most in a single day since the war began. US commercial crude stocks unexpectedly fell by about 2.1 million barrels, ending five weeks of builds. The IEA still projects a supply surplus next year, though smaller than before.",
+      "pts": [
+        "Brent about $89.66, WTI about $81.51, both up about 4%",
+        "US crude stocks fell about 2.1M barrels vs an expected build",
+        "IEA trims 2027 surplus view to 2.5M bpd"
+      ],
+      "why": "Higher oil feeds inflation fears and Fed hike bets, a headwind for bond funds like those inside a balanced portfolio."
+    },
+    {
       "id": "gold-dips-dollar-dec16",
       "h": "Gold jumps about 2.5% toward $3,730 and silver gains as the dollar eases",
       "s": "Yahoo Finance",
@@ -272,6 +391,25 @@
       "why": "Gold's rebound signals some hedging demand amid geopolitical risk, a useful read on overall market nerves."
     },
     {
+      "id": "optimum-debt-restructuring",
+      "h": "Optimum Communications files prepackaged Chapter 11 to cut debt by about $18 billion",
+      "s": "Quartz",
+      "u": "https://qz.com/optimum-communications-chapter-11-bankruptcy-debt-cut-121726",
+      "ts": "2026-12-17T19:11:00Z",
+      "imp": "m",
+      "cat": "Business",
+      "rel": [
+        "OPTU"
+      ],
+      "sum": "Cable operator Optimum Communications filed a prepackaged Chapter 11 case in Texas under an agreement with its creditors. The plan would shrink total funded debt from about $25.3 billion to roughly $7.4 billion. Lenders would take about 95.5% of the reorganized company, ending Patrick Drahi's control. Customers are not expected to see service changes.",
+      "pts": [
+        "Debt to fall from about $25.3B to $7.4B",
+        "Lenders get about 95.5% of new equity",
+        "Drahi set to lose control"
+      ],
+      "why": "One of the largest US corporate debt restructurings this year, relevant to high-yield exposure in bond funds."
+    },
+    {
       "id": "robinhood-bank-charter",
       "h": "Robinhood jumps about 10% after seeking a national trust bank charter",
       "s": "Yahoo Finance",
@@ -289,6 +427,26 @@
         "Could expand custody and crypto services"
       ],
       "why": "Shows fintech and crypto platforms pushing deeper into regulated banking, relevant for crypto-adjacent sentiment."
+    },
+    {
+      "id": "accenture-q1-fy27",
+      "h": "Accenture beats quarterly estimates but trims EPS outlook on currency; shares slip",
+      "s": "GuruFocus via Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/accenture-stocks-slide-3-56-185318569.html",
+      "ts": "2026-12-17T18:53:00Z",
+      "imp": "m",
+      "cat": "Business",
+      "rel": [
+        "ACN",
+        "VTI"
+      ],
+      "sum": "Accenture reported fiscal first-quarter revenue of about $19.4 billion, up 4%, with adjusted earnings of $4.06 per share, ahead of forecasts. New bookings reached roughly $21.5 billion. It kept its local-currency revenue growth range of 3% to 6% but lowered its full-year EPS outlook because of currency effects. Shares fell more than 3% during Thursday's session after an early premarket jump faded.",
+      "pts": [
+        "Revenue up 4% to about $19.4B; adjusted EPS $4.06",
+        "Bookings about $21.5B",
+        "EPS guide cut on currency; growth range kept"
+      ],
+      "why": "Accenture is a bellwether for corporate IT and AI consulting spending, which feeds tech earnings across broad US funds."
     },
     {
       "id": "lutnick-senate-hearing-thu",
@@ -551,6 +709,25 @@
         "Ethereum researcher hints at another unpublished flaw"
       ],
       "why": "Any credible threat to crypto signatures would be a major long-term risk for BTC."
+    },
+    {
+      "id": "meta-ai-token-budgets",
+      "h": "Meta to give full-time staff monthly AI token budgets starting in January",
+      "s": "Artificially Intimidating",
+      "u": "https://artificiallyintimidating.com/p/ai-brief-december-17-2026",
+      "ts": "2026-12-17T15:27:00Z",
+      "imp": "l",
+      "cat": "Tech",
+      "rel": [
+        "META"
+      ],
+      "sum": "Meta plans to hand its full-time employees monthly budgets for using AI models, beginning in January and rolling out in five groups, according to a report from The Information. More than 12,000 staff are already testing the setup. The move signals how heavily large tech firms are building AI tools into daily work. It also points to rising internal demand for computing capacity.",
+      "pts": [
+        "Rollout starts in January in five groups",
+        "Over 12,000 employees already testing",
+        "Reflects growing internal AI compute use"
+      ],
+      "why": "Rising internal AI use at big tech supports demand for chips and cloud, relevant to NVDA and AMZN's AWS."
     },
     {
       "id": "spacex-400b-debt-evercore",
@@ -910,24 +1087,6 @@
       "why": "A big cross-border deal touches holdings in both VTI (Altria) and VXUS (Imperial, Japan Tobacco) and signals healthy M&A appetite."
     },
     {
-      "id": "optimum-debt-restructuring",
-      "h": "Optimum Communications strikes deal with creditors to cut its debt by about 70%",
-      "s": "RTTNews",
-      "u": "https://www.rttnews.com/3723898/optimum-communications-enters-restructuring-support-agreement-to-reduce-debt-by-70.aspx?type=bn",
-      "ts": "2026-12-17T06:14:00Z",
-      "imp": "m",
-      "cat": "Business",
-      "rel": [
-        "OPTU"
-      ],
-      "sum": "Cable operator Optimum Communications, formerly Altice USA, signed a restructuring support agreement with creditors. The plan would shrink funded debt from more than $25 billion to about $7.4 billion. Holders of over two-thirds of its roughly $22 billion of funded debt back the deal.",
-      "pts": [
-        "Debt falls from over $25B to about $7.4B",
-        "Backed by more than two-thirds of debt holders"
-      ],
-      "why": "One of the largest US corporate debt restructurings this year, relevant to high-yield exposure in bond funds."
-    },
-    {
       "id": "asia-rally-dec17",
       "h": "Nikkei climbs 2.7% toward 59,600 on chip rebound; Kospi gives back early gains",
       "s": "investingLive",
@@ -967,6 +1126,25 @@
         "USD/JPY near July's low point for the yen"
       ],
       "why": "Yen moves and a BoJ hike affect returns on Japanese holdings in VXUS and can ripple into global bond yields."
+    },
+    {
+      "id": "warner-nvidia-smuggling-probe",
+      "h": "Sen. Warner says he will investigate wider Nvidia chip smuggling beyond the first case",
+      "s": "The Neuron",
+      "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/",
+      "ts": "2026-12-17T02:20:00Z",
+      "imp": "m",
+      "cat": "Tech",
+      "rel": [
+        "NVDA"
+      ],
+      "sum": "Senator Mark Warner said he plans to look into possible smuggling of Nvidia AI chips to China beyond the initial case involving former customer Megaspeed, according to a Bloomberg report cited in a daily AI digest. The move adds to bipartisan pressure on Nvidia's export controls. It came as Commerce Secretary Lutnick faced questions on chip diversion in the Senate. Nvidia has said it will keep ownership of some exported systems to track them.",
+      "pts": [
+        "Probe would reach past the Megaspeed case",
+        "Adds to bipartisan scrutiny of Nvidia exports",
+        "Nvidia plans to retain ownership of some shipped systems"
+      ],
+      "why": "Ongoing export scrutiny is a key headline risk for NVDA even as its shares rebounded sharply."
     },
     {
       "id": "samsung-us-133b-fabs",
@@ -1092,6 +1270,23 @@
         "Claims not independently verified"
       ],
       "why": "A wider US-Iran conflict could send oil sharply higher, fueling inflation and pushing yields up, which hurts both stock and bond funds."
+    },
+    {
+      "id": "replit-buys-cline",
+      "h": "Replit acquires AI coding tool Cline in an all-stock deal",
+      "s": "DEV Community",
+      "u": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498",
+      "ts": "2026-12-16T22:10:00Z",
+      "imp": "l",
+      "cat": "Tech",
+      "rel": [],
+      "sum": "Software platform Replit agreed to buy Cline, an open-source AI coding assistant, in an all-stock deal whose price was not disclosed. Reports put it near Cline's last private valuation of about $110 million. Cline will keep its open-source license and says it has more than 15 million downloads. The deal is another sign of consolidation among AI coding startups.",
+      "pts": [
+        "All-stock deal, price undisclosed",
+        "Cline keeps Apache 2.0 license",
+        "Over 15 million downloads reported"
+      ],
+      "why": "A small private deal, but it shows how fast the AI coding tools market is consolidating."
     },
     {
       "id": "hammack-more-hikes-2027",
@@ -1418,212 +1613,6 @@
         "Chip stocks led Wednesday’s rally"
       ],
       "why": "Any easing of China chip curbs would help NVDA, whose China business has been frozen by export scrutiny."
-    },
-    {
-      "id": "anthropic-17b-nvidia-chips",
-      "h": "Anthropic in talks to raise about $17 billion to buy Nvidia chips",
-      "s": "Yahoo Finance",
-      "u": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html",
-      "ts": "2026-12-16T17:13:00Z",
-      "imp": "m",
-      "cat": "Tech",
-      "rel": [
-        "NVDA",
-        "ANT",
-        "GS",
-        "APO",
-        "BX"
-      ],
-      "sum": "Anthropic is in talks to finance roughly $17 billion of Nvidia chips, according to Bloomberg reporting cited by Yahoo Finance. Apollo, Goldman Sachs and Blackstone are working on the funding. It would be the first deal under a large financing program Nvidia set up with banks earlier this year. The chips would power training and running of Anthropic's AI models.",
-      "pts": [
-        "~$17B chip purchase financing",
-        "Apollo, Goldman and Blackstone involved",
-        "First deal under Nvidia's bank financing program"
-      ],
-      "why": "A large new order supports NVDA's demand outlook as it faces China headwinds."
-    },
-    {
-      "id": "asml-china-euv-report",
-      "h": "ASML drops 4% on report that China has built an EUV chip-tool prototype",
-      "s": "Trading Economics",
-      "u": "https://tradingeconomics.com/euro-area/stock-market/news/510790",
-      "ts": "2026-12-16T16:34:00Z",
-      "imp": "m",
-      "cat": "Tech",
-      "rel": [
-        "ASML",
-        "VXUS",
-        "NVDA"
-      ],
-      "sum": "Shares of Dutch chip-equipment maker ASML fell about 4% after a Reuters report said a prototype extreme ultraviolet lithography machine had been built in Shenzhen. EUV tools are the one area where ASML has had no competitor. The Euro Stoxx 50 slipped about 0.7%, with Siemens and Schneider Electric also lower.",
-      "pts": [
-        "ASML down about 4%",
-        "Euro Stoxx 50 off about 0.7%",
-        "Energy shares gained as oil rose"
-      ],
-      "why": "A credible Chinese EUV effort would threaten ASML's monopoly, a large VXUS holding, and could reshape the chip supply chain."
-    },
-    {
-      "id": "mstr-52wk-low-dec15",
-      "h": "Strategy drops about 8% toward $52 as paper losses on its bitcoin top its market value",
-      "s": "KuCoin",
-      "u": "https://kucoin.com/news/articles/crypto-daily-market-report-december-16-2026",
-      "ts": "2026-12-16T16:30:00Z",
-      "imp": "m",
-      "cat": "Crypto",
-      "rel": [
-        "MSTR",
-        "BTC"
-      ],
-      "sum": "Shares of Strategy, the largest corporate bitcoin holder, fell around 8% on Wednesday to roughly $52, a fresh multi-year low, as bitcoin stayed under pressure and the company leaned on share sales. Crypto market reports note that the unrealized loss on its bitcoin stack, about $25 billion, now exceeds the company’s own market value. It added only a small amount of bitcoin last week while spending heavily to buy back its preferred shares.",
-      "pts": [
-        "MSTR ~-8.4% to ~$52",
-        "Unrealized BTC loss ~$25.4B vs ~$24.2B market cap",
-        "Bought only ~500 BTC last week"
-      ],
-      "why": "Strain at the biggest bitcoin treasury company can add selling pressure to BTC if sentiment worsens further."
-    },
-    {
-      "id": "anthropic-economic-index-jobs",
-      "h": "Anthropic study finds no clear hit to jobs or pay from AI yet, but big productivity gains",
-      "s": "Anthropic",
-      "u": "https://www.anthropic.com/research/economic-index-december-2026-report",
-      "ts": "2026-12-16T16:00:00Z",
-      "imp": "l",
-      "cat": "Economy",
-      "rel": [
-        "ANT"
-      ],
-      "sum": "Anthropic's latest economic index found no clear link so far between AI exposure and overall unemployment or wages. Productivity in highly exposed industries has grown more than 20% since late 2022, versus about 3% elsewhere. The report adds to the debate about how AI spending will translate into economic gains.",
-      "pts": [
-        "No clear job or pay effect yet",
-        "20%+ productivity gain in exposed sectors"
-      ],
-      "why": "Evidence of real productivity gains supports the AI investment case behind NVDA and AMZN."
-    },
-    {
-      "id": "states-sue-ai-labs",
-      "h": "Four states sue Anthropic, OpenAI, Google, Meta and SpaceX to halt frontier AI work",
-      "s": "Yahoo Finance",
-      "u": "https://finance.yahoo.com/technology/article/anthropic-stock-falls-as-states-sue-to-halt-advanced-ai-development-162547644.html",
-      "ts": "2026-12-16T15:30:00Z",
-      "imp": "m",
-      "cat": "Tech",
-      "rel": [
-        "ANT",
-        "GOOGL",
-        "META",
-        "AMZN",
-        "NVDA"
-      ],
-      "sum": "A group of four state attorneys general led by New Mexico filed suit to stop the training of the most powerful AI models, citing catastrophic safety risks. Defendants include Anthropic, OpenAI, Alphabet's Google, Meta and SpaceX, with Chinese AI developers also named. Anthropic shares, which had been up early, slipped after the news. The case adds a new legal overhang to AI spending plans.",
-      "pts": [
-        "New Mexico leads four-state suit",
-        "Seeks to halt frontier model training",
-        "Anthropic stock turned lower"
-      ],
-      "why": "Legal risk to AI development could weigh on the AI capex story that supports Nvidia and Amazon's cloud business."
-    },
-    {
-      "id": "europe-stocks-dec16",
-      "h": "European stocks slip again after weak flash PMIs; Riksbank holds at 2%",
-      "s": "Newsquawk",
-      "u": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---16th-december-2026",
-      "ts": "2026-12-16T15:20:00Z",
-      "imp": "m",
-      "cat": "Markets",
-      "rel": [
-        "VXUS",
-        "VGK",
-        "EWU"
-      ],
-      "sum": "The Stoxx 600 fell about 0.6% on Wednesday, extending a losing streak, as most euro-area flash PMI readings missed forecasts. Sweden's Riksbank kept rates at 2.00% with a dovish tilt. Sterling dipped after UK inflation came in slightly cooler than expected. Investors are positioning ahead of rate decisions from the ECB and Bank of England on Thursday.",
-      "pts": [
-        "Stoxx 600 about -0.6%",
-        "Riksbank holds at 2.00%",
-        "ECB and BoE decide Thursday"
-      ],
-      "why": "Continued weakness in Europe drags on international funds like VXUS."
-    },
-    {
-      "id": "us-flash-pmi-dec-9mo-low",
-      "h": "US flash PMI drops to a nine-month low of 51.3 as factory output shrinks",
-      "s": "StockAnalysis",
-      "u": "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/",
-      "ts": "2026-12-16T14:45:00Z",
-      "imp": "m",
-      "cat": "Economy",
-      "rel": [
-        "SPY",
-        "VTI"
-      ],
-      "sum": "S&P Global's early December survey showed US private-sector growth slowing sharply, with the composite index falling to 51.3 from 53.7. Both services and manufacturing came in well below forecasts, and factory output contracted for the first time in over a year and a half. Respondents blamed higher prices and tariff-related uncertainty for softer demand. The index has still stayed in expansion territory for 47 straight months.",
-      "pts": [
-        "Composite 51.3 vs 53.7 in November",
-        "Services 51.7 vs 54.5 expected; manufacturing 52.2 vs 54.0",
-        "Factory output fell for the first time in 1.5+ years"
-      ],
-      "why": "A cooling economy alongside high inflation raises stagflation risk, a tough mix for both broad stock funds and bonds."
-    },
-    {
-      "id": "unitedhealth-outlook-dec15",
-      "h": "UnitedHealth slips about 2.5% as 2027 revenue outlook trails estimates",
-      "s": "Newsquawk",
-      "u": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news---16th-december-2026",
-      "ts": "2026-12-16T14:09:00Z",
-      "imp": "m",
-      "cat": "Business",
-      "rel": [
-        "UNH",
-        "PRHCX"
-      ],
-      "sum": "UnitedHealth shares fell in early trading after its investor-day outlook. The insurer guided 2027 adjusted earnings to more than $23.50 a share, roughly in line with forecasts, but its revenue view of more than $457 billion came in under the consensus of about $463 billion. It projected a medical care ratio of 86.9% to 87.9% and plans about $5 billion of buybacks next year.",
-      "pts": [
-        "2027 adj. EPS guide >$23.50 vs ~$23.45 expected",
-        "Revenue guide >$457B vs ~$463B expected",
-        "~$5B of buybacks planned for 2027"
-      ],
-      "why": "UnitedHealth is a major holding in health-care funds like PRHCX, so its outlook steers sentiment across the managed-care group."
-    },
-    {
-      "id": "us-retail-sales-nov-flat",
-      "h": "US retail sales flat in November as cheaper gas offsets solid holiday spending",
-      "s": "Yahoo Finance",
-      "u": "https://finance.yahoo.com/economy/article/retail-sales-were-flat-in-november-but-not-for-holiday-shoppers-152307551.html",
-      "ts": "2026-12-16T13:30:00Z",
-      "imp": "m",
-      "cat": "Economy",
-      "rel": [
-        "XRT",
-        "AMZN",
-        "VTI"
-      ],
-      "sum": "US retail sales were essentially unchanged in November at about $748.7 billion, matching forecasts. Lower gasoline prices dragged the headline number, as gas-station receipts fell sharply. Stripping out autos and gas, sales rose 0.7%, the strongest gain in nearly three years, with hobby, electronics, clothing and restaurant spending all up. Adobe data showed record online spending over the Thanksgiving-to-Cyber Monday stretch.",
-      "pts": [
-        "Headline sales 0.0% m/m, in line",
-        "Ex-autos and gas +0.7%, best since early 2023",
-        "Gas-station sales fell about 5%"
-      ],
-      "why": "Underlying consumer strength supports earnings for retailers like Amazon but also keeps pressure on the Fed to keep hiking, which weighs on bond funds."
-    },
-    {
-      "id": "nvidia-china-shipments-halt",
-      "h": "Nvidia pauses China shipments of export-compliant AI chips amid Washington scrutiny",
-      "s": "Tom's Hardware",
-      "u": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
-      "ts": "2026-12-15T11:55:00Z",
-      "imp": "m",
-      "cat": "Tech",
-      "rel": [
-        "NVDA"
-      ],
-      "sum": "Nvidia has reportedly stopped shipping several AI chips to Chinese customers, including the L20 and RTX Pro 5000 and 6000D, even though US rules still allow those sales. It also reportedly cancelled planned December deliveries of RTX Pro 5500 servers. The move comes as bipartisan lawmakers press the company over advanced chips reaching China. How long the pause lasts is unclear.",
-      "pts": [
-        "Halt covers chips that comply with US export rules",
-        "December RTX Pro 5500 server deliveries reportedly cancelled",
-        "Halted models reportedly include L20 and RTX Pro 5000/5500/6000D"
-      ],
-      "why": "China has been a meaningful revenue source for Nvidia, so a voluntary halt adds downside risk to NVDA estimates and to chip-heavy index funds."
     }
   ]
 }
