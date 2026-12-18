@@ -1,6 +1,151 @@
 {
- "updated": "2026-12-18T17:50:00Z",
+ "updated": "2026-12-18T20:44:37Z",
  "items": [
+  {
+   "id": "micron-earnings-preview-thu",
+   "h": "Micron ends about 6% lower as its revenue guidance falls short of lofty hopes",
+   "s": "Reuters via Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/equities-climb-broad-rally-micron-200040019.html",
+   "ts": "2026-12-18T20:00:00Z",
+   "imp": "h",
+   "cat": "Tech",
+   "rel": [
+    "MU",
+    "SNDK",
+    "NVDA",
+    "SOXX"
+   ],
+   "sum": "Micron shares closed the session down roughly 6% after swinging as much as 10% lower in the morning. The memory maker posted record quarterly results and expanded its buyback by $36 billion, but its revenue outlook trailed the most bullish forecasts and it flagged export controls and weak China demand. Other memory and chip names were mixed, and the Philadelphia chip index finished roughly flat after surging more than 15% over the prior two days.",
+   "pts": [
+    "Revenue guide near $68B vs. hopes above $70B",
+    "Buyback raised by $36B",
+    "Chip index flat after record two-day run"
+   ],
+   "why": "Micron is a bellwether for AI hardware spending, so its reception shapes sentiment toward NVDA and the tech weight in broad funds."
+  },
+  {
+   "id": "us-futures-slip-micron-dec18",
+   "h": "S&P 500 up about 1.3% late Friday in its broadest rally of 2026 as every sector gains",
+   "s": "Reuters via Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/equities-climb-broad-rally-micron-200040019.html",
+   "ts": "2026-12-18T20:00:00Z",
+   "imp": "h",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "VTI",
+    "QQQ",
+    "DIA"
+   ],
+   "sum": "US stocks extended their rebound for a third day, with the S&P 500 up roughly 1.3% near 7,293, the Nasdaq up about 1.6% and the Dow up about 1.3% in late trading. All 11 S&P sectors advanced and more than 440 index members rose, the widest participation of the year. Chip stocks paused after a historic two-day run, but megacaps and consumer names carried the market. The VIX fear gauge fell to its lowest intraday level since late November.",
+   "pts": [
+    "All 11 S&P 500 sectors higher",
+    "Chip index roughly flat after a 15% two-day surge",
+    "VIX hits lowest since Nov. 23"
+   ],
+   "why": "A broad rally that does not rely on chips is healthier for total-market funds like VTI and lifts the S&P closer to ending its monthly losing streak."
+  },
+  {
+   "id": "nike-earnings-thu",
+   "h": "Nike drops about 5% after a sales miss and a nearly 30% plunge in China revenue",
+   "s": "Reuters via Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/equities-climb-broad-rally-micron-200040019.html",
+   "ts": "2026-12-18T20:00:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "NKE"
+   ],
+   "sum": "Nike shares fell around 5% on Friday after the company missed quarterly revenue estimates. Total revenue dropped about 11%, with China sales down roughly 29% and weakness across Sportswear, Jordan and Converse. Executives warned that tariffs and shipping delays in North America would weigh on the second half of its fiscal year.",
+   "pts": [
+    "Revenue down about 11%",
+    "China sales off about 29%",
+    "Tariffs and shipping delays cited"
+   ],
+   "why": "Nike is a sizable consumer holding in large-cap growth funds such as FACGX, and its China slump is a warning for US brands abroad."
+  },
+  {
+   "id": "megacaps-lead-amzn-tsla",
+   "h": "Amazon, Tesla, Microsoft and Apple climb 2.5% to 3.5% to lead Friday's gains",
+   "s": "Reuters via Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/equities-climb-broad-rally-micron-200040019.html",
+   "ts": "2026-12-18T19:55:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "AMZN",
+    "TSLA",
+    "MSFT",
+    "AAPL"
+   ],
+   "sum": "Large technology and consumer names powered Friday's advance even as chipmakers stalled. Tesla rose about 3.4% and Amazon about 2.6%, pushing the consumer discretionary sector up more than 2%. Microsoft and Apple each gained close to 3%, keeping the tech sector positive despite Micron's drop.",
+   "pts": [
+    "Consumer discretionary up over 2%",
+    "Amazon up about 2.6%",
+    "Microsoft and Apple near +3%"
+   ],
+   "why": "Amazon is a direct holding and megacaps dominate VTI and FACGX, so their leadership drives most of the day's gain."
+  },
+  {
+   "id": "btc-slips-44500-dec18",
+   "h": "Bitcoin hovers near $45,600 after giving back part of Thursday's jump",
+   "s": "Bloomberg via Swissinfo",
+   "u": "https://www.swissinfo.ch/eng/stocks-rise-with-s&p-500-on-broadest-rally-of-2026:-markets-wrap/92564074",
+   "ts": "2026-12-18T18:00:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "MSTR",
+    "COIN"
+   ],
+   "sum": "Bitcoin traded around $45,600 by early afternoon in New York, down under 1% on the day after dipping below $45,000 in the morning. The token had jumped Thursday after new SEC guidance on decentralized finance, but it remains roughly half its value from a year ago. Crypto-linked stocks such as Strategy and Coinbase slipped early in the session.",
+   "pts": [
+    "Down about 0.7% midday",
+    "Briefly fell under $45,000",
+    "Still roughly 50% lower in 2026"
+   ],
+   "why": "Bitcoin is on track for one of its worst years, so position size matters while it trades with risk assets rather than as a hedge."
+  },
+  {
+   "id": "yen-weak-after-boj",
+   "h": "Yen weakens past 161 per dollar despite the BoJ's hike to a 31-year high",
+   "s": "Bloomberg via Swissinfo",
+   "u": "https://www.swissinfo.ch/eng/stocks-rise-with-s&p-500-on-broadest-rally-of-2026:-markets-wrap/92564074",
+   "ts": "2026-12-18T18:00:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VXUS",
+    "EWJ",
+    "UUP"
+   ],
+   "sum": "The yen slid to around 161.6 per dollar on Friday even after the Bank of Japan raised rates to 1.5%. Investors read Governor Ueda as giving no clear timetable for further moves, while US yields near 5% kept the gap between the two countries wide. A weak yen lifts Japanese exporters but erodes dollar returns on unhedged Japanese stocks.",
+   "pts": [
+    "USD/JPY near 161.6",
+    "No timing given for next BoJ hike",
+    "US 10-year near 4.98%"
+   ],
+   "why": "Japan is a large slice of VXUS, so a weaker yen trims dollar returns on international funds even when Japanese stocks rise."
+  },
+  {
+   "id": "nike-hiring-freeze-4b",
+   "h": "Nike reportedly freezes hiring and cuts travel; CFO warns of $4 billion hit",
+   "s": "Bloomberg via PiQ",
+   "u": "https://piqmarkets.com/story/nike-plans-hiring-freeze-travel-cuts-bloomberg-reports",
+   "ts": "2026-12-18T17:15:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "NKE"
+   ],
+   "sum": "Nike plans to stop hiring for the second half of its fiscal year and curb travel, according to a Bloomberg report on an internal all-hands meeting. CFO Dave Denton reportedly told staff the company expects to lose about $4 billion over the next year while still ceding market share. The report followed a weak quarterly update that sent the stock lower.",
+   "pts": [
+    "Hiring freeze for second half of fiscal 2027",
+    "CFO cites about $4B hit over 12 months"
+   ],
+   "why": "Cost-cutting signals Nike's turnaround will take longer, a drag for growth funds holding it."
+  },
   {
    "id": "amazon-zipline-drones",
    "h": "Amazon signs Zipline to fly drone deliveries for its 30-minute service from 2027",
@@ -21,49 +166,22 @@
    "why": "Cheaper, faster delivery could help AMZN widen retail margins over time."
   },
   {
-   "id": "micron-earnings-preview-thu",
-   "h": "Micron tumbles about 10% as record results fail to clear sky-high expectations",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
-   "ts": "2026-12-18T15:45:00Z",
-   "imp": "h",
-   "cat": "Tech",
+   "id": "gm-china-suppliers-slow",
+   "h": "GM eases its push for suppliers to move production out of China",
+   "s": "PiQ",
+   "u": "https://piqmarkets.com/story/gm-slows-push-to-move-suppliers-out-of-china-sources-say",
+   "ts": "2026-12-18T16:19:00Z",
+   "imp": "l",
+   "cat": "Business",
    "rel": [
-    "MU",
-    "NVDA",
-    "WDC",
-    "STX",
-    "SNDK"
+    "GM"
    ],
-   "sum": "Micron shares dropped around 10% in morning trading, deepening an early slide, even though quarterly revenue of about $63.6 billion beat forecasts and was up several-fold from a year ago. Guidance for roughly $68 billion next quarter topped consensus but missed the loftiest hopes above $70 billion. The stock had run up about 20% in the prior week and Wells Fargo cut its rating. Sandisk, Seagate and Western Digital also fell.",
+   "sum": "General Motors has softened its effort to get suppliers to shift production away from China, according to three sources. It reportedly dropped a request that suppliers stockpile China-made parts. New Chinese rules give Beijing wide power to retaliate against companies that relocate supply chains.",
    "pts": [
-    "Revenue about $63.6B vs about $62.2B expected",
-    "Q2 guide $66.5B-$69.5B, short of whisper numbers",
-    "Wells Fargo downgraded to Equal Weight"
+    "Stockpiling request withdrawn",
+    "China rules threaten retaliation"
    ],
-   "why": "Micron is a bellwether for AI memory demand, so its reaction is a read-through for NVDA and the chip-heavy weight in VTI and growth funds like FACGX."
-  },
-  {
-   "id": "us-futures-slip-micron-dec18",
-   "h": "Dow jumps about 1% by late morning as stocks shrug off Micron and extend the rally",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
-   "ts": "2026-12-18T15:45:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "VTI",
-    "DIA",
-    "SPY",
-    "QQQ"
-   ],
-   "sum": "After a soft start, US stocks pushed higher Friday morning, with the Dow up roughly 500 points and the S&P 500 and Nasdaq also in the green at one point. The gains came even as Micron and other memory names fell sharply, showing buyers rotating rather than abandoning the market. A record options expiration is adding to the swings. The VIX volatility gauge slid about 7%.",
-   "pts": [
-    "Dow up about 1.1%, S&P 500 up about 0.9% at the session highs shown",
-    "Memory stocks lag while broader sectors rise",
-    "Record quadruple witching adds volatility"
-   ],
-   "why": "A second straight up day would help broad funds like VTI recover December losses ahead of next week's PCE data."
+   "why": "Shows how hard US-China supply-chain decoupling is for automakers."
   },
   {
    "id": "treasury-10y-488-dec16",
@@ -87,6 +205,25 @@
    "why": "Rising yields mean falling prices for bond funds, and a strong dollar trims the US-dollar value of VXUS holdings."
   },
   {
+   "id": "umich-sentiment-10m-high",
+   "h": "US consumer sentiment rises to a 10-month high in December",
+   "s": "Bloomberg via Swissinfo",
+   "u": "https://www.swissinfo.ch/eng/stocks-rise-with-s&p-500-on-broadest-rally-of-2026:-markets-wrap/92564074",
+   "ts": "2026-12-18T15:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "SPY",
+    "TLT"
+   ],
+   "sum": "The University of Michigan's final December survey showed consumer sentiment climbing to its best level in ten months. The improvement came as stocks rebounded and gasoline costs eased from their peaks. Traders also watched the survey's inflation-expectations readings closely, given the Fed's recent shift toward hiking.",
+   "pts": [
+    "Sentiment at a 10-month high",
+    "Inflation expectations remain in focus"
+   ],
+   "why": "Firmer consumer mood supports spending but can reinforce the Fed's case for higher rates, which weighs on bond funds."
+  },
+  {
    "id": "gold-second-weekly-fall",
    "h": "Gold drops about 2% toward $3,650 and silver slides as the dollar firms after the BoJ hike",
    "s": "GSI Exchange",
@@ -105,6 +242,24 @@
     "Strong dollar and hike bets are the main drags"
    ],
    "why": "Gold's weakness signals markets expect tighter money, which also weighs on bonds and speculative assets like BTC."
+  },
+  {
+   "id": "beyond-meat-ceo-exit",
+   "h": "Beyond Meat founder Ethan Brown steps down as chief executive",
+   "s": "PiQ",
+   "u": "https://piqmarkets.com/story/beyond-meat-founder-ethan-brown-steps-down-as-ceo",
+   "ts": "2026-12-18T14:12:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "BYND"
+   ],
+   "sum": "Beyond Meat said founder Ethan Brown has left the CEO role. Chief operating officer Brijesh Krishnaswamy will serve as interim president and CEO. The company gave no reason and did not name a permanent successor.",
+   "pts": [
+    "COO named interim CEO",
+    "No permanent successor yet"
+   ],
+   "why": "A small-cap story with little impact on diversified portfolios."
   },
   {
    "id": "williams-ai-inflation-rates",
@@ -126,6 +281,25 @@
     "Adds weight to January hike odds"
    ],
    "why": "A more hawkish Fed core means higher bond yields and pressure on richly valued tech stocks such as NVDA and AMZN."
+  },
+  {
+   "id": "rtx-gm-tomahawk",
+   "h": "RTX taps GM's defense unit to build Tomahawk missile parts",
+   "s": "PiQ",
+   "u": "https://piqmarkets.com/story/rtx-awards-gm-defense-unit-subcontract-for-tomahawk-missile-components",
+   "ts": "2026-12-18T13:51:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "RTX",
+    "GM"
+   ],
+   "sum": "RTX said it awarded General Motors' defense business a subcontract to make Tomahawk missile components. The work supports a seven-year, $22.9 billion Pentagon contract Raytheon won in August. The value of the subcontract was not disclosed.",
+   "pts": [
+    "Supports $22.9B Raytheon contract",
+    "Value not disclosed"
+   ],
+   "why": "Wartime munitions demand is drawing in non-traditional suppliers, a modest tailwind for industrials."
   },
   {
    "id": "bill-tpg-buyout-proxy",
@@ -249,28 +423,6 @@
    "why": "Whether a year-end rally holds will shape the final 2026 returns of broad funds like VTI."
   },
   {
-   "id": "btc-slips-44500-dec18",
-   "h": "Bitcoin hovers near $44,500, down about 31% in a month and nearly half from a year ago",
-   "s": "Fortune",
-   "u": "https://fortune.com/article/price-of-bitcoin-12-18-2026/",
-   "ts": "2026-12-18T12:00:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "ETH",
-    "MSTR",
-    "COIN"
-   ],
-   "sum": "Bitcoin traded around $44,400 to $44,900 on Friday, giving back part of Thursday's jump and slipping below $45,000. The price is about 31% lower than a month ago and roughly 48% below year-ago levels, leaving the total market value near $1.3 trillion. Crypto-linked stocks such as Strategy fell about 4% in early trading. Sentiment gauges remain at extreme fear readings.",
-   "pts": [
-    "Down about 2.6% from Thursday morning",
-    "Off about 31% over one month",
-    "Strategy (MSTR) down about 4%"
-   ],
-   "why": "BTC holders face continued drawdowns as rising yields and a strong dollar sap appetite for risk."
-  },
-  {
    "id": "nextdecade-totalenergies",
    "h": "NextDecade jumps about 8% after TotalEnergies takes a bigger stake and LNG deal",
    "s": "Benzinga",
@@ -289,6 +441,25 @@
     "Closing expected Q1 2027"
    ],
    "why": "US LNG export growth is gaining strategic value as the Gulf war disrupts energy supply."
+  },
+  {
+   "id": "burry-nvidia-calls",
+   "h": "Michael Burry drops his bearish Nvidia bets and buys long-dated calls",
+   "s": "PiQ",
+   "u": "https://piqmarkets.com/story/michael-burry-exits-nvidia-puts-buys-bullish-calls",
+   "ts": "2026-12-18T11:26:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA"
+   ],
+   "sum": "Investor Michael Burry said he has closed his put options against Nvidia and bought call options expiring in 2028 and 2029. He described the calls largely as a hedge against a sharp bear-market rally in AI stocks. The disclosure follows Nvidia's roughly 12% jump on Thursday, though the stock remains far below its October record.",
+   "pts": [
+    "Exited Nvidia puts",
+    "Bought 2028-2029 calls as a hedge",
+    "Nvidia still about 43% below its peak"
+   ],
+   "why": "A prominent bear stepping back is a sentiment signal for NVDA holders, though Burry framed it as a hedge rather than a bullish call."
   },
   {
    "id": "treasury-2y-jump-jan-hike",
@@ -311,25 +482,6 @@
     "Import prices up 9.7% year over year"
    ],
    "why": "Rising yields lower bond fund prices and make the 10-year's approach to 5% a key risk for stock valuations."
-  },
-  {
-   "id": "nike-earnings-thu",
-   "h": "Nike falls about 3% premarket after missing sales forecasts and a record China slump",
-   "s": "Reuters via MarketScreener",
-   "u": "https://www.marketscreener.com/news/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results-ce7850ddd08ef62d",
-   "ts": "2026-12-18T10:52:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "NKE"
-   ],
-   "sum": "Nike shares dropped roughly 3% in premarket trading after its fiscal second-quarter revenue fell short of estimates. Sales fell about 11% overall and Greater China posted its steepest decline since Nike began reporting the region separately. The results add to worries about global consumer demand and China exposure for US brands.",
-   "pts": [
-    "Revenue missed estimates; sales down ~11%",
-    "Greater China sales fell ~29%",
-    "Shares down ~3% before the open"
-   ],
-   "why": "Nike is a widely held consumer name in US and growth funds, and its China weakness is a warning for multinationals."
   },
   {
    "id": "india-sensex-opens-lower-dec18",
@@ -392,6 +544,25 @@
    "why": "The degree of Fed unity will set the path for bond yields, which drive returns in bond funds and stock valuations."
   },
   {
+   "id": "equity-fund-outflows-8b",
+   "h": "US equity fund outflows shrink to $8.1 billion as tech funds draw inflows",
+   "s": "PiQ",
+   "u": "https://piqmarkets.com/story/us-equity-fund-outflows-ease-to-8-1b-in-week-to-december-16",
+   "ts": "2026-12-18T09:55:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "VTI",
+    "SPY"
+   ],
+   "sum": "Investors pulled a net $8.1 billion from US stock funds in the week to Dec. 16, down from more than $20 billion the week before, according to LSEG Lipper. Technology funds took in about $8.4 billion, ending three weeks of outflows. Bond funds saw about $3.6 billion leave while money market funds lost roughly $29 billion.",
+   "pts": [
+    "Outflows down from $20.4B prior week",
+    "Tech funds see $8.4B inflow"
+   ],
+   "why": "Slowing outflows suggest selling pressure on stock funds is easing into year-end."
+  },
+  {
    "id": "asia-open-dec18",
    "h": "Nikkei closes above 60,000 and Hong Kong gains as Asia extends the chip rebound",
    "s": "RTHK",
@@ -436,6 +607,26 @@
    "why": "Rising oil feeds inflation and rate-hike risk, which pressures bond funds and broad stock indexes."
   },
   {
+   "id": "novo-fda-obesity-pill",
+   "h": "Novo Nordisk gains about 3% after FDA approves its next-generation obesity drug",
+   "s": "PiQ",
+   "u": "https://piqmarkets.com/story/stoxx-600-edges-up-0-17-as-novo-nordisk-gains-on-fda-approval",
+   "ts": "2026-12-18T08:27:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "NVO",
+    "LLY",
+    "PRHCX"
+   ],
+   "sum": "Novo Nordisk shares rose about 3.4% in Europe on Friday after US regulators approved its next-generation weight-loss treatment late Thursday. The gain helped lift European healthcare stocks around 0.6% and kept the STOXX 600 slightly positive. The approval sharpens Novo's competition with Eli Lilly in the obesity market.",
+   "pts": [
+    "FDA approval came Dec. 17",
+    "European healthcare up about 0.6%"
+   ],
+   "why": "Obesity drugs are a key growth driver for health care funds like PRHCX and for European weightings in VXUS."
+  },
+  {
    "id": "velocity-dex-shutdown",
    "h": "Solana perpetuals exchange Velocity winds down, going offline Dec. 31",
    "s": "CryptoTicker",
@@ -453,6 +644,25 @@
     "Forced closures Jan. 1-7"
    ],
    "why": "DeFi failures weigh on crypto sentiment, which tends to drag on BTC as well."
+  },
+  {
+   "id": "oyo-oravel-india-debut",
+   "h": "Oyo parent Oravel Stays rises about 14% in its Indian market debut",
+   "s": "PiQ",
+   "u": "https://piqmarkets.com/story/oyo-parent-oravel-stays-rises-14-in-india-market-debut",
+   "ts": "2026-12-18T08:07:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "INDA",
+    "SFTBY"
+   ],
+   "sum": "SoftBank-backed Oravel Stays, which runs the Oyo hotel brand, began trading in India about 14% above its issue price. The listing values the company near $2.8 billion, far below the up to $12 billion it sought in 2021. Indian IPOs have raised about $20 billion this year.",
+   "pts": [
+    "About 14% above issue price",
+    "Valued near $2.8B"
+   ],
+   "why": "India's busy IPO market is a growing part of emerging-market exposure in international funds."
   },
   {
    "id": "uk-retail-sales-nov",
@@ -475,6 +685,24 @@
    "why": "Firmer UK spending could push the Bank of England back toward hikes after it held this week, affecting UK holdings in VXUS."
   },
   {
+   "id": "qualcomm-job-cuts",
+   "h": "Qualcomm confirms global job cuts without giving a number",
+   "s": "PiQ",
+   "u": "https://piqmarkets.com/story/qualcomm-confirms-global-job-cuts-no-number-given",
+   "ts": "2026-12-18T07:23:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "QCOM"
+   ],
+   "sum": "Qualcomm confirmed it is reducing headcount worldwide, following an earlier Reuters report. The company did not say how many roles will be affected. The cuts are tied to its annual employee review process.",
+   "pts": [
+    "Headcount reduction confirmed",
+    "Size not disclosed"
+   ],
+   "why": "Cost cuts at a major chip designer contrast with booming AI spending elsewhere in semis."
+  },
+  {
    "id": "boj-decision-fri",
    "h": "BoJ lifts rates to 1.5%, a 31-year high; Ueda gives no timing for the next move",
    "s": "Babypips",
@@ -494,6 +722,85 @@
     "Dollar rose above 161 yen during Ueda's briefing"
    ],
    "why": "Higher Japanese rates can pull money home from global bond markets and move the yen, which affects VXUS returns and US yields."
+  },
+  {
+   "id": "kospi-flat-micron",
+   "h": "South Korea's KOSPI ends flat as Micron's outlook cools chip stocks",
+   "s": "PiQ",
+   "u": "https://piqmarkets.com/story/kospi-ends-friday-s-session-0-06-lower-at-5-150-48-after-micron-warning",
+   "ts": "2026-12-18T06:46:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "EWY",
+    "VXUS"
+   ],
+   "sum": "The KOSPI slipped 0.06% to 5,150 after giving up an early gain. Samsung Electronics and SK hynix edged lower after Micron's revenue outlook disappointed. Shipbuilders such as HD Hyundai Heavy rallied.",
+   "pts": [
+    "Closed at 5,150.48",
+    "Samsung and SK hynix slip"
+   ],
+   "why": "Korea's chip-heavy market is a key part of VXUS and moves with the global memory cycle."
+  },
+  {
+   "id": "globalfoundries-jbic-21b",
+   "h": "JPMorgan and BofA join Japan's JBIC to fund GlobalFoundries' $21 billion New York fabs",
+   "s": "PiQ",
+   "u": "https://piqmarkets.com/story/jpmorgan-bofa-join-jbic-financing-for-21-billion-new-york-chip-project",
+   "ts": "2026-12-18T05:43:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "GFS",
+    "JPM",
+    "BAC"
+   ],
+   "sum": "Japan Bank for International Cooperation said JPMorgan Chase and Bank of America will help finance two GlobalFoundries chip plants in New York worth up to $21 billion. The first round totals $412 million, with JBIC covering about a third. The project counts toward Japan's $550 billion pledge to invest in the US.",
+   "pts": [
+    "First tranche $412 million",
+    "Part of Japan's $550B US investment pledge"
+   ],
+   "why": "More US chip capacity funded by allies supports the domestic semiconductor build-out that broad US funds benefit from."
+  },
+  {
+   "id": "huawei-2m-ai-chips-2027",
+   "h": "Huawei aims to ship more than 2 million AI chips in 2027, sources say",
+   "s": "PiQ",
+   "u": "https://piqmarkets.com/story/huawei-targets-over-2-million-ai-chips-in-2027-sources-say",
+   "ts": "2026-12-18T05:34:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AMD"
+   ],
+   "sum": "Huawei has told suppliers it is planning for more than 2 million AI processor shipments next year, according to three people familiar with the matter. The company said its Ascend chips topped 1 million units in 2026. Analysts warn that limited Chinese supply of advanced memory could cap actual output well below that goal.",
+   "pts": [
+    "Target above 2 million units in 2027",
+    "Ascend shipments passed 1 million in 2026",
+    "Memory supply may limit output"
+   ],
+   "why": "A stronger domestic Chinese rival could shrink Nvidia's long-term opportunity in China."
+  },
+  {
+   "id": "alibaba-ai-arr-30b-yuan",
+   "h": "Alibaba says AI revenue run rate tops 30 billion yuan, three months ahead of target",
+   "s": "PiQ",
+   "u": "https://piqmarkets.com/story/alibaba-ai-revenue-tops-30-billion-yuan-beating-target-by-three-months",
+   "ts": "2026-12-18T05:27:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "BABA",
+    "KWEB",
+    "VXUS"
+   ],
+   "sum": "Alibaba said annualized recurring revenue from its AI models and services has passed 30 billion yuan, about $4.5 billion. That hits its fiscal-year goal three months early. The company credited a new AI video model launched earlier this month for part of the momentum.",
+   "pts": [
+    "About $4.5B annualized AI revenue",
+    "Target reached three months early"
+   ],
+   "why": "Alibaba is a major China weight in international funds, and its AI growth tests whether Chinese tech can monetize the boom."
   },
   {
    "id": "quad-witching-record-76t",
@@ -535,6 +842,24 @@
     "Rally sparked by Lutnick's Senate testimony"
    ],
    "why": "Nvidia is a large holding directly and inside VTI, so its swings have an outsized effect on the portfolio."
+  },
+  {
+   "id": "rayson-hk-ipo-52pct",
+   "h": "Chinese memory chipmaker Rayson jumps as much as 52% in Hong Kong debut",
+   "s": "PiQ",
+   "u": "https://piqmarkets.com/story/rayson-hi-tech-jumps-as-much-as-52-in-hong-kong-debut-after-us-129m-ipo",
+   "ts": "2026-12-18T03:17:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "EWH"
+   ],
+   "sum": "Rayson Hi-Tech, which makes embedded memory chips, raised about $129 million in its Hong Kong IPO. Shares opened 28% above the offer price and rose as much as 52% in early trading. The retail portion was more than 700 times oversubscribed.",
+   "pts": [
+    "Raised about $129M",
+    "Retail tranche 713x oversubscribed"
+   ],
+   "why": "Hot demand for chip listings shows the memory boom extends well beyond US names."
   },
   {
    "id": "trump-xi-chip-exports",
@@ -660,6 +985,25 @@
    "why": "More expected hikes weigh on bond fund prices and stock valuations, especially rate-sensitive growth names."
   },
   {
+   "id": "baillie-gifford-anthropic",
+   "h": "Baillie Gifford adds to Anthropic and keeps Nvidia as its biggest holding",
+   "s": "PiQ",
+   "u": "https://piqmarkets.com/story/baillie-gifford-raises-anthropic-stake-keeps-nvidia-as-top-holding",
+   "ts": "2026-12-18T00:45:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AMZN"
+   ],
+   "sum": "Baillie Gifford said it has increased its stake in Anthropic since the AI lab's listing. Nvidia remains the firm's largest position at nearly $10 billion. Amazon and SpaceX are also among its biggest holdings.",
+   "pts": [
+    "Nvidia stake about $9.7B",
+    "Amazon stake about $6B"
+   ],
+   "why": "Big growth managers are still leaning into AI leaders like NVDA and AMZN."
+  },
+  {
    "id": "pezeshkian-energy-crisis",
    "h": "Iran's president asks citizens to back the government through a wartime energy crisis",
    "s": "Al Jazeera",
@@ -680,25 +1024,6 @@
    "why": "A drawn-out Gulf conflict keeps oil prices and inflation risks elevated for stock and bond holders."
   },
   {
-   "id": "blackberry-q3-fy27",
-   "h": "BlackBerry beats estimates and raises guidance, but shares slip after hours",
-   "s": "Investing.com",
-   "u": "https://investing.com/news/transcripts/earnings-call-transcript-blackberry-tops-q3-2027-estimates-shares-slip-after-hours-93CH-5093902",
-   "ts": "2026-12-17T23:33:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "BB"
-   ],
-   "sum": "BlackBerry posted fiscal third-quarter revenue of about $164 million, up 15% from a year earlier, and adjusted earnings of 9 cents a share, both above forecasts. Its QNX automotive software unit grew about 35%. The company raised its full-year revenue and profit guidance again. Even so, shares fell in extended trading after a gain during the regular session.",
-   "pts": [
-    "Revenue about $164M, up 15%",
-    "QNX revenue up about 35% to $93M",
-    "Full-year guidance raised to $635M-$643M revenue"
-   ],
-   "why": "A small-cap result with limited portfolio impact, but QNX growth reflects rising software content in cars."
-  },
-  {
    "id": "japan-cpi-pmi-nov",
    "h": "Japan core inflation rises to 2.6% in November as factory activity picks up",
    "s": "FXStreet",
@@ -717,25 +1042,6 @@
     "Flash PMI rose to 53 from 51.7"
    ],
    "why": "Firming Japanese inflation supports further BoJ hikes, a key swing factor for global bond yields and the yen."
-  },
-  {
-   "id": "progress-software-warning",
-   "h": "Progress Software sinks about 17% after warning of a fourth-quarter revenue shortfall",
-   "s": "TIKR via Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/progress-software-sinks-17-revenue-224943886.html",
-   "ts": "2026-12-17T22:49:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "PRGS"
-   ],
-   "sum": "Progress Software said after Thursday's close that fourth-quarter revenue would come in near $288 million, short of its own guidance and analyst estimates of about $300 million. Its CEO pointed to customers looking harder at their spending. Adjusted earnings should still land above the company's guided range. The stock dropped sharply in after-hours trading.",
-   "pts": [
-    "Q4 revenue seen near $288M vs $297M-$305M guidance",
-    "Non-GAAP EPS about $1.37, above guidance",
-    "Fiscal 2027 outlook due Jan. 19"
-   ],
-   "why": "A sign that some software buyers are tightening budgets, a risk worth watching for tech holdings in broad funds."
   },
   {
    "id": "crypto-sec-defi-rebound",
@@ -759,48 +1065,6 @@
     "ETF outflows continued"
    ],
    "why": "A friendlier regulatory signal supports BTC holders, though flows into bitcoin funds remain weak."
-  },
-  {
-   "id": "dollar-ytd-high-dec14",
-   "h": "Dollar eases about 0.5% from a 21-month high as euro gains after ECB hike",
-   "s": "Babypips",
-   "u": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17",
-   "ts": "2026-12-17T22:18:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "UUP",
-    "FXE",
-    "FXY"
-   ],
-   "sum": "The dollar index slipped about half a percent to near 106.0 after touching 106.65, its highest in about 21 months. The euro rose about 0.55% to around 1.073 after the ECB raised rates, and the yen firmed to about 161.5 per dollar ahead of the Bank of Japan decision. Commodity currencies like the Australian dollar gained about 1%.",
-   "pts": [
-    "DXY ~106.0, off 106.65 peak",
-    "EUR/USD ~1.073 after ECB hike",
-    "USD/JPY ~161.5 before BoJ"
-   ],
-   "why": "A softer dollar helps the dollar value of international holdings such as VXUS."
-  },
-  {
-   "id": "msft-amzn-ai-safety-pact",
-   "h": "Microsoft and Amazon join the White House voluntary AI safety pact",
-   "s": "Kill The AI",
-   "u": "https://killtheai.com/news/top-10-ai-news-today-december-18-2026/",
-   "ts": "2026-12-17T22:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "MSFT",
-    "AMZN",
-    "GOOGL"
-   ],
-   "sum": "Microsoft and Amazon have signed on to the White House's voluntary AI safety commitments, joining six original companies including Google, OpenAI and Anthropic. Participants must submit internal-control plans by year-end and complete board committee reviews by the end of January. The pact is voluntary but signals the direction of US oversight. It follows state lawsuits seeking outside safety checks.",
-   "pts": [
-    "Two more big tech firms sign up",
-    "Control plans due Dec. 31",
-    "Board reviews due Jan. 31"
-   ],
-   "why": "Voluntary rules lower the risk of harsher regulation that could hit AMZN and other AI spenders."
   },
   {
    "id": "block-cash-app-964m",
@@ -869,43 +1133,6 @@
    "why": "A two-day surge of this size lifts VTI and AI-heavy holdings like NVDA sharply, though gains this concentrated can reverse quickly."
   },
   {
-   "id": "general-mills-carmax-results",
-   "h": "CarMax soars about 14% after beating estimates; General Mills holds outlook",
-   "s": "The Motley Fool",
-   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
-   "ts": "2026-12-17T21:10:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "KMX",
-    "GIS"
-   ],
-   "sum": "CarMax shares jumped close to 14% after quarterly earnings came in stronger than analysts expected. General Mills reaffirmed its full-year outlook earlier in the day. Both reports offered a read on consumer spending heading into the holidays.",
-   "pts": [
-    "CarMax +13.9% on earnings beat",
-    "General Mills keeps guidance"
-   ],
-   "why": "Small direct impact, but adds to the mixed picture of US consumer health."
-  },
-  {
-   "id": "t1-energy-offering-plunge",
-   "h": "T1 Energy plunges about 28% after pricing an $80 million stock and warrant sale",
-   "s": "The Motley Fool",
-   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
-   "ts": "2026-12-17T21:10:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "TE"
-   ],
-   "sum": "Solar manufacturer T1 Energy dropped nearly 28% after selling about $80 million of new shares and warrants. The discounted offering dilutes existing shareholders. It was one of the few big losers on a day of sharp market gains.",
-   "pts": [
-    "Stock -28%",
-    "$80M equity and warrant offering"
-   ],
-   "why": "Small-cap dilution story with little effect on broad funds."
-  },
-  {
    "id": "apple-micron-virginia-85b",
    "h": "Apple and Micron agree on about $8.5 billion of US-made memory chips from Virginia",
    "s": "The Neuron",
@@ -924,25 +1151,6 @@
     "Micron Virginia investment tops $3.5B"
    ],
    "why": "Long-term supply deals add visibility to Micron's growth and support the US chip build-out that tech-heavy funds depend on."
-  },
-  {
-   "id": "banxico-hold-dec",
-   "h": "Mexico's central bank holds its rate at 6.25% and raises its near-term inflation forecast",
-   "s": "Investing.com",
-   "u": "https://www.investing.com/news/economy-news/banxico-holds-key-rate-at-625-in-41-vote-lifts-nearterm-inflation-view-5093433",
-   "ts": "2026-12-17T20:20:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "Banco de Mexico kept its overnight rate at 6.25% in a 4-1 vote, with one deputy governor favoring a quarter-point hike. Headline inflation picked up to about 3.9% in early November while core inflation eased. The bank raised its headline inflation forecasts for the coming quarters and still expects to hit its 3% target by the end of 2027. It noted upside risks to prices remain.",
-   "pts": [
-    "4-1 vote; dissenter wanted a hike to 6.50%",
-    "Headline inflation about 3.9%, core about 3.65%",
-    "Q4 2026 inflation forecast raised to 4.0%"
-   ],
-   "why": "Emerging-market rate decisions affect currency and bond returns inside international funds like VXUS."
   },
   {
    "id": "nvda-surges-lutnick-hearing",
@@ -965,47 +1173,6 @@
    "why": "Nvidia is a direct holding and a heavy weight in VTI, so a double-digit move shifts the portfolio noticeably."
   },
   {
-   "id": "senate-chinese-car-ban",
-   "h": "Congress passes ban on Chinese connected cars and sends it to the President",
-   "s": "Saxo",
-   "u": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-18-december-2026-18122026",
-   "ts": "2026-12-17T20:00:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "TSLA",
-    "GM",
-    "F"
-   ],
-   "sum": "Lawmakers gave final approval to the Connected Vehicle Security Act, which bars Chinese-made connected cars from the US market for at least 15 years. The bill now goes to the President for signature. It formalizes restrictions that had been in place through Commerce Department rules. Chinese automakers had been eyeing the US market despite tariffs.",
-   "pts": [
-    "Bill cleared Congress",
-    "Ban lasts at least 15 years",
-    "Awaits presidential signature"
-   ],
-   "why": "Shields US automakers from Chinese competition, a small plus for domestic car stocks."
-  },
-  {
-   "id": "openai-ipo-ir-hire",
-   "h": "OpenAI hires for retail investor relations ahead of an expected 2027 IPO",
-   "s": "Kill The AI",
-   "u": "https://killtheai.com/news/top-10-ai-news-today-december-18-2026/",
-   "ts": "2026-12-17T20:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "MSFT",
-    "NVDA"
-   ],
-   "sum": "OpenAI is recruiting a lead for retail investor relations, another sign it is preparing for a public listing. The company reportedly filed a confidential draft prospectus in June, with an IPO widely expected in 2027. A listing would be one of the largest ever. OpenAI separately says it now has about 1.2 billion weekly users.",
-   "pts": [
-    "Retail IR role posted",
-    "Confidential filing reported in June",
-    "IPO expected in 2027"
-   ],
-   "why": "A mega IPO could pull capital from existing AI leaders like NVDA but also validate AI valuations."
-  },
-  {
    "id": "oil-jumps-iran-blockade-dec16",
    "h": "Oil settles up about 4% as Brent nears $90 on tanker attacks and a US crude draw",
    "s": "BigGo Finance",
@@ -1026,26 +1193,6 @@
     "IEA trims 2027 surplus view to 2.5M bpd"
    ],
    "why": "Higher oil feeds inflation fears and Fed hike bets, a headwind for bond funds like those inside a balanced portfolio."
-  },
-  {
-   "id": "gold-dips-dollar-dec16",
-   "h": "Gold jumps about 2.5% toward $3,730 and silver gains as the dollar eases",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-   "ts": "2026-12-17T19:45:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "GLD",
-    "SLV"
-   ],
-   "sum": "Gold bounced back from a two-week low hit on Wednesday, with futures up about 2.5% to around $3,730 an ounce by Thursday afternoon. Silver, platinum and palladium also rose as the dollar slipped from a 21-month high. The rebound came even as Treasury yields climbed and traders kept pricing a likely January Fed hike.",
-   "pts": [
-    "Gold futures near $3,730, up about 2.5%",
-    "Silver up around 2%",
-    "Dollar backs off a 21-month high"
-   ],
-   "why": "Gold's rebound signals some hedging demand amid geopolitical risk, a useful read on overall market nerves."
   },
   {
    "id": "optimum-debt-restructuring",
@@ -1123,121 +1270,6 @@
     "Expects charges against ex-Megaspeed executive"
    ],
    "why": "Export-control politics directly shapes Nvidia's China sales and sentiment toward AI chip stocks."
-  },
-  {
-   "id": "gdpnow-q4-15",
-   "h": "Atlanta Fed GDPNow cuts its Q4 US growth estimate to 1.5% from 1.7%",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/us-atlanta-fed-gdpnow-q4-15-prev-17",
-   "ts": "2026-12-17T18:00:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "SPY",
-    "VTI"
-   ],
-   "sum": "The Atlanta Fed's real-time model trimmed its estimate of fourth-quarter US growth to an annualized 1.5%. The downgrade followed weak housing and regional factory data this week. Slowing growth alongside sticky inflation complicates the Fed's plans for further hikes.",
-   "pts": [
-    "Q4 GDP tracker 1.5%, down from 1.7%",
-    "Follows weak housing starts and Philly Fed"
-   ],
-   "why": "Slower growth with rising rates is a tougher mix for both stock and bond funds."
-  },
-  {
-   "id": "ramp-78b-valuation",
-   "h": "Fintech Ramp raises $3 billion at a $78 billion valuation",
-   "s": "Kill The AI",
-   "u": "https://killtheai.com/news/top-10-ai-news-today-december-18-2026/",
-   "ts": "2026-12-17T18:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [],
-   "sum": "Corporate card and spending software company Ramp raised $3 billion in a round led by Coatue, valuing it at $78 billion. That is up from $60 billion in October and $44 billion in June. The company expects about $2.5 billion in annualized revenue by year-end. Its rapid markups show private investors still paying up for AI-flavored fintech.",
-   "pts": [
-    "Valuation up from $60B in October",
-    "Led by Coatue",
-    "Targets $2.5B annualized revenue"
-   ],
-   "why": "Strong private valuations hint at a crowded IPO pipeline once public markets settle."
-  },
-  {
-   "id": "anthropic-claude-conjectures",
-   "h": "Anthropic unveils Claude Conjectures, a catalog of AI-proposed biology ideas with $100M in grants",
-   "s": "The Neuron",
-   "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/",
-   "ts": "2026-12-17T18:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "PRHCX"
-   ],
-   "sum": "Anthropic published Claude Conjectures, a public catalog of about 270 candidate biology discoveries generated by thousands of Claude agents combing public DNA and protein data. The ideas are not peer reviewed. The company is offering up to $100 million in grants, with each accepted project receiving cash and Claude credits. It is a push to turn AI into a research tool for life sciences.",
-   "pts": [
-    "About 270 candidate discoveries",
-    "Up to $100M in grants",
-    "Not yet peer reviewed"
-   ],
-   "why": "AI-accelerated drug discovery could reshape health-care research, relevant to holders of health funds like PRHCX."
-  },
-  {
-   "id": "btc-etf-outflows-fifth-day",
-   "h": "Spot bitcoin ETFs log a fifth straight day of outflows, about $825M this week",
-   "s": "CoinMarketCap",
-   "u": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-17-2026",
-   "ts": "2026-12-17T17:52:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "IBIT"
-   ],
-   "sum": "US spot bitcoin ETFs saw about $282 million of withdrawals on Wednesday, extending their losing streak to five sessions. Weekly outflows reached roughly $825 million, according to SoSoValue. The selling came even as bitcoin rebounded on a short squeeze. A sentiment gauge for crypto sits at an extreme-fear reading of 5.",
-   "pts": [
-    "About $282M out on Wednesday",
-    "Roughly $825M out so far this week",
-    "Fear and Greed index at 5"
-   ],
-   "why": "Persistent ETF outflows suggest institutional demand for BTC is still weak."
-  },
-  {
-   "id": "eth-retakes-no2",
-   "h": "Ether jumps 12% and reclaims the No. 2 spot by market value from Tether",
-   "s": "CoinMarketCap",
-   "u": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-17-2026",
-   "ts": "2026-12-17T17:52:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "ETH",
-    "BTC"
-   ],
-   "sum": "Ether rallied about 12% in a day to near $1,470, lifting its market value to about $179 billion. That put it back ahead of the stablecoin USDT, at around $172 billion, for second place. Total crypto market value rose about 6% to $1.69 trillion. The move followed the SEC's new DeFi guidance.",
-   "pts": [
-    "ETH +12% to about $1,470",
-    "Back ahead of USDT by market cap",
-    "Total crypto market about $1.69T"
-   ],
-   "why": "A rebound in ether signals broader risk appetite returning to crypto, which tends to support BTC too."
-  },
-  {
-   "id": "coinbase-ishares-tokens",
-   "h": "Coinbase launches 11 tokens tied to iShares funds on its Base network",
-   "s": "CoinMarketCap",
-   "u": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-17-2026",
-   "ts": "2026-12-17T17:52:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "COIN",
-    "BLK"
-   ],
-   "sum": "Coinbase rolled out 11 blockchain tokens linked to iShares exchange-traded funds on its Base network. The tokens are not actual iShares shares and are not available to US users. The move is part of a broader push to bring traditional assets onto blockchains. It adds to recent tokenization efforts by exchanges and asset managers.",
-   "pts": [
-    "11 iShares-linked tokens on Base",
-    "Not real ETF shares; no US access",
-    "Part of the tokenization trend"
-   ],
-   "why": "Tokenized fund products are an early sign of crypto and traditional markets converging."
   },
   {
    "id": "europe-stocks-close-dec17",
@@ -1362,25 +1394,6 @@
    "why": "Rising metal prices feed input-cost inflation and favor miners within international funds like VXUS."
   },
   {
-   "id": "mistral-5-open-weights",
-   "h": "Mistral releases open-weight Mistral 5 models built with Nvidia and raises $250 million of debt",
-   "s": "Kill The AI",
-   "u": "https://killtheai.com/news/top-10-ai-news-today-december-18-2026/",
-   "ts": "2026-12-17T16:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "NVDA"
-   ],
-   "sum": "French AI firm Mistral released previews of its Mistral 5 Flash and Nano models with open weights, developed together with Nvidia. Flash has about 422 billion parameters but uses only a fraction for each request, keeping running costs down. Mistral also announced about €229 million in debt financing. The launch adds to competition among frontier model makers.",
-   "pts": [
-    "Flash has 422B parameters, 24B active",
-    "Built in partnership with Nvidia",
-    "€229M debt raise"
-   ],
-   "why": "Efficient open models broaden AI adoption, supporting demand for NVDA hardware even as model prices fall."
-  },
-  {
    "id": "us-housing-starts-nov",
    "h": "US housing starts drop 7.1% and permits hit the lowest level since April 2020",
    "s": "StockAnalysis",
@@ -1483,25 +1496,6 @@
     "Mixed data adds to stagflation worries"
    ],
    "why": "Hotter imported inflation supports more Fed hikes, which is negative for bond funds."
-  },
-  {
-   "id": "sap-netweaver-flaw-exploited",
-   "h": "Critical SAP NetWeaver flaw is being exploited; US agencies told to patch by Dec. 19",
-   "s": "Kill The AI",
-   "u": "https://killtheai.com/news/top-10-ai-news-today-december-18-2026/",
-   "ts": "2026-12-17T15:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "SAP"
-   ],
-   "sum": "A maximum-severity authentication bypass in SAP NetWeaver is under active attack, according to security firm Onapsis. US cyber agency CISA added it to its known-exploited list on December 16 and gave federal agencies until December 19 to patch. The flaw affects a widely used enterprise platform. Companies running SAP face urgent remediation work.",
-   "pts": [
-    "CVSS score of 10.0",
-    "Added to CISA exploited list Dec. 16",
-    "Federal patch deadline Dec. 19"
-   ],
-   "why": "Major enterprise security flaws can hit software vendors' reputations and boost cybersecurity spending."
   },
   {
    "id": "schwab-thinkorswim-outage",
