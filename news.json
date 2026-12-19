@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:50:00Z",
+  "updated": "2026-12-19T23:50:00Z",
   "items": [
     {
       "id": "eth-etf-inflows-end-streak",
@@ -475,25 +475,6 @@
       "why": "Rising credit stress could hit bond funds with high-yield exposure and the asset managers and lenders that hold private loans."
     },
     {
-      "id": "sterling-birdsong-405m",
-      "h": "Sterling Infrastructure to buy Birdsong Construction for $405 million",
-      "s": "SEC filing (Sterling)",
-      "u": "https://www.sec.gov/Archives/edgar/data/0000874238/000087423826000128/a20261218ex991pressrelease.htm",
-      "ts": "2026-12-18T21:30:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "STRL"
-      ],
-      "sum": "Sterling Infrastructure signed a deal to acquire Mississippi-based site developer Birdsong Construction. The $405 million price is made up of $325 million in cash and $80 million in Sterling stock, with possible earn-outs tied to profit targets. Birdsong will join Sterling's E-Infrastructure segment, which serves data centers and other large sites. Closing is expected in the first quarter of 2027.",
-      "pts": [
-        "$325M cash plus $80M in stock",
-        "Adds to the data-center site work unit",
-        "Expected to close in Q1 2027"
-      ],
-      "why": "A small deal, but another sign of spending tied to data-center construction that supports the AI build-out."
-    },
-    {
       "id": "nasdaq-exits-correction-week",
       "h": "Nasdaq climbs out of correction as stocks log their best three-day run since April 2025",
       "s": "Oninvest",
@@ -558,26 +539,6 @@
         "VIX fell about 15% to 17.4"
       ],
       "why": "The rally lifts broad funds like VTI into year-end, though high yields remain a headwind."
-    },
-    {
-      "id": "ast-spacemobile-firstnet",
-      "h": "AST SpaceMobile gains 8% after satellite-to-network call handoff milestone with AT&T",
-      "s": "Unusual Whales",
-      "u": "https://unusualwhales.com/news/ast-spacemobile-stock-rises-firstnet-handoff-2026-12-18",
-      "ts": "2026-12-18T21:02:00Z",
-      "imp": "l",
-      "cat": "Tech",
-      "rel": [
-        "ASTS",
-        "T"
-      ],
-      "sum": "AST SpaceMobile shares rose about 8% to roughly $28 on Friday. The company and AT&T showed live calls being handed off between the FirstNet network and its BlueBird satellites on ordinary phones. The stock is still down more than 60% this year.",
-      "pts": [
-        "Closed near $28.13, +8.4%",
-        "Third handoff milestone since November",
-        "Down about 61% year to date"
-      ],
-      "why": "A minor, speculative mover; little impact on broad funds."
     },
     {
       "id": "anthropic-jumps-ndx-entry",
@@ -1628,6 +1589,27 @@
       "why": "A two-day surge of this size lifts VTI and AI-heavy holdings like NVDA sharply, though gains this concentrated can reverse quickly."
     },
     {
+      "id": "gdpnow-q4-147-low",
+      "h": "Atlanta Fed's GDPNow cuts its Q4 growth estimate to 1.47%, a new low for the quarter",
+      "s": "TheStreet Pro",
+      "u": "https://pro.thestreet.com/stock-market-today/atlanta-feds-q4-gdp-tracker-slips-to-a-new-low-of-1-47-on-housing-and-trade",
+      "ts": "2026-12-17T18:15:00Z",
+      "imp": "m",
+      "cat": "Economy",
+      "rel": [
+        "VTI",
+        "SPY",
+        "TLT"
+      ],
+      "sum": "The Atlanta Fed's real-time model now sees fourth-quarter US growth at about a 1.47% annual pace, its weakest reading since it began tracking the quarter. The estimate has fallen from a peak near 3.7% in early November. Drags from trade and housing were the main reasons for the latest cut. That leaves the model well below the roughly 2.3% expected by private forecasters.",
+      "pts": [
+        "Q4 GDP tracker at 1.47%, down from 3.74% peak",
+        "Net exports and housing are the biggest drags",
+        "Consensus forecasts sit near 2.3%"
+      ],
+      "why": "Slowing growth while the Fed is still hiking raises the risk of a policy squeeze on earnings, which matters for broad stock and bond funds."
+    },
+    {
       "id": "ecb-hikes-dec17",
       "h": "ECB raises deposit rate to 2.75% and lifts its inflation forecasts sharply",
       "s": "investingLive",
@@ -1647,6 +1629,27 @@
         "Another hike possible as soon as March"
       ],
       "why": "Tighter euro-area policy affects European stocks and bonds held in VXUS and international bond funds."
+    },
+    {
+      "id": "boe-hold-5-4-dec17",
+      "h": "Bank of England unexpectedly holds at 4% in a 5-4 vote; February hike still possible",
+      "s": "StockAnalysis",
+      "u": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/",
+      "ts": "2026-12-17T12:00:00Z",
+      "imp": "m",
+      "cat": "Economy",
+      "rel": [
+        "GBP",
+        "VXUS",
+        "EWU"
+      ],
+      "sum": "The Bank of England left its policy rate at 4% on Thursday, surprising markets that had largely priced a quarter-point increase. Five policymakers backed holding while four wanted a move to 4.25%. The Bank now expects UK inflation, at 3.6% in November, to peak near 4% by mid-2027, a lower path than it projected a month earlier as energy prices eased. Sterling dipped briefly after the decision, and the next meeting is Feb. 4.",
+      "pts": [
+        "Vote 5-4 to hold; four wanted a hike to 4.25%",
+        "Inflation peak now seen near 4% in mid-2027",
+        "Next decision Feb. 4, 2027"
+      ],
+      "why": "A split, pausing BoE contrasts with the hawkish Fed and ECB, which affects sterling, UK stocks in international funds, and global bond yields."
     }
   ]
 }
