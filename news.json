@@ -1,6 +1,109 @@
 {
-  "updated": "2026-12-19T13:38:59Z",
+  "updated": "2026-12-19T17:38:00Z",
   "items": [
+    {
+      "id": "btc-options-expiry-christmas",
+      "h": "About $9.9 billion in bitcoin options expire on Christmas morning",
+      "s": "CryptoTicker",
+      "u": "https://cryptoticker.io/en/crypto-events-this-week-christmas-bitcoin-options-expiry",
+      "ts": "2026-12-19T17:29:00Z",
+      "imp": "m",
+      "cat": "Crypto",
+      "rel": [
+        "BTC",
+        "ETH",
+        "IBIT"
+      ],
+      "sum": "Deribit's year-end bitcoin options series, with open interest near 210,000 BTC or about $9.9 billion, expires on December 25. Roughly $1.3 billion of ether options expire the same morning. Bitcoin traded near $47,100 on Saturday, up about 6% in 24 hours, while ether was up about 9% near $1,570. CME's December futures stop trading on December 24.",
+      "pts": [
+        "BTC options open interest about $9.9B",
+        "Put-call ratio of 0.73 leans bullish",
+        "BTC near $47,100, up about 6% in a day"
+      ],
+      "why": "Large expiries can drive sharp price swings in thin holiday trading, so BTC holders may see extra volatility next week."
+    },
+    {
+      "id": "btc-dormant-whales-move",
+      "h": "Four bitcoin wallets untouched for over a decade move about $92 million",
+      "s": "Benzinga",
+      "u": "https://benzinga.com/crypto/cryptocurrency/26/12/64325884/dormant-bitcoin-whales-are-on-the-move-is-that-signal-or-noise",
+      "ts": "2026-12-19T15:00:00Z",
+      "imp": "l",
+      "cat": "Crypto",
+      "rel": [
+        "BTC",
+        "IBIT"
+      ],
+      "sum": "Four long-dormant bitcoin addresses shifted about 2,038 BTC, worth roughly $92 million, between Thursday evening and Friday morning. Some of the coins had not moved since 2011 and 2016. All four wallets had been named in a New York lawsuit seeking ownership of allegedly abandoned bitcoin. The move follows a wider exodus of coins from addresses seen as vulnerable to future quantum computers.",
+      "pts": [
+        "About 2,038 BTC moved from decade-old wallets",
+        "Wallets were tied to a New York abandoned-coin lawsuit",
+        "Part of a broader shift out of quantum-exposed addresses"
+      ],
+      "why": "Old coins waking up can signal potential selling supply, a sentiment factor for BTC holders."
+    },
+    {
+      "id": "iran-two-tankers-mines-dec19",
+      "h": "Iran says two more tankers struck mines and caught fire near Hormuz on Saturday",
+      "s": "Middle East Monitor",
+      "u": "https://www.middleeastmonitor.com/20261219-iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz-2/",
+      "ts": "2026-12-19T14:48:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "USO",
+        "XLE",
+        "BZ=F"
+      ],
+      "sum": "Iran's Revolutionary Guards navy said two oil tankers exploded and were burning after hitting naval mines early Saturday, one north of Oman's Umm al-Ghanam island and one in the eastern part of the strait. Tehran said both ships were using routes it had not authorized, and it did not name the vessels, flags or crews. The claim follows a string of similar mine and projectile incidents earlier in the week. Iranian military figures now put the number of tankers hit since early December at roughly 30.",
+      "pts": [
+        "Two tankers reported ablaze off Oman's Musandam Peninsula",
+        "Vessels unnamed; claims not independently verified",
+        "Roughly 30 tankers hit since early December, per Iran"
+      ],
+      "why": "Weekend escalation in the Gulf raises the risk of an oil price jump when markets reopen Monday, which would add to inflation and rate-hike pressure on stock and bond funds."
+    },
+    {
+      "id": "irgc-sts-transfer-crackdown",
+      "h": "Iran widens its campaign to target ship-to-ship oil transfers that kept Gulf exports moving",
+      "s": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+      "ts": "2026-12-19T13:29:00Z",
+      "imp": "m",
+      "cat": "Commodities",
+      "rel": [
+        "USO",
+        "XLE"
+      ],
+      "sum": "Iran's Guards say they will step up monitoring and action against tankers doing ship-to-ship crude transfers, a workaround that had partly restored Gulf exports. Attacks at anchorages off Fujairah, Khor Fakkan and Dibba jumped to about 10 in the past month from one the month before, according to Windward data. Verified Hormuz transits remain around 80% below pre-war levels. Estimates of Gulf of Oman transfer volumes have already fallen from their early-December peak.",
+      "pts": [
+        "Anchorage attacks off the UAE rose to about 10 in a month",
+        "Hormuz transits still about 80% below pre-war",
+        "Transfer workaround volumes already shrinking"
+      ],
+      "why": "If the transfer workaround is choked off, more Gulf oil supply goes offline, supporting higher energy prices and inflation that weigh on bonds and rate-sensitive stocks."
+    },
+    {
+      "id": "mortgage-rates-718-dec19",
+      "h": "Average 30-year mortgage rate climbs to about 7.18% as purchase rates keep rising",
+      "s": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/personal-finance/mortgages/article/mortgage-and-refinance-interest-rates-today-saturday-december-19-2026-purchase-rates-continue-to-rise-110000346.html",
+      "ts": "2026-12-19T11:00:00Z",
+      "imp": "m",
+      "cat": "Economy",
+      "rel": [
+        "ITB",
+        "XHB",
+        "LEN"
+      ],
+      "sum": "Zillow data show the average 30-year fixed purchase rate at about 7.18%, up 14 basis points from a week ago. The 15-year fixed rate rose to roughly 6.58%. Refinance rates were mixed, with the 30-year refi near 7.10%. Industry forecasters expect rates to stay around 7.1% to 7.3% into 2027 as Treasury yields hover near 5%.",
+      "pts": [
+        "30-year purchase rate up 14 bp in a week",
+        "15-year fixed near 6.58%",
+        "Forecasts see rates near 7% through 2027"
+      ],
+      "why": "Mortgage rates above 7% keep pressure on housing and homebuilders and reflect the same high yields that weigh on bond fund prices."
+    },
     {
       "id": "hormuz-200-ships-attacked",
       "h": "At least 200 ships attacked around Hormuz since the war began; oil flow near 58% of normal",
@@ -42,6 +145,130 @@
         "Light volume tempers the bounce"
       ],
       "why": "A thin-volume rebound in BTC can reverse quickly, so position sizing matters more than the headline move."
+    },
+    {
+      "id": "dollar-eighth-weekly-gain",
+      "h": "Dollar heads for an eighth straight weekly gain as the euro marks a ninth weekly drop",
+      "s": "NDFX",
+      "u": "https://www.ndfxbonus.com/pce-gdp-week-ahead-daily-market-update-dec-19-2026/",
+      "ts": "2026-12-19T04:10:00Z",
+      "imp": "m",
+      "cat": "Economy",
+      "rel": [
+        "UUP",
+        "FXE",
+        "VXUS"
+      ],
+      "sum": "The dollar index finished Friday near 106.3, on track for an eighth consecutive weekly advance as traders priced in more Fed hikes for 2027. The euro slipped to around $1.067 and is on its longest run of weekly losses in more than three years. Sterling fell about 1.2% on the week after the Bank of England's surprise hold, and the yen stayed above 161 despite the BoJ's hike. Spot gold slid to roughly $3,650 to $3,660 an ounce for a second weekly loss.",
+      "pts": [
+        "Dollar index about 106.3, near its strongest since March 2025",
+        "Euro around $1.067 after nine straight weekly declines",
+        "Gold posts a second weekly loss"
+      ],
+      "why": "A strong dollar cuts the US-dollar value of overseas returns in VXUS and international funds and tends to weigh on gold and bitcoin."
+    },
+    {
+      "id": "houthis-hit-saudi-jazan",
+      "h": "Houthis say they targeted Saudi energy sites including a Riyadh refinery; Jazan power station hit",
+      "s": "Gulf News",
+      "u": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071",
+      "ts": "2026-12-18T23:27:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "BZ=F",
+        "XLE"
+      ],
+      "sum": "Yemen's Houthis said they aimed strikes at Saudi energy facilities, naming the Riyadh refinery and a Riyadh power station as well as sites in the kingdom's south and east. The Saudi-led coalition confirmed that an attack hit a power distribution station in Al-Madaya in the Jazan region. Saudi civil defense later lifted an emergency alert in Jazan. The strikes widen the Gulf conflict to Saudi energy infrastructure.",
+      "pts": [
+        "Houthis name the Riyadh refinery among targets",
+        "Coalition confirms a hit on a Jazan power station",
+        "Emergency alert in Jazan later lifted"
+      ],
+      "why": "Attacks on Saudi energy assets raise the odds of a sustained oil spike, a risk for both stocks and bonds."
+    },
+    {
+      "id": "jpm-sp500-target-7700",
+      "h": "JPMorgan cuts its 2027 S&P 500 target to 7,700, lowest among major banks",
+      "s": "FinancialMarkets.com",
+      "u": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-f890",
+      "ts": "2026-12-18T22:00:00Z",
+      "imp": "m",
+      "cat": "Markets",
+      "rel": [
+        "SPY",
+        "VTI"
+      ],
+      "sum": "JPMorgan lowered its year-end 2027 target for the S&P 500 to 7,700, now the most cautious forecast among big Wall Street firms. The index closed Friday near 7,301, so the target implies only modest upside. The cut comes as Treasury yields near 5% and expectations of Fed hikes weigh on valuations. Credit markets also flashed caution, with junk bond spreads hitting their widest of the year earlier this month.",
+      "pts": [
+        "New 2027 target 7,700 implies about 5% upside",
+        "Lowest target among major firms",
+        "Junk spreads touched 380 bp on Dec. 11"
+      ],
+      "why": "A more cautious outlook from a major bank tempers return expectations for broad US stock funds next year."
+    },
+    {
+      "id": "private-credit-distress-19pct",
+      "h": "Morningstar DBRS says 19% of private credit borrowers it rates are now distressed",
+      "s": "FinancialMarkets.com",
+      "u": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-f890",
+      "ts": "2026-12-18T22:00:00Z",
+      "imp": "m",
+      "cat": "Business",
+      "rel": [
+        "BX",
+        "APO",
+        "ARES",
+        "HYG"
+      ],
+      "sum": "Morningstar DBRS reported that 19% of the private credit borrowers it rates are in distress, up from 15% a year earlier. The rise comes as higher interest rates squeeze heavily indebted companies. Separately, junk bond spreads widened to around 380 basis points over Treasuries earlier in December. Together the figures point to growing stress in corporate credit.",
+      "pts": [
+        "Distressed share rises to 19% from 15%",
+        "Higher rates squeeze leveraged borrowers",
+        "High-yield spreads at the widest of the year"
+      ],
+      "why": "Rising credit stress could hit bond funds with high-yield exposure and the asset managers and lenders that hold private loans."
+    },
+    {
+      "id": "sterling-birdsong-405m",
+      "h": "Sterling Infrastructure to buy Birdsong Construction for $405 million",
+      "s": "SEC filing (Sterling)",
+      "u": "https://www.sec.gov/Archives/edgar/data/0000874238/000087423826000128/a20261218ex991pressrelease.htm",
+      "ts": "2026-12-18T21:30:00Z",
+      "imp": "l",
+      "cat": "Business",
+      "rel": [
+        "STRL"
+      ],
+      "sum": "Sterling Infrastructure signed a deal to acquire Mississippi-based site developer Birdsong Construction. The $405 million price is made up of $325 million in cash and $80 million in Sterling stock, with possible earn-outs tied to profit targets. Birdsong will join Sterling's E-Infrastructure segment, which serves data centers and other large sites. Closing is expected in the first quarter of 2027.",
+      "pts": [
+        "$325M cash plus $80M in stock",
+        "Adds to the data-center site work unit",
+        "Expected to close in Q1 2027"
+      ],
+      "why": "A small deal, but another sign of spending tied to data-center construction that supports the AI build-out."
+    },
+    {
+      "id": "nasdaq-exits-correction-week",
+      "h": "Nasdaq climbs out of correction as stocks log their best three-day run since April 2025",
+      "s": "Oninvest",
+      "u": "https://en.oninvest.com/article/u-s-stocks-posted-their-best-three-day-gain-since-april-2025",
+      "ts": "2026-12-18T21:16:00Z",
+      "imp": "m",
+      "cat": "Markets",
+      "rel": [
+        "QQQ",
+        "SPY",
+        "VTI",
+        "NVDA"
+      ],
+      "sum": "After two losing sessions to start the week, US stocks rallied for three straight days, their strongest three-day stretch since April 2025. The Nasdaq Composite exited correction territory, and both the S&P 500 and the Dow ended a week higher for the first time in three weeks. Chipmakers led, with the Philadelphia semiconductor index up about 15% across Wednesday and Thursday. Some strategists said they would use the bounce to trim positions.",
+      "pts": [
+        "Nasdaq back out of correction",
+        "S&P 500 and Dow snap a two-week losing streak",
+        "Chip index up about 15% in two days"
+      ],
+      "why": "The rebound repaired much of the early-December damage to US stock funds like VTI, though skeptics still call it a counter-trend rally."
     },
     {
       "id": "quad-witching-record-76t",
@@ -354,24 +581,44 @@
       "why": "Oil back near $90 keeps inflation and rate-hike risk alive, a headwind for bond funds and rate-sensitive stocks."
     },
     {
-      "id": "houthis-hit-saudi-jazan",
-      "h": "Houthis claim strikes on Saudi energy sites; power station in Jazan hit",
-      "s": "Gulf News",
-      "u": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071",
-      "ts": "2026-12-18T19:27:00Z",
+      "id": "commerce-blacklists-47-firms",
+      "h": "Commerce adds 47 firms to its export blacklist over AI chip diversion concerns",
+      "s": "Quartz",
+      "u": "https://qz.com/commerce-adds-47-companies-entity-list-megaspeed-indonesia-121826",
+      "ts": "2026-12-18T18:22:00Z",
       "imp": "m",
-      "cat": "World",
+      "cat": "Tech",
       "rel": [
-        "BZ=F",
-        "XLE"
+        "NVDA",
+        "AMD",
+        "SMH"
       ],
-      "sum": "Yemen's Houthis said they targeted Saudi energy facilities including sites in Riyadh, and the Saudi-led coalition said an attack struck a power station in Jazan late Thursday. Iran's Revolutionary Guard separately said more tankers were damaged by mines near Hormuz. The attacks widen the conflict's threat to Gulf energy infrastructure beyond shipping lanes.",
+      "sum": "The US Commerce Department placed 47 companies on its restricted-entity list, citing national security risks tied to advanced chips. The additions include the Indonesian unit of Singapore-based Megaspeed. The move came a day after Commerce Secretary Howard Lutnick testified to the Senate about Nvidia chips being diverted to China. Other reports said the list spans about a dozen countries, including firms in Taiwan.",
       "pts": [
-        "Houthis claim Riyadh refinery and power targets",
-        "Coalition confirms Jazan power station hit",
-        "IRGC reports more mine strikes on tankers"
+        "47 entities added to the Entity List",
+        "Includes Megaspeed's Indonesian arm",
+        "Follows Lutnick's Senate testimony on chip diversion"
       ],
-      "why": "Attacks on Saudi energy assets raise the odds of a sustained oil spike, a risk for both stocks and bonds."
+      "why": "Tighter enforcement on chip resellers could trim some Nvidia sales channels, a risk for NVDA holders even after this week's rally."
+    },
+    {
+      "id": "nvidia-board-letter-congress",
+      "h": "Nvidia board tells Senate it had no good alternative to reinstating Jensen Huang",
+      "s": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/technology/articles/nvidia-board-tells-congress-had-181913882.html",
+      "ts": "2026-12-18T18:19:00Z",
+      "imp": "m",
+      "cat": "Tech",
+      "rel": [
+        "NVDA"
+      ],
+      "sum": "In a letter to Senator Cory Booker, Nvidia's board said it reinstated Huang as CEO in November because it could not find a satisfactory replacement. The letter lays out talks with senior administration officials, including the intelligence director and the Treasury secretary, in the days after Huang resigned. A national security aide to the vice president reportedly told the board the move posed no security risk. Booker said the response left his questions only partly answered.",
+      "pts": [
+        "Board details talks with officials before Huang's return",
+        "Booker says answers are incomplete",
+        "Governance scrutiny continues alongside a New York AG probe"
+      ],
+      "why": "Ongoing governance and political scrutiny is a headline risk for NVDA, one of the largest weights in VTI and growth funds."
     },
     {
       "id": "hammack-inflationary-mindset",
@@ -414,25 +661,6 @@
         "US 10-year near 4.98%"
       ],
       "why": "Japan is a large slice of VXUS, so a weaker yen trims dollar returns on international funds even when Japanese stocks rise."
-    },
-    {
-      "id": "google-helium-gemini",
-      "h": "Alphabet launches 'Helium' Gemini model, says it cuts coding costs 20% to 30%",
-      "s": "Vista Partners",
-      "u": "https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p/",
-      "ts": "2026-12-18T18:00:00Z",
-      "imp": "l",
-      "cat": "Tech",
-      "rel": [
-        "GOOGL"
-      ],
-      "sum": "Alphabet introduced a new Gemini model called Helium aimed at software development. Google says it reduces the cost of coding tasks by roughly a fifth to nearly a third. The launch adds to an intense year-end race among AI labs for developer customers.",
-      "pts": [
-        "Targets coding workloads",
-        "Claimed 20-30% cost reduction",
-        "Alphabet shares edged up about 1%"
-      ],
-      "why": "Falling AI costs can widen adoption, supporting cloud spending that benefits AMZN and NVDA."
     },
     {
       "id": "nike-hiring-freeze-4b",
@@ -512,43 +740,6 @@
       "why": "Europe is a large part of international funds like VXUS, and a second weekly loss shows the ECB's hikes are weighing on regional stocks."
     },
     {
-      "id": "blackberry-qnx-record",
-      "h": "BlackBerry soars about 14% on record QNX automotive software sales",
-      "s": "Motley Fool",
-      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14/",
-      "ts": "2026-12-18T16:30:00Z",
-      "imp": "l",
-      "cat": "Tech",
-      "rel": [
-        "BB"
-      ],
-      "sum": "BlackBerry shares jumped around 14% on Friday after the company reported record revenue from QNX, its software used in cars and industrial systems. The results reinforced its turnaround from phones toward embedded software. It was among the biggest gainers on the day.",
-      "pts": [
-        "Shares up about 14%",
-        "Record QNX revenue",
-        "Embedded software drives the turnaround"
-      ],
-      "why": "A small-cap move with little direct effect on broad funds."
-    },
-    {
-      "id": "gm-china-suppliers-slow",
-      "h": "GM eases its push for suppliers to move production out of China",
-      "s": "PiQ",
-      "u": "https://piqmarkets.com/story/gm-slows-push-to-move-suppliers-out-of-china-sources-say",
-      "ts": "2026-12-18T16:19:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "GM"
-      ],
-      "sum": "General Motors has softened its effort to get suppliers to shift production away from China, according to three sources. It reportedly dropped a request that suppliers stockpile China-made parts. New Chinese rules give Beijing wide power to retaliate against companies that relocate supply chains.",
-      "pts": [
-        "Stockpiling request withdrawn",
-        "China rules threaten retaliation"
-      ],
-      "why": "Shows how hard US-China supply-chain decoupling is for automakers."
-    },
-    {
       "id": "treasury-10y-488-dec16",
       "h": "10-year Treasury yield climbs to about 4.98% as the dollar nears its highest since early 2025",
       "s": "Yahoo Finance",
@@ -589,45 +780,6 @@
       "why": "Firmer consumer mood supports spending but can reinforce the Fed's case for higher rates, which weighs on bond funds."
     },
     {
-      "id": "carmax-earnings-beat",
-      "h": "CarMax surges about 14% after quarterly profit nearly doubles estimates",
-      "s": "Nasdaq (Zacks)",
-      "u": "https://www.nasdaq.com/articles/company-news-dec-18-2026",
-      "ts": "2026-12-18T14:14:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "KMX",
-        "GIS",
-        "CTAS"
-      ],
-      "sum": "CarMax shares rose about 13.9% after quarterly earnings of 76 cents a share far exceeded the roughly 40 cents analysts expected. Cintas also gained about 3.6% on a profit beat, and General Mills rose about 1.7% after topping estimates. FuelCell Energy fell about 6.6% on a wider-than-expected loss.",
-      "pts": [
-        "CarMax EPS $0.76 vs $0.40 expected",
-        "Cintas and General Mills also beat",
-        "FuelCell slides on a wider loss"
-      ],
-      "why": "Better-than-feared consumer earnings ease worries about a spending slowdown."
-    },
-    {
-      "id": "beyond-meat-ceo-exit",
-      "h": "Beyond Meat founder Ethan Brown steps down as chief executive",
-      "s": "PiQ",
-      "u": "https://piqmarkets.com/story/beyond-meat-founder-ethan-brown-steps-down-as-ceo",
-      "ts": "2026-12-18T14:12:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "BYND"
-      ],
-      "sum": "Beyond Meat said founder Ethan Brown has left the CEO role. Chief operating officer Brijesh Krishnaswamy will serve as interim president and CEO. The company gave no reason and did not name a permanent successor.",
-      "pts": [
-        "COO named interim CEO",
-        "No permanent successor yet"
-      ],
-      "why": "A small-cap story with little impact on diversified portfolios."
-    },
-    {
       "id": "williams-ai-inflation-rates",
       "h": "NY Fed's Williams says AI-fueled demand will likely require higher interest rates",
       "s": "U.S. News (CNBC)",
@@ -647,162 +799,6 @@
         "Adds weight to January hike odds"
       ],
       "why": "A more hawkish Fed core means higher bond yields and pressure on richly valued tech stocks such as NVDA and AMZN."
-    },
-    {
-      "id": "progressive-fetch-pet",
-      "h": "Progressive agrees to buy Fetch Pet Insurance; Tilray to buy Carlsberg's Canadian arm",
-      "s": "StockTitan",
-      "u": "https://www.stocktitan.net/news/2026-12-18/",
-      "ts": "2026-12-18T14:00:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "PGR",
-        "TLRY"
-      ],
-      "sum": "Insurer Progressive announced a deal to acquire Fetch Pet Insurance, expanding into the fast-growing pet coverage market. Separately, Tilray Brands agreed to buy Carlsberg's Canadian business, creating what it says would be Canada's fourth-largest brewer with over $500 million in annual revenue. Terms for the Progressive deal were not highlighted.",
-      "pts": [
-        "Progressive enters pet insurance via Fetch",
-        "Tilray adds a major Canadian beer business"
-      ],
-      "why": "Steady mid-size deal activity signals healthy corporate confidence heading into 2027."
-    },
-    {
-      "id": "rtx-gm-tomahawk",
-      "h": "RTX taps GM's defense unit to build Tomahawk missile parts",
-      "s": "PiQ",
-      "u": "https://piqmarkets.com/story/rtx-awards-gm-defense-unit-subcontract-for-tomahawk-missile-components",
-      "ts": "2026-12-18T13:51:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "RTX",
-        "GM"
-      ],
-      "sum": "RTX said it awarded General Motors' defense business a subcontract to make Tomahawk missile components. The work supports a seven-year, $22.9 billion Pentagon contract Raytheon won in August. The value of the subcontract was not disclosed.",
-      "pts": [
-        "Supports $22.9B Raytheon contract",
-        "Value not disclosed"
-      ],
-      "why": "Wartime munitions demand is drawing in non-traditional suppliers, a modest tailwind for industrials."
-    },
-    {
-      "id": "bill-tpg-buyout-proxy",
-      "h": "BILL Holdings files proxy for its $6 billion all-cash sale to TPG and Corpay",
-      "s": "Unusual Whales",
-      "u": "https://unusualwhales.com/news/bill-holdings-prem14a-merger-proxy-tpg-corpay-2026-12-18",
-      "ts": "2026-12-18T13:46:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "BILL",
-        "CPAY"
-      ],
-      "sum": "Payments software firm BILL filed its preliminary merger proxy for a $63.25-per-share cash takeover led by TPG, with Corpay taking a minority stake. The deal values the equity at about $6 billion, a 31% premium to the pre-announcement average price. Activist Starboard, the largest holder, and the CEO have agreed to back it. Closing is expected in the first half of 2027.",
-      "pts": [
-        "$63.25 per share in cash",
-        "About $6B equity value",
-        "Expected to close in 1H 2027"
-      ],
-      "why": "Private equity is still paying premiums for software firms, a supportive sign for mid-cap tech valuations."
-    },
-    {
-      "id": "ice-marketaxess-close",
-      "h": "Intercontinental Exchange completes its acquisition of MarketAxess",
-      "s": "StockTitan",
-      "u": "https://www.stocktitan.net/news/2026-12-18/",
-      "ts": "2026-12-18T13:45:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "ICE",
-        "MKTX"
-      ],
-      "sum": "Intercontinental Exchange said it has closed its purchase of bond-trading platform MarketAxess. The deal deepens ICE's push into electronic fixed-income trading and data. MarketAxess shares will stop trading separately.",
-      "pts": [
-        "Deal now closed",
-        "Expands ICE in electronic bond trading"
-      ],
-      "why": "Consolidation in bond-market plumbing could affect trading costs for bond funds over time."
-    },
-    {
-      "id": "iran-compensation-arab-states",
-      "h": "Iran demands war compensation from five Arab states and warns blockade participants",
-      "s": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
-      "ts": "2026-12-18T13:38:00Z",
-      "imp": "l",
-      "cat": "World",
-      "rel": [
-        "BZ=F"
-      ],
-      "sum": "Iran's foreign ministry demanded compensation from five Arab countries it accuses of aiding the war and threatened action against any state joining the US naval blockade. The countries previously named include Saudi Arabia, the UAE, Qatar, Bahrain and Jordan. Qatar's state revenue has reportedly dropped sharply since the war began, with part of its LNG export capacity destroyed.",
-      "pts": [
-        "Five Arab states targeted by the demand",
-        "Threat aimed at blockade participants",
-        "Qatar LNG capacity partly knocked out"
-      ],
-      "why": "Escalating rhetoric toward Gulf producers keeps energy supply risk elevated."
-    },
-    {
-      "id": "nanobiotix-progress-premarket",
-      "h": "Progress Software and Nanobiotix lead premarket decliners",
-      "s": "Benzinga",
-      "u": "https://www.benzinga.com/trading-ideas/movers/26/12/64286630/micron-blackberry-progress-software-and-other-big-stocks-moving-lower-in-fridays-pre-market-session",
-      "ts": "2026-12-18T13:18:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "PRGS",
-        "NBTX",
-        "MSTR",
-        "BB"
-      ],
-      "sum": "Progress Software extended its slide, down around 16% premarket after warning of weaker fourth-quarter revenue. Nanobiotix fell about 21% following an update on a program partnered with Johnson & Johnson. Bitcoin-linked Strategy and BlackBerry also traded lower.",
-      "pts": [
-        "PRGS -15.6%, NBTX -21.4%",
-        "MSTR -5.6% as bitcoin softens"
-      ],
-      "why": "Mostly stock-specific moves, but bitcoin proxies falling reflects softer crypto sentiment."
-    },
-    {
-      "id": "stellantis-jpm-downgrade",
-      "h": "Stellantis drops about 5% as JPMorgan cuts it to underweight and slashes its target",
-      "s": "Investing.com via Yahoo Finance",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/stellantis-falls-5-jpmorgan-slashes-130951858.html",
-      "ts": "2026-12-18T13:09:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "STLA"
-      ],
-      "sum": "JPMorgan downgraded Stellantis to underweight and cut its price target sharply, from 6 euros to 2 euros. The bank lowered its earnings estimates for the next two years by about 18% on average and expects North American output to fall in 2027. Reports say the automaker plans to idle nine North American plants for up to eight weeks early next year.",
-      "pts": [
-        "Price target cut to EUR 2 from EUR 6",
-        "EPS estimates cut ~18%",
-        "Nine North American plants may idle"
-      ],
-      "why": "Stellantis' troubles signal stress among global automakers, a sector held in international and value funds."
-    },
-    {
-      "id": "darden-q2-beat-uber",
-      "h": "Darden jumps about 7% after sales growth, a higher outlook and an Uber delivery deal",
-      "s": "Unusual Whales",
-      "u": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18",
-      "ts": "2026-12-18T12:49:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "DRI",
-        "UBER"
-      ],
-      "sum": "Olive Garden owner Darden reported quarterly sales up about 6% to $3.29 billion and earnings of $2.21 a share from continuing operations. It set full-year EPS guidance of $11.20 to $11.35 and kept its $1.62 quarterly dividend. Separately, Uber will become the exclusive delivery partner for Olive Garden starting in early 2027. Shares rose as much as 8% before the open.",
-      "pts": [
-        "Sales up 6% to $3.29B",
-        "FY EPS outlook $11.20-$11.35",
-        "Exclusive Uber delivery deal from 2027"
-      ],
-      "why": "Solid restaurant demand is a sign consumer spending is holding up despite higher rates."
     },
     {
       "id": "iran-fm-dignified-end",
@@ -1587,6 +1583,26 @@
         "Next decision Feb. 4, 2027"
       ],
       "why": "A split, cautious BoE stands apart from hiking peers like the Fed and ECB, which affects the pound and UK stocks inside international funds like VXUS."
+    },
+    {
+      "id": "eu-22nd-russia-sanctions",
+      "h": "EU adopts 22nd Russia sanctions package and extends measures through 2029",
+      "s": "Council of the EU",
+      "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+      "ts": "2026-12-17T10:20:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "VXUS",
+        "VGK"
+      ],
+      "sum": "The European Union approved a new round of Russia sanctions and extended its economic measures by three years, to the end of 2029. The package adds 163 listings, freezes assets of six more Russian banks and bans dealings with 64 more financial institutions, including some in third countries. It adds 74 vessels to the shadow-fleet list, bringing the total to 735. For the first time the bloc also used its crypto anti-circumvention tool, aimed at Kyrgyzstan.",
+      "pts": [
+        "Sanctions extended to end-2029",
+        "74 more shadow-fleet tankers listed",
+        "First use of the crypto anti-circumvention tool"
+      ],
+      "why": "Tighter limits on Russian oil shipping add to supply strains already caused by the Gulf war, supporting energy prices."
     },
     {
       "id": "lennar-q4-miss-orders",
