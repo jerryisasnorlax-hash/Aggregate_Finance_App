@@ -1106,7 +1106,7 @@ function postSched(s,date){const a=S.accounts.find(x=>x.id===s.acct);if(!a)retur
 function fixFutureTx(){const t=todayY();let n=0;for(const x of [...S.tx]){if(!(x&&x.d>t)||String(x.id).includes('@'))continue;const a=S.accounts.find(z=>z.id===x.acct),o=S.accounts.find(z=>z.id===x.link);
  if(a)applyFlow(a,-x.flow);if(o)applyFlow(o,x.flow);S.tx=S.tx.filter(z=>z!==x);if(!S.sched.some(z=>z.id==='s'+String(x.id).slice(1)))S.sched.push({id:'s'+String(x.id).slice(1),acct:x.acct,to:x.link,flow:x.flow,cat:x.cat,note:x.note||'',rec:null,ess:NEC.has(x.cat),date:x.d});n++}
  if(n){save();notify(`${n} future payment${n>1?'s were':' was'} moved back to scheduled`,'Balances were restored; the money will come out on the payment date instead.');renderHome()}}
-function runSched(){try{fixFutureTx()}catch(e){}const t=todayY();let n=0;for(const s of [...S.sched]){let g=0;while(s.date<=t&&g++<120){if(!S.tx.some(x=>x.id===s.id+'@'+s.date)&&postSched(s,s.date))n++;if(s.rec)s.date=nextDate(s.date,s.rec);else{S.sched=S.sched.filter(x=>x!==s);break}}}
+function runSched(){try{fixFutureTx()}catch(e){}{const done=new Set(S.tx.map(t=>String(t.id).split('@')[0]).filter((_,i)=>String(S.tx[i].id).includes('@')));const n0=S.sched.length;S.sched=S.sched.filter(s=>s.rec||!done.has(s.id));if(S.sched.length!==n0)setTimeout(()=>{try{save();renderHome()}catch(e){}},0)}const t=todayY();let n=0;for(const s of [...S.sched]){let g=0;while(s.date<=t&&g++<120){if(!S.tx.some(x=>x.id===s.id+'@'+s.date)&&postSched(s,s.date))n++;if(s.rec)s.date=nextDate(s.date,s.rec);else{S.sched=S.sched.filter(x=>x!==s);break}}}
  if(n){save();notify(`${n} scheduled payment${n>1?'s':''} posted`,'The money has left the account and now shows under Spent.');renderHome()}}
 function availCash(days){const T=totals(),until=ymd(new Date(Date.now()+days*864e5));let out=0,inn=0;for(const s of S.sched){const d=cashDelta(s);if(!d)continue;const n=occurrences(s,until).length;if(d<0)out+=-d*n;else inn+=d*n}return{cash:T.g.cash,out,inn,avail:T.g.cash-out}}
 function necMonthly(){const M={};const covered=new Set();for(const s of S.sched){if(!s.rec||!s.ess)continue;const v=perMonth(outAmt(s),s.rec);if(!v)continue;const a=S.accounts.find(x=>x.id===s.acct);const key=kindOf(a||{})==='asset'?s.cat:(a?a.name:s.cat);M[key]=(M[key]||0)+v;if(a&&AT[a.type].liab)covered.add(a.id)}
@@ -1224,13 +1224,21 @@ async function pushNow(){if(!SY.doc||!SY.ready||SY.applying)return;if(SY.busy){S
 function queuePush(){if(!SY.doc||!SY.ready||SY.applying)return;clearTimeout(SY.timer);syncUI('Syncing…');SY.timer=setTimeout(pushNow,1200)}
 function parseP(p){try{const R=JSON.parse(p);return R&&Array.isArray(R.assets)&&Array.isArray(R.accounts)?R:null}catch(e){return null}}
 function unionById(a,b){const m=new Map();for(const x of a||[])if(x&&x.id!=null)m.set(x.id,x);for(const x of b||[])if(x&&x.id!=null)m.set(x.id,x);return[...m.values()]}
-function mergeP(R,L,remoteWins){const W=remoteWins?R:L,O=remoteWins?L:R;const tx=unionById(O.tx,W.tx).sort((a,b)=>(b.d+b.id).localeCompare(a.d+a.id));
+function mergeP(R,L,remoteWins,B){const W=remoteWins?R:L,O=remoteWins?L:R;
+ // three-way merge: an item that was in the last synced copy (B) but is now missing on either side was deleted there, so it stays deleted
+ const ids=A=>new Set((A||[]).filter(Boolean).map(x=>x.id)),gone=k=>{if(!B)return new Set();const b=ids(B[k]),r=ids(R[k]),l=ids(L[k]),g=new Set();for(const id of b)if(!r.has(id)||!l.has(id))g.add(id);return g};
+ const U=k=>{const g=gone(k);return unionById(O[k],W[k]).filter(x=>!g.has(x.id))};
+ const tx=U('tx').sort((a,b)=>(b.d+b.id).localeCompare(a.d+a.id));
  const cats={};for(const src of [O.cats||{},W.cats||{}])for(const k in src)if(Array.isArray(src[k]))cats[k]=[...new Set([...(cats[k]||[]),...src[k]])];
- // balances only change through transactions here, so a transaction the winning copy never saw must still move its balance
- const accounts=unionById(O.accounts,W.accounts).map(a=>({...a})),am=new Map(accounts.map(a=>[a.id,a])),wTx=new Set((W.tx||[]).map(t=>t&&t.id)),wAcc=new Set((W.accounts||[]).map(a=>a&&a.id));
+ // balances only change through transactions here, so a new transaction the winning copy never saw must still move its balance
+ const accounts=U('accounts').map(a=>({...a})),am=new Map(accounts.map(a=>[a.id,a])),wTx=ids(W.tx),bTx=B?ids(B.tx):new Set(),wAcc=ids(W.accounts),keep=new Set(tx.map(t=>t.id));
  const fix=(id,f)=>{const a=am.get(id);if(!a||!wAcc.has(id)||!AT[a.type]||isHold(a)||!isFinite(+f))return;const liab=!!AT[a.type].liab;a.bal=Math.round(((+a.bal||0)+(liab?-f:+f))*100)/100;if(liab&&a.bal<0)a.bal=0};
- for(const t of O.tx||[])if(t&&t.id!=null&&!wTx.has(t.id)){fix(t.acct,t.flow);if(t.link)fix(t.link,-t.flow)}
- return{assets:unionById(O.assets,W.assets),accounts,tx,cats,sched:unionById(O.sched,W.sched),seed:Math.max(+R.seed||0,+L.seed||0),trades:unionById(O.trades,W.trades).sort((a,b)=>(b.d+b.id).localeCompare(a.d+a.id)),taxc:W.taxc||O.taxc||null}}
+ for(const t of O.tx||[])if(t&&t.id!=null&&!wTx.has(t.id)&&!bTx.has(t.id)&&keep.has(t.id)){fix(t.acct,t.flow);if(t.link)fix(t.link,-t.flow)}
+ const oTx=ids(O.tx);if(B)for(const t of W.tx||[])if(t&&bTx.has(t.id)&&!oTx.has(t.id)){fix(t.acct,-t.flow);if(t.link)fix(t.link,t.flow)} // removed on the other side: undo its effect
+ // scheduled payments: a one-time payment that has been posted is done; a repeating one keeps whichever copy has moved further ahead
+ const oS=new Map((O.sched||[]).filter(Boolean).map(x=>[x.id,x])),txIds=[...keep].map(String);
+ const sched=U('sched').map(x=>{const o=oS.get(x.id);return o&&x.rec&&o.date&&x.date&&o.date>x.date?{...x,date:o.date}:x}).filter(x=>x.rec||!txIds.some(id=>id.startsWith(x.id+'@')));
+ return{assets:U('assets'),accounts,tx,cats,sched,seed:Math.max(+R.seed||0,+L.seed||0),trades:U('trades').sort((a,b)=>(b.d+b.id).localeCompare(a.d+a.id)),taxc:W.taxc||O.taxc||null}}
 function applyObj(R){SY.applying=true;try{
  const OLD=new Map((S.assets||[]).map(x=>[x.id,x]));
  S.assets=R.assets.filter(x=>x&&typeof x.sym==='string'&&x.id!=null);S.assets.forEach(a=>{if(!(a.price>0))a.price=a.cost||1;const L=OLD.get(a.id);
@@ -1248,9 +1256,9 @@ function onRemote(snap){if(snap.metadata&&snap.metadata.fromCache&&!SY.ready)ret
   if(SY.last===null){applyObj(mergeP(R,L,true));setLast(null);pushNow();return}          // first sync on this device: keep both
   if(lp===SY.last){applyObj(R);setLast(rp);syncUI('Synced','ok');return}                 // no local edits: take the account copy
   if(rp===SY.last){pushNow();return}                                                     // only this device changed
-  applyObj(mergeP(R,L,(+d.updated||0)>SY.lu));pushNow();return}                          // both changed: merge, newest wins
+  applyObj(mergeP(R,L,(+d.updated||0)>SY.lu,SY.last?parseP(SY.last):null));pushNow();return}                          // both changed: merge, newest wins
  if(!R||d.dev===SY.dev||rp===SY.last||rp===lp)return;
- if(lp!==SY.last){applyObj(mergeP(R,L,(+d.updated||0)>SY.lu));pushNow()}else{applyObj(R);setLast(rp);syncUI('Synced','ok')}}
+ if(lp!==SY.last){applyObj(mergeP(R,L,(+d.updated||0)>SY.lu,SY.last?parseP(SY.last):null));pushNow()}else{applyObj(R);setLast(rp);syncUI('Synced','ok')}}
 const SBCFG={url:'https://kqfdnfjicocdvfeatrhx.supabase.co',key:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtxZmRuZmppY29jZHZmZWF0cmh4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY0MzU5NzEsImV4cCI6MjExMjAxMTk3MX0.eL22_IVkYxbidwYlS7j1XzX76HYlrUwbZc5zy71Cjrg'};
 function sbDoc(cl,uid){let last=null;const mk=r=>{let d=null;try{d=r&&r.payload?JSON.parse(r.payload):null}catch(e){}return{exists:!!d,data:()=>d,metadata:{fromCache:false,hasPendingWrites:false}}};
  const pull=async()=>{const {data,error}=await cl.from('market_desk').select('payload').eq('user_id',uid).maybeSingle();if(error)throw error;return data};
