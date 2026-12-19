@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:38:43Z",
+  "updated": "2026-12-19T13:38:59Z",
   "items": [
     {
       "id": "hormuz-200-ships-attacked",
@@ -846,44 +846,6 @@
       "why": "Whether a year-end rally holds will shape the final 2026 returns of broad funds like VTI."
     },
     {
-      "id": "oracle-openai-pipeline-ferc",
-      "h": "Regulators approve gas pipeline to power Oracle's huge OpenAI data center in New Mexico",
-      "s": "The Next Web",
-      "u": "https://thenextweb.com/news/ferc-approves-green-chile-pipeline-oracle-openai-project-jupiter",
-      "ts": "2026-12-18T12:00:00Z",
-      "imp": "l",
-      "cat": "Tech",
-      "rel": [
-        "ORCL"
-      ],
-      "sum": "Federal energy regulators unanimously approved the Green Chile natural gas pipeline meant to supply Oracle's Project Jupiter data center for OpenAI. The campus has been valued at up to $165 billion. A separate air permit for on-site fuel cells is still pending.",
-      "pts": [
-        "Unanimous FERC approval",
-        "Project valued at up to $165 billion",
-        "Fuel-cell permit still outstanding"
-      ],
-      "why": "Energy access is a key bottleneck for AI buildouts, and approvals keep data-center capex on track."
-    },
-    {
-      "id": "sprott-yellowcake-talks",
-      "h": "Sprott Physical Uranium Trust and Yellow Cake confirm advanced merger talks",
-      "s": "StockTitan",
-      "u": "https://www.stocktitan.net/news/2026-12-18/",
-      "ts": "2026-12-18T12:00:00Z",
-      "imp": "l",
-      "cat": "Commodities",
-      "rel": [
-        "SRUUF",
-        "CCJ"
-      ],
-      "sum": "The two largest physical uranium holding vehicles said they are in advanced discussions about a possible combination. A merger would create a dominant listed pool of physical uranium. No final terms have been agreed.",
-      "pts": [
-        "Talks are advanced but not final",
-        "Would combine two big uranium holders"
-      ],
-      "why": "Uranium is a key input for nuclear power serving AI data centers, a theme within energy and utility holdings."
-    },
-    {
       "id": "burry-nvidia-calls",
       "h": "Michael Burry drops his bearish Nvidia bets and buys long-dated calls",
       "s": "PiQ",
@@ -1465,26 +1427,6 @@
       "why": "Nvidia is a direct holding and a heavy weight in VTI, so a double-digit move shifts the portfolio noticeably."
     },
     {
-      "id": "amzn-msft-ai-pact",
-      "h": "Amazon and Microsoft join the White House's voluntary AI safety pact",
-      "s": "CNBC",
-      "u": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-      "ts": "2026-12-17T20:00:00Z",
-      "imp": "l",
-      "cat": "Tech",
-      "rel": [
-        "AMZN",
-        "MSFT"
-      ],
-      "sum": "Amazon and Microsoft signed on to a voluntary AI safety agreement backed by the White House. Google, OpenAI and Anthropic were among the original signers in September. The commitments are non-binding but signal closer coordination with Washington on AI policy.",
-      "pts": [
-        "Two more big tech signers",
-        "Original pact signed in late September",
-        "Commitments are voluntary"
-      ],
-      "why": "Lower regulatory friction is mildly positive for AMZN's AI and cloud ambitions."
-    },
-    {
       "id": "oil-jumps-iran-blockade-dec16",
       "h": "Oil settles up about 4% as Brent nears $90 on tanker attacks and a US crude draw",
       "s": "BigGo Finance",
@@ -1545,42 +1487,65 @@
       "why": "Shows fintech and crypto platforms pushing deeper into regulated banking, relevant for crypto-adjacent sentiment."
     },
     {
-      "id": "openai-ipo-ir-hire",
-      "h": "OpenAI posts a retail investor relations role ahead of an expected 2027 IPO",
-      "s": "CNBC",
-      "u": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-      "ts": "2026-12-17T19:00:00Z",
-      "imp": "l",
-      "cat": "Business",
+      "id": "gdpnow-q4-low-147",
+      "h": "Atlanta Fed's GDPNow cuts Q4 growth estimate to a new low of 1.47%",
+      "s": "TheStreet",
+      "u": "https://pro.thestreet.com/stock-market-today/atlanta-feds-q4-gdp-tracker-slips-to-a-new-low-of-1-47-on-housing-and-trade",
+      "ts": "2026-12-17T18:15:00Z",
+      "imp": "m",
+      "cat": "Economy",
       "rel": [
-        "MSFT"
+        "VTI",
+        "SPY"
       ],
-      "sum": "OpenAI listed a job for a retail investor relations lead, a sign it is preparing for a public offering. A listing is widely expected sometime in 2027. Microsoft is one of its largest backers.",
+      "sum": "The Atlanta Fed's real-time GDP tracker lowered its fourth-quarter growth estimate to 1.47% annualized, its weakest reading of the quarter, after weak housing and trade data. Net exports are now subtracting more than two percentage points from growth and residential investment is also a drag. The tracker began the quarter above 3%. Private forecasters still expect growth near 2.3%.",
       "pts": [
-        "Hiring for retail investor outreach",
-        "IPO expected in 2027"
+        "Down from 1.66% a day earlier",
+        "Net exports the biggest drag",
+        "Consensus near 2.3%"
       ],
-      "why": "A mega-IPO would reshape index weights and AI valuations, relevant to VTI and tech-heavy funds."
+      "why": "Slowing growth while the Fed is still raising rates raises the risk of a downturn that would hit stock earnings."
     },
     {
-      "id": "tiktok-eu-fine-dsa",
-      "h": "EU fines TikTok about $2 billion over addictive app design",
-      "s": "CNBC",
-      "u": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
-      "ts": "2026-12-17T14:00:00Z",
-      "imp": "l",
-      "cat": "Business",
+      "id": "us-housing-starts-nov-low",
+      "h": "US housing starts drop 7.1% and permits sink to the lowest pace since April 2020",
+      "s": "StockAnalysis",
+      "u": "https://stockanalysis.com/news/us-housing-starts-november-2026/",
+      "ts": "2026-12-17T13:30:00Z",
+      "imp": "m",
+      "cat": "Economy",
       "rel": [
-        "META",
-        "GOOGL"
+        "ITB",
+        "XHB",
+        "LEN"
       ],
-      "sum": "The European Commission fined TikTok roughly 1.9 billion euros under the Digital Services Act, citing features designed to keep users hooked. TikTok says it will appeal. The penalty is one of the largest yet under the EU's online-platform rules.",
+      "sum": "Housing starts fell 7.1% in November to an annualized 1.191 million, and building permits dropped 8.2% to the same level, the weakest permit pace since early in the pandemic. Single-family starts slid 6.5% to 786,000 while apartment construction fell nearly 9%. The South led the decline with starts down more than 22% on the month. High borrowing costs continue to weigh on builders and buyers.",
       "pts": [
-        "About 1.9 billion euro penalty",
-        "Cites addictive design features",
-        "TikTok plans to appeal"
+        "Starts 1.191M, down 7.1%",
+        "Permits lowest since April 2020",
+        "South starts down 22.7% on the month"
       ],
-      "why": "Stricter EU enforcement is a regulatory risk for all large social and ad platforms held in index funds."
+      "why": "A sliding housing sector drags on GDP and signals that higher rates are biting, which matters for the Fed's path and for bond funds."
+    },
+    {
+      "id": "jobless-claims-181k-dec17",
+      "h": "Jobless claims fall to 181,000 as the four-week average hits its lowest since 1969",
+      "s": "StockAnalysis",
+      "u": "https://stockanalysis.com/news/jobless-claims-december-17-2026/",
+      "ts": "2026-12-17T13:30:00Z",
+      "imp": "m",
+      "cat": "Economy",
+      "rel": [
+        "VTI",
+        "TLT"
+      ],
+      "sum": "First-time applications for unemployment benefits dropped to 181,000 in the week ended Dec. 12, well below the 195,000 economists expected and matching the year's low. The four-week average fell to 187,000, the lowest reading in more than half a century. Continuing claims edged up to 1.68 million. The December jobs report is due Jan. 8.",
+      "pts": [
+        "Claims 181K vs 195K expected",
+        "4-week average lowest since June 1969",
+        "Continuing claims 1.68M"
+      ],
+      "why": "Very low layoffs keep the labor market tight, supporting the case for another Fed hike in January and pressuring bond prices."
     },
     {
       "id": "ecb-hikes-dec17",
@@ -1602,6 +1567,47 @@
         "Another hike possible as soon as March"
       ],
       "why": "Tighter euro-area policy affects European stocks and bonds held in VXUS and international bond funds."
+    },
+    {
+      "id": "boe-holds-5-4-dec17",
+      "h": "Bank of England unexpectedly holds rates at 4% in a 5-4 split vote",
+      "s": "StockAnalysis",
+      "u": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/",
+      "ts": "2026-12-17T12:00:00Z",
+      "imp": "m",
+      "cat": "Economy",
+      "rel": [
+        "VXUS",
+        "EWU"
+      ],
+      "sum": "The Bank of England left its key rate at 4% on Thursday, with five policymakers voting to hold and four wanting a quarter-point increase. Markets had priced roughly 80% odds of a hike, so the decision caught investors off guard. The bank now expects UK inflation, 3.6% in November, to top out near 4% by mid-2027. It signaled that a rise as soon as February remains possible.",
+      "pts": [
+        "Vote 5-4; dissenters wanted 4.25%",
+        "Markets had expected a hike",
+        "Next decision Feb. 4, 2027"
+      ],
+      "why": "A split, cautious BoE stands apart from hiking peers like the Fed and ECB, which affects the pound and UK stocks inside international funds like VXUS."
+    },
+    {
+      "id": "lennar-q4-miss-orders",
+      "h": "Lennar profit nearly vanishes as orders drop 20%; shares hit lowest since 2022",
+      "s": "StockAnalysis",
+      "u": "https://stockanalysis.com/news/len-q4-fy2026-earnings-miss/",
+      "ts": "2026-12-16T23:10:00Z",
+      "imp": "m",
+      "cat": "Business",
+      "rel": [
+        "LEN",
+        "ITB",
+        "DHI"
+      ],
+      "sum": "Homebuilder Lennar earned just $14 million in its fiscal fourth quarter as revenue fell 18% to $7.65 billion and missed forecasts. New orders slid 20% and its home-sale gross margin shrank to 12.2% from 17%, hurt by price cuts and write-downs. The company guided to about 70,000 deliveries in 2027, down from roughly 77,700. The stock fell to its lowest level since mid-2022 the next day as homebuilders sat out a broad rally.",
+      "pts": [
+        "Adjusted EPS $0.79 vs $1.43 expected",
+        "Gross margin 12.2%, guided near 11% next quarter",
+        "2027 deliveries seen around 70,000"
+      ],
+      "why": "Lennar's slump shows how higher rates are squeezing housing, a rate-sensitive part of broad funds like VTI."
     },
     {
       "id": "samsung-texas-133b",
