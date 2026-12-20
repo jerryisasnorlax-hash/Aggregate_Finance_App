@@ -1,6 +1,84 @@
 {
-  "updated": "2026-12-19T23:50:00Z",
+  "updated": "2026-12-20T02:43:41Z",
   "items": [
+    {
+      "id": "trump-korea-troops-trade",
+      "h": "Trump says US troops could leave South Korea if no trade and troop-cost deal is reached",
+      "s": "Latin Times",
+      "u": "https://www.latintimes.com/trump-threatens-us-troop-withdrawal-south-korea-603116",
+      "ts": "2026-12-20T02:14:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "EWY",
+        "VXUS"
+      ],
+      "sum": "Speaking beside South Korean President Lee Jae Myung at Mar-a-Lago, Trump warned that American forces could be pulled from South Korea unless Seoul agrees to a deal covering trade and the cost of hosting troops. He cited a US trade gap with Korea far larger than official quarterly data show and overstated the troop count. Lee pledged to lift defense spending toward 3.5% of GDP. The remarks add a new security wrinkle to US-Korea trade talks.",
+      "pts": [
+        "Trump ties troop presence to a trade and cost-sharing deal",
+        "Lee promises defense spending near 3.5% of GDP",
+        "Trump's deficit and troop figures exceed official data"
+      ],
+      "why": "South Korea is a major weight in international funds like VXUS and a key chip supplier, so trade or security friction can hit Korean stocks and the won."
+    },
+    {
+      "id": "brazil-current-account-nov",
+      "h": "Brazil's current-account deficit widens to $4.4 billion in November as profit remittances jump",
+      "s": "Latin Times",
+      "u": "https://www.latintimes.com/brazil-current-account-deficit-november-2026-603095",
+      "ts": "2026-12-19T22:23:00Z",
+      "imp": "l",
+      "cat": "Economy",
+      "rel": [
+        "EWZ",
+        "VXUS"
+      ],
+      "sum": "Brazil's central bank data show the November current-account gap grew to about $4.4 billion from $3.4 billion a year earlier, driven by a roughly 49% surge in profit and dividend remittances abroad. The 12-month deficit has still narrowed to around 2.4% of GDP from 3.3% a year ago. Foreign direct investment of about $11.3 billion covered the shortfall more than twice over, while reserves dipped to near $360 billion.",
+      "pts": [
+        "Monthly gap widens on a 49% rise in remittances",
+        "12-month deficit narrows to about 2.4% of GDP",
+        "FDI covers the gap roughly 2.6 times"
+      ],
+      "why": "Healthy FDI coverage supports Brazil's currency and assets, a meaningful emerging-market piece of international funds such as VXUS."
+    },
+    {
+      "id": "pentagon-cuba-options",
+      "h": "Cuba vows a forceful response after reports the Pentagon is sketching options for an operation",
+      "s": "Latin Times",
+      "u": "https://www.latintimes.com/pentagon-planners-consider-possible-cuba-operation-603091",
+      "ts": "2026-12-19T21:51:00Z",
+      "imp": "l",
+      "cat": "World",
+      "rel": [],
+      "sum": "Following a CNN report that Pentagon planners have met to outline possible military options for Cuba, Havana's National Assembly said it would answer any attack with full force. No mission has been ordered and no timing has been set, but cargo flights to Guantanamo have roughly tripled over the past month. Cuba also announced pardons for hundreds of prisoners. House Democrats are pushing legislation to block funding for an unauthorized war.",
+      "pts": [
+        "No US operation ordered; planning is preliminary",
+        "Military flights to Guantanamo have roughly tripled",
+        "Democrats seek to bar funding for an unauthorized war"
+      ],
+      "why": "A new US military front would add to geopolitical risk already lifting oil and the dollar, though direct market exposure to Cuba is small."
+    },
+    {
+      "id": "trump-xi-chip-exports",
+      "h": "Trump says Taiwan barely came up with Xi, disputing Beijing's account; chip policy unchanged",
+      "s": "Latin Times",
+      "u": "https://www.latintimes.com/trump-taiwan-xi-dinner-conflicting-accounts-603136",
+      "ts": "2026-12-19T21:10:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "NVDA",
+        "TSM",
+        "FXI"
+      ],
+      "sum": "Trump said he and Xi Jinping hardly discussed Taiwan at their Dec. 15 dinner near Miami, pushing back on China's claim that he distanced the US from Taiwan's leader. Beijing had also said Trump signaled openness to more chip exports, but a US official said chip export policy has not changed. Taiwan's foreign ministry rejected the Chinese version, and the White House has issued no readout. A roughly $14 billion Taiwan air-defense arms package remains stalled.",
+      "pts": [
+        "Trump says Taiwan was barely discussed",
+        "US official says chip export rules are unchanged",
+        "No White House readout; accounts conflict"
+      ],
+      "why": "Any shift in US chip export policy to China directly affects Nvidia's addressable market, while Taiwan tensions are a key risk for semiconductor supply chains."
+    },
     {
       "id": "eth-etf-inflows-end-streak",
       "h": "Ether ETFs snap an 11-week outflow streak while bitcoin funds shed about $900 million",
@@ -1376,26 +1454,6 @@
       "why": "Nvidia is a large holding directly and inside VTI, so its swings have an outsized effect on the portfolio."
     },
     {
-      "id": "trump-xi-chip-exports",
-      "h": "Beijing says Trump told Xi the US is open to exporting more chips to China",
-      "s": "Kill The AI",
-      "u": "https://killtheai.com/news/top-10-ai-news-today-december-18-2026/",
-      "ts": "2026-12-18T03:00:00Z",
-      "imp": "m",
-      "cat": "World",
-      "rel": [
-        "NVDA",
-        "AMD"
-      ],
-      "sum": "According to China's readout of their meeting, President Trump told Xi Jinping the US is willing to sell more computing chips to China. The remark reportedly came around the G20 gathering after a Tuesday dinner in Miami. The White House did not confirm it. The report landed alongside Commerce Secretary Lutnick's Senate testimony on chip smuggling.",
-      "pts": [
-        "Claim comes from Beijing's readout only",
-        "White House did not respond",
-        "Coincides with Lutnick's Senate hearing"
-      ],
-      "why": "Any loosening of China export rules would be a big upside for NVDA, the stock most exposed to that market."
-    },
-    {
       "id": "china-ai-memory-cuts",
       "h": "Alibaba, ByteDance and Tencent reportedly seek smaller memory chip orders from Samsung, SK Hynix",
       "s": "The Information",
@@ -1523,26 +1581,6 @@
       "why": "Large new orders support Nvidia's revenue outlook, a direct positive for NVDA holders."
     },
     {
-      "id": "block-cash-app-964m",
-      "h": "Block agrees to pay $964 million to settle Cash App money-laundering charges",
-      "s": "CoinDesk",
-      "u": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
-      "ts": "2026-12-17T21:47:00Z",
-      "imp": "m",
-      "cat": "Business",
-      "rel": [
-        "XYZ",
-        "BTC"
-      ],
-      "sum": "Block, the company behind Cash App, reached a deferred prosecution agreement with the Justice Department and will pay about $964 million in penalties and forfeitures. Prosecutors said it failed to run an effective anti-money-laundering program as federal law requires. The government said criminals used the app to move stolen and laundered funds, including through bitcoin. Block says it has already strengthened its compliance and will keep improving it.",
-      "pts": [
-        "Three-year deferred prosecution agreement with DOJ",
-        "Roughly $964 million in fines and forfeitures",
-        "DOJ flagged heavy bitcoin peer-to-peer flows tied to closed accounts"
-      ],
-      "why": "The deal removes a legal overhang for a major fintech and bitcoin on-ramp, though tighter compliance may slow Cash App's crypto activity."
-    },
-    {
       "id": "iran-nine-ships-four-days",
       "h": "Iran hits at least eight tankers in a day, the most violent stretch of the Gulf war",
       "s": "Time News",
@@ -1589,27 +1627,6 @@
       "why": "A two-day surge of this size lifts VTI and AI-heavy holdings like NVDA sharply, though gains this concentrated can reverse quickly."
     },
     {
-      "id": "gdpnow-q4-147-low",
-      "h": "Atlanta Fed's GDPNow cuts its Q4 growth estimate to 1.47%, a new low for the quarter",
-      "s": "TheStreet Pro",
-      "u": "https://pro.thestreet.com/stock-market-today/atlanta-feds-q4-gdp-tracker-slips-to-a-new-low-of-1-47-on-housing-and-trade",
-      "ts": "2026-12-17T18:15:00Z",
-      "imp": "m",
-      "cat": "Economy",
-      "rel": [
-        "VTI",
-        "SPY",
-        "TLT"
-      ],
-      "sum": "The Atlanta Fed's real-time model now sees fourth-quarter US growth at about a 1.47% annual pace, its weakest reading since it began tracking the quarter. The estimate has fallen from a peak near 3.7% in early November. Drags from trade and housing were the main reasons for the latest cut. That leaves the model well below the roughly 2.3% expected by private forecasters.",
-      "pts": [
-        "Q4 GDP tracker at 1.47%, down from 3.74% peak",
-        "Net exports and housing are the biggest drags",
-        "Consensus forecasts sit near 2.3%"
-      ],
-      "why": "Slowing growth while the Fed is still hiking raises the risk of a policy squeeze on earnings, which matters for broad stock and bond funds."
-    },
-    {
       "id": "ecb-hikes-dec17",
       "h": "ECB raises deposit rate to 2.75% and lifts its inflation forecasts sharply",
       "s": "investingLive",
@@ -1629,27 +1646,6 @@
         "Another hike possible as soon as March"
       ],
       "why": "Tighter euro-area policy affects European stocks and bonds held in VXUS and international bond funds."
-    },
-    {
-      "id": "boe-hold-5-4-dec17",
-      "h": "Bank of England unexpectedly holds at 4% in a 5-4 vote; February hike still possible",
-      "s": "StockAnalysis",
-      "u": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/",
-      "ts": "2026-12-17T12:00:00Z",
-      "imp": "m",
-      "cat": "Economy",
-      "rel": [
-        "GBP",
-        "VXUS",
-        "EWU"
-      ],
-      "sum": "The Bank of England left its policy rate at 4% on Thursday, surprising markets that had largely priced a quarter-point increase. Five policymakers backed holding while four wanted a move to 4.25%. The Bank now expects UK inflation, at 3.6% in November, to peak near 4% by mid-2027, a lower path than it projected a month earlier as energy prices eased. Sterling dipped briefly after the decision, and the next meeting is Feb. 4.",
-      "pts": [
-        "Vote 5-4 to hold; four wanted a hike to 4.25%",
-        "Inflation peak now seen near 4% in mid-2027",
-        "Next decision Feb. 4, 2027"
-      ],
-      "why": "A split, pausing BoE contrasts with the hawkish Fed and ECB, which affects sterling, UK stocks in international funds, and global bond yields."
     }
   ]
 }
