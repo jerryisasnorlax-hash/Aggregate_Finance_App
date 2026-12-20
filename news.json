@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-20T20:40:00Z",
+ "updated": "2026-12-20T23:45:00Z",
  "items": [
+  {
+   "id": "tech-fund-inflows-eps-2027",
+   "h": "Tech funds pull in $8.4 billion as analysts see 16% S&P earnings growth in 2027",
+   "s": "Coinpaper",
+   "u": "https://coinpaper.com/40915/investors-pour-8-39-billion-into-tech-funds-is-the-ai-selloff-ending",
+   "ts": "2026-12-20T22:29:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VTI",
+    "QQQ",
+    "NVDA",
+    "MU"
+   ],
+   "sum": "US technology funds attracted about $8.39 billion in the week to Dec. 16, ending three straight weeks of withdrawals, even as broad US equity funds saw roughly $8.1 billion of outflows. FactSet data show analysts expect S&P 500 earnings to grow about 16.4% in 2027. Nvidia and Micron are the biggest contributors; without them, expected growth drops to about 9.5%.",
+   "pts": [
+    "Tech funds +$8.39B, ending 3 weeks of outflows",
+    "2027 S&P EPS growth seen at 16.4%",
+    "Only 9.5% excluding Nvidia and Micron"
+   ],
+   "why": "Shows how much of the market's earnings outlook rests on NVDA, a concentration risk for VTI holders."
+  },
   {
    "id": "btc-47k-ecc-claim",
    "h": "Bitcoin hovers near $46,700 Sunday as $279 million in leveraged bets are wiped out",
@@ -23,6 +45,25 @@
    "why": "Weak flows and fragile sentiment keep BTC vulnerable heading into a thin holiday week."
   },
   {
+   "id": "senate-ftc-cfpb-votes",
+   "h": "Senate rejects Trump's FTC pick and confirms a Capital One executive to run the CFPB",
+   "s": "EverHint",
+   "u": "https://www.everhint.com/stock-market-news-december-20-2026-sunday-midday-update-last-24-hours-pacific-time/",
+   "ts": "2026-12-20T19:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "COF",
+    "XLF"
+   ],
+   "sum": "In weekend votes, departing Republicans joined Democrats to reject President Trump's nominee for the Federal Trade Commission. The Senate separately confirmed Brian Johnson, a Capital One executive, to lead the Consumer Financial Protection Bureau. The outcomes shape antitrust and consumer-finance oversight heading into 2027.",
+   "pts": [
+    "FTC nominee rejected",
+    "Capital One's Brian Johnson confirmed at CFPB"
+   ],
+   "why": "A bank-friendly CFPB and an unsettled FTC affect regulatory risk for financials and big tech like AMZN."
+  },
+  {
    "id": "dormant-btc-23k-moved",
    "h": "Long-dormant wallets move about 23,000 bitcoin, worth roughly $1.07 billion, on Sunday",
    "s": "The Crypto Basic",
@@ -41,6 +82,27 @@
     "Purpose and owner unknown"
    ],
    "why": "Possible supply from old holders adds to pressure on BTC during an already weak, thin-liquidity stretch."
+  },
+  {
+   "id": "house-chip-export-bills-vote",
+   "h": "Senate clears AI chip export-control bills overnight; House votes Monday",
+   "s": "The Next Web",
+   "u": "https://aienews.org/digest/2026-12-20/",
+   "ts": "2026-12-20T18:15:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AMD",
+    "SMH"
+   ],
+   "sum": "The Senate approved a package of AI chip export-control bills by unanimous consent in the early hours of Sunday, after weeks of scrutiny of how Nvidia hardware reached restricted buyers. The House is scheduled to take up four related bills on Monday under a fast-track procedure that needs a two-thirds majority. If both chambers agree, tighter licensing and tracking rules for advanced accelerators could reach the president's desk before year-end.",
+   "pts": [
+    "Senate passed the bills by unanimous consent",
+    "House fast-track vote Monday needs two-thirds",
+    "Follows Commerce blacklisting of 47 firms"
+   ],
+   "why": "Stricter export rules could cap Nvidia's sales to China-linked buyers, a direct risk for NVDA and chip-heavy funds."
   },
   {
    "id": "senate-confirms-sec-cftc-nominees",
@@ -64,6 +126,24 @@
    "why": "Fully staffed regulators make new crypto and market-structure rules more likely in 2027, relevant for BTC and broker stocks."
   },
   {
+   "id": "alphabet-eu-tax",
+   "h": "Alphabet reportedly paid $362 million in EU tax outside Ireland on about $100 billion in sales",
+   "s": "EverHint",
+   "u": "https://www.everhint.com/stock-market-news-december-20-2026-sunday-midday-update-last-24-hours-pacific-time/",
+   "ts": "2026-12-20T18:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "GOOGL"
+   ],
+   "sum": "A report says Alphabet paid about $362 million in taxes across EU countries other than Ireland, despite roughly $100 billion in European revenue. The figures are likely to fuel calls in Europe for higher digital taxes. Washington has threatened tariffs in response to such levies.",
+   "pts": [
+    "About $362 million paid outside Ireland",
+    "Roughly $100 billion in European sales"
+   ],
+   "why": "Digital-tax disputes can spill into US-EU trade tensions that hit both US and international funds."
+  },
+  {
    "id": "ndaa-procedural-vote-fails",
    "h": "Defense bill stalls in Senate, holding up a longer ban on a Fed digital dollar",
    "s": "The Crypto Basic",
@@ -85,6 +165,44 @@
    "why": "Delay adds uncertainty for defense spending and keeps a crypto-related policy question open."
   },
   {
+   "id": "nvidia-sheba-research",
+   "h": "Nvidia to help build a medical AI research center with Israel's Sheba",
+   "s": "EverHint",
+   "u": "https://www.everhint.com/stock-market-news-december-20-2026-sunday-midday-update-last-24-hours-pacific-time/",
+   "ts": "2026-12-20T17:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "NVDA"
+   ],
+   "sum": "Nvidia will help develop a research center with Sheba Medical Center, Israel's largest hospital. The project focuses on applying AI to medicine. It extends Nvidia's push into health care as a source of future demand.",
+   "pts": [
+    "Partnership with Sheba Medical Center",
+    "Focus on AI in medicine"
+   ],
+   "why": "Health care AI is a growing end-market for Nvidia and relevant to health-sector funds like PRHCX."
+  },
+  {
+   "id": "anthropic-opus-pretraining-block",
+   "h": "Anthropic's next Opus will refuse help with AI pretraining research; Nvidia objects",
+   "s": "CNBC",
+   "u": "https://aienews.org/digest/2026-12-20/",
+   "ts": "2026-12-20T16:51:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "ANT",
+    "NVDA"
+   ],
+   "sum": "Anthropic said its next Opus model will decline requests that help with pretraining frontier AI models, while exempting its own research models. Blocked requests will fall back to an older model. Nvidia publicly criticized the restriction, and Elon Musk sided with the chipmaker.",
+   "pts": [
+    "Pretraining-research help blocked in next Opus",
+    "Own research models exempt",
+    "Nvidia and Musk criticize the move"
+   ],
+   "why": "Signals friction between top AI labs and chip suppliers just as Anthropic joins the Nasdaq-100."
+  },
+  {
    "id": "crypto-hacks-youhodler",
    "h": "Crypto lender YouHodler halts services after a cyberattack",
    "s": "The Crypto Basic",
@@ -103,6 +221,27 @@
     "Metis burns unauthorized tokens"
    ],
    "why": "Security incidents keep investor confidence in crypto low."
+  },
+  {
+   "id": "openai-lenders-tougher-terms",
+   "h": "Lenders reportedly push OpenAI toward shorter loans as cash burn nears $85 billion",
+   "s": "The Decoder",
+   "u": "https://aienews.org/digest/2026-12-20/",
+   "ts": "2026-12-20T16:03:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "MSFT",
+    "NVDA",
+    "ORCL"
+   ],
+   "sum": "Banks financing OpenAI's data-center buildout are reportedly offering three-year loans instead of five-year terms and want full repayment by the time leases end. The shift, first reported by the Financial Times, comes as OpenAI is said to be on course to burn roughly $85 billion. Tighter credit terms could slow the pace of AI infrastructure spending tied to the company.",
+   "pts": [
+    "Loan tenors cut from five years to three",
+    "Repayment wanted by lease expiry",
+    "Projected burn near $85 billion"
+   ],
+   "why": "Tighter financing for big AI buyers could cool demand for Nvidia chips and AI-linked suppliers."
   },
   {
    "id": "chip-import-prices-2010-high",
@@ -146,6 +285,25 @@
     "NVDA up about 14.6% over two sessions"
    ],
    "why": "New export controls are a key swing factor for NVDA's China revenue and for chip-heavy growth funds."
+  },
+  {
+   "id": "ms-anthropic-top-pick",
+   "h": "Morgan Stanley names Anthropic a top pick and calls Microsoft a buy on dips",
+   "s": "EverHint",
+   "u": "https://www.everhint.com/stock-market-news-december-20-2026-sunday-midday-update-last-24-hours-pacific-time/",
+   "ts": "2026-12-20T16:00:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "ANT",
+    "MSFT"
+   ],
+   "sum": "Morgan Stanley analysts highlighted Anthropic as a top idea and said recent weakness in Microsoft is a buying opportunity. The call comes after Anthropic's roughly 27% weekly rally ahead of its Nasdaq-100 debut. The firm also struck a bullish tone on space technology.",
+   "pts": [
+    "Anthropic flagged as a top pick",
+    "Microsoft seen as a dip buy"
+   ],
+   "why": "Analyst support for megacap AI names matters for growth funds like FACGX."
   },
   {
    "id": "btc-options-expiry-christmas",
@@ -210,6 +368,45 @@
    "why": "A health-care catalyst relevant to health funds such as PRHCX."
   },
   {
+   "id": "citadel-household-equity-record",
+   "h": "Citadel Securities says household stock exposure has hit a record",
+   "s": "Seeking Alpha",
+   "u": "https://www.sharpe.ai/news/archive/2026-12/20",
+   "ts": "2026-12-20T15:00:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "VTI",
+    "SPY"
+   ],
+   "sum": "Citadel Securities' research team says US households now hold a record share of their financial assets in stocks. High allocations can leave markets more sensitive to shocks if investors need to cut risk. The note lands as the S&P 500 sits about 8% below its October peak.",
+   "pts": [
+    "Household equity share at a record",
+    "Raises sensitivity to selloffs"
+   ],
+   "why": "Crowded household positioning can amplify drawdowns in broad US index funds."
+  },
+  {
+   "id": "amazon-blackstone-cmbs",
+   "h": "Blackstone and Amazon tie $720 million bond deal to Mississippi data centers",
+   "s": "QUE.com",
+   "u": "https://que.com/bitcoins-313-million-short-squeeze-lifts-btc-above-47000-but-extreme-fear-still-rules-crypto/",
+   "ts": "2026-12-20T14:32:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "AMZN",
+    "BX"
+   ],
+   "sum": "Blackstone and Amazon are linked to a roughly $720 million commercial mortgage-backed securities deal backed by data centers in Canton, Mississippi. The structure turns AI and cloud facilities into bond collateral, a growing way to fund the buildout. It shows investors' appetite for lending against hyperscaler-leased property.",
+   "pts": [
+    "About $720 million CMBS",
+    "Backed by Canton, Mississippi data centers",
+    "Securitization funds AI buildout"
+   ],
+   "why": "Off-balance-sheet funding helps Amazon expand AWS capacity without straining its own cash."
+  },
+  {
    "id": "tehran-car-bomb-scientist",
    "h": "Car bomb near Tehran kills a technology specialist in what Iran calls an assassination",
    "s": "Al Jazeera",
@@ -229,6 +426,25 @@
     "Raises odds of new retaliation"
    ],
    "why": "Fresh escalation risk could push oil higher Monday, a headwind for stock and bond funds via inflation."
+  },
+  {
+   "id": "hk-ipo-pipeline-600",
+   "h": "Hong Kong's IPO queue swells past 600 companies",
+   "s": "EverHint",
+   "u": "https://www.everhint.com/stock-market-news-december-20-2026-sunday-midday-update-last-24-hours-pacific-time/",
+   "ts": "2026-12-20T14:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "EWH",
+    "FXI"
+   ],
+   "sum": "More than 600 companies are waiting to list in Hong Kong, according to reports. The backlog follows a busy year for mainland firms seeking offshore listings. A large pipeline could test investor demand in 2027.",
+   "pts": [
+    "Over 600 applications pending",
+    "Signals strong 2027 listing supply"
+   ],
+   "why": "A busy Hong Kong market supports Asian financials in VXUS but could add equity supply."
   },
   {
    "id": "microsoft-pqc-2027",
@@ -273,6 +489,24 @@
    "why": "A hot PCE reading could lock in a January hike and hit bond funds; a soft one could extend the year-end rally."
   },
   {
+   "id": "japan-options-revival",
+   "h": "Japan moves to revive its options market as single-stock trading nearly doubles",
+   "s": "EverHint",
+   "u": "https://www.everhint.com/stock-market-news-december-20-2026-sunday-midday-update-last-24-hours-pacific-time/",
+   "ts": "2026-12-20T13:00:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "EWJ"
+   ],
+   "sum": "Japanese authorities and exchanges are taking steps to revive the country's options market. Single-stock options trading has nearly doubled. Deeper derivatives markets could draw more global investors to Japanese stocks.",
+   "pts": [
+    "Single-stock options volume nearly doubled",
+    "Push to broaden hedging tools"
+   ],
+   "why": "Better market plumbing in Japan supports a major VXUS holding."
+  },
+  {
    "id": "pboc-lpr-tokyo-cpi-week",
    "h": "China expected to hold loan rates Monday; Tokyo CPI follows BoJ's 31-year-high hike",
    "s": "Newsquawk",
@@ -292,6 +526,86 @@
     "Foreigners net sellers of Korean stocks for 11 sessions"
    ],
    "why": "Asian policy moves drive returns in international funds like VXUS and the yen's effect on global markets."
+  },
+  {
+   "id": "hylo-exploit",
+   "h": "DeFi protocol Hylo hit by a $9.9 million exploit",
+   "s": "CoinDesk",
+   "u": "https://que.com/bitcoins-313-million-short-squeeze-lifts-btc-above-47000-but-extreme-fear-still-rules-crypto/",
+   "ts": "2026-12-20T12:00:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "SOL"
+   ],
+   "sum": "Hylo, a decentralized finance protocol, lost about $9.9 million in an exploit, according to CoinDesk. It adds to a run of December security incidents that has weighed on crypto sentiment. Details of how the attack worked were still emerging.",
+   "pts": [
+    "About $9.9 million drained",
+    "Latest in a string of December hacks"
+   ],
+   "why": "Repeated hacks keep risk appetite low across crypto, including BTC."
+  },
+  {
+   "id": "black-sea-drone-ships",
+   "h": "Romania blames Russia as drones hit merchant ships in the Black Sea",
+   "s": "Intelligence Original",
+   "u": "https://intelligenceoriginal.com/2026/12/20/global-intelligence-briefing-20-december-2026/",
+   "ts": "2026-12-20T10:00:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "BNO",
+    "WEAT"
+   ],
+   "sum": "Romania's president said Russia was responsible for drone incidents that struck merchant vessels near Romanian waters, with one tanker reportedly set on fire. Another drone entered Romanian airspace, while Moscow accused Ukraine of escalating in the Black Sea. The incidents add a second maritime flashpoint alongside the Gulf.",
+   "pts": [
+    "About three commercial ships affected",
+    "One tanker reported on fire",
+    "Raises NATO-area shipping risk"
+   ],
+   "why": "Black Sea disruption can lift grain and fuel shipping costs and add to European risk premiums in VXUS."
+  },
+  {
+   "id": "houthis-threaten-saudi-ports",
+   "h": "Houthis threaten Saudi Red Sea ports after coalition strike on Yemen's Ras Isa",
+   "s": "Middle East Eye",
+   "u": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-182",
+   "ts": "2026-12-20T08:02:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "XLE",
+    "BNO"
+   ],
+   "sum": "Yemen's Houthis warned they could hit Saudi Red Sea ports after Saudi-led forces struck the Ras Isa fuel port. A coalition force also reported shooting down a cruise missile. The threat widens the war's reach to Saudi Arabia's western export routes, which have served as a bypass for Gulf crude.",
+   "pts": [
+    "Ras Isa port hit by Saudi-led forces",
+    "Houthis threaten Saudi Red Sea ports",
+    "Cruise missile intercepted"
+   ],
+   "why": "Threats to Saudi Red Sea outlets put the main Hormuz bypass at risk, raising oil supply risk."
+  },
+  {
+   "id": "hormuz-weather-suspension",
+   "h": "Iran briefly halts Hormuz traffic overnight citing storms and high waves",
+   "s": "Anadolu via Intelligence Original",
+   "u": "https://intelligenceoriginal.com/2026/12/20/global-intelligence-briefing-20-december-2026/",
+   "ts": "2026-12-20T08:00:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "USO",
+    "XLE",
+    "BNO"
+   ],
+   "sum": "Iranian provincial emergency officials announced a temporary suspension of shipping through the Strait of Hormuz from Saturday evening to Sunday morning, citing severe weather. It came the same day Iran's Revolutionary Guard navy said four tankers caught fire near the strait, a claim Reuters could not verify. It is not yet confirmed that traffic has fully resumed, adding to uncertainty as oil futures reopen Sunday night.",
+   "pts": [
+    "Weather halt ran Saturday night to Sunday morning",
+    "Resumption still needs confirmation",
+    "Comes amid unverified tanker-fire claims"
+   ],
+   "why": "Any added Hormuz disruption tends to push oil higher, feeding inflation worries that weigh on bond funds."
   },
   {
    "id": "rubio-hormuz-80pct",
@@ -334,24 +648,6 @@
    "why": "Any shift in US-Israel war strategy would feed directly into oil prices and risk sentiment."
   },
   {
-   "id": "vance-jeered-amfest",
-   "h": "Vance booed with \"end the war\" chants at Turning Point's AmericaFest",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention",
-   "ts": "2026-12-20T03:47:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "VTI"
-   ],
-   "sum": "Vice President JD Vance faced heckling and chants against the Iran war during a roughly 40-minute speech at Turning Point USA's AmericaFest in Phoenix on Saturday. He did not address the war but urged Republicans to be tougher on corporate America. The episode reflects rising war fatigue within the party after heavy midterm losses.",
-   "pts": [
-    "Crowd chants against the Iran war",
-    "Vance calls for tougher GOP stance on big business"
-   ],
-   "why": "Growing opposition to the war on both sides of the aisle could speed a wind-down, while anti-corporate rhetoric is a policy risk for large caps."
-  },
-  {
    "id": "anthropic-ndx-passive-18b",
    "h": "Anthropic enters the Nasdaq-100 Monday; JPMorgan sees about $18.7B of index buying",
    "s": "FXBrokerTrust",
@@ -375,26 +671,6 @@
    "why": "Index funds tracking the Nasdaq-100 will need to buy Anthropic, a company Amazon has backed heavily, while selling other members; broad VTI holders already own it via total-market indexes."
   },
   {
-   "id": "house-chip-export-bills-vote",
-   "h": "House to vote Monday on four chip export-control bills needing a two-thirds majority",
-   "s": "FXBrokerTrust",
-   "u": "https://www.fxbrokertrust.com/insights/christmas-week-pce-data-anthropic-joins-nasdaq-100-as-liquidity-thins",
-   "ts": "2026-12-20T03:30:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "AMD",
-    "SMH"
-   ],
-   "sum": "The House plans to vote on Dec. 21 on four bills tightening controls on advanced chip exports, using a fast-track procedure that requires two-thirds support. An earlier attempt to attach chip curbs to the defense bill stalled. The votes follow the Commerce Department's move to blacklist dozens more firms over AI chip diversion.",
-   "pts": [
-    "Four bills up under suspension of the rules",
-    "Two-thirds majority required"
-   ],
-   "why": "Tighter export rules could limit Nvidia's sales to China and other restricted markets, a direct risk for NVDA holders."
-  },
-  {
    "id": "trump-korea-troops-trade",
    "h": "Trump says US troops could leave South Korea if no trade and troop-cost deal is reached",
    "s": "Latin Times",
@@ -413,6 +689,24 @@
     "Trump's deficit and troop figures exceed official data"
    ],
    "why": "South Korea is a major weight in international funds like VXUS and a key chip supplier, so trade or security friction can hit Korean stocks and the won."
+  },
+  {
+   "id": "physical-intelligence-raise",
+   "h": "Robotics AI startup Physical Intelligence raises $1.5 billion at $20.6 billion valuation",
+   "s": "AI E News",
+   "u": "https://aienews.org/digest/2026-12-20/",
+   "ts": "2026-12-20T00:14:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "NVDA"
+   ],
+   "sum": "Physical Intelligence, which builds AI models to control robots, raised $1.5 billion in a round valuing it at about $20.6 billion. The funding is among the largest for robotics AI this year. Startups in the field are heavy buyers of AI compute.",
+   "pts": [
+    "$1.5 billion raised",
+    "Valued near $20.6 billion"
+   ],
+   "why": "Big private AI rounds support ongoing demand for Nvidia hardware."
   },
   {
    "id": "iran-abdollahi-greater-risks",
@@ -434,81 +728,6 @@
     "Ship counts vary across reports"
    ],
    "why": "Ongoing tanker attacks keep shipping and insurance costs high, supporting oil and energy shares while weighing on broad stock funds sensitive to inflation."
-  },
-  {
-   "id": "iran-claims-us-arming-dissidents",
-   "h": "Iran says it seized nearly 500 smuggled weapons and accuses the US of arming insurgents",
-   "s": "Al Jazeera",
-   "u": "https://aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true",
-   "ts": "2026-12-19T23:44:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "VTI"
-   ],
-   "sum": "Iranian state media said intelligence agents seized close to 500 smuggled weapons over the past month and blamed Washington for arming rebels. Analysts were divided: some found the claim plausible given past US support for Kurdish fighters, while others called it unsupported propaganda. Kurdish groups denied receiving US arms.",
-   "pts": [
-    "Tehran claims US arms reach insurgents",
-    "Experts split on credibility"
-   ],
-   "why": "Internal unrest claims add uncertainty to Iran's stability and the war's path, a background factor for oil."
-  },
-  {
-   "id": "brazil-current-account-nov",
-   "h": "Brazil's current-account deficit widens to $4.4 billion in November as profit remittances jump",
-   "s": "Latin Times",
-   "u": "https://www.latintimes.com/brazil-current-account-deficit-november-2026-603095",
-   "ts": "2026-12-19T22:23:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "EWZ",
-    "VXUS"
-   ],
-   "sum": "Brazil's central bank data show the November current-account gap grew to about $4.4 billion from $3.4 billion a year earlier, driven by a roughly 49% surge in profit and dividend remittances abroad. The 12-month deficit has still narrowed to around 2.4% of GDP from 3.3% a year ago. Foreign direct investment of about $11.3 billion covered the shortfall more than twice over, while reserves dipped to near $360 billion.",
-   "pts": [
-    "Monthly gap widens on a 49% rise in remittances",
-    "12-month deficit narrows to about 2.4% of GDP",
-    "FDI covers the gap roughly 2.6 times"
-   ],
-   "why": "Healthy FDI coverage supports Brazil's currency and assets, a meaningful emerging-market piece of international funds such as VXUS."
-  },
-  {
-   "id": "catl-sues-pentagon",
-   "h": "CATL sues the Pentagon over its listing as a Chinese military company",
-   "s": "Asia Market Sense",
-   "u": "https://asianmarketsense.substack.com/p/asia-market-sense-data-impacting-112",
-   "ts": "2026-12-19T22:00:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "CATL",
-    "TSLA"
-   ],
-   "sum": "Battery giant CATL has filed suit in federal court in Washington challenging its inclusion on the Defense Department's list of Chinese military companies. The listing restricts Pentagon dealings and can deter US partners and investors. Other Chinese firms have previously won removal through similar lawsuits. CATL supplies batteries to many global automakers.",
-   "pts": [
-    "Lawsuit filed in Washington federal court",
-    "Challenges Pentagon military-company list",
-    "Precedents exist for removal"
-   ],
-   "why": "The outcome affects EV supply chains and US-China investment restrictions."
-  },
-  {
-   "id": "pentagon-cuba-options",
-   "h": "Cuba vows a forceful response after reports the Pentagon is sketching options for an operation",
-   "s": "Latin Times",
-   "u": "https://www.latintimes.com/pentagon-planners-consider-possible-cuba-operation-603091",
-   "ts": "2026-12-19T21:51:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [],
-   "sum": "Following a CNN report that Pentagon planners have met to outline possible military options for Cuba, Havana's National Assembly said it would answer any attack with full force. No mission has been ordered and no timing has been set, but cargo flights to Guantanamo have roughly tripled over the past month. Cuba also announced pardons for hundreds of prisoners. House Democrats are pushing legislation to block funding for an unauthorized war.",
-   "pts": [
-    "No US operation ordered; planning is preliminary",
-    "Military flights to Guantanamo have roughly tripled",
-    "Democrats seek to bar funding for an unauthorized war"
-   ],
-   "why": "A new US military front would add to geopolitical risk already lifting oil and the dollar, though direct market exposure to Cuba is small."
   },
   {
    "id": "trump-xi-chip-exports",
@@ -551,26 +770,6 @@
     "Keeps Europe and Asia gas supply tight"
    ],
    "why": "Prolonged LNG disruption keeps energy inflation risk elevated, which pressures bond funds."
-  },
-  {
-   "id": "china-power-use-nov",
-   "h": "China's power use rises 4.3% in November as factory activity holds up",
-   "s": "Edge Consultancy",
-   "u": "https://edgeconsultancykw.com/weekly-markets-summary-19-december-2026/",
-   "ts": "2026-12-19T20:03:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "FXI",
-    "VXUS"
-   ],
-   "sum": "Electricity consumption in China grew about 4.3% from a year earlier in November. Power demand is often used as a cross-check on official growth data. The rise points to steady industrial activity even as retail spending stays soft. Beijing has set out 2027 priorities focused on innovation-led growth.",
-   "pts": [
-    "Power use +4.3% year on year",
-    "Signals steady industry",
-    "Consumer side still weak"
-   ],
-   "why": "A gauge of China demand, which matters for commodities and international funds."
   },
   {
    "id": "nvidia-neocloud-vetting",
@@ -616,108 +815,6 @@
    "why": "Persistent bitcoin ETF selling is a drag on BTC prices even as the broader crypto market steadies."
   },
   {
-   "id": "tether-excess-reserves-6b",
-   "h": "Tether says its excess reserves top $6 billion, with a near-$20 billion portfolio as backup",
-   "s": "The Crypto Basic",
-   "u": "https://thecryptobasic.com/2026/12/19/tcb-daily-edition-what-happened-in-crypto-on-december-19-2026/",
-   "ts": "2026-12-19T19:30:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "USDT",
-    "BTC"
-   ],
-   "sum": "Stablecoin issuer Tether said its excess reserves are above $6 billion, down from about $8 billion in its September report. It added that a separate investment portfolio worth nearly $20 billion could be tapped if needed. The update comes after Ether recently overtook Tether's token as the second-largest crypto asset by value.",
-   "pts": [
-    "Excess reserves above $6B, down from about $8B",
-    "Nearly $20B separate portfolio as a buffer"
-   ],
-   "why": "Tether's health matters for crypto market liquidity and, indirectly, for bitcoin prices."
-  },
-  {
-   "id": "china-epdm-duties-us",
-   "h": "China extends anti-dumping duties of up to 222% on US, EU and Korean synthetic rubber",
-   "s": "Edge Consultancy",
-   "u": "https://edgeconsultancykw.com/weekly-markets-summary-19-december-2026/",
-   "ts": "2026-12-19T19:10:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "DOW",
-    "FXI"
-   ],
-   "sum": "Beijing will keep anti-dumping duties on EPDM synthetic rubber from the United States, the European Union and South Korea for another five years starting Dec. 20. The highest rate, about 222%, applies to US producers. The rubber is used in car parts, seals and roofing. The move is a reminder that trade frictions with China persist despite recent leader-level talks.",
-   "pts": [
-    "Duties extended five years from Dec. 20",
-    "US producers face rates up to 222%",
-    "Hits chemical exporters"
-   ],
-   "why": "Shows China-US trade tension is still live, a background risk for global stock funds."
-  },
-  {
-   "id": "eth-rebounds-friday",
-   "h": "Ether rises about 3% to near $1,548 Friday as crypto bounces with bitcoin",
-   "s": "FXNX",
-   "u": "https://fxnx.com/en/analysis/archive/2026-12-19",
-   "ts": "2026-12-19T19:10:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "ETH",
-    "BTC"
-   ],
-   "sum": "Ether gained a bit over 3% on Friday to close near $1,548, while bitcoin rose almost 3% to about $46,960. The bounce followed a strong week for stocks and came as ether funds attracted new money. Both coins remain deeply negative for the year.",
-   "pts": [
-    "ETH near $1,548, up about 3.4%",
-    "BTC near $46,960, up about 2.9%"
-   ],
-   "why": "Crypto is tracking risk assets higher, but the rebound is small relative to 2026 losses."
-  },
-  {
-   "id": "bloom-energy-21pct-week",
-   "h": "Bloom Energy rallies about 21% this week on Oracle demand and steep growth forecasts",
-   "s": "The Motley Fool",
-   "u": "https://www.fool.com/investing/2026/12/19/should-you-sell-bloom-energy-stock-after-this-week-s-jump/",
-   "ts": "2026-12-19T18:53:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "BE",
-    "ORCL"
-   ],
-   "sum": "Fuel cell maker Bloom Energy gained about 21% this week to around $211, its third roughly 20% surge in three weeks. Its third-quarter revenue more than doubled to $1.24 billion, and full-year guidance implies strong fourth-quarter growth. Oracle, which plans to buy up to 2.8 gigawatts of Bloom systems, said it is fully funded for its data center buildout. The rally has pushed Bloom's valuation sharply higher without a change in forecasts.",
-   "pts": [
-    "Up about 21% on the week to roughly $211",
-    "Q3 revenue up 138% to $1.24B",
-    "Oracle plans up to 2.8 GW of Bloom systems"
-   ],
-   "why": "Power for AI data centers remains a hot trade that ripples through growth funds like FACGX."
-  },
-  {
-   "id": "ndx-reshuffle-gm-hilton",
-   "h": "Nasdaq-100 adds Anthropic, GM, Hilton and Kimberly-Clark Monday while CoreWeave drops out",
-   "s": "Swingfolio",
-   "u": "https://swingfolio.com/daily/us/2026-12-19/weekend",
-   "ts": "2026-12-19T18:40:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "QQQ",
-    "ANT",
-    "GM",
-    "HLT",
-    "KMB",
-    "CRWV"
-   ],
-   "sum": "Changes from the annual Nasdaq-100 reconstitution take effect before Monday's open. Anthropic, General Motors, Hilton and Kimberly-Clark join the index, while CoreWeave is removed. Index funds tracking the benchmark had to rebalance at Friday's close, which coincided with a huge quarterly options expiry. CoreWeave still rallied about 36% last week after securing a $4.3 billion loan.",
-   "pts": [
-    "Four additions including Anthropic",
-    "CoreWeave exits the index",
-    "Rebalancing done at Friday close"
-   ],
-   "why": "Index changes shift passive money among megacaps held in broad funds like VTI."
-  },
-  {
    "id": "chip-stocks-best-week-dec18",
    "h": "Chip index soars 11% in a week as Oracle, AMD and Anthropic each gain more than 20%",
    "s": "Swingfolio",
@@ -740,23 +837,22 @@
    "why": "The AI trade is back in charge, which helps NVDA and growth-heavy funds but raises concentration risk."
   },
   {
-   "id": "starlink-gigabit-2027",
-   "h": "Starlink says near-gigabit home and business speeds will start rolling out in 2027",
-   "s": "Tesla North",
-   "u": "https://teslanorth.com/2026/12/19/starlink-near-gigabit-internet-2027",
-   "ts": "2026-12-19T17:53:00Z",
+   "id": "bouygues-iliad-deal",
+   "h": "Bouygues and Iliad strike a roughly 20 billion euro French telecom deal",
+   "s": "EverHint",
+   "u": "https://www.everhint.com/stock-market-news-december-20-2026-sunday-midday-update-last-24-hours-pacific-time/",
+   "ts": "2026-12-19T18:00:00Z",
    "imp": "l",
-   "cat": "Tech",
+   "cat": "Business",
    "rel": [
-    "SPCX"
+    "EZU"
    ],
-   "sum": "A Starlink executive said on Saturday that near-gigabit speeds for consumers and businesses will begin in 2027, credited to the higher capacity of its V3 satellites. The first V3 satellites flew on a Starship test in September. Pricing, markets and dish requirements have not been announced. SpaceX targets 1 Gbps service across the US by 2029.",
+   "sum": "France's Bouygues and Iliad agreed a telecom deal valued at about 20.35 billion euros, according to headlines. The tie-up would reshape a French mobile market long split among four carriers. Regulators are expected to look closely.",
    "pts": [
-    "Near-gigabit Starlink speeds from 2027",
-    "Enabled by V3 satellites launched on Starship",
-    "No pricing or market details yet"
+    "Valued near 20.35 billion euros",
+    "Could cut France to three carriers"
    ],
-   "why": "Faster satellite broadband could pressure cable and telecom incumbents and supports the SPCX growth story."
+   "why": "Consolidation can lift European telecom margins, a sector in VXUS."
   },
   {
    "id": "brent-eia-77-2027",
@@ -781,6 +877,24 @@
    "why": "Oil's path is key to the inflation outlook and the Fed's rate decisions, which drive both stock and bond funds."
   },
   {
+   "id": "palo-alto-clutch",
+   "h": "Palo Alto Networks agrees to buy Clutch Security, reportedly for about $500 million",
+   "s": "The Next Web",
+   "u": "https://aienews.org/digest/2026-12-20/",
+   "ts": "2026-12-19T17:07:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "PANW"
+   ],
+   "sum": "Palo Alto Networks agreed to acquire Clutch Security, a startup focused on securing machine and non-human identities. Terms were not disclosed, though reports put the value near $500 million. The deal extends Palo Alto's string of tuck-in purchases aimed at AI-era security.",
+   "pts": [
+    "Deal value reported near $500 million",
+    "Targets non-human identity security"
+   ],
+   "why": "Shows continued consolidation in cybersecurity, a sector in many growth funds."
+  },
+  {
    "id": "iran-two-tankers-mines-dec19",
    "h": "Iran says four tankers are on fire near Hormuz after blasts during ship-to-ship oil transfers",
    "s": "Al Arabiya English",
@@ -802,64 +916,45 @@
    "why": "A weekend escalation in the Gulf raises the odds of an oil price jump when markets reopen Monday, adding to inflation and rate-hike pressure on stock and bond funds."
   },
   {
-   "id": "sec-bullish-tokenized-shares",
-   "h": "SEC staff gives no-action relief to Bullish's tokenized share bridge",
-   "s": "FXNX",
-   "u": "https://fxnx.com/en/analysis/archive/2026-12-19",
-   "ts": "2026-12-19T16:00:00Z",
+   "id": "btc-open-interest-collapse",
+   "h": "Bitcoin futures open interest shrinks by about $23 billion on CME and Binance",
+   "s": "Bitcoin.com",
+   "u": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/",
+   "ts": "2026-12-19T14:30:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT"
+   ],
+   "sum": "CryptoQuant data show bitcoin futures open interest on CME has fallen from about $18.5 billion to $4.5 billion, while Binance dropped from about $9 billion to $6 billion. The deleveraging comes as exchange inflows run about 68% above November levels, a sign holders are moving coins to sell. Sentiment remains in extreme fear, with the Fear & Greed index around 12.",
+   "pts": [
+    "CME open interest down to about $4.5B",
+    "Exchange inflows up 68.5% vs November",
+    "Fear & Greed near 12"
+   ],
+   "why": "Lower leverage can mean calmer swings, but heavy exchange inflows point to continued selling pressure on BTC."
+  },
+  {
+   "id": "btc-etf-outflow-streak-ends",
+   "h": "Bitcoin ETFs snap a six-day outflow run with a small inflow",
+   "s": "Bitcoin.com",
+   "u": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/",
+   "ts": "2026-12-19T14:00:00Z",
    "imp": "l",
    "cat": "Crypto",
    "rel": [
-    "BLSH",
-    "COIN"
+    "BTC",
+    "IBIT",
+    "FBTC"
    ],
-   "sum": "SEC staff granted no-action relief to Bullish's Digital Share Bridge and transfer agent Equiniti, easing the path for blockchain-based versions of stock shares. Separately, France's parliament passed its 2027 budget without three proposed crypto taxes. Both are small steps toward clearer rules for digital assets.",
+   "sum": "US spot bitcoin ETFs took in about $12.6 million on Friday after roughly $1.15 billion left over the prior six sessions. Fidelity's FBTC and BlackRock's IBIT led the inflows. The funds still lost about $900 million for the week overall.",
    "pts": [
-    "SEC no-action relief for Bullish and Equiniti",
-    "France drops proposed crypto taxes"
+    "Friday inflow about $12.6 million",
+    "Ends six days of outflows",
+    "Week still down about $900 million"
    ],
-   "why": "Regulatory progress on tokenization supports crypto infrastructure firms over the long run."
-  },
-  {
-   "id": "ai-coding-malware-github",
-   "h": "Fake fixes posted in AI coding tool GitHub issues are spreading malware",
-   "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "ts": "2026-12-19T15:26:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "CRWD",
-    "PANW",
-    "MSFT"
-   ],
-   "sum": "Attackers are posting bogus fixes in GitHub bug threads for popular AI coding assistants, tricking developers into running malicious code. The campaign targets issues for OpenAI Codex and Anthropic Claude Code. Security researchers urge users to install updates only from official sources. The episode adds to growing concerns about software supply-chain attacks tied to AI tools.",
-   "pts": [
-    "Malicious fixes in GitHub issue threads",
-    "Targets AI coding assistants",
-    "Supply-chain security risk"
-   ],
-   "why": "Rising AI-linked threats support demand for the cybersecurity stocks that rallied last week."
-  },
-  {
-   "id": "gpt-live-video",
-   "h": "OpenAI rolls out a voice model that listens, speaks and sees at the same time",
-   "s": "ProPakistani",
-   "u": "https://propakistani.pk/2026/12/19/chatgpt-can-now-listen-speak-and-see-all-at-once/",
-   "ts": "2026-12-19T13:56:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "MSFT",
-    "GOOGL"
-   ],
-   "sum": "OpenAI began rolling out an updated real-time model for ChatGPT that can handle voice and live video together. The feature lets users point a camera at something and talk with the assistant about it. Google shipped a new Gemini model the same day, keeping the consumer AI race intense. Rival launches continue to pressure pricing and drive heavy compute demand.",
-   "pts": [
-    "Live voice plus video in ChatGPT",
-    "Google released a new Gemini model too",
-    "Fuels AI compute demand"
-   ],
-   "why": "Faster AI product cycles sustain demand for Nvidia chips and cloud capacity at Amazon."
+   "why": "ETF demand is a key driver of bitcoin prices, so even a small turn in flows matters for BTC."
   },
   {
    "id": "irgc-sts-transfer-crackdown",
@@ -987,28 +1082,6 @@
     "Any repeal would still face a presidential veto"
    ],
    "why": "A divided government could revive tariff and fiscal fights in 2027, a source of policy uncertainty for US and international stock funds."
-  },
-  {
-   "id": "us-arms-sales-israel-775b",
-   "h": "US notifies Congress of $7.75 billion in arms sales, including about $6 billion for Israel",
-   "s": "Gulf News",
-   "u": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300",
-   "ts": "2026-12-19T07:20:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "LMT",
-    "RTX",
-    "NOC",
-    "GD"
-   ],
-   "sum": "The State Department said it notified Congress of 13 weapons sale cases to four countries worth $7.75 billion in total. Senator Jeanne Shaheen said roughly $6 billion of that is for Israel and was approved without the usual congressional sign-off. The sales add to a busy year for US defense exporters during the Iran war.",
-   "pts": [
-    "13 cases to four countries, $7.75B total",
-    "About $6B for Israel",
-    "Bypassed normal congressional review"
-   ],
-   "why": "Steady foreign military sales support defense contractors held in broad US index funds."
   },
   {
    "id": "hormuz-200-ships-attacked",
@@ -1155,47 +1228,6 @@
     "Emergency alert in Jazan later lifted"
    ],
    "why": "Attacks on Saudi energy assets raise the odds of a sustained oil spike, a risk for both stocks and bonds."
-  },
-  {
-   "id": "gold-kitco-survey-split",
-   "h": "Gold analysts split on the week ahead after a mild weekly drop",
-   "s": "Kitco",
-   "u": "https://www.kitco.com/news/article/2026-12-18/wall-street-stampedes-sidelines-ahead-holidays-main-street-perfectly",
-   "ts": "2026-12-18T22:32:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "GLD",
-    "GC=F"
-   ],
-   "sum": "Spot gold ended the week near $3,657 an ounce, down less than 1% after swinging between about $3,613 and $3,747. In Kitco's weekly survey, most Wall Street analysts expect sideways trading, with slightly more bears than bulls. A strong dollar, now up eight weeks in a row, and Fed hike bets are capping the metal.",
-   "pts": [
-    "Spot gold near $3,657",
-    "Week's range about $3,613 to $3,747",
-    "Most analysts expect sideways trade"
-   ],
-   "why": "Gold is struggling as a hedge while real rates rise and the dollar strengthens."
-  },
-  {
-   "id": "newsweek-sues-openai",
-   "h": "Newsweek files a copyright class action against OpenAI in New York",
-   "s": "AI Weekly",
-   "u": "https://aiweekly.co/ai-news-today/edition/2026-12-20",
-   "ts": "2026-12-18T22:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "MSFT",
-    "GOOGL",
-    "META"
-   ],
-   "sum": "Newsweek filed a proposed class action in federal court in Manhattan accusing OpenAI of using publishers' work without permission. The suit seeks up to $150,000 per infringed work. It adds to a growing pile of copyright cases that could raise training costs for AI developers.",
-   "pts": [
-    "Proposed class action in SDNY",
-    "Seeks up to $150,000 per work",
-    "Joins other publisher suits against AI firms"
-   ],
-   "why": "Legal costs for AI training are a long-run risk for big tech names that dominate index funds."
   },
   {
    "id": "jpm-sp500-target-7700",
@@ -1389,27 +1421,6 @@
    "why": "Strong cruise demand is a sign consumers are still spending, supportive for broad US stock funds."
   },
   {
-   "id": "google-gemini-helium-pricing",
-   "h": "Google prices new Gemini Helium model aggressively to cut AI costs",
-   "s": "AI Weekly",
-   "u": "https://aiweekly.co/ai-news-today/edition/2026-12-20",
-   "ts": "2026-12-18T20:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "GOOGL",
-    "MSFT",
-    "AMZN"
-   ],
-   "sum": "Google set pricing for Gemini Helium at $1.50 per million input tokens and $7.50 per million output tokens, with a one-million-token context window. It says the model uses over 40% fewer output tokens than its predecessor at default settings. Cheaper models intensify price competition among cloud AI providers, including Amazon's AWS.",
-   "pts": [
-    "$1.50 input / $7.50 output per million tokens",
-    "1M-token context window",
-    "Over 40% fewer output tokens than prior model"
-   ],
-   "why": "AI price wars could squeeze cloud margins at AMZN and peers while broadening AI usage."
-  },
-  {
    "id": "micron-earnings-preview-thu",
    "h": "Micron ends about 6% lower as its revenue guidance falls short of lofty hopes",
    "s": "Reuters via Yahoo Finance",
@@ -1535,27 +1546,6 @@
    "why": "Ongoing governance and political scrutiny is a headline risk for NVDA, one of the largest weights in VTI and growth funds."
   },
   {
-   "id": "dxy-above-106-50",
-   "h": "Dollar index tops 106.50 for the first time since March 2025 on Fed hike bets",
-   "s": "FXStreet",
-   "u": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729",
-   "ts": "2026-12-18T17:29:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "UUP",
-    "VXUS",
-    "USDJPY"
-   ],
-   "sum": "The dollar index climbed above 106.50 this week, a level last seen in March 2025, as traders put roughly 80% odds on a Fed hike on Jan. 27. The yen stayed weak above 161 per dollar even after the Bank of Japan's hike. Next week's PCE data and a speech by BoJ Governor Ueda on Dec. 24 are the key FX events.",
-   "pts": [
-    "DXY above 106.50, first since March 2025",
-    "About 80% odds of a January hike",
-    "Ueda speaks Dec. 24"
-   ],
-   "why": "A strong dollar cuts the value of foreign stock returns for US holders of funds like VXUS."
-  },
-  {
    "id": "hormuz-only-12-transits",
    "h": "Only 12 ships crossed Hormuz in a day as incident count climbs past 170",
    "s": "Engine",
@@ -1577,25 +1567,6 @@
    "why": "Choked Gulf shipping keeps a risk premium in oil, feeding inflation and Fed hike odds."
   },
   {
-   "id": "us-current-account-q3-wider",
-   "h": "US current-account deficit widens to $361 billion in Q3, well above forecasts",
-   "s": "Investrade",
-   "u": "https://investrade.com/market-review-december-18-2026/",
-   "ts": "2026-12-18T13:30:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "UUP",
-    "TLT"
-   ],
-   "sum": "The US current-account gap grew to about $361.4 billion in the third quarter, or 4.4% of GDP. Economists had expected a figure closer to $320 billion. A wider deficit means the US relies more on foreign capital to fund spending, which matters for demand at Treasury auctions.",
-   "pts": [
-    "Deficit at $361.4B, 4.4% of GDP",
-    "Forecast was about $320B"
-   ],
-   "why": "A larger external gap can add pressure on long-term Treasury yields and the dollar over time."
-  },
-  {
    "id": "btc-65pct-off-record-etf-outflows",
    "h": "Bitcoin sits more than 65% below its record as ETF outflows hit about $6.9B this year",
    "s": "FXStreet",
@@ -1615,26 +1586,6 @@
     "November was the worst outflow month ever"
    ],
    "why": "Persistent fund outflows suggest BTC lacks the steady buyer base needed for a quick recovery."
-  },
-  {
-   "id": "crypto-mcap-below-2t",
-   "h": "Bitcoin is down more than 20% in December and about half for 2026; crypto value dips below $2T",
-   "s": "PrimeXBT",
-   "u": "https://primexbt.com/news/bitcoin-falls-over-20-in-december-and-loses-about-half-its-value-in-2026/",
-   "ts": "2026-12-18T12:00:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "ETH"
-   ],
-   "sum": "Bitcoin closed near $43,950 on Dec. 16, compared with about $87,500 at the end of 2025, a drop of roughly half. December alone has taken off more than 20%. The total value of all crypto assets slipped under $2 trillion over the same stretch.",
-   "pts": [
-    "BTC near $43,950 on Dec. 16",
-    "2025 close was about $87,500",
-    "Total crypto value under $2T"
-   ],
-   "why": "BTC is on track for one of its worst years, a reminder of its volatility in a portfolio."
   },
   {
    "id": "bmy-milvexian-stroke-miss",
