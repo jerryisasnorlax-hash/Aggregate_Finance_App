@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T13:39:28Z",
+  "updated": "2026-12-20T17:40:00Z",
   "items": [
     {
       "id": "btc-47k-ecc-claim",
@@ -363,6 +363,25 @@
       "why": "Shows China-US trade tension is still live, a background risk for global stock funds."
     },
     {
+      "id": "eth-rebounds-friday",
+      "h": "Ether rises about 3% to near $1,548 Friday as crypto bounces with bitcoin",
+      "s": "FXNX",
+      "u": "https://fxnx.com/en/analysis/archive/2026-12-19",
+      "ts": "2026-12-19T19:10:00Z",
+      "imp": "l",
+      "cat": "Crypto",
+      "rel": [
+        "ETH",
+        "BTC"
+      ],
+      "sum": "Ether gained a bit over 3% on Friday to close near $1,548, while bitcoin rose almost 3% to about $46,960. The bounce followed a strong week for stocks and came as ether funds attracted new money. Both coins remain deeply negative for the year.",
+      "pts": [
+        "ETH near $1,548, up about 3.4%",
+        "BTC near $46,960, up about 2.9%"
+      ],
+      "why": "Crypto is tracking risk assets higher, but the rebound is small relative to 2026 losses."
+    },
+    {
       "id": "bloom-energy-21pct-week",
       "h": "Bloom Energy rallies about 21% this week on Oracle demand and steep growth forecasts",
       "s": "The Motley Fool",
@@ -512,6 +531,25 @@
       "why": "A weekend escalation in the Gulf raises the odds of an oil price jump when markets reopen Monday, adding to inflation and rate-hike pressure on stock and bond funds."
     },
     {
+      "id": "sec-bullish-tokenized-shares",
+      "h": "SEC staff gives no-action relief to Bullish's tokenized share bridge",
+      "s": "FXNX",
+      "u": "https://fxnx.com/en/analysis/archive/2026-12-19",
+      "ts": "2026-12-19T16:00:00Z",
+      "imp": "l",
+      "cat": "Crypto",
+      "rel": [
+        "BLSH",
+        "COIN"
+      ],
+      "sum": "SEC staff granted no-action relief to Bullish's Digital Share Bridge and transfer agent Equiniti, easing the path for blockchain-based versions of stock shares. Separately, France's parliament passed its 2027 budget without three proposed crypto taxes. Both are small steps toward clearer rules for digital assets.",
+      "pts": [
+        "SEC no-action relief for Bullish and Equiniti",
+        "France drops proposed crypto taxes"
+      ],
+      "why": "Regulatory progress on tokenization supports crypto infrastructure firms over the long run."
+    },
+    {
       "id": "ai-coding-malware-github",
       "h": "Fake fixes posted in AI coding tool GitHub issues are spreading malware",
       "s": "BleepingComputer",
@@ -657,26 +695,6 @@
         "Berlin group of eight urges safe Gulf shipping lanes"
       ],
       "why": "Tighter sanctions and attacks on Saudi energy sites both point to a tighter oil market, a headwind for inflation and bond prices."
-    },
-    {
-      "id": "korea-texas-gas-tranche",
-      "h": "South Korea approves a second $7.6B tranche for a $22B Texas gas power project",
-      "s": "Edge Consultancy",
-      "u": "https://edgeconsultancykw.com/weekly-markets-summary-19-december-2026/",
-      "ts": "2026-12-19T09:26:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "VXUS",
-        "EWY"
-      ],
-      "sum": "South Korea signed off on another $7.6 billion for a gas-fired power project in Texas valued at about $22.3 billion, bringing its total commitment to roughly $10 billion. The investment forms part of Seoul's pledges to the US under its trade arrangements. It comes as President Trump presses South Korea on trade and the cost of US troops there. The plant would add capacity to Texas's fast-growing grid.",
-      "pts": [
-        "Second $7.6B tranche approved",
-        "Project valued near $22.3B",
-        "Linked to US-Korea trade pledges"
-      ],
-      "why": "Shows allied investment pledges flowing into US energy infrastructure amid trade pressure."
     },
     {
       "id": "hormuz-strikes-not-mines-afp",
@@ -910,6 +928,27 @@
       "why": "Falling volatility tends to support steadier gains for broad index funds like VTI into year-end."
     },
     {
+      "id": "gold-weekly-slide-dec18",
+      "h": "Gold futures drop 1.5% Friday to about $3,678 as Fed hike bets and a firm dollar weigh",
+      "s": "Investrade",
+      "u": "https://investrade.com/market-review-december-18-2026/",
+      "ts": "2026-12-18T21:06:00Z",
+      "imp": "m",
+      "cat": "Commodities",
+      "rel": [
+        "GLD",
+        "GC=F",
+        "SLV"
+      ],
+      "sum": "February gold futures settled near $3,678 an ounce on Friday, down about 1.5%, while silver fell about 1.3% to roughly $43. Traders see better than an 80% chance of a quarter-point Fed hike in January, which hurts metals that pay no interest. The dollar index had touched a 21-month high earlier in the week before easing. Gold is far below the levels above $4,000 it held a year ago.",
+      "pts": [
+        "Gold settled near $3,678, silver near $43",
+        "Fed January hike odds above 80%",
+        "Dollar near 21-month highs"
+      ],
+      "why": "Rising real yields are pressuring gold, a common hedge, as the Fed keeps tightening."
+    },
+    {
       "id": "us-futures-slip-micron-dec18",
       "h": "S&P 500 closes up 1.5% at 7,301, capping a 3.3% weekly gain; Nasdaq jumps 1.9%",
       "s": "Vista Partners",
@@ -1119,390 +1158,241 @@
       "why": "Ongoing governance and political scrutiny is a headline risk for NVDA, one of the largest weights in VTI and growth funds."
     },
     {
-      "id": "hammack-inflationary-mindset",
-      "h": "Fed's Hammack warns an inflationary mindset may be taking hold, sees more 2027 hikes",
-      "s": "Fortune via Yahoo Finance",
-      "u": "https://finance.yahoo.com/economy/policy/articles/top-fed-official-warns-inflationary-181749541.html",
-      "ts": "2026-12-18T18:17:00Z",
-      "imp": "m",
-      "cat": "Economy",
-      "rel": [
-        "TLT",
-        "BND",
-        "SPY"
-      ],
-      "sum": "Cleveland Fed President Beth Hammack said she is worried businesses and workers are starting to expect persistently rising prices, which can become self-reinforcing. She pointed to firms raising prices ahead of costs and job candidates rejecting offers over tiny pay differences. She expects the Fed will need to raise rates a few more times in 2027. Hammack rotates off the voting committee next year.",
-      "pts": [
-        "Sees risk of self-fulfilling inflation",
-        "Expects a few more hikes in 2027",
-        "Not a voter in 2027"
-      ],
-      "why": "Hawkish Fed talk keeps pressure on bond funds and lifts the odds of a January hike."
-    },
-    {
-      "id": "yen-weak-after-boj",
-      "h": "Yen weakens past 161 per dollar despite the BoJ's hike to a 31-year high",
-      "s": "Bloomberg via Swissinfo",
-      "u": "https://www.swissinfo.ch/eng/stocks-rise-with-s&p-500-on-broadest-rally-of-2026:-markets-wrap/92564074",
-      "ts": "2026-12-18T18:00:00Z",
-      "imp": "m",
-      "cat": "World",
-      "rel": [
-        "VXUS",
-        "EWJ",
-        "UUP"
-      ],
-      "sum": "The yen slid to around 161.6 per dollar on Friday even after the Bank of Japan raised rates to 1.5%. Investors read Governor Ueda as giving no clear timetable for further moves, while US yields near 5% kept the gap between the two countries wide. A weak yen lifts Japanese exporters but erodes dollar returns on unhedged Japanese stocks.",
-      "pts": [
-        "USD/JPY near 161.6",
-        "No timing given for next BoJ hike",
-        "US 10-year near 4.98%"
-      ],
-      "why": "Japan is a large slice of VXUS, so a weaker yen trims dollar returns on international funds even when Japanese stocks rise."
-    },
-    {
-      "id": "nike-hiring-freeze-4b",
-      "h": "Nike reportedly freezes hiring and cuts travel; CFO warns of $4 billion hit",
-      "s": "Bloomberg via PiQ",
-      "u": "https://piqmarkets.com/story/nike-plans-hiring-freeze-travel-cuts-bloomberg-reports",
-      "ts": "2026-12-18T17:15:00Z",
-      "imp": "m",
-      "cat": "Business",
-      "rel": [
-        "NKE"
-      ],
-      "sum": "Nike plans to stop hiring for the second half of its fiscal year and curb travel, according to a Bloomberg report on an internal all-hands meeting. CFO Dave Denton reportedly told staff the company expects to lose about $4 billion over the next year while still ceding market share. The report followed a weak quarterly update that sent the stock lower.",
-      "pts": [
-        "Hiring freeze for second half of fiscal 2027",
-        "CFO cites about $4B hit over 12 months"
-      ],
-      "why": "Cost-cutting signals Nike's turnaround will take longer, a drag for growth funds holding it."
-    },
-    {
-      "id": "amazon-zipline-drones",
-      "h": "Amazon signs Zipline to fly drone deliveries for its 30-minute service from 2027",
-      "s": "Amazon",
-      "u": "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement",
-      "ts": "2026-12-18T17:03:00Z",
-      "imp": "m",
-      "cat": "Business",
-      "rel": [
-        "AMZN"
-      ],
-      "sum": "Amazon struck a deal with drone operator Zipline to carry orders for its ultrafast Amazon Now service, starting in 2027. Zipline will mainly fly from smaller Amazon Now and some same-day sites, while Amazon's own Prime Air keeps serving larger facilities. Prime Air already operates in 13 states and has delivered hundreds of thousands of packages this year. Amazon will name locations closer to launch.",
-      "pts": [
-        "Zipline to serve Amazon Now sites from 2027",
-        "Prime Air remains active in 13 states",
-        "Aims to scale faster, cheaper last-mile delivery"
-      ],
-      "why": "Cheaper, faster delivery could help AMZN widen retail margins over time."
-    },
-    {
-      "id": "fed-dot-plot-overhaul",
-      "h": "Fed weighs overhauling or scrapping its dot plot of rate forecasts in 2027",
-      "s": "CNBC",
-      "u": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "ts": "2026-12-18T17:00:00Z",
-      "imp": "m",
-      "cat": "Economy",
-      "rel": [
-        "TLT",
-        "SPY"
-      ],
-      "sum": "Federal Reserve officials are openly debating whether to change or drop the quarterly dot plot of individual rate projections. Governor Bowman has called the projections a distraction, while Williams and Musalem favor improving them instead. Chair Warsh expects communication changes next year, with internal task forces due to report around the January meeting. The Fed's own error bands show huge uncertainty around next year's rate path.",
-      "pts": [
-        "Bowman open to scrapping the dots",
-        "Task forces report around the January FOMC",
-        "Rate-path uncertainty is wide"
-      ],
-      "why": "Changes to Fed guidance could make bond markets more volatile around meetings, affecting bond fund prices."
-    },
-    {
-      "id": "europe-stocks-fri-dec18",
-      "h": "European shares close higher Friday but STOXX 600 still posts a 1.6% weekly loss",
-      "s": "Trading Economics",
-      "u": "https://tradingeconomics.com/euro-area/stock-market/news/583271",
-      "ts": "2026-12-18T16:30:00Z",
-      "imp": "m",
+      "id": "dxy-above-106-50",
+      "h": "Dollar index tops 106.50 for the first time since March 2025 on Fed hike bets",
+      "s": "FXStreet",
+      "u": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729",
+      "ts": "2026-12-18T17:29:00Z",
+      "imp": "l",
       "cat": "Markets",
       "rel": [
+        "UUP",
         "VXUS",
-        "FEZ"
+        "USDJPY"
       ],
-      "sum": "European stocks rebounded on Friday, with the STOXX 600 rising about 0.5% and the Euro STOXX 50 up about 0.8% a day after the ECB raised rates. Banks such as Santander, BBVA and UniCredit gained close to 2%, chipmaker Infineon rose about 5%, and Intesa Sanpaolo climbed after Rome signaled it would not block its bid for Monte dei Paschi. Even so, the STOXX 600 lost about 1.6% over the week.",
+      "sum": "The dollar index climbed above 106.50 this week, a level last seen in March 2025, as traders put roughly 80% odds on a Fed hike on Jan. 27. The yen stayed weak above 161 per dollar even after the Bank of Japan's hike. Next week's PCE data and a speech by BoJ Governor Ueda on Dec. 24 are the key FX events.",
       "pts": [
-        "STOXX 600 up ~0.5% Friday, down ~1.6% on the week",
-        "Banks and Infineon led gains",
-        "Intesa rises as Italy stays out of its MPS bid"
+        "DXY above 106.50, first since March 2025",
+        "About 80% odds of a January hike",
+        "Ueda speaks Dec. 24"
       ],
-      "why": "Europe is a large part of international funds like VXUS, and a second weekly loss shows the ECB's hikes are weighing on regional stocks."
+      "why": "A strong dollar cuts the value of foreign stock returns for US holders of funds like VXUS."
     },
     {
-      "id": "treasury-10y-488-dec16",
-      "h": "10-year Treasury yield climbs to about 4.98% as the dollar nears its highest since early 2025",
-      "s": "Yahoo Finance",
-      "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
-      "ts": "2026-12-18T15:45:00Z",
-      "imp": "m",
-      "cat": "Economy",
-      "rel": [
-        "TLT",
-        "BND",
-        "DXY"
-      ],
-      "sum": "Treasury yields rose again Friday, pushing the 10-year to roughly 4.98% and keeping the 5% mark in sight. The move reflects firm bets that the Fed will raise rates again in January after hikes from the ECB and Bank of Japan this week. The dollar index gained about 0.3% to near its strongest level since early 2025. Higher yields pressure bond prices and rate-sensitive stocks.",
-      "pts": [
-        "10-year near 4.98%, up from about 4.84% on Monday",
-        "Dollar index up about 0.3%",
-        "Global central banks are tightening in step"
-      ],
-      "why": "Rising yields mean falling prices for bond funds, and a strong dollar trims the US-dollar value of VXUS holdings."
-    },
-    {
-      "id": "umich-sentiment-10m-high",
-      "h": "US consumer sentiment rises to a 10-month high in December",
-      "s": "Bloomberg via Swissinfo",
-      "u": "https://www.swissinfo.ch/eng/stocks-rise-with-s&p-500-on-broadest-rally-of-2026:-markets-wrap/92564074",
+      "id": "hormuz-only-12-transits",
+      "h": "Only 12 ships crossed Hormuz in a day as incident count climbs past 170",
+      "s": "Engine",
+      "u": "https://engine.online/news/middle-east-war-strait-of-hormuz-faces-year-end-as-active-flashpoint-85c0",
       "ts": "2026-12-18T15:00:00Z",
-      "imp": "m",
-      "cat": "Economy",
-      "rel": [
-        "SPY",
-        "TLT"
-      ],
-      "sum": "The University of Michigan's final December survey showed consumer sentiment climbing to its best level in ten months. The improvement came as stocks rebounded and gasoline costs eased from their peaks. Traders also watched the survey's inflation-expectations readings closely, given the Fed's recent shift toward hiking.",
-      "pts": [
-        "Sentiment at a 10-month high",
-        "Inflation expectations remain in focus"
-      ],
-      "why": "Firmer consumer mood supports spending but can reinforce the Fed's case for higher rates, which weighs on bond funds."
-    },
-    {
-      "id": "williams-ai-inflation-rates",
-      "h": "NY Fed's Williams says AI-fueled demand will likely require higher interest rates",
-      "s": "U.S. News (CNBC)",
-      "u": "https://money.usnews.com/investing/news/articles/2026-12-18/feds-williams-says-demand-driven-inflation-calls-for-tighter-monetary-policy-cnbc",
-      "ts": "2026-12-18T14:00:00Z",
-      "imp": "m",
-      "cat": "Economy",
-      "rel": [
-        "TLT",
-        "VTI",
-        "NVDA"
-      ],
-      "sum": "New York Fed President John Williams said in a television interview that a surge in demand, driven in part by heavy AI spending, is pushing inflation up and likely calls for tighter policy. He has already pushed back his estimate of when inflation returns to 2% to 2029. As a permanent voter and close ally of the Fed chair, his views carry extra weight. His comments reinforce market bets on a January hike.",
-      "pts": [
-        "Williams links AI investment boom to demand-led inflation",
-        "Sees further tightening as likely",
-        "Adds weight to January hike odds"
-      ],
-      "why": "A more hawkish Fed core means higher bond yields and pressure on richly valued tech stocks such as NVDA and AMZN."
-    },
-    {
-      "id": "iran-fm-dignified-end",
-      "h": "Iran's foreign minister says Tehran seeks a dignified end to the war but will not back down",
-      "s": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
-      "ts": "2026-12-18T12:40:00Z",
       "imp": "m",
       "cat": "World",
       "rel": [
         "BZ=F",
-        "XLE",
-        "GLD"
+        "CL=F",
+        "XLE"
       ],
-      "sum": "Foreign Minister Abbas Araghchi said any deal with Washington must protect Iran's interests and prevent further war, while insisting Iran will not retreat. Separately, more ships were reported hit by mines east of the Strait of Hormuz late Thursday. There is still no serious negotiating track with the US, according to reports.",
+      "sum": "Ship tracker Windward counted just 12 vessels moving through the Strait of Hormuz in the 24 hours to Dec. 17, five of them with transponders switched off. The UN's maritime agency has now confirmed 171 incidents involving ships since the US-Iran war began. Several more vessels, including a bulk carrier and an LNG tanker, were hit this week, and the Houthis claimed strikes on Saudi ports and energy sites.",
       "pts": [
-        "Iran signals openness to an end to the war on its terms",
-        "More tankers hit by mines near Hormuz",
-        "No formal talks underway"
+        "12 transits in 24 hours, 5 running dark",
+        "IMO confirms 171 ship incidents",
+        "Houthis claim hits on Saudi energy sites"
       ],
-      "why": "Any credible path to ending the Gulf war would likely pull oil lower and ease inflation pressure on bonds."
+      "why": "Choked Gulf shipping keeps a risk premium in oil, feeding inflation and Fed hike odds."
     },
     {
-      "id": "sp500-monthly-losing-streak",
-      "h": "S&P 500 needs about 2% more to avoid its longest monthly losing streak since 2011",
-      "s": "24/7 Wall St.",
-      "u": "https://247wallst.com/investing/2026/12/18/the-sp-500-is-2-away-from-snapping-its-monthly-losing-streak/",
-      "ts": "2026-12-18T12:07:00Z",
-      "imp": "m",
-      "cat": "Markets",
-      "rel": [
-        "SPY",
-        "VTI"
-      ],
-      "sum": "Even after Thursday's 3.2% surge, its second-best day of 2026, the S&P 500 is still down about 2% for December. To end the month positive it must close above roughly 7,345 on December 31. Failing that, it would log its longest string of monthly losses since 2011. November PCE inflation data next Wednesday is the next big test.",
-      "pts": [
-        "Index closed Thursday at about 7,197",
-        "Needs a close above about 7,345 on Dec. 31",
-        "PCE report due Dec. 23"
-      ],
-      "why": "Whether a year-end rally holds will shape the final 2026 returns of broad funds like VTI."
-    },
-    {
-      "id": "burry-nvidia-calls",
-      "h": "Michael Burry drops his bearish Nvidia bets and buys long-dated calls",
-      "s": "PiQ",
-      "u": "https://piqmarkets.com/story/michael-burry-exits-nvidia-puts-buys-bullish-calls",
-      "ts": "2026-12-18T11:26:00Z",
-      "imp": "m",
-      "cat": "Tech",
-      "rel": [
-        "NVDA"
-      ],
-      "sum": "Investor Michael Burry said he has closed his put options against Nvidia and bought call options expiring in 2028 and 2029. He described the calls largely as a hedge against a sharp bear-market rally in AI stocks. The disclosure follows Nvidia's roughly 12% jump on Thursday, though the stock remains far below its October record.",
-      "pts": [
-        "Exited Nvidia puts",
-        "Bought 2028-2029 calls as a hedge",
-        "Nvidia still about 43% below its peak"
-      ],
-      "why": "A prominent bear stepping back is a sentiment signal for NVDA holders, though Burry framed it as a hedge rather than a bullish call."
-    },
-    {
-      "id": "treasury-2y-jump-jan-hike",
-      "h": "Two-year Treasury yield jumps 10 basis points to 4.81% as January hike bets firm",
-      "s": "FinancialMarkets.com",
-      "u": "https://financialmarkets.com/article/two-year-treasury-yields-jumped-10-basis-points-on-a-day-stocks-rallied-3-bill-r",
-      "ts": "2026-12-18T10:55:00Z",
-      "imp": "m",
+      "id": "us-current-account-q3-wider",
+      "h": "US current-account deficit widens to $361 billion in Q3, well above forecasts",
+      "s": "Investrade",
+      "u": "https://investrade.com/market-review-december-18-2026/",
+      "ts": "2026-12-18T13:30:00Z",
+      "imp": "l",
       "cat": "Economy",
       "rel": [
-        "TLT",
-        "IEF",
-        "SHY",
-        "BND"
+        "UUP",
+        "TLT"
       ],
-      "sum": "Treasury yields rose sharply across the curve Thursday even as stocks surged, with the two-year up about 10 basis points to 4.81% and the 10-year near 4.99%. Short-term bill yields now reflect a high chance of another Fed rate increase in January, with futures putting the odds near 84%. The Atlanta Fed's GDPNow tracker for fourth-quarter growth slipped to 1.5%.",
+      "sum": "The US current-account gap grew to about $361.4 billion in the third quarter, or 4.4% of GDP. Economists had expected a figure closer to $320 billion. A wider deficit means the US relies more on foreign capital to fund spending, which matters for demand at Treasury auctions.",
       "pts": [
-        "2-year 4.81%, 10-year 4.99%, 30-year 5.38%",
-        "January hike odds ~84%",
-        "Import prices up 9.7% year over year"
+        "Deficit at $361.4B, 4.4% of GDP",
+        "Forecast was about $320B"
       ],
-      "why": "Rising yields lower bond fund prices and make the 10-year's approach to 5% a key risk for stock valuations."
+      "why": "A larger external gap can add pressure on long-term Treasury yields and the dollar over time."
     },
     {
-      "id": "ether-flips-tether",
-      "h": "Ether retakes No. 2 crypto spot from Tether as ETH funds draw inflows",
-      "s": "The Cryptonomist",
-      "u": "https://en.cryptonomist.ch/2026/12/18/ether-reclaims-second-spot/",
-      "ts": "2026-12-18T10:50:00Z",
-      "imp": "m",
-      "cat": "Crypto",
-      "rel": [
-        "ETH",
-        "BTC",
-        "ETHA"
-      ],
-      "sum": "Ether's market value climbed to about $175 billion, pushing it back ahead of Tether's stablecoin for second place among cryptocurrencies. The rebound followed SEC guidance on decentralized lending and the largest daily inflow into spot Ether funds since early November, about $49 million. Analysts called it a relief rally rather than a turnaround. Bitcoin lagged near $45,000.",
-      "pts": [
-        "ETH market cap ~$175B",
-        "Spot ETH funds took in ~$49M",
-        "Analysts see a relief rally"
-      ],
-      "why": "Ether outperforming bitcoin hints at shifting crypto flows that can affect BTC's relative strength."
-    },
-    {
-      "id": "btc-etf-outflows-six-days",
-      "h": "Bitcoin ETFs log a sixth straight day of outflows, losing about $1.15 billion",
-      "s": "The Crypto Basic",
-      "u": "https://thecryptobasic.com/2026/12/18/bitcoin-etfs-lose-1-15-billion-in-six-trading-days-as-ethereum-etfs-attract-49-million/",
-      "ts": "2026-12-18T10:25:00Z",
+      "id": "btc-65pct-off-record-etf-outflows",
+      "h": "Bitcoin sits more than 65% below its record as ETF outflows hit about $6.9B this year",
+      "s": "FXStreet",
+      "u": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-lost-over-65-from-its-record-high-what-went-wrong-and-what-comes-next-202612181322",
+      "ts": "2026-12-18T13:22:00Z",
       "imp": "m",
       "cat": "Crypto",
       "rel": [
         "BTC",
         "IBIT",
-        "GBTC"
+        "COIN"
       ],
-      "sum": "US spot bitcoin funds have seen net withdrawals for six trading days in a row, totaling roughly $1.15 billion since Dec. 10. Thursday's outflow was about $89 million, smaller than Wednesday's $282 million, with Grayscale's GBTC leading the exits. Ether funds saw inflows over the same day, but analysts said one day is not a lasting rotation.",
+      "sum": "Bitcoin is now down more than 65% from its October 2025 peak near $126,000. US spot bitcoin ETFs have seen roughly $6.9 billion of net outflows in 2026, with November alone losing about $6.2 billion, the worst month since they launched. The article blames the Fed's switch to rate hikes and a large Binance hack in October among other factors.",
       "pts": [
-        "~$1.15B out over six days",
-        "GBTC led Thursday's outflows",
-        "Pace of outflows slowing"
+        "Down over 65% from the $126K record",
+        "ETF outflows near $6.9B year to date",
+        "November was the worst outflow month ever"
       ],
-      "why": "Persistent ETF selling is a headwind for BTC prices even as the broader market rebounds."
+      "why": "Persistent fund outflows suggest BTC lacks the steady buyer base needed for a quick recovery."
     },
     {
-      "id": "fed-officials-split-bowman",
-      "h": "Fed officials back the inflation fight but Bowman resists committing to more hikes",
-      "s": "Reuters via Hawaii Tribune-Herald",
-      "u": "https://www.hawaiitribune-herald.com/2026/12/18/nation-world-news/fed-officials-united-on-inflation-fight-but-keeping-rate-view-cards-close/",
-      "ts": "2026-12-18T10:05:00Z",
-      "imp": "m",
-      "cat": "Economy",
+      "id": "crypto-mcap-below-2t",
+      "h": "Bitcoin is down more than 20% in December and about half for 2026; crypto value dips below $2T",
+      "s": "PrimeXBT",
+      "u": "https://primexbt.com/news/bitcoin-falls-over-20-in-december-and-loses-about-half-its-value-in-2026/",
+      "ts": "2026-12-18T12:00:00Z",
+      "imp": "l",
+      "cat": "Crypto",
       "rel": [
-        "TLT",
-        "BND"
+        "BTC",
+        "ETH"
       ],
-      "sum": "A round of comments this week shows most Fed policymakers agree inflation must come down, though they differ on how fast to hike. Cleveland's Hammack wants a few more increases next year and Chicago's Goolsbee flagged data-center spending as an inflation driver. Governor Bowman said policy is not on a preset path and wants to see the effects of the September and December hikes first. The Fed's range now stands at 4% to 4.25%.",
+      "sum": "Bitcoin closed near $43,950 on Dec. 16, compared with about $87,500 at the end of 2025, a drop of roughly half. December alone has taken off more than 20%. The total value of all crypto assets slipped under $2 trillion over the same stretch.",
       "pts": [
-        "Fed funds range at 4%-4.25% after last week's hike",
-        "Projections show about another half point of hikes in 2027",
-        "Bowman is the most cautious voice"
+        "BTC near $43,950 on Dec. 16",
+        "2025 close was about $87,500",
+        "Total crypto value under $2T"
       ],
-      "why": "The degree of Fed unity will set the path for bond yields, which drive returns in bond funds and stock valuations."
+      "why": "BTC is on track for one of its worst years, a reminder of its volatility in a portfolio."
     },
     {
-      "id": "asia-open-dec18",
-      "h": "Nikkei closes above 60,000 and Hong Kong gains as Asia extends the chip rebound",
-      "s": "RTHK",
-      "u": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/en/component/k2/1882050-20261218.htm?spTabChangeable=0",
-      "ts": "2026-12-18T09:24:00Z",
+      "id": "bmy-milvexian-stroke-miss",
+      "h": "Bristol Myers falls after its milvexian stroke trial misses the main goal",
+      "s": "money365",
+      "u": "https://www.money365.market/news/sector/healthcare/brief/2026-12-18",
+      "ts": "2026-12-18T11:50:00Z",
       "imp": "m",
-      "cat": "Markets",
+      "cat": "Business",
       "rel": [
-        "EWJ",
-        "EWH",
-        "FXI",
-        "VXUS"
+        "BMY",
+        "JNJ",
+        "XLV"
       ],
-      "sum": "Japan's Nikkei 225 rose about 1.2% to close near 60,480, helped by chip-equipment stocks such as Advantest, even as the BoJ hiked. Hong Kong's Hang Seng gained about 0.6% to around 22,000 but still lost roughly 1% for the week. Mainland markets were mixed, with Shanghai barely higher and Shenzhen and ChiNext lower, while Korea's Kospi finished flat.",
+      "sum": "Bristol Myers Squibb said a late-stage trial of its blood thinner milvexian for stroke prevention did not meet its primary endpoint. The stock is down about 12% over the past week and month. Milvexian had been seen as a key future growth driver as older drugs lose patent protection.",
       "pts": [
-        "Nikkei +1.2% to ~60,482",
-        "Hang Seng +0.6% but down ~1% on the week",
-        "Shanghai +0.1%, ChiNext -1.2%"
+        "Phase 3 LIBREXIA Stroke trial missed",
+        "BMY down about 12% over a week"
       ],
-      "why": "Asian equities are a large slice of VXUS, and Japan holding up through a rate hike is a constructive sign."
+      "why": "A big pipeline setback at a major drugmaker hits health care funds like PRHCX."
     },
     {
-      "id": "india-us-deal-claims-gap",
-      "h": "Trump touts zero tariffs and $600B of Indian purchases, but the joint text is narrower",
-      "s": "The Week",
-      "u": "https://theweek.in/news/biz-tech/2026/12/18/india-us-trade-deal-trump-claims-bta.html",
-      "ts": "2026-12-18T08:40:00Z",
+      "id": "pfizer-2027-5b-headwind",
+      "h": "Pfizer warns of about a $5 billion revenue hit in 2027 from patent expirations",
+      "s": "money365",
+      "u": "https://www.money365.market/news/sector/healthcare/brief/2026-12-18",
+      "ts": "2026-12-18T11:45:00Z",
       "imp": "m",
-      "cat": "World",
+      "cat": "Business",
       "rel": [
-        "INDA",
-        "VXUS"
+        "PFE",
+        "XLV"
       ],
-      "sum": "President Trump said India would drop all tariffs on US goods and buy $600 billion of American products. The official joint statement says talks were substantially concluded on Dec. 14, but the interim deal still has to be signed and pass domestic legal steps. India would cut duties on industrial and some farm goods while shielding dairy, grains, poultry and several other sensitive sectors. Its purchase pledge is $500 billion over five years and depends on commercial terms.",
+      "sum": "Pfizer told investors it expects roughly $5 billion of lost revenue in 2027 as key drugs face generic and biosimilar competition. Shares fell nearly 5% after the outlook. The patent cliff is a theme across large drugmakers heading into next year.",
       "pts": [
-        "Interim deal not yet signed",
-        "India keeps farm sectors protected",
-        "Purchase pledge $500B over five years"
+        "About $5B 2027 revenue headwind",
+        "Shares fell nearly 5%"
       ],
-      "why": "A US-India deal lowers trade risk for an important emerging market inside VXUS."
+      "why": "Patent cliffs at big pharma shape returns for health care funds such as PRHCX."
     },
     {
-      "id": "rayson-hk-ipo-pop",
-      "h": "Rayson soars about 44% in its Hong Kong trading debut",
-      "s": "Asia Market Sense",
-      "u": "https://asianmarketsense.substack.com/p/asia-market-sense-data-impacting-112",
-      "ts": "2026-12-18T08:10:00Z",
+      "id": "moderna-merck-bladder-vaccine",
+      "h": "Moderna jumps about 10% on early bladder cancer vaccine data with Merck",
+      "s": "money365",
+      "u": "https://www.money365.market/news/sector/healthcare/brief/2026-12-18",
+      "ts": "2026-12-18T11:40:00Z",
       "imp": "l",
       "cat": "Business",
       "rel": [
-        "EWH",
-        "VXUS"
+        "MRNA",
+        "MRK"
       ],
-      "sum": "Shares of Rayson closed their first day in Hong Kong at HK$313, about 43.6% above the HK$218 offer price. The strong debut adds to a busy year for Hong Kong listings. The Hang Seng index edged up about 0.6% the same day. Robust IPO demand signals investor appetite for Chinese growth names despite trade tensions.",
+      "sum": "Moderna shares rose about 9.6% after interim mid-stage data for its personalized cancer vaccine in bladder cancer, developed with Merck. The result adds to hopes for the companies' cancer vaccine platform. Amgen separately raised its quarterly dividend 4.8% to $2.64.",
       "pts": [
-        "Closed at HK$313 vs HK$218 offer",
-        "Gain of about 43.6%",
-        "Hong Kong IPO market stays hot"
+        "Moderna up about 9.6%",
+        "Interim Phase 2 data with Merck",
+        "Amgen lifts dividend 4.8%"
       ],
-      "why": "A healthy Hong Kong IPO market supports sentiment toward Chinese stocks in VXUS."
+      "why": "Biotech wins help offset pharma setbacks in health care fund holdings."
+    },
+    {
+      "id": "amgen-dividend-raise",
+      "h": "Amgen raises its quarterly dividend 4.8% to $2.64 a share",
+      "s": "money365",
+      "u": "https://www.money365.market/news/sector/healthcare/brief/2026-12-18",
+      "ts": "2026-12-18T11:35:00Z",
+      "imp": "l",
+      "cat": "Business",
+      "rel": [
+        "AMGN"
+      ],
+      "sum": "Amgen lifted its quarterly payout by 4.8% to $2.64, which works out to $10.56 a year. The increase continues a long run of annual dividend hikes. It signals confidence in cash flow despite pricing pressure across the drug industry.",
+      "pts": [
+        "New quarterly dividend $2.64",
+        "Annual rate $10.56"
+      ],
+      "why": "Steady dividend growth from large biotechs supports income in health care funds."
+    },
+    {
+      "id": "btc-treasury-5pct-competition",
+      "h": "Near-5% risk-free Treasury yields are sapping demand for bitcoin",
+      "s": "Crypto Briefing",
+      "u": "https://cryptobriefing.com/bitcoin-demand-reportedly-wanes-amid-5-risk-free-us-treasury-yields/",
+      "ts": "2026-12-18T10:43:00Z",
+      "imp": "l",
+      "cat": "Crypto",
+      "rel": [
+        "BTC",
+        "TLT"
+      ],
+      "sum": "With Treasuries paying close to 5%, investors have less reason to hold a non-yielding asset like bitcoin, according to a Bloomberg newsletter summarized by Crypto Briefing. Bitcoin traded near $44,400 at the time. Prediction markets showed strong odds it would stay above $36,000 near term but weaker odds of a move past $50,000.",
+      "pts": [
+        "Treasury yields near 5% compete with BTC",
+        "BTC was near $44,400 Dec. 18"
+      ],
+      "why": "Higher safe yields raise the opportunity cost of holding BTC."
+    },
+    {
+      "id": "apple-micron-8-5b-memory",
+      "h": "Apple and Micron expand a deal to $8.5 billion for American-made memory chips",
+      "s": "Stocktwits",
+      "u": "https://stocktwits.com/news-articles/markets/equity/oracle-micron-results-boost-ai-sentiment-nvidia-still-under-scanner-as-more-ceo-affairs-come-to-light/cNdd17kRaPq",
+      "ts": "2026-12-18T09:06:00Z",
+      "imp": "m",
+      "cat": "Tech",
+      "rel": [
+        "AAPL",
+        "MU"
+      ],
+      "sum": "Apple and Micron widened their supply pact to about $8.5 billion for memory made in the US, with output due to start in 2028. Micron also approved another $36 billion of buybacks after a quarter in which sales jumped more than fourfold to $63.6 billion. Even so, Micron shares fell after its guidance missed lofty hopes.",
+      "pts": [
+        "$8.5B US-made memory deal, production from 2028",
+        "Micron adds $36B buyback",
+        "Q1 sales of $63.6B beat estimates"
+      ],
+      "why": "Onshoring of chip supply and memory demand from AI support the semiconductor names in broad funds."
+    },
+    {
+      "id": "nvidia-huang-testimony-lutnick",
+      "h": "Nvidia stays under scrutiny as reports say Huang disclosed more affairs in closed testimony",
+      "s": "Stocktwits",
+      "u": "https://stocktwits.com/news-articles/markets/equity/oracle-micron-results-boost-ai-sentiment-nvidia-still-under-scanner-as-more-ceo-affairs-come-to-light/cNdd17kRaPq",
+      "ts": "2026-12-18T09:05:00Z",
+      "imp": "m",
+      "cat": "Tech",
+      "rel": [
+        "NVDA"
+      ],
+      "sum": "Reports based on closed-door testimony say Nvidia CEO Jensen Huang acknowledged affairs with more foreign nationals than previously known. Commerce Secretary Lutnick's Senate testimony on chip diversion to China produced no major new damage. The governance cloud remains even as Nvidia shares rebounded strongly this week.",
+      "pts": [
+        "More Huang affairs disclosed, per reports",
+        "Lutnick testimony added little new",
+        "Board faces Senate and New York scrutiny"
+      ],
+      "why": "Governance and export risks remain a swing factor for NVDA despite its sharp rebound."
     },
     {
       "id": "boj-decision-fri",
@@ -1526,25 +1416,46 @@
       "why": "Higher Japanese rates can pull money home from global bond markets and move the yen, which affects VXUS returns and US yields."
     },
     {
-      "id": "japan-cpi-nov",
-      "h": "Japan's November inflation runs at 2.5%, with core at 2.6%",
-      "s": "Edge Consultancy",
-      "u": "https://edgeconsultancykw.com/weekly-markets-summary-19-december-2026/",
-      "ts": "2026-12-17T23:30:00Z",
+      "id": "ecb-hike-275-room-for-more",
+      "h": "ECB lifts deposit rate to 2.75%, its third hike of 2026, and leaves the door open to more",
+      "s": "investingLive",
+      "u": "https://investinglive.com/central-banks/ecb-raises-rates-to-2-75-why-its-own-forecasts-leave-room-for-one-more-hike/",
+      "ts": "2026-12-18T02:04:00Z",
       "imp": "m",
       "cat": "Economy",
       "rel": [
-        "EWJ",
-        "FXY",
-        "VXUS"
+        "VXUS",
+        "FEZ",
+        "EURUSD"
       ],
-      "sum": "Consumer prices in Japan rose 2.5% from a year earlier in November, with the core measure up 2.6%. The data arrived hours before the Bank of Japan lifted its policy rate to 1.5%, the highest in about three decades. Inflation above the 2% target backs further tightening, though the yen has kept weakening past 161 per dollar. The Nikkei still gained about 5% for the week.",
+      "sum": "The European Central Bank raised its deposit rate a quarter point to 2.75% and said it will decide meeting by meeting. Staff now see 2027 inflation at 3.1%, up sharply from 2.5% in September, with euro-area inflation at 3.7% in November. Germany's two-year yield moved above 3%. Banks are split: Morgan Stanley expects another hike in March, while Deutsche Bank thinks this was the last.",
       "pts": [
-        "Headline CPI 2.5%, core 2.6%",
-        "Supports BoJ tightening",
-        "Yen remains weak"
+        "Third ECB hike this year, to 2.75%",
+        "2027 inflation forecast raised to 3.1%",
+        "Hernandez de Cos succeeds Lagarde on Feb. 8"
       ],
-      "why": "Japanese inflation and BoJ policy drive the yen and global bond yields, affecting VXUS and bond funds."
+      "why": "Higher European rates weigh on eurozone stocks and bonds held in international funds like VXUS."
+    },
+    {
+      "id": "jobless-claims-record-low",
+      "h": "US jobless claims fall to a historic low even as the Fed keeps hiking",
+      "s": "The Edge Malaysia (Bloomberg)",
+      "u": "https://theedgemalaysia.com/node/830247",
+      "ts": "2026-12-17T23:22:00Z",
+      "imp": "m",
+      "cat": "Economy",
+      "rel": [
+        "SPY",
+        "TLT",
+        "VTI"
+      ],
+      "sum": "First-time unemployment claims for the week ending Dec. 12 dropped to a record low, pointing to a labor market that is still very tight. The reading landed on the same day stocks posted their best gain since late November and the 10-year yield pushed to about 4.99%. A strong job market gives the Fed more room to keep raising rates into 2027.",
+      "pts": [
+        "Claims for week to Dec. 12 at a historic low",
+        "10-year yield near 4.99%",
+        "Supports case for a January hike"
+      ],
+      "why": "Tight labor data raises the odds of more Fed hikes, a headwind for bond funds and rate-sensitive stocks."
     },
     {
       "id": "iran-nine-ships-four-days",
@@ -1566,47 +1477,6 @@
         "US says strategy continues; no deal sought"
       ],
       "why": "Escalating Gulf attacks keep oil and inflation risk elevated, which pressures bonds and adds volatility to stock funds."
-    },
-    {
-      "id": "anthropic-nvidia-17b-talks",
-      "h": "Nvidia rallied nearly 12% in a day on a report Anthropic may buy about $17B of its hardware",
-      "s": "Swingfolio",
-      "u": "https://swingfolio.com/daily/us/2026-12-19/weekend",
-      "ts": "2026-12-17T21:00:00Z",
-      "imp": "m",
-      "cat": "Tech",
-      "rel": [
-        "NVDA",
-        "ANT",
-        "AMD"
-      ],
-      "sum": "Nvidia shares jumped close to 12% on Thursday after a report said Anthropic is negotiating to purchase roughly $17 billion of Nvidia hardware. The move helped Nvidia finish the week up almost 11% at about $141, after touching a 52-week low earlier in the week. The news fed a broader chip rebound that also lifted AMD more than 20% for the week. A deal of that size would be one of the largest single AI hardware orders on record.",
-      "pts": [
-        "NVDA +11.75% Thursday, +10.7% for the week",
-        "Reported talks for about $17B of hardware",
-        "Chip rebound lifted AMD over 20%"
-      ],
-      "why": "A large new AI buyer supports Nvidia demand forecasts, a big weight in NVDA, VTI and growth funds like FACGX."
-    },
-    {
-      "id": "boe-holds-split-vote",
-      "h": "Bank of England holds rates at 4% in a knife-edge 5-4 vote",
-      "s": "Edge Consultancy",
-      "u": "https://edgeconsultancykw.com/weekly-markets-summary-19-december-2026/",
-      "ts": "2026-12-17T12:00:00Z",
-      "imp": "m",
-      "cat": "Economy",
-      "rel": [
-        "EWU",
-        "VXUS"
-      ],
-      "sum": "The Bank of England kept its key rate at 4% in a 5-4 vote, showing a deeply divided committee. The decision came the same day the ECB raised its deposit rate to 2.75% and shortly before the Bank of Japan hiked. Taiwan's central bank also raised rates to a near two-decade high. Global central banks are leaning hawkish as energy prices push inflation up.",
-      "pts": [
-        "Rate held at 4%",
-        "Vote split 5-4",
-        "Contrasts with ECB and BoJ hikes"
-      ],
-      "why": "Divergent central bank paths move currencies and returns in international funds like VXUS."
     }
   ]
 }
