@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:53:37Z",
+ "updated": "2026-12-21T21:54:14Z",
  "policy": {
   "budgetBytes": 5242880,
   "keepDailyDays": 7,
@@ -28,6 +28,16 @@
   ]
  },
  "reports": [
+  {
+   "id": "2026-12-21",
+   "type": "daily",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "title": "Monday, Dec 21, 2026",
+   "headline": "S&P 500 gains 0.7% for a 4th day as Anthropic slides in Nasdaq-100 debut; 10-year tops 5%",
+   "path": "news-archive/2026/12/2026-12-21.md",
+   "bytes": 5027
+  },
   {
    "id": "2026-12-18",
    "type": "daily",
@@ -141,16 +151,16 @@
  ],
  "log": [],
  "storage": {
-  "bytes": 50963,
+  "bytes": 55990,
   "budgetBytes": 5242880,
-  "ratio": 0.00972,
+  "ratio": 0.01068,
   "tier": "Relaxed",
   "byType": {
    "daily": {
-    "count": 11,
-    "bytes": 50963
+    "count": 12,
+    "bytes": 55990
    }
   },
-  "measured": "2026-12-18T21:54:01Z"
+  "measured": "2026-12-21T21:54:25Z"
  }
 }
