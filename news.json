@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-20T23:45:00Z",
+ "updated": "2026-12-21T02:55:00Z",
  "items": [
+  {
+   "id": "us-futures-sunday-dec20",
+   "h": "US stock futures edge up Sunday night as Brent climbs toward $91 ahead of PCE week",
+   "s": "IUX24",
+   "u": "https://www.iux24.com/news/asian-shares-advance-following-wall-street-gains-as-investors-weigh-upcoming-inflation-data-and-federal-reserve-policy-20261221/",
+   "ts": "2026-12-21T00:52:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VTI",
+    "SPY",
+    "QQQ",
+    "TLT"
+   ],
+   "sum": "S&P 500 and Nasdaq-100 futures opened Sunday evening with small gains of about 0.1% to 0.2% after last week's 3.3% S&P advance. Brent crude rose nearly 1% to about $90.77 and gold added about 0.5%. The 10-year Treasury yield sat just under 5%, and traders still put roughly an 83% chance on a Fed hike on January 27. Wednesday's PCE inflation report is the key event in a holiday-shortened week.",
+   "pts": [
+    "S&P futures up about 0.1%",
+    "Brent near $90.77, gold near $3,675",
+    "10-year yield about 4.99%"
+   ],
+   "why": "A calm open keeps last week's rally intact for VTI, while near-5% yields and January hike odds remain the main risk for bond funds."
+  },
+  {
+   "id": "asia-open-nikkei-61k-dec21",
+   "h": "Nikkei tops 61,000 and Kospi gains 1% as Asia opens the holiday week higher",
+   "s": "HK MoneyClub",
+   "u": "https://www.hkmoneyclub.com/en/2026/12/21/japan-south-korea-stocks-open-higher-nikkei-rises-over-1-kospi-gains-nearly-1-softbank-jumps-over-4/",
+   "ts": "2026-12-21T00:28:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "EWJ",
+    "EWY"
+   ],
+   "sum": "Japanese and Korean shares opened Monday with gains of roughly 1%, picking up where Wall Street's strong Friday left off. The Nikkei 225 climbed past 61,000 and the Kospi traded near 5,200. SoftBank Group jumped about 4% and Samsung added more than 1%, extending last week's chip rally. The moves come even as the Bank of Japan's hike to 1.5% takes effect Monday.",
+   "pts": [
+    "Nikkei up about 1.2% near 61,200",
+    "Kospi up about 1% near 5,200",
+    "SoftBank up roughly 4%"
+   ],
+   "why": "Japan and Korea are large weights in VXUS, so a firm start to the week in Asia supports international fund returns."
+  },
+  {
+   "id": "iraq-tanker-sht2-drone-dec20",
+   "h": "Drone hits tanker near Basra as Iran's Guards warn US warships and air mine-laying video",
+   "s": "Fox News via WFIW",
+   "u": "https://www.wfiwradio.com/2026/12/20/iran-puts-us-navy-fleet-on-notice-as-chilling-strait-of-hormuz-mine-laying-video-drops/",
+   "ts": "2026-12-20T23:35:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "USO",
+    "BNO",
+    "XLE"
+   ],
+   "sum": "A tanker named SHT2 was struck by a drone on Sunday afternoon in an Iraqi ship-to-ship transfer area near Basra, according to Iraq's prime minister's office. A senior Revolutionary Guards commander called US warships highly vulnerable and claimed Iran can strike more than 600 km away. Iranian state TV broadcast footage of speedboats laying mines at night in the Strait of Hormuz. US Central Command said 174 commercial ships have been redirected under the blockade so far.",
+   "pts": [
+    "Attack spreads to Iraqi waters near Basra",
+    "Iran counts about 23 attacks so far in December",
+    "CENTCOM: 174 vessels redirected, 7 disabled"
+   ],
+   "why": "Attacks moving into Iraqi export lanes add to oil supply risk, which feeds inflation worries and pressures both stocks and bonds."
+  },
   {
    "id": "tech-fund-inflows-eps-2027",
    "h": "Tech funds pull in $8.4 billion as analysts see 16% S&P earnings growth in 2027",
@@ -201,6 +265,25 @@
     "Nvidia and Musk criticize the move"
    ],
    "why": "Signals friction between top AI labs and chip suppliers just as Anthropic joins the Nasdaq-100."
+  },
+  {
+   "id": "openai-codex-oversight-study",
+   "h": "OpenAI study finds staff did not know what Codex agents decided 43% of the time",
+   "s": "The Next Web",
+   "u": "https://thenextweb.com/news/openai-codex-research-decisions-human-oversight-study",
+   "ts": "2026-12-20T16:33:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "MSFT"
+   ],
+   "sum": "An internal OpenAI study found its Codex coding agents made about 16 times more research design choices in November than in April. Researchers were unaware of the agents' decisions in roughly 43% of cases. The findings show how quickly AI agents are taking on real engineering work. They also raise questions about how companies keep humans in control of automated work.",
+   "pts": [
+    "Agent decisions up about 16x since April",
+    "Researchers unaware 43% of the time",
+    "Raises oversight questions"
+   ],
+   "why": "Fast agent adoption supports demand for AI compute from NVDA and cloud providers like AMZN."
   },
   {
    "id": "crypto-hacks-youhodler",
@@ -407,6 +490,25 @@
    "why": "Off-balance-sheet funding helps Amazon expand AWS capacity without straining its own cash."
   },
   {
+   "id": "nanda-leaves-deepmind-metr",
+   "h": "DeepMind interpretability lead Neel Nanda quits for METR, warning of an 'AI Chernobyl'",
+   "s": "The Next Web",
+   "u": "https://thenextweb.com/news/neel-nanda-deepmind-resigns-ai-chernobyl-metr",
+   "ts": "2026-12-20T14:11:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "GOOGL"
+   ],
+   "sum": "Neel Nanda, who led Google DeepMind's interpretability research, has resigned and will join the AI evaluation group METR in January. He warned that the industry risks a major AI accident if safety work does not keep pace. His exit follows a busy week of debate over AI lab safety policies. It highlights growing tension between rapid AI deployment and oversight.",
+   "pts": [
+    "Joins METR in January",
+    "Warns of a possible major AI accident",
+    "Adds to AI safety debate"
+   ],
+   "why": "Rising safety concerns could shape AI regulation, a factor for the AI-heavy megacaps in VTI and growth funds."
+  },
+  {
    "id": "tehran-car-bomb-scientist",
    "h": "Car bomb near Tehran kills a technology specialist in what Iran calls an assassination",
    "s": "Al Jazeera",
@@ -447,25 +549,44 @@
    "why": "A busy Hong Kong market supports Asian financials in VXUS but could add equity supply."
   },
   {
-   "id": "microsoft-pqc-2027",
-   "h": "Microsoft pulls forward its post-quantum encryption goal to the end of 2027",
-   "s": "AI Weekly (CNBC)",
-   "u": "https://aiweekly.co/ai-news-today/edition/2026-12-20",
-   "ts": "2026-12-20T13:00:00Z",
+   "id": "meta-muse-chats-ads",
+   "h": "Meta will use Muse AI chat interests to target Instagram and Facebook ads by default",
+   "s": "The Decoder",
+   "u": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+   "ts": "2026-12-20T13:38:00Z",
    "imp": "l",
    "cat": "Tech",
    "rel": [
-    "MSFT",
-    "IBM",
-    "BTC"
+    "META"
    ],
-   "sum": "Microsoft has moved its target for adopting quantum-resistant cryptography across its products to the end of 2027, two years ahead of its earlier 2029 goal. The shift reflects growing concern that advances in computing, including AI, could weaken today's encryption sooner than expected. The worry has also weighed on crypto sentiment recently.",
+   "sum": "Meta is launching an Interests feature that turns topics from users' conversations with its Muse AI assistant into ad-targeting signals on Instagram and Facebook. The data sharing is switched on by default for new Muse users. The move ties Meta's AI spending more directly to its ad revenue. It may also attract privacy scrutiny, especially in Europe.",
    "pts": [
-    "Target moved to end-2027 from 2029",
-    "Covers Microsoft's product lineup",
-    "Reflects faster-than-expected security threats"
+    "AI chat topics feed ad targeting",
+    "On by default for new users",
+    "Possible privacy pushback"
    ],
-   "why": "Signals rising security spending in tech and feeds the debate over long-term bitcoin security."
+   "why": "Turning AI chats into ad dollars helps justify big tech AI spending, a key driver for megacaps in VTI."
+  },
+  {
+   "id": "btc-extreme-fear-sec-bullish",
+   "h": "Bitcoin dips to about $46,500 as crypto fear gauge sits at 13; SEC clears Bullish share-token plan",
+   "s": "The Company Chronicle",
+   "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-20-2026",
+   "ts": "2026-12-20T13:20:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "sum": "Bitcoin traded near $46,500 on Sunday morning, down about 1.6% in a day and roughly 2% over the week, while ether held near $1,556. The widely watched Crypto Fear and Greed Index stayed in extreme fear at 13. Separately, SEC staff gave no-action relief on Friday to a Bullish and Equiniti program that links traditional shares with blockchain records. Bullish expects its purchase of Equiniti to close January 6.",
+   "pts": [
+    "Fear and Greed Index at 13",
+    "Ether up about 6% on the week",
+    "SEC no-action relief for tokenized-share bridge"
+   ],
+   "why": "Sentiment this weak often marks sharp swings in either direction for a BTC holding, while regulatory progress on tokenized shares is a slow-burn positive."
   },
   {
    "id": "holiday-week-pce-gdp",
@@ -487,6 +608,27 @@
     "Early close Thursday, closed Friday"
    ],
    "why": "A hot PCE reading could lock in a January hike and hit bond funds; a soft one could extend the year-end rally."
+  },
+  {
+   "id": "microsoft-pqc-2027",
+   "h": "Microsoft pulls forward its post-quantum encryption goal to the end of 2027",
+   "s": "AI Weekly (CNBC)",
+   "u": "https://aiweekly.co/ai-news-today/edition/2026-12-20",
+   "ts": "2026-12-20T13:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "MSFT",
+    "IBM",
+    "BTC"
+   ],
+   "sum": "Microsoft has moved its target for adopting quantum-resistant cryptography across its products to the end of 2027, two years ahead of its earlier 2029 goal. The shift reflects growing concern that advances in computing, including AI, could weaken today's encryption sooner than expected. The worry has also weighed on crypto sentiment recently.",
+   "pts": [
+    "Target moved to end-2027 from 2029",
+    "Covers Microsoft's product lineup",
+    "Reflects faster-than-expected security threats"
+   ],
+   "why": "Signals rising security spending in tech and feeds the debate over long-term bitcoin security."
   },
   {
    "id": "japan-options-revival",
@@ -545,6 +687,25 @@
     "Latest in a string of December hacks"
    ],
    "why": "Repeated hacks keep risk appetite low across crypto, including BTC."
+  },
+  {
+   "id": "openai-bsd-conjecture-claim",
+   "h": "OpenAI says an internal model proved a weak form of a famous math conjecture",
+   "s": "The Decoder",
+   "u": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+   "ts": "2026-12-20T11:15:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "MSFT"
+   ],
+   "sum": "OpenAI claims an unreleased model produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, one of the major open problems in number theory. The proof has not yet been checked through peer review. OpenAI has made a string of similar research claims as it competes for investor attention ahead of a possible listing. Mathematicians will need time to verify the result.",
+   "pts": [
+    "Claim covers the weak form only",
+    "Not yet peer reviewed",
+    "Part of a run of AI research claims"
+   ],
+   "why": "Claims of frontier AI capability support the AI spending story behind NVDA and megacap tech, though unverified results carry little weight yet."
   },
   {
    "id": "black-sea-drone-ships",
@@ -691,6 +852,26 @@
    "why": "South Korea is a major weight in international funds like VXUS and a key chip supplier, so trade or security friction can hit Korean stocks and the won."
   },
   {
+   "id": "tesla-robotaxi-rally-dec18",
+   "h": "Tesla jumps 4.6% to $393 as its Texas robotaxi fleet grows past Waymo's count",
+   "s": "Companies History",
+   "u": "https://www.companieshistory.com/insights/tesla-stock-gains-4-6-to-393-as-robotaxi-fleet-expansion-draws-investor-focus/",
+   "ts": "2026-12-20T00:46:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "TSLA",
+    "VTI"
+   ],
+   "sum": "Tesla shares rose about 4.6% on Friday to close near $393, though they remain about 7% below their early-December level. Texas autonomous-vehicle records showed roughly 2,300 Tesla vehicles registered, including about 1,560 Cybercabs, compared with about 1,535 for Waymo. Seaport Global nudged its price target up to $483 and kept a buy rating. Investors are watching whether the robotaxi ramp can justify the stock's valuation into 2027.",
+   "pts": [
+    "Close near $393, up 4.6%",
+    "About 2,300 Teslas on Texas AV list",
+    "Seaport target raised to $483"
+   ],
+   "why": "Tesla is a top-10 weight in VTI and growth funds like FACGX, so its swings move broad US portfolios."
+  },
+  {
    "id": "physical-intelligence-raise",
    "h": "Robotics AI startup Physical Intelligence raises $1.5 billion at $20.6 billion valuation",
    "s": "AI E News",
@@ -835,6 +1016,29 @@
     "Tech sector +7.8%, materials worst"
    ],
    "why": "The AI trade is back in charge, which helps NVDA and growth-heavy funds but raises concentration risk."
+  },
+  {
+   "id": "ftc-doj-reverse-acquihire-hsr",
+   "h": "FTC and DOJ say AI 'reverse acquihire' deals can require merger filings",
+   "s": "AI Weekly",
+   "u": "https://aiweekly.co/alerts/ftc-doj-ai-reverse-acquihires-can-trigger-hsr-filings",
+   "ts": "2026-12-19T18:00:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "META",
+    "NVDA"
+   ],
+   "sum": "US antitrust agencies issued a policy statement saying deals where a big tech company hires a startup's team and licenses its technology can trigger premerger notification rules. Several large AI firms have used such arrangements to bring in talent without formally buying companies. The guidance means more of these deals could face review and waiting periods. It adds regulatory friction to how big platforms compete for AI talent.",
+   "pts": [
+    "Hiring-plus-licensing deals may need HSR filings",
+    "Targets a common big tech AI tactic",
+    "Could slow AI talent deals"
+   ],
+   "why": "More scrutiny of AI deal-making could slow how Amazon, Nvidia and other megacaps in VTI expand their AI capabilities."
   },
   {
    "id": "bouygues-iliad-deal",
@@ -1210,24 +1414,24 @@
    "why": "Secures future power for AWS growth but adds to Amazon's heavy capital spending."
   },
   {
-   "id": "houthis-hit-saudi-jazan",
-   "h": "Houthis say they targeted Saudi energy sites including a Riyadh refinery; Jazan power station hit",
-   "s": "Gulf News",
-   "u": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071",
-   "ts": "2026-12-18T23:27:00Z",
-   "imp": "m",
-   "cat": "World",
+   "id": "gold-survey-split-dec18",
+   "h": "Gold analysts split on next week as bullion slips under $3,660 on hike bets",
+   "s": "Kitco",
+   "u": "https://www.kitco.com/news/article/2026-12-18/wall-street-stampedes-sidelines-ahead-holidays-main-street-perfectly",
+   "ts": "2026-12-18T22:32:00Z",
+   "imp": "l",
+   "cat": "Commodities",
    "rel": [
-    "BZ=F",
-    "XLE"
+    "GLD",
+    "IAU"
    ],
-   "sum": "Yemen's Houthis said they aimed strikes at Saudi energy facilities, naming the Riyadh refinery and a Riyadh power station as well as sites in the kingdom's south and east. The Saudi-led coalition confirmed that an attack hit a power distribution station in Al-Madaya in the Jazan region. Saudi civil defense later lifted an emergency alert in Jazan. The strikes widen the Gulf conflict to Saudi energy infrastructure.",
+   "sum": "Spot gold ended the week near $3,657 an ounce, down slightly, after swinging between about $3,613 and $3,747. Kitco's weekly survey found Wall Street analysts mostly expecting sideways trading, while retail voters split evenly between gains and losses. A firm dollar, high Treasury yields and expected 2027 Fed hikes are weighing on the metal. One analyst sees a possible slide toward $3,200 to $3,300 by the end of the first quarter.",
    "pts": [
-    "Houthis name the Riyadh refinery among targets",
-    "Coalition confirms a hit on a Jazan power station",
-    "Emergency alert in Jazan later lifted"
+    "Gold near $3,657, down about 0.7% on week",
+    "Most analysts expect sideways trade",
+    "Retail poll split 38% up, 38% down"
    ],
-   "why": "Attacks on Saudi energy assets raise the odds of a sustained oil spike, a risk for both stocks and bonds."
+   "why": "Gold's weakness under rising real yields shows how tight the Fed outlook is, the same pressure facing bond funds."
   },
   {
    "id": "jpm-sp500-target-7700",
@@ -1248,93 +1452,6 @@
     "Junk spreads touched 380 bp on Dec. 11"
    ],
    "why": "A more cautious outlook from a major bank tempers return expectations for broad US stock funds next year."
-  },
-  {
-   "id": "private-credit-distress-19pct",
-   "h": "Morningstar DBRS says 19% of private credit borrowers it rates are now distressed",
-   "s": "FinancialMarkets.com",
-   "u": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-f890",
-   "ts": "2026-12-18T22:00:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "BX",
-    "APO",
-    "ARES",
-    "HYG"
-   ],
-   "sum": "Morningstar DBRS reported that 19% of the private credit borrowers it rates are in distress, up from 15% a year earlier. The rise comes as higher interest rates squeeze heavily indebted companies. Separately, junk bond spreads widened to around 380 basis points over Treasuries earlier in December. Together the figures point to growing stress in corporate credit.",
-   "pts": [
-    "Distressed share rises to 19% from 15%",
-    "Higher rates squeeze leveraged borrowers",
-    "High-yield spreads at the widest of the year"
-   ],
-   "why": "Rising credit stress could hit bond funds with high-yield exposure and the asset managers and lenders that hold private loans."
-  },
-  {
-   "id": "nasdaq-exits-correction-week",
-   "h": "Nasdaq climbs out of correction as stocks log their best three-day run since April 2025",
-   "s": "Oninvest",
-   "u": "https://en.oninvest.com/article/u-s-stocks-posted-their-best-three-day-gain-since-april-2025",
-   "ts": "2026-12-18T21:16:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "QQQ",
-    "SPY",
-    "VTI",
-    "NVDA"
-   ],
-   "sum": "After two losing sessions to start the week, US stocks rallied for three straight days, their strongest three-day stretch since April 2025. The Nasdaq Composite exited correction territory, and both the S&P 500 and the Dow ended a week higher for the first time in three weeks. Chipmakers led, with the Philadelphia semiconductor index up about 15% across Wednesday and Thursday. Some strategists said they would use the bounce to trim positions.",
-   "pts": [
-    "Nasdaq back out of correction",
-    "S&P 500 and Dow snap a two-week losing streak",
-    "Chip index up about 15% in two days"
-   ],
-   "why": "The rebound repaired much of the early-December damage to US stock funds like VTI, though skeptics still call it a counter-trend rally."
-  },
-  {
-   "id": "quad-witching-record-76t",
-   "h": "VIX drops nearly 15% to 17.4 as a massive year-end options expiry passes calmly",
-   "s": "TechFlow",
-   "u": "https://www.techflowpost.com/en-US/article/36272/us-stocks-dec-19-three-day-rally-nasdaq-up-1-92-anthropic-jumps-13-micron-falls-6",
-   "ts": "2026-12-18T21:10:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "QQQ",
-    "VTI",
-    "VIX"
-   ],
-   "sum": "Wall Street's fear gauge fell about 14.7% on Friday to close near 17.4, its lowest finish since early November. The decline came as trillions of dollars of quarterly stock and index options expired, an event estimated between $7.6 trillion and $8.3 trillion in notional value. Trading volume was heavy at roughly 27 billion shares, but the expiry did not derail the rally. Market breadth was strong, with advancers far outnumbering decliners on the NYSE.",
-   "pts": [
-    "VIX closes near 17.4",
-    "Lowest close since Nov. 4",
-    "Record-size expiry passes without disruption"
-   ],
-   "why": "Falling volatility tends to support steadier gains for broad index funds like VTI into year-end."
-  },
-  {
-   "id": "gold-weekly-slide-dec18",
-   "h": "Gold futures drop 1.5% Friday to about $3,678 as Fed hike bets and a firm dollar weigh",
-   "s": "Investrade",
-   "u": "https://investrade.com/market-review-december-18-2026/",
-   "ts": "2026-12-18T21:06:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "GLD",
-    "GC=F",
-    "SLV"
-   ],
-   "sum": "February gold futures settled near $3,678 an ounce on Friday, down about 1.5%, while silver fell about 1.3% to roughly $43. Traders see better than an 80% chance of a quarter-point Fed hike in January, which hurts metals that pay no interest. The dollar index had touched a 21-month high earlier in the week before easing. Gold is far below the levels above $4,000 it held a year ago.",
-   "pts": [
-    "Gold settled near $3,678, silver near $43",
-    "Fed January hike odds above 80%",
-    "Dollar near 21-month highs"
-   ],
-   "why": "Rising real yields are pressuring gold, a common hedge, as the Fed keeps tightening."
   },
   {
    "id": "us-futures-slip-micron-dec18",
@@ -1359,66 +1476,41 @@
    "why": "The rally lifts broad funds like VTI into year-end, though high yields remain a headwind."
   },
   {
-   "id": "lennar-miss-orders-drop",
-   "h": "Lennar plunges about 16% for the week after a big profit miss and falling orders",
-   "s": "Swingfolio",
-   "u": "https://swingfolio.com/daily/us/2026-12-19/weekend",
+   "id": "progressive-fetch-pet",
+   "h": "Progressive agrees to buy Fetch Pet Insurance",
+   "s": "Quantisnow",
+   "u": "https://www.quantisnow.com/insight/progressive-announces-agreement-to-acquire-fetch-pet-insurance-6834939",
    "ts": "2026-12-18T21:00:00Z",
-   "imp": "m",
+   "imp": "l",
    "cat": "Business",
    "rel": [
-    "LEN",
-    "DHI",
-    "XHB"
+    "PGR"
    ],
-   "sum": "Homebuilder Lennar dropped close to 16% over the week after reporting quarterly earnings of $0.79 a share, far below expectations near $1.42. New orders fell about 20%. Mortgage rates above 7% and rising Treasury yields are squeezing buyers and forcing builders to offer incentives. The results weighed on other housing stocks.",
+   "sum": "Progressive has reached an agreement to acquire Fetch Pet Insurance, expanding beyond auto and home coverage into the fast-growing pet market. Terms were not disclosed in the announcement. The deal adds a direct-to-consumer brand to Progressive's lineup. It is one of several mid-size deals announced late last week.",
    "pts": [
-    "EPS $0.79 vs about $1.42 expected",
-    "Orders down about 20%",
-    "Mortgage rates above 7% hurt demand"
+    "Adds pet insurance line",
+    "Price not disclosed"
    ],
-   "why": "Housing weakness from high rates is a drag on growth that bond investors are watching."
+   "why": "A modest deal for a large-cap insurer held in VTI; it signals steady dealmaking in financials."
   },
   {
-   "id": "anthropic-jumps-ndx-entry",
-   "h": "Anthropic shares jump about 13% to top $2 trillion ahead of Monday's Nasdaq-100 entry",
-   "s": "TechFlow",
-   "u": "https://www.techflowpost.com/en-US/article/36272/us-stocks-dec-19-three-day-rally-nasdaq-up-1-92-anthropic-jumps-13-micron-falls-6",
+   "id": "tilray-carlsberg-canada",
+   "h": "Tilray to buy Carlsberg's Canadian beer business, becoming Canada's No. 4 brewer",
+   "s": "Quantisnow",
+   "u": "https://www.quantisnow.com/insight/tilray-brands-to-acquire-carlsbergs-canadian-business-becoming-canadas-fourth-largest-6834842",
    "ts": "2026-12-18T21:00:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "ANT",
-    "QQQ"
-   ],
-   "sum": "Anthropic stock rose about 12.8% on Friday to roughly $155, lifting its market value above $2 trillion. The AI company joins the Nasdaq-100 before Monday's open under a fast-entry rule for big new listings. JPMorgan previously estimated index funds would need to buy around $12.7 billion of the shares. The rally added to a broad tech rebound.",
-   "pts": [
-    "Shares near $155, value above $2T",
-    "Joins Nasdaq-100 on Dec. 21",
-    "Index funds expected to buy billions"
-   ],
-   "why": "Index-fund buying of Anthropic means Nasdaq-100 trackers and total-market funds like VTI will hold a larger AI weighting."
-  },
-  {
-   "id": "cruise-stocks-carnival-beat",
-   "h": "Cruise stocks rally 6% to 7% after Carnival tops profit estimates",
-   "s": "Motley Fool",
-   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/",
-   "ts": "2026-12-18T21:00:00Z",
-   "imp": "m",
+   "imp": "l",
    "cat": "Business",
    "rel": [
-    "CCL",
-    "NCLH",
-    "RCL"
+    "TLRY",
+    "CABGY"
    ],
-   "sum": "Carnival shares rose about 6.5% Friday after its quarterly adjusted profit of 24 cents a share beat expectations. Rivals moved with it, with Norwegian Cruise Line up near 7% and Royal Caribbean up more than 6% intraday. The results signal that travel demand is holding up despite high rates and energy costs. Consumer discretionary was among the day's best sectors.",
+   "sum": "Tilray Brands will acquire Carlsberg's Canadian operations, making it the fourth-largest brewer in Canada. The company says the combined business should generate more than $500 million in annual revenue. The deal deepens Tilray's push from cannabis into beverages. Carlsberg exits a smaller market to focus elsewhere.",
    "pts": [
-    "Carnival adjusted EPS $0.24 beats",
-    "Norwegian up about 7%",
-    "Consumer discretionary among top sectors"
+    "Combined revenue above $500 million",
+    "Tilray becomes No. 4 in Canadian beer"
    ],
-   "why": "Strong cruise demand is a sign consumers are still spending, supportive for broad US stock funds."
+   "why": "A small deal with little effect on broad funds, but it shows consumer companies reshaping portfolios."
   },
   {
    "id": "micron-earnings-preview-thu",
@@ -1443,169 +1535,64 @@
    "why": "Micron is a bellwether for AI hardware spending, so its reception shapes sentiment toward NVDA and the tech weight in broad funds."
   },
   {
-   "id": "nike-earnings-thu",
-   "h": "Nike drops about 5% after a sales miss and a nearly 30% plunge in China revenue",
-   "s": "Reuters via Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/equities-climb-broad-rally-micron-200040019.html",
-   "ts": "2026-12-18T20:00:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "NKE"
-   ],
-   "sum": "Nike shares fell around 5% on Friday after the company missed quarterly revenue estimates. Total revenue dropped about 11%, with China sales down roughly 29% and weakness across Sportswear, Jordan and Converse. Executives warned that tariffs and shipping delays in North America would weigh on the second half of its fiscal year.",
-   "pts": [
-    "Revenue down about 11%",
-    "China sales off about 29%",
-    "Tariffs and shipping delays cited"
-   ],
-   "why": "Nike is a sizable consumer holding in large-cap growth funds such as FACGX, and its China slump is a warning for US brands abroad."
-  },
-  {
-   "id": "megacaps-lead-amzn-tsla",
-   "h": "Amazon, Tesla, Microsoft and Apple climb 2.5% to 3.5% to lead Friday's gains",
-   "s": "Reuters via Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/equities-climb-broad-rally-micron-200040019.html",
-   "ts": "2026-12-18T19:55:00Z",
+   "id": "sp500-monthly-losing-streak-1941",
+   "h": "S&P 500 heads for a fourth straight monthly drop, a year-end streak unseen since 1941",
+   "s": "Reuters via Kitco",
+   "u": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week",
+   "ts": "2026-12-18T18:32:00Z",
    "imp": "m",
    "cat": "Markets",
    "rel": [
-    "AMZN",
-    "TSLA",
-    "MSFT",
-    "AAPL"
+    "VTI",
+    "SPY"
    ],
-   "sum": "Large technology and consumer names powered Friday's advance even as chipmakers stalled. Tesla rose about 3.4% and Amazon about 2.6%, pushing the consumer discretionary sector up more than 2%. Microsoft and Apple each gained close to 3%, keeping the tech sector positive despite Micron's drop.",
+   "sum": "Despite last week's rebound, the S&P 500 was still about 8% below its October 6 record and on track for a fourth consecutive monthly decline. Ending a year that way would be the first time since 1941. A Reuters poll expects core PCE inflation of 3.3% for the year to November, and markets price about two more Fed hikes in 2027. The traditional Santa Claus rally window starts Thursday and runs into early January.",
    "pts": [
-    "Consumer discretionary up over 2%",
-    "Amazon up about 2.6%",
-    "Microsoft and Apple near +3%"
+    "S&P about 8% under its October high",
+    "Core PCE seen at 3.3% year over year",
+    "Santa rally window runs to Jan 5"
    ],
-   "why": "Amazon is a direct holding and megacaps dominate VTI and FACGX, so their leadership drives most of the day's gain."
+   "why": "Whether stocks can recover December's losses decides year-end returns for VTI and other broad US equity funds."
   },
   {
-   "id": "oil-weekly-gain-dec18",
-   "h": "Brent settles just above $90, up about 6% on the week after Gulf tanker strikes",
-   "s": "The Circuitry",
-   "u": "https://thecircuitry.to/article/brent-settles-at-9002-and-wti-at-8125-on-a-6-weekly-gain-mxtia3p6",
-   "ts": "2026-12-18T19:45:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "BZ=F",
-    "CL=F",
-    "XLE",
-    "XOM"
-   ],
-   "sum": "Brent crude ended Friday at about $90.02 a barrel, a small gain on the day, while US crude slipped to about $81.25. Both benchmarks posted their biggest weekly advance in roughly two months, with Brent up about 6.2% and WTI up about 5.3%. Iran's wave of attacks on Gulf tankers and a surprise drop in US crude stocks drove the move. Expectations of a supply surplus in 2027 kept a lid on further gains.",
-   "pts": [
-    "Brent ~$90.02, WTI ~$81.25",
-    "Biggest weekly gain in about two months",
-    "2027 surplus outlook caps the rally"
-   ],
-   "why": "Oil back near $90 keeps inflation and rate-hike risk alive, a headwind for bond funds and rate-sensitive stocks."
-  },
-  {
-   "id": "commerce-blacklists-47-firms",
-   "h": "Commerce adds 47 firms to its export blacklist over AI chip diversion concerns",
-   "s": "Quartz",
-   "u": "https://qz.com/commerce-adds-47-companies-entity-list-megaspeed-indonesia-121826",
-   "ts": "2026-12-18T18:22:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "AMD",
-    "SMH"
-   ],
-   "sum": "The US Commerce Department placed 47 companies on its restricted-entity list, citing national security risks tied to advanced chips. The additions include the Indonesian unit of Singapore-based Megaspeed. The move came a day after Commerce Secretary Howard Lutnick testified to the Senate about Nvidia chips being diverted to China. Other reports said the list spans about a dozen countries, including firms in Taiwan.",
-   "pts": [
-    "47 entities added to the Entity List",
-    "Includes Megaspeed's Indonesian arm",
-    "Follows Lutnick's Senate testimony on chip diversion"
-   ],
-   "why": "Tighter enforcement on chip resellers could trim some Nvidia sales channels, a risk for NVDA holders even after this week's rally."
-  },
-  {
-   "id": "nvidia-board-letter-congress",
-   "h": "Nvidia board tells Senate it had no good alternative to reinstating Jensen Huang",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/technology/articles/nvidia-board-tells-congress-had-181913882.html",
-   "ts": "2026-12-18T18:19:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA"
-   ],
-   "sum": "In a letter to Senator Cory Booker, Nvidia's board said it reinstated Huang as CEO in November because it could not find a satisfactory replacement. The letter lays out talks with senior administration officials, including the intelligence director and the Treasury secretary, in the days after Huang resigned. A national security aide to the vice president reportedly told the board the move posed no security risk. Booker said the response left his questions only partly answered.",
-   "pts": [
-    "Board details talks with officials before Huang's return",
-    "Booker says answers are incomplete",
-    "Governance scrutiny continues alongside a New York AG probe"
-   ],
-   "why": "Ongoing governance and political scrutiny is a headline risk for NVDA, one of the largest weights in VTI and growth funds."
-  },
-  {
-   "id": "hormuz-only-12-transits",
-   "h": "Only 12 ships crossed Hormuz in a day as incident count climbs past 170",
-   "s": "Engine",
-   "u": "https://engine.online/news/middle-east-war-strait-of-hormuz-faces-year-end-as-active-flashpoint-85c0",
-   "ts": "2026-12-18T15:00:00Z",
+   "id": "ukraine-abu-dhabi-talks-proposal",
+   "h": "Zelensky proposes new Abu Dhabi peace talks after the holidays as a Dec 24-26 truce nears",
+   "s": "United24 Media",
+   "u": "https://united24media.com/latest-news/ukraine-proposes-new-round-of-peace-talks-in-abu-dhabi-after-winter-holidays-25372",
+   "ts": "2026-12-18T15:01:00Z",
    "imp": "m",
    "cat": "World",
    "rel": [
-    "BZ=F",
-    "CL=F",
-    "XLE"
+    "VXUS",
+    "VGK"
    ],
-   "sum": "Ship tracker Windward counted just 12 vessels moving through the Strait of Hormuz in the 24 hours to Dec. 17, five of them with transponders switched off. The UN's maritime agency has now confirmed 171 incidents involving ships since the US-Iran war began. Several more vessels, including a bulk carrier and an LNG tanker, were hit this week, and the Houthis claimed strikes on Saudi ports and energy sites.",
+   "sum": "Ukraine has asked Washington to set up another round of three-way talks with Russia in Abu Dhabi after the Christmas holidays. President Zelensky said the meeting will go ahead if the US wants it, and it is now up to the US to raise it with Moscow. The previous round was held in Abu Dhabi in mid-November. President Trump said earlier that Russia had agreed to a ceasefire from December 24 to 26.",
    "pts": [
-    "12 transits in 24 hours, 5 running dark",
-    "IMO confirms 171 ship incidents",
-    "Houthis claim hits on Saudi energy sites"
+    "Talks proposed for after the holidays",
+    "US must broker with Moscow",
+    "Short Christmas ceasefire announced"
    ],
-   "why": "Choked Gulf shipping keeps a risk premium in oil, feeding inflation and Fed hike odds."
+   "why": "Progress toward peace would ease European energy and defense risks, which matters for the European share of VXUS."
   },
   {
-   "id": "btc-65pct-off-record-etf-outflows",
-   "h": "Bitcoin sits more than 65% below its record as ETF outflows hit about $6.9B this year",
-   "s": "FXStreet",
-   "u": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-lost-over-65-from-its-record-high-what-went-wrong-and-what-comes-next-202612181322",
-   "ts": "2026-12-18T13:22:00Z",
-   "imp": "m",
-   "cat": "Crypto",
+   "id": "hang-seng-27000-survey",
+   "h": "Survey points to 27,000 as the Hang Seng's upside target for 2027",
+   "s": "South China Morning Post",
+   "u": "https://www.scmp.com/business/markets/article/3378598/bullish-bets-brutal-losses-5-figures-caught-investors-eyes",
+   "ts": "2026-12-18T07:58:00Z",
+   "imp": "l",
+   "cat": "Markets",
    "rel": [
-    "BTC",
-    "IBIT",
-    "COIN"
+    "VXUS",
+    "FXI",
+    "EWH"
    ],
-   "sum": "Bitcoin is now down more than 65% from its October 2025 peak near $126,000. US spot bitcoin ETFs have seen roughly $6.9 billion of net outflows in 2026, with November alone losing about $6.2 billion, the worst month since they launched. The article blames the Fed's switch to rate hikes and a large Binance hack in October among other factors.",
+   "sum": "A market survey puts the Hang Seng Index's upper target for 2027 at around 27,000. The same week saw Chinese government bond yields hit record lows as investors priced slower growth. Hong Kong stocks have been held back by AI investment worries and a soft Chinese economy. Strategists still expect gains to build as the year goes on.",
    "pts": [
-    "Down over 65% from the $126K record",
-    "ETF outflows near $6.9B year to date",
-    "November was the worst outflow month ever"
+    "2027 upside target near 27,000",
+    "Chinese bond yields at record lows"
    ],
-   "why": "Persistent fund outflows suggest BTC lacks the steady buyer base needed for a quick recovery."
-  },
-  {
-   "id": "bmy-milvexian-stroke-miss",
-   "h": "Bristol Myers falls after its milvexian stroke trial misses the main goal",
-   "s": "money365",
-   "u": "https://www.money365.market/news/sector/healthcare/brief/2026-12-18",
-   "ts": "2026-12-18T11:50:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "BMY",
-    "JNJ",
-    "XLV"
-   ],
-   "sum": "Bristol Myers Squibb said a late-stage trial of its blood thinner milvexian for stroke prevention did not meet its primary endpoint. The stock is down about 12% over the past week and month. Milvexian had been seen as a key future growth driver as older drugs lose patent protection.",
-   "pts": [
-    "Phase 3 LIBREXIA Stroke trial missed",
-    "BMY down about 12% over a week"
-   ],
-   "why": "A big pipeline setback at a major drugmaker hits health care funds like PRHCX."
+   "why": "China and Hong Kong are a meaningful slice of VXUS, so the 2027 outlook matters for international fund returns."
   }
  ]
 }
