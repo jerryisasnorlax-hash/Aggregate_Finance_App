@@ -29,6 +29,16 @@
  },
  "reports": [
   {
+   "id": "2026-12-22",
+   "type": "daily",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "title": "Tuesday, Dec 22, 2026",
+   "headline": "Chip export bill sinks Nasdaq 1.1%; Nvidia downgraded; confidence plunges to 92.2",
+   "path": "news-archive/2026/12/2026-12-22.md",
+   "bytes": 5494
+  },
+  {
    "id": "2026-12-21",
    "type": "daily",
    "start": "2026-12-21",
@@ -151,16 +161,16 @@
  ],
  "log": [],
  "storage": {
-  "bytes": 55990,
+  "bytes": 61484,
   "budgetBytes": 5242880,
-  "ratio": 0.01068,
+  "ratio": 0.01173,
   "tier": "Relaxed",
   "byType": {
    "daily": {
-    "count": 12,
-    "bytes": 55990
+    "count": 13,
+    "bytes": 61484
    }
   },
-  "measured": "2026-12-21T21:54:25Z"
+  "measured": "2026-12-22T21:54:25Z"
  }
 }
