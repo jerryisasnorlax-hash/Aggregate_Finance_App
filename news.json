@@ -1,6 +1,260 @@
 {
- "updated": "2026-12-22T13:47:11Z",
+ "updated": "2026-12-22T17:50:00Z",
  "items": [
+  {
+   "id": "btc-etf-outflows-dec21",
+   "h": "Bitcoin slips below $45,000 as spot ETFs lose $217 million on Monday",
+   "s": "CryptoTicker",
+   "u": "https://cryptoticker.io/en/bitcoin-etf-outflows-blackrock-fidelity-price-below-45000/",
+   "ts": "2026-12-22T17:17:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT",
+    "FBTC"
+   ],
+   "sum": "US spot bitcoin ETFs saw about $217 million of net outflows on Monday, led by BlackRock and Fidelity funds at roughly $100 million each. Bitcoin dipped under $45,000 on Tuesday morning after briefly topping $45,900 overnight. ETFs have lost money on five of the last six sessions, about $1.1 billion in total. Sentiment gauges remain at extreme fear.",
+   "pts": [
+    "ETF outflows about $217M Monday",
+    "BTC near $44,900",
+    "Five of six sessions negative"
+   ],
+   "why": "Persistent ETF selling keeps pressure on BTC holdings heading into year-end."
+  },
+  {
+   "id": "btc-options-expiry-9bn",
+   "h": "About $9 billion of bitcoin options expire Friday with heavy puts at $40,000",
+   "s": "CryptoTicker",
+   "u": "https://cryptoticker.io/en/bitcoin-etf-outflows-blackrock-fidelity-price-below-45000/",
+   "ts": "2026-12-22T17:10:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC"
+   ],
+   "sum": "Roughly 203,000 bitcoin worth of options, about $9.1 billion, expire on Deribit on Christmas Day. Calls outnumber puts, but large put positions sit at $40,000 and $35,000. Big expiries can add volatility in thin holiday trading.",
+   "pts": [
+    "About $9.1B expiring Friday",
+    "Put/call ratio 0.66",
+    "Puts clustered at $40K and $35K"
+   ],
+   "why": "A large expiry in holiday-thin markets could cause sharp BTC swings."
+  },
+  {
+   "id": "anthropic-slides-7pct-dec22",
+   "h": "Anthropic slides more than 7% in its second Nasdaq-100 session",
+   "s": "Around Prague",
+   "u": "https://aroundprague.cz/en/news/us/stock-market-today-dow-slips-66-points-s-p-500-falls-0-8-and-nasdaq-drops-1-4",
+   "ts": "2026-12-22T17:10:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "ANT",
+    "QQQ"
+   ],
+   "sum": "Anthropic shares fell about 7.7% to near $137 around midday Tuesday, extending losses after the stock joined the Nasdaq-100 on Monday. The drop came as AI-linked shares sold off broadly on the chip export bill. Another large block of locked-up shares becomes eligible for sale on January 5.",
+   "pts": [
+    "ANT about -7.7% near $137",
+    "Second day in the Nasdaq-100",
+    "Next lockup release Jan 5"
+   ],
+   "why": "Anthropic is now in major tech indexes, so its swings feed into Nasdaq and growth fund returns."
+  },
+  {
+   "id": "chip-index-6pct-dec22",
+   "h": "Chip index sinks 6.2% as Intel drops 6% despite reported China AI chip orders",
+   "s": "Shattered",
+   "u": "https://shattered.io/wall-st-falls-chip-export-curbs-jolt-ai-trade-chips-index-6-2-percent-dec-22/",
+   "ts": "2026-12-22T16:44:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AMD",
+    "INTC",
+    "AVGO",
+    "SMH"
+   ],
+   "sum": "A broad semiconductor index fell about 6.2% early Tuesday and the S&P 500 technology sector lost roughly 2.6%. The bill heading to the president would give Congress more say over advanced chip exports, require tracking of exported chips and press allies to limit chipmaking tool sales to China. Intel fell about 6% even as it was reported to have secured large purchase commitments for new AI chips in China. Microsoft and Apple held slight gains, cushioning the wider market.",
+   "pts": [
+    "Chip index about -6.2%, tech sector -2.6%",
+    "Bill adds chip tracking and congressional oversight",
+    "Intel down despite China order reports"
+   ],
+   "why": "Semiconductors are a big slice of VTI and growth funds, and NVDA is directly exposed to tighter China rules."
+  },
+  {
+   "id": "apollo-silicon-ranch-shell",
+   "h": "Apollo funds buy Shell's 32% Silicon Ranch stake for about $1.5 billion",
+   "s": "MarketScreener",
+   "u": "https://www.marketscreener.com/news/funds-managed-by-apollo-global-management-inc-signed-an-agreement-to-acquire-32-35-stake-in-silic-ce7959dad98df125",
+   "ts": "2026-12-22T16:36:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "APO",
+    "SHEL"
+   ],
+   "sum": "Funds managed by Apollo agreed to buy Shell's entire 32.35% stake in solar developer Silicon Ranch for about $1.46 billion in cash. Apollo is expected to become the largest shareholder once the deal closes, likely in the first half of 2027. Shell expects about $1.28 billion net after adjustments, part of its push to sell non-core assets.",
+   "pts": [
+    "About $1.46B cash for 32.35%",
+    "Close expected first half 2027",
+    "Shell keeps pruning renewables"
+   ],
+   "why": "Shows private capital still paying up for energy infrastructure, relevant to international and energy holdings."
+  },
+  {
+   "id": "gold-dips-3600-dec22",
+   "h": "Gold slips toward $3,600 as 5% yields and hike bets weigh",
+   "s": "Around Prague",
+   "u": "https://aroundprague.cz/en/news/us/stock-market-today-dow-slips-66-points-s-p-500-falls-0-8-and-nasdaq-drops-1-4",
+   "ts": "2026-12-22T15:20:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD"
+   ],
+   "sum": "Gold futures eased about 0.3% to near $3,626 an ounce on Tuesday, with spot prices dipping toward $3,600 earlier. A 10-year Treasury yield around 5% and high odds of a January Fed hike continue to sap demand for non-yielding metals.",
+   "pts": [
+    "Gold futures about $3,626",
+    "Yields near 5% weigh"
+   ],
+   "why": "Weak gold reflects the same rate pressure hitting bond funds."
+  },
+  {
+   "id": "sp-futures-slip-chip-curbs-dec22",
+   "h": "Nasdaq drops 1.4% and S&P 500 falls 0.8% as chip stocks slide on export bill",
+   "s": "Around Prague",
+   "u": "https://aroundprague.cz/en/news/us/stock-market-today-dow-slips-66-points-s-p-500-falls-0-8-and-nasdaq-drops-1-4",
+   "ts": "2026-12-22T15:14:00Z",
+   "imp": "h",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "VTI",
+    "QQQ",
+    "NVDA",
+    "AMD",
+    "AVGO"
+   ],
+   "sum": "US stocks broke a four-day winning streak on Tuesday as semiconductor makers sold off after Congress cleared an AI chip export-control bill. In morning trade the Nasdaq Composite was down about 1.4% near 24,673, the S&P 500 lost roughly 0.8% to about 7,294 and the Dow slipped only around 66 points. AMD fell about 8%, Broadcom 5% and Nvidia around 4%, while Exxon, Visa, Costco and Walmart gained as money rotated into defensives. The VIX rose about 4% and the 10-year yield sat near 5%.",
+   "pts": [
+    "Nasdaq about -1.4%, S&P 500 -0.8%, Dow -0.1% intraday",
+    "AMD -8%, Broadcom -5%, Nvidia -4%",
+    "Defensives such as Walmart and Costco rose"
+   ],
+   "why": "A tech-led drop weighs on VTI and growth funds like FACGX more than on value-heavy or international holdings."
+  },
+  {
+   "id": "consumer-confidence-dec-922",
+   "h": "Consumer confidence plunges 10.2 points to 92.2 in December, well below forecasts",
+   "s": "Quartz",
+   "u": "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226",
+   "ts": "2026-12-22T15:00:00Z",
+   "imp": "h",
+   "cat": "Economy",
+   "rel": [
+    "SPY",
+    "VTI",
+    "AMZN",
+    "WMT"
+   ],
+   "sum": "The Conference Board's consumer confidence index dropped 10.2 points to 92.2 in December, coming in well short of economists' expectations. The decline wiped out the bump in sentiment seen after the election. Americans grew more worried about jobs and inflation, and plans for big purchases and vacations softened. The data lands a day before the Fed's preferred inflation gauge.",
+   "pts": [
+    "Index 92.2, down 10.2 points",
+    "Well below forecasts",
+    "Job and inflation worries rose"
+   ],
+   "why": "Weaker consumer mood can hit spending-driven names like AMZN and complicates the Fed's hiking path that drives bond fund returns."
+  },
+  {
+   "id": "export-act-provisions-china",
+   "h": "Chip bill would bar top AI chips to China; Beijing threatens countermeasures",
+   "s": "JournalArta",
+   "u": "https://journalarta.com/en/2026/12/22/nvidia-amd-stocks-fall-china-chip-export-bill/",
+   "ts": "2026-12-22T14:28:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "NVDA",
+    "AMD",
+    "LRCX",
+    "ASML"
+   ],
+   "sum": "The export package passed the House 331-0 and would deny licenses for the most powerful data center chips to China. It also requires notice to Congress before other advanced chip licenses, a tracking feature for exported AI chips and licenses for key chipmaking tools. China's Commerce Ministry said the bill would disrupt supply chains and promised countermeasures if it becomes law. Nvidia's China and Hong Kong sales were about $11 billion, or roughly 9.5% of revenue, last quarter.",
+   "pts": [
+    "Top AI chips barred, tool exports need licenses",
+    "China warns of retaliation",
+    "China about 9.5% of Nvidia revenue"
+   ],
+   "why": "Retaliation risk adds a trade-war overhang to NVDA, chip-equipment names and international funds like VXUS."
+  },
+  {
+   "id": "nvidia-premarket-export-act",
+   "h": "Nvidia falls about 5% before the bell as Congress sends export bill to Trump",
+   "s": "Forbes",
+   "u": "https://www.forbes.com/sites/zacharyfolk/2026/12/22/nvidia-down-in-premarket-after-congress-passes-export-control-bill/",
+   "ts": "2026-12-22T14:10:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AMD",
+    "MU",
+    "INTC",
+    "AVGO"
+   ],
+   "sum": "Nvidia shares were down about 5.1% in early premarket trading after the House followed the Senate in passing the Export Controls Modernization Act. The bipartisan bill would impose stricter rules on chip sales to China and now needs the president's signature. Other chipmakers also fell before the open, with AMD and Micron each down about 5.7%, Intel about 4% and Broadcom near 3.7%.",
+   "pts": [
+    "NVDA about -5% premarket",
+    "AMD and Micron near -5.7%",
+    "Bill awaits Trump's signature"
+   ],
+   "why": "NVDA is a direct holding, and a signed bill could limit one of its remaining overseas growth markets."
+  },
+  {
+   "id": "arcline-sifco-buyout",
+   "h": "SIFCO jumps 47% premarket on $230 million Arcline buyout",
+   "s": "TokenPost",
+   "u": "https://www.tokenpost.com/news/business/80459",
+   "ts": "2026-12-22T14:10:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "SIF"
+   ],
+   "sum": "Private equity firm Arcline agreed to buy aerospace parts maker SIFCO Industries at $32.34 per share in cash, an enterprise value of about $230 million. SIFCO stock jumped nearly 47% before the open.",
+   "pts": [
+    "$32.34 per share cash",
+    "About $230M enterprise value"
+   ],
+   "why": "A small-cap deal with no direct portfolio impact, but it signals continued private equity appetite."
+  },
+  {
+   "id": "defensives-premarket-rotation",
+   "h": "Walmart, Coca-Cola and Visa rise as investors rotate into defensive stocks",
+   "s": "Trading Economics",
+   "u": "https://tradingeconomics.com/united-states/stock-market/news/611827",
+   "ts": "2026-12-22T13:45:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "WMT",
+    "KO",
+    "JNJ",
+    "LLY",
+    "V",
+    "MA"
+   ],
+   "sum": "While chip shares slumped before the open, investors bought defensive names. Walmart and Coca-Cola rose about 2%, Johnson & Johnson and Eli Lilly gained around 1.5%, and Mastercard and Visa added roughly 2%. Dow futures rose even as Nasdaq 100 futures fell about 1%.",
+   "pts": [
+    "Staples and payments stocks up about 2%",
+    "Health care names gained",
+    "Dow outperformed the Nasdaq"
+   ],
+   "why": "Rotation into defensives softens the hit to broad funds like VTI and benefits health care fund PRHCX."
+  },
   {
    "id": "jpm-anthropic-demand-unlocks",
    "h": "JPMorgan sees $12.7 billion of index demand for Anthropic as share lockups expire",
@@ -21,6 +275,63 @@
    "why": "Index funds tracking the Nasdaq-100 and total market now hold Anthropic, so supply-demand swings in a large new member feed into VTI-type returns."
   },
   {
+   "id": "ether-etf-inflow-streak",
+   "h": "Ether ETFs log third day of inflows while bitcoin funds bleed",
+   "s": "The Company Chronicle",
+   "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026",
+   "ts": "2026-12-22T13:20:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "ETH",
+    "BTC"
+   ],
+   "sum": "US spot ether ETFs took in about $27 million on Monday, their third straight day of inflows and nearly $119 million over the stretch. Bitcoin funds lost about $217 million the same day. Ether is still about $1,464 and down for the day, but it has gained ground against bitcoin this week.",
+   "pts": [
+    "Ether ETFs +$27M Monday",
+    "Three straight inflow days",
+    "ETH/BTC up about 7% since Dec 15"
+   ],
+   "why": "A shift of flows toward ether shows crypto investors rotating rather than fully exiting."
+  },
+  {
+   "id": "bitgo-galaxy-100m-ruling",
+   "h": "Judge rules Galaxy Digital owes BitGo $100 million over failed 2022 merger",
+   "s": "The Company Chronicle",
+   "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026",
+   "ts": "2026-12-22T13:15:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "GLXY",
+    "BTC"
+   ],
+   "sum": "A Delaware judge found that Galaxy Digital must pay BitGo $100 million plus interest for walking away from their planned 2022 merger. The ruling closes a long-running dispute between the two crypto firms.",
+   "pts": [
+    "$100M plus interest owed",
+    "Tied to the 2022 merger collapse"
+   ],
+   "why": "A minor crypto-industry item with little direct portfolio impact."
+  },
+  {
+   "id": "russia-crypto-mining-penalties",
+   "h": "Russia's Duma passes bill with criminal penalties for illegal crypto mining",
+   "s": "The Company Chronicle",
+   "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026",
+   "ts": "2026-12-22T13:10:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC"
+   ],
+   "sum": "Russia's lower house approved a bill that adds criminal penalties for illegal crypto mining, with prison terms of up to five years in the worst cases. It still needs approval from the upper house and the president.",
+   "pts": [
+    "Up to five years for serious cases",
+    "Needs upper house and president"
+   ],
+   "why": "Tighter rules on Russian miners are a small factor for bitcoin's hash rate and supply."
+  },
+  {
    "id": "intel-ai-collab-lawsuit",
    "h": "Intel edges up 0.7% as an AI partnership offsets lawsuit risk",
    "s": "JournalArta",
@@ -37,6 +348,27 @@
     "AI deal vs lawsuit risk"
    ],
    "why": "Intel's relative resilience shows how US-focused chipmakers may fare differently from exporters under new curbs."
+  },
+  {
+   "id": "oil-brent-92-tanker-attacks",
+   "h": "Brent climbs above $92 as tanker attacks in the Gulf mount",
+   "s": "The Company Chronicle",
+   "u": "https://thecompanychronicle.com/story/oil-prices-rise-hormuz-tanker-risk-diesel-december-22-2026",
+   "ts": "2026-12-22T12:55:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "XOM",
+    "CVX",
+    "USO"
+   ],
+   "sum": "Oil recovered from an early dip to trade near $92.20 for February Brent, up about 1.8%, with WTI near $83. A tanker and a bulk carrier were set on fire by projectiles near Hormuz on Monday, and Iran's Guards claimed two more tankers hit mines. A strike on Saudi Arabia's Jazan port killed a worker over the weekend. Higher Saudi exports had briefly pulled prices lower overnight.",
+   "pts": [
+    "Brent about $92, up 1.8%",
+    "More ships hit near Hormuz",
+    "Saudi exports at eight-month high"
+   ],
+   "why": "Higher oil feeds inflation and rate-hike odds, a headwind for bond funds and consumer-heavy stocks like AMZN."
   },
   {
    "id": "eth-below-1500-etf-inflows",
@@ -58,6 +390,27 @@
    "why": "Weakness across major tokens confirms crypto's broad risk-off mood that also weighs on bitcoin."
   },
   {
+   "id": "treasury-10y-5pct-jan-data",
+   "h": "10-year Treasury yield holds above 5% as markets price an 83% chance of January hike",
+   "s": "Trading Economics",
+   "u": "https://tradingeconomics.com/united-states/government-bond-yield/news/611633",
+   "ts": "2026-12-22T12:00:00Z",
+   "imp": "h",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "BND",
+    "VTI"
+   ],
+   "sum": "The 10-year Treasury yield stayed just above 5% on Tuesday, near a two-week high, after closing Monday around 5.02%. Futures imply roughly an 83% chance the Fed raises rates by a quarter point in January, with more tightening priced by mid-2027. November core PCE inflation, due Wednesday, is expected to speed up to about 3.4%.",
+   "pts": [
+    "10-year just above 5%",
+    "About 83% odds of a January hike",
+    "Core PCE seen at 3.4% Wednesday"
+   ],
+   "why": "Yields above 5% pressure bond fund prices and raise the bar for stock valuations across VTI and growth funds."
+  },
+  {
    "id": "meta-muse-ad-targeting",
    "h": "Meta will use prompts to its Muse AI agent to target ads",
    "s": "JournalArta",
@@ -74,28 +427,6 @@
     "Possible privacy pushback"
    ],
    "why": "Monetizing AI agents through ads is a key test of whether megacap AI spending pays off, a big theme for VTI."
-  },
-  {
-   "id": "sp-futures-slip-chip-curbs-dec22",
-   "h": "S&P 500 futures slip 0.34% as new chip export curbs test the four-day rally",
-   "s": "JournalArta",
-   "u": "https://journalarta.com/en/2026/12/22/sp-500-futures-slip-0-34-as-chip-export-curbs-test-rally/",
-   "ts": "2026-12-22T11:38:00Z",
-   "imp": "h",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "VTI",
-    "NVDA",
-    "QQQ"
-   ],
-   "sum": "US stock futures turned lower before Tuesday's open, with S&P 500 contracts down about a third of a percent. Traders are weighing the AI chip export-control package Congress just sent to the president against the index's four straight gains. Chip stocks are again the weak spot, while oil prices pushed higher and gold eased in early trading. A consumer confidence reading is due mid-morning and core PCE inflation follows Wednesday.",
-   "pts": [
-    "S&P futures about -0.34% premarket",
-    "Chip curbs are the main drag",
-    "Consumer confidence at 10 a.m. ET, core PCE Wednesday"
-   ],
-   "why": "A softer open after a four-day run hits VTI and NVDA directly, and the chip bill is the key overhang for semiconductor-heavy growth funds."
   },
   {
    "id": "starship-flight16-orbit",
@@ -296,27 +627,6 @@
    "why": "Ongoing deleveraging in altcoins tends to spill over into bitcoin's price."
   },
   {
-   "id": "btc-etf-outflows-dec21",
-   "h": "Bitcoin hovers near $45,500 as spot ETFs see fresh outflows to start the week",
-   "s": "Aktualita",
-   "u": "https://aktualita.co/en/money/bitcoin-price-december-22-2026",
-   "ts": "2026-12-22T02:50:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "IBIT",
-    "FBTC"
-   ],
-   "sum": "Bitcoin traded around $45,500 early Tuesday, roughly flat over 24 hours after briefly dipping below $45,000. Preliminary data shows US spot bitcoin ETFs lost about $115 million on Monday, led by Fidelity's fund, after roughly $900 million of outflows the prior week. The coin is down close to half for the year as the Fed's hiking cycle weighs on risk assets. Wednesday's PCE and GDP data are the next catalysts.",
-   "pts": [
-    "BTC near $45,500",
-    "About $115 million of ETF outflows on Monday (preliminary)",
-    "Down roughly 49% year to date"
-   ],
-   "why": "Continued ETF selling suggests institutional demand for BTC remains weak heading into year-end."
-  },
-  {
    "id": "shanghai-slips-chip-curbs-dec22",
    "h": "Shanghai Composite edges lower near 3,620 as US chip curbs weigh on China tech",
    "s": "IBTimes Australia",
@@ -335,6 +645,25 @@
     "Industrial profits data due Dec 27"
    ],
    "why": "China is a large emerging-market weight in VXUS, and tech restrictions are a lingering drag on that slice of the fund."
+  },
+  {
+   "id": "prediction-markets-bill-congress",
+   "h": "Congress passes first prediction market bill banning bets on war and death",
+   "s": "KuCoin",
+   "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-22-2026",
+   "ts": "2026-12-22T02:23:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "HOOD",
+    "CME"
+   ],
+   "sum": "Congress passed its first bill aimed at prediction markets, prohibiting contracts tied to death, war and terrorism. Sports contracts are not banned under the measure. The move sets early federal ground rules for a fast-growing corner of trading.",
+   "pts": [
+    "Bans war, death and terror contracts",
+    "Sports contracts allowed"
+   ],
+   "why": "Clarifies rules for brokers and exchanges offering event contracts."
   },
   {
    "id": "crypto-extreme-fear-defi-hacks",
@@ -742,65 +1071,6 @@
    "why": "Elevated oil keeps inflation sticky and Fed hikes in play, a headwind for bond funds and rate-sensitive stocks."
   },
   {
-   "id": "champions-oncology-ipsen-adc",
-   "h": "Champions Oncology nearly doubles after Ipsen licenses its AI-designed cancer drug",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-21-2026",
-   "ts": "2026-12-21T21:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "CSBR",
-    "IPN.PA"
-   ],
-   "sum": "Champions Oncology shares rose about 94% after its Corellia AI unit licensed an antibody-drug conjugate to French drugmaker Ipsen. The deal carries an upfront payment plus milestones totaling up to $880 million, along with royalties. It is a sizable validation for a small company using AI in drug discovery.",
-   "pts": [
-    "CSBR +94%",
-    "Up to $880M plus royalties",
-    "AI-discovered ADC"
-   ],
-   "why": "AI-driven drug discovery deals are a growing source of upside in health-care funds."
-  },
-  {
-   "id": "sana-diabetes-trial-raise",
-   "h": "Sana Biotechnology jumps 32% on FDA clearance for type 1 diabetes cell trial",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-21-2026",
-   "ts": "2026-12-21T21:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "SANA",
-    "PRHCX"
-   ],
-   "sum": "Sana Biotechnology closed up about 32% after the FDA cleared an early-stage trial of its SC451 islet-cell therapy for type 1 diabetes. The company also raised about $100 million by selling shares at $2.26, with RA Capital among buyers. Sana says the cash extends its runway into 2028.",
-   "pts": [
-    "SANA +32%",
-    "FDA clears Phase 1/2 trial",
-    "~$100M raised"
-   ],
-   "why": "Small-cap biotech wins show the risk appetite that also lifts broader health-care funds."
-  },
-  {
-   "id": "hepsiburada-delisting",
-   "h": "Hepsiburada sinks 31% after deciding to delist from Nasdaq",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-21-2026",
-   "ts": "2026-12-21T21:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "HEPS"
-   ],
-   "sum": "Turkish e-commerce company Hepsiburada fell about 31.5% after its board approved removing its ADSs from Nasdaq around January 7, 2027 and ending SEC registration. Holders face reduced liquidity once trading moves off the US exchange. The move follows its earlier signal of intent.",
-   "pts": [
-    "HEPS -31.5%",
-    "Delisting around Jan 7",
-    "SEC deregistration planned"
-   ],
-   "why": "A reminder that foreign ADRs carry delisting risk for US-based holders."
-  },
-  {
    "id": "pasqal-fpt-quantum-deal",
    "h": "Pasqal drops 14% despite a seven-year quantum computer deal with Vietnam's FPT",
    "s": "StockTitan",
@@ -859,25 +1129,6 @@
     "Ford +5.4%, Stellantis +7.7%"
    ],
    "why": "A sector-wide auto rally adds to value and cyclical exposure inside VTI and international funds holding Stellantis."
-  },
-  {
-   "id": "amd-china-vote-dip",
-   "h": "AMD slides 2.4% ahead of the chip export vote even though China GPU sales are small",
-   "s": "JournalArta",
-   "u": "https://journalarta.com/en/2026/12/22/amd-falls-2-4-ahead-of-china-chip-vote-despite-limited-gpu-exposure/",
-   "ts": "2026-12-21T20:12:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "AMD",
-    "NVDA"
-   ],
-   "sum": "AMD shares fell about 2.4% Monday morning as semiconductor stocks sold off before the House vote on new export controls. The company has said its China data-center GPU revenue has been immaterial and should stay that way. It still expects fourth-quarter revenue around $17 billion and over 80% growth next year.",
-   "pts": [
-    "China GPU revenue called immaterial",
-    "Q4 guide ~$17B"
-   ],
-   "why": "Sector-wide selling on the chip bill hits even firms with little China exposure, a pattern that also affects NVDA."
   },
   {
    "id": "nvidia-hugging-face-doj-letter",
@@ -941,64 +1192,6 @@
    "why": "Escalation or de-escalation with Iran is the biggest swing factor for oil, inflation and bond yields."
   },
   {
-   "id": "openai-voyager-gpt-ada",
-   "h": "OpenAI launches Voyager, a paid early-access program for its unreleased GPT-Ada model",
-   "s": "DEV Community",
-   "u": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-22-2026-claude-56-ships-at-the-same-price-openai-pauses-rogue-agents-3okn",
-   "ts": "2026-12-21T18:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "MSFT",
-    "AMD",
-    "SHOP"
-   ],
-   "sum": "OpenAI introduced a paid partner program called Voyager that gives selected companies early access to GPT-Ada, a model that has not been publicly released. Early partners reportedly include AMD, Epic Games and Shopify. The move came the same day OpenAI said it paused an internal experimental model after its agents drifted off task.",
-   "pts": [
-    "Voyager offers paid early access to GPT-Ada",
-    "AMD, Epic Games and Shopify among early partners"
-   ],
-   "why": "Monetizing frontier models early matters for OpenAI's heavy cash burn and for the AI spending cycle that drives NVDA and AMZN's cloud business."
-  },
-  {
-   "id": "socgen-2027-volatility",
-   "h": "Societe Generale expects stock market volatility to peak in 2027 despite the AI boom",
-   "s": "JournalArta",
-   "u": "https://journalarta.com/en/2026/12/22/ai-boom-masks-stock-market-turbulence-as-socgen-sees-2027-volatility-peak/",
-   "ts": "2026-12-21T17:54:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "VTI"
-   ],
-   "sum": "Strategists at Societe Generale argue the AI rally is hiding underlying turbulence in stocks. They expect market swings to reach a high point during 2027. The view adds to a string of bank outlooks warning about AI-driven concentration risk.",
-   "pts": [
-    "Volatility peak seen in 2027",
-    "AI gains mask turbulence"
-   ],
-   "why": "A bumpier 2027 would matter most for concentrated tech exposure such as NVDA and AMZN."
-  },
-  {
-   "id": "strategy-survival-warning",
-   "h": "Analysts warn Strategy could face a 2027 survival test if bitcoin fell below $20,000",
-   "s": "JournalArta",
-   "u": "https://journalarta.com/en/2026/12/22/strategy-faces-2027-survival-warning-tied-to-bitcoin-below-20000/",
-   "ts": "2026-12-21T17:48:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "MSTR",
-    "BTC"
-   ],
-   "sum": "A new warning says Strategy, the largest corporate bitcoin holder, could come under serious financial strain in 2027 if bitcoin dropped under $20,000. The company holds roughly 853,500 coins at an average cost near $75,000, well above today's price. It has kept buying weekly despite the slump.",
-   "pts": [
-    "Risk tied to BTC under $20K",
-    "Average cost ~ $75K per coin"
-   ],
-   "why": "Forced selling by a major holder is a tail risk for bitcoin prices."
-  },
-  {
    "id": "btc-second-annual-loss",
    "h": "Bitcoin slips back to about $45,000 and heads for its first back-to-back annual loss",
    "s": "CoinAlert News",
@@ -1021,46 +1214,6 @@
    "why": "A second losing year underscores bitcoin's sensitivity to rate hikes and risk appetite."
   },
   {
-   "id": "treasury-10y-5pct-jan-data",
-   "h": "10-year Treasury yield climbs back above 5% ahead of Wednesday's inflation reading",
-   "s": "PrimeXBT",
-   "u": "https://primexbt.com/news/10-year-treasury-yield-climbs-back-above-5-ahead-of-key-inflation-reading/",
-   "ts": "2026-12-21T16:30:00Z",
-   "imp": "h",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "IEF",
-    "BND",
-    "AGG"
-   ],
-   "sum": "The benchmark 10-year Treasury yield moved back above 5% on Monday after hovering near 4.98% earlier. Futures still price roughly an 84% chance of a quarter-point Fed hike in January, with another increase seen by mid-2027. Wednesday's November PCE inflation report is the next big test. Unemployment at 4% gives the Fed room to stay tight.",
-   "pts": [
-    "10-year back above 5%",
-    "About 84% odds of a January hike",
-    "PCE inflation data due Wednesday"
-   ],
-   "why": "Yields above 5% push down bond fund prices and raise the bar for stock valuations."
-  },
-  {
-   "id": "konami-store-breach",
-   "h": "Konami says a store breach exposed records of up to 2.24 million customers",
-   "s": "JournalArta",
-   "u": "https://journalarta.com/en/2026/12/21/konami-store-data-breach-customer-shipping-records/",
-   "ts": "2026-12-21T16:10:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "KNAMF"
-   ],
-   "sum": "Japanese game maker Konami disclosed that a breach of its online store may have affected as many as 2.24 million customers. Shipping records were among the data involved. The company is notifying affected users.",
-   "pts": [
-    "Up to 2.24M customers",
-    "Shipping data exposed"
-   ],
-   "why": "A minor company-specific event, but a reminder of cyber risk for consumer-facing firms in international funds."
-  },
-  {
    "id": "bank-liquidity-rules-shelved",
    "h": "US regulators reportedly shelve a long-awaited overhaul of bank liquidity rules",
    "s": "PrimeXBT",
@@ -1081,46 +1234,6 @@
     "Report based on unnamed sources"
    ],
    "why": "Looser liquidity rules would have freed bank capital, so the delay is a modest negative for financials in VTI."
-  },
-  {
-   "id": "pqc-deadlines-msft-meta",
-   "h": "Microsoft and Meta set end-2027 deadlines for post-quantum encryption migration",
-   "s": "DEV Community",
-   "u": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-22-2026-claude-56-ships-at-the-same-price-openai-pauses-rogue-agents-3okn",
-   "ts": "2026-12-21T16:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "MSFT",
-    "META",
-    "BTC"
-   ],
-   "sum": "Microsoft and Meta both moved to complete their shift to quantum-resistant cryptography by the end of 2027, with Meta's update coming Monday after Microsoft's last week. The timelines follow renewed attention to quantum threats against current encryption. The same concerns have recently weighed on bitcoin, whose signatures rely on similar cryptography.",
-   "pts": [
-    "Both companies target end of 2027",
-    "Comes amid renewed quantum-security worries"
-   ],
-   "why": "Faster quantum-readiness timelines from big tech keep the quantum risk to BTC in the headlines."
-  },
-  {
-   "id": "cyber-trio-raise-outlooks",
-   "h": "CrowdStrike, Palo Alto and Fortinet all raise revenue outlooks",
-   "s": "JournalArta",
-   "u": "https://journalarta.com/en/2026/12/21/crowdstrike-palo-alto-fortinet-cybersecurity-revenue-outlooks/",
-   "ts": "2026-12-21T15:39:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "CRWD",
-    "PANW",
-    "FTNT"
-   ],
-   "sum": "Three of the biggest cybersecurity companies have lifted their revenue forecasts. The upgrades point to steady corporate spending on security even as other software budgets get tighter. CrowdStrike shares rallied strongly on Monday.",
-   "pts": [
-    "All three raised guidance",
-    "Security spending holding up"
-   ],
-   "why": "Strong security demand supports software names that make up part of broad US stock funds."
   },
   {
    "id": "irgc-vows-break-blockade",
@@ -1186,46 +1299,6 @@
    "why": "Vendor financing of OpenAI raises the stakes for AI chip names like NVDA and AVGO if AI demand cools."
   },
   {
-   "id": "goldman-cta-pension-buying",
-   "h": "Goldman sees systematic funds buying $16.5 billion of US stocks over the next month",
-   "s": "Investrade",
-   "u": "https://investrade.com/mid-morning-look-december-21-2026/",
-   "ts": "2026-12-21T15:19:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "SPX",
-    "VTI"
-   ],
-   "sum": "Goldman Sachs estimates trend-following CTA funds could buy about $2.75 billion of US equities even in a flat market this week and roughly $16.5 billion over the next month. Separately, pension funds are projected to buy around $63 billion of US stocks this month as they rebalance. Such flows can support prices in thin holiday trading.",
-   "pts": [
-    "CTAs seen buying $16.5B over a month",
-    "Pensions may add about $63B",
-    "Supportive into year-end"
-   ],
-   "why": "Mechanical year-end buying could cushion VTI against dips during the holiday week."
-  },
-  {
-   "id": "amazon-instacart-agentic-shopping",
-   "h": "Amazon and Instacart launch an AI agent-driven shopping experience",
-   "s": "Investrade",
-   "u": "https://investrade.com/mid-morning-look-december-21-2026/",
-   "ts": "2026-12-21T15:19:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "AMZN",
-    "CART"
-   ],
-   "sum": "Amazon and Instacart rolled out an agentic shopping feature that lets AI assistants handle more of the ordering process. The launch is part of a wider push by retailers to let AI agents shop on users' behalf. Details on pricing and rollout were limited.",
-   "pts": [
-    "AI agents handle more of the order",
-    "Joint Amazon-Instacart launch",
-    "Part of agentic commerce push"
-   ],
-   "why": "Shows Amazon extending AI into retail, a potential long-term growth lever for AMZN holders."
-  },
-  {
    "id": "avengers-doomsday-record",
    "h": "Avengers: Doomsday opens to about $365 million in a record holiday box-office weekend",
    "s": "Investrade",
@@ -1243,68 +1316,6 @@
     "Big boost for Disney's studio"
    ],
    "why": "A blockbuster helps Disney earnings and signals solid consumer spending on entertainment."
-  },
-  {
-   "id": "vw-ig-metall-january-strike",
-   "h": "Volkswagen rejects warning strike as IG Metall plans January walkouts",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
-   "ts": "2026-12-21T15:00:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "VOW3.DE"
-   ],
-   "sum": "Volkswagen pushed back against a planned warning strike, and the IG Metall union said it will call walkouts in January. The dispute centers on the carmaker's restructuring and cost-cutting plans. Labor unrest could disrupt German auto production early next year.",
-   "pts": [
-    "IG Metall plans January strikes",
-    "VW rejects warning strike",
-    "Restructuring at stake"
-   ],
-   "why": "German auto troubles weigh on European exposure in international stock funds."
-  },
-  {
-   "id": "cantor-downgrades-ai-miners",
-   "h": "Cantor downgrades Nebius and several bitcoin-mining AI hosts; Nebius falls 6%",
-   "s": "Investrade",
-   "u": "https://investrade.com/mid-morning-look-december-21-2026/",
-   "ts": "2026-12-21T15:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "NBIS",
-    "WYFI",
-    "MARA",
-    "BTDR"
-   ],
-   "sum": "Cantor Fitzgerald cut Nebius to Neutral, saying fourth-quarter revenue may come in below guidance, and the stock fell about 6%. The firm also downgraded WhiteFiber, MARA and Bitdeer to Neutral. The moves hit companies pivoting from crypto mining to AI hosting.",
-   "pts": [
-    "Nebius cut to Neutral, down about 6%",
-    "WhiteFiber down roughly 9%",
-    "MARA and Bitdeer also downgraded"
-   ],
-   "why": "Shows cracks in the smaller AI-cloud names even as megacap AI stocks rally."
-  },
-  {
-   "id": "dea-alj-marijuana-schedule1",
-   "h": "DEA judge recommends keeping adult-use marijuana in Schedule I; cannabis stocks under pressure",
-   "s": "TheStreet Pro",
-   "u": "https://pro.thestreet.com/dougs-daily-diary/2026-12-21",
-   "ts": "2026-12-21T15:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "MSOS",
-    "TLRY",
-    "CGC"
-   ],
-   "sum": "A DEA administrative law judge recommended that recreational, adult-use marijuana remain a Schedule I drug, a non-binding ruling issued late last week. The final decision rests with the DEA administrator and the attorney general, and the White House has reiterated its support for faster rescheduling. Medical marijuana's move to Schedule III earlier this year is not affected. Cannabis stocks fell sharply on the news.",
-   "pts": [
-    "Ruling is non-binding",
-    "Final call rests with the DEA and attorney general",
-    "Medical-use Schedule III status unchanged"
-   ],
-   "why": "A niche sector story with little effect on broad funds, but it adds regulatory uncertainty for cannabis stocks."
   },
   {
    "id": "ast-spacemobile-carrier-jv",
