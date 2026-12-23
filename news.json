@@ -1,6 +1,170 @@
 {
- "updated": "2026-12-23T20:43:01Z",
+ "updated": "2026-12-23T23:40:00Z",
  "items": [
+  {
+   "id": "us-china-truce-extended-jul10",
+   "h": "US and China extend trade truce six months to July 10, 2027",
+   "s": "investingLive",
+   "u": "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/",
+   "ts": "2026-12-23T22:08:00Z",
+   "imp": "h",
+   "cat": "World",
+   "rel": [
+    "SPY",
+    "NVDA",
+    "FXI",
+    "MP",
+    "VXUS"
+   ],
+   "sum": "Treasury Secretary Bessent and Trade Representative Greer said late Wednesday that the US-China trade truce, due to lapse January 10, will run until July 10, 2027. The extension lowers the immediate risk of tariff and rare-earth escalation that had hung over markets this week. A key test remains: Trump has until January 1 to act on the chip export bill Congress passed 331-0, and he has not said whether he will sign it. US stocks added to gains on the news, while rare-earth miner MP Materials closed lower.",
+   "pts": [
+    "Truce extended from Jan 10 to July 10, 2027",
+    "Trump still must act on chip bill by Jan 1",
+    "Rare-earth stocks gave back some gains"
+   ],
+   "why": "Easing US-China trade risk is a relief for NVDA, AMZN and broad US and international stock funds exposed to global supply chains."
+  },
+  {
+   "id": "gold-steady-3600-dec23",
+   "h": "Gold recovers to about $3,621 and silver gains 1% as Wall Street rallies",
+   "s": "Kitco",
+   "u": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us",
+   "ts": "2026-12-23T21:47:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD",
+    "SLV"
+   ],
+   "sum": "Gold reversed an early slide to finish around $3,621 an ounce, up about 0.6%, while silver rose roughly 1.1% to near $41.91. Earlier in the session gold had dipped below $3,580 after solid GDP and jobless claims data. Metals traders weighed a three-year high in core PCE against weak durable goods and housing numbers, while the market still prices strong odds of a January Fed hike.",
+   "pts": [
+    "Spot gold about $3,621, up 0.6%",
+    "Silver up about 1.1% near $41.91",
+    "Earlier dip below $3,580 was bought"
+   ],
+   "why": "Gold remains near a 15-month low as high real yields weigh on non-yielding assets."
+  },
+  {
+   "id": "christmas-eve-early-close",
+   "h": "US stock market closes early at 1 p.m. ET on Christmas Eve",
+   "s": "investingLive",
+   "u": "https://investinglive.com/stocks/us-stocks-close-higher-as-ai-shares-rebound-but-the-rally-lacks-fireworks/",
+   "ts": "2026-12-23T21:30:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "SPY"
+   ],
+   "sum": "US stock exchanges will close at 1 p.m. Eastern on Thursday, December 24, and stay shut for Christmas Day. Thin holiday volumes can exaggerate moves in either direction. Trading resumes normally on Monday after the long weekend.",
+   "pts": [
+    "Early 1 p.m. ET close on Dec 24",
+    "Markets closed Dec 25",
+    "Thin volume can magnify moves"
+   ],
+   "why": "Holiday liquidity can make price moves in stocks and BTC less reliable as signals."
+  },
+  {
+   "id": "us-futures-mixed-pce-dec23",
+   "h": "S&P 500 gains 0.8% and Nasdaq 1.1% as AI stocks rebound; Dow tops 50,000",
+   "s": "investingLive",
+   "u": "https://investinglive.com/stocks/us-stocks-close-higher-as-ai-shares-rebound-but-the-rally-lacks-fireworks/",
+   "ts": "2026-12-23T21:28:00Z",
+   "imp": "h",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "QQQ",
+    "VTI",
+    "NVDA"
+   ],
+   "sum": "US stocks finished Wednesday higher despite a hot core PCE reading, with the S&P 500 up about 0.83% to 7,378 and the Nasdaq Composite up 1.14% to 25,029. The Dow added roughly 325 points to close near 50,111, and the Nasdaq 100 rose 1.22%. AI and chip names led the bounce after Tuesday's export-bill selloff, with Anthropic, Coherent and Bloom Energy among the biggest gainers. Trading is shortened on Christmas Eve, with markets closing at 1 p.m. ET.",
+   "pts": [
+    "S&P 500 +0.83% to 7,378; Nasdaq +1.14%; Dow ~50,111",
+    "AI and chip stocks led the rebound",
+    "Russell 2000 up a more modest 0.45%"
+   ],
+   "why": "Broad US index funds like VTI recovered most of Tuesday's loss, showing dip buyers remain active despite rate-hike fears."
+  },
+  {
+   "id": "anthropic-rebounds-9pct-dec23",
+   "h": "Anthropic closes up nearly 11%, leading Wednesday's AI rebound",
+   "s": "investingLive",
+   "u": "https://investinglive.com/stocks/us-stocks-close-higher-as-ai-shares-rebound-but-the-rally-lacks-fireworks/",
+   "ts": "2026-12-23T21:28:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "ANT",
+    "QQQ"
+   ],
+   "sum": "Anthropic shares jumped about 10.9% on Wednesday, the top gainer among large AI names, after two weak sessions following its Nasdaq-100 entry. Analysts had reiterated Buy ratings earlier in the day, and the broader chip and AI group bounced as export-bill fears eased. The gain helped lift the Nasdaq 100 more than 1.2%.",
+   "pts": [
+    "Anthropic up about 10.9% on the day",
+    "Rebound follows two losing sessions after index entry",
+    "Nasdaq 100 up 1.22%"
+   ],
+   "why": "As a new Nasdaq-100 heavyweight, Anthropic's swings now move index funds such as QQQ and VTI."
+  },
+  {
+   "id": "nvidia-closes-140-dec23",
+   "h": "Nvidia rises 4.4% to $140.81, recovering part of Tuesday's chip-bill drop",
+   "s": "investingLive",
+   "u": "https://investinglive.com/stocks/us-stocks-close-higher-as-ai-shares-rebound-but-the-rally-lacks-fireworks/",
+   "ts": "2026-12-23T21:28:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "SMH"
+   ],
+   "sum": "Nvidia closed Wednesday at $140.81, up $5.88 or about 4.4%, after a 4.6% slide the day before on the export-control bill. The stock remains more than 40% below its October high near $243 and just under a short-term technical level around $142.64. The bounce came a day after S&P Global cut Nvidia's credit rating to AA- with a negative outlook.",
+   "pts": [
+    "NVDA +4.4% to $140.81",
+    "Still roughly 42% below October peak",
+    "Credit rating cut to AA- a day earlier"
+   ],
+   "why": "NVDA holders saw a partial rebound, but the stock stays volatile until Trump decides on the chip bill."
+  },
+  {
+   "id": "oil-snaps-rally-trump-iran-dec23",
+   "h": "WTI crude settles down 3.6% at $81.29, snapping a five-day rally",
+   "s": "investingLive",
+   "u": "https://investinglive.com/commodities/crude-oil-settles-down-3-62-sellers-regain-the-upper-hand-below-the-100-hour-ma",
+   "ts": "2026-12-23T20:00:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "USO",
+    "XLE"
+   ],
+   "sum": "February WTI futures settled at $81.29, down $3.05 or about 3.6%, after touching above $85 the prior day. The drop ended a five-session run fueled by Gulf tanker attacks, as Trump signaled no immediate Iran move and US data showed a surprise crude build. Prices slipped back below a key short-term moving average, leaving the December low near $75.64 as a distant downside marker.",
+   "pts": [
+    "WTI settles at $81.29, down 3.6%",
+    "Ends five-day rally driven by Gulf attacks",
+    "Surprise US crude build added pressure"
+   ],
+   "why": "Lower oil eases inflation pressure that has been pushing bond yields and Fed hike odds higher."
+  },
+  {
+   "id": "gdpnow-q4-cut-08",
+   "h": "Atlanta Fed GDPNow cuts fourth-quarter growth estimate to 0.8% from 1.5%",
+   "s": "investingLive",
+   "u": "https://investinglive.com/stocks/us-stocks-close-higher-as-ai-shares-rebound-but-the-rally-lacks-fireworks/",
+   "ts": "2026-12-23T18:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "SPY"
+   ],
+   "sum": "The Atlanta Fed's real-time GDP tracker lowered its fourth-quarter growth estimate to 0.8% from 1.5% after Wednesday's batch of data. Weak durable goods orders and a slump in new-home sales weighed on the model. The cut contrasts sharply with the confirmed 4.3% growth pace for the third quarter and adds a stagflation flavor alongside hot core inflation.",
+   "pts": [
+    "Q4 GDPNow estimate 0.8%, down from 1.5%",
+    "Driven by weak orders and housing data",
+    "Contrasts with 4.3% Q3 growth"
+   ],
+   "why": "Slowing growth with sticky inflation is a tough mix for both stock and bond funds if the Fed still hikes."
+  },
   {
    "id": "gtcr-applied-systems",
    "h": "GTCR to buy majority of insurance software firm Applied Systems",
@@ -16,28 +180,6 @@
     "Close expected Q1 2027"
    ],
    "why": "Large buyouts show private capital is still active despite 5% Treasury yields."
-  },
-  {
-   "id": "us-futures-mixed-pce-dec23",
-   "h": "Stocks edge higher despite hot PCE as Nasdaq gains about 0.4%",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-   "ts": "2026-12-23T17:05:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "QQQ",
-    "DIA",
-    "VTI"
-   ],
-   "sum": "Wall Street shrugged off a firmer-than-expected inflation report on Wednesday. By midday the Dow was up about 100 points near 49,880, the S&P 500 was modestly higher around 7,337 and the Nasdaq Composite gained roughly 0.4%. The VIX volatility gauge fell nearly 6%, while small caps slipped. Markets close early Thursday and are shut for Christmas.",
-   "pts": [
-    "Dow +0.2%, S&P 500 +0.3%, Nasdaq +0.4% midday",
-    "VIX down about 6% to 16.3",
-    "Early close Thursday, closed Friday"
-   ],
-   "why": "A calm session after the PCE data suggests investors had largely priced in a January hike."
   },
   {
    "id": "michelin-impreg",
@@ -57,6 +199,27 @@
     "Expands Michelin's composites unit"
    ],
    "why": "A small diversification move for a European industrial held in international funds."
+  },
+  {
+   "id": "europe-5th-session-dec23",
+   "h": "European stocks close higher for a fifth session; DAX jumps 1.4%",
+   "s": "investingLive",
+   "u": "https://investinglive.com/stocks/us-stocks-close-higher-as-ai-shares-rebound-but-the-rally-lacks-fireworks/",
+   "ts": "2026-12-23T16:45:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "VGK",
+    "EWG"
+   ],
+   "sum": "European equities extended their winning streak to five sessions on Wednesday as easing oil prices and a tech bounce supported sentiment. Germany's DAX led with a 1.41% gain, followed by Italy's FTSE MIB up 1.10% and France's CAC 40 up 1.07%. The UK's FTSE 100 rose 0.97% and Spain's IBEX 0.85% ahead of the holiday break.",
+   "pts": [
+    "DAX +1.41%, CAC +1.07%, FTSE 100 +0.97%",
+    "Fifth straight daily gain for Europe",
+    "Lower oil helped the mood"
+   ],
+   "why": "A steady European rally supports international stock funds like VXUS heading into year-end."
   },
   {
    "id": "eia-crude-build-dec23",
@@ -99,24 +262,25 @@
    "why": "Shows how the crypto downturn is straining companies that borrowed against bitcoin."
   },
   {
-   "id": "anthropic-rebounds-9pct-dec23",
-   "h": "Anthropic jumps 9% to about $150 as analysts reiterate Buy ratings",
-   "s": "Invezz",
-   "u": "https://invezz.com/za/news/2026/12/23/why-anthropic-shares-are-rallying-over-9percent-on-wednesday/",
-   "ts": "2026-12-23T15:32:00Z",
+   "id": "yen-162-pce-dec23",
+   "h": "Yen slides toward 162 per dollar as PCE keeps January Fed hike in play",
+   "s": "FXStreet",
+   "u": "https://www.fxstreet.com/news/japanese-yen-nears-16200-as-us-pce-data-keeps-january-fed-rate-hike-in-play-202612231531",
+   "ts": "2026-12-23T15:31:00Z",
    "imp": "m",
-   "cat": "Tech",
+   "cat": "Economy",
    "rel": [
-    "ANT",
-    "QQQ"
+    "FXY",
+    "EWJ",
+    "UUP"
    ],
-   "sum": "Anthropic shares rebounded more than 9% to around $150.66 on Wednesday, recovering after an 11% two-day slide following their Nasdaq-100 entry. Citi kept a Buy rating and a $185 target, and Jefferies called the stock its top pick with a $165 target. A small public float and further share unlocks due January 5 continue to add volatility.",
+   "sum": "The dollar climbed to around 161.9 yen after November PCE data showed core inflation rising to 3.4%, keeping roughly 85% odds of a Fed hike in January. The dollar index hovered near 106.4, just under last week's 21-month high. The yen's weakness persists despite the Bank of Japan's recent hike to a 31-year high, raising the prospect of Japanese intervention.",
    "pts": [
-    "Best performer in the Nasdaq-100 on the day",
-    "Citi target $185, Jefferies $165",
-    "Next lockup release January 5"
+    "USD/JPY near 161.9",
+    "Dollar index around 106.4, near 21-month high",
+    "Fed January hike odds about 85%"
    ],
-   "why": "Anthropic is now a sizable Nasdaq-100 weight, so its swings move growth funds and broad US indexes."
+   "why": "A strong dollar trims the US-dollar value of international holdings like VXUS."
   },
   {
    "id": "emirates-nbd-dib-stake",
@@ -156,6 +320,26 @@
     "Supply at 10.1 months"
    ],
    "why": "High mortgage rates are squeezing housing, a drag on builders and a sign of rate pain spreading through the economy."
+  },
+  {
+   "id": "durable-goods-nov-minus16",
+   "h": "Durable goods orders fall 1.6% in November",
+   "s": "Kitco",
+   "u": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us",
+   "ts": "2026-12-23T15:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "XLI",
+    "SPY"
+   ],
+   "sum": "Orders for long-lasting manufactured goods dropped 1.6% in November, adding to a run of mixed US data released before the holiday. The decline came alongside an 11% plunge in new-home sales and an elevated core PCE reading. Together the figures point to softening business investment even as inflation stays sticky.",
+   "pts": [
+    "Durable goods orders down 1.6%",
+    "Released alongside weak new-home sales",
+    "Points to cooling business investment"
+   ],
+   "why": "Weaker capital spending could weigh on industrial earnings held in broad stock funds."
   },
   {
    "id": "nvidia-huang-rent-compute",
@@ -349,42 +533,25 @@
    "why": "Could disrupt the mining hardware supply chain, a minor factor for bitcoin."
   },
   {
-   "id": "gold-steady-3600-dec23",
-   "h": "Gold slips for a fourth session below $3,600, near a 15-month low",
-   "s": "Trading Economics",
-   "u": "https://tradingeconomics.com/commodity/gold/news/611941",
-   "ts": "2026-12-23T12:00:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "GLD"
-   ],
-   "sum": "Gold extended its losing streak to four sessions, trading under $3,600 an ounce and hovering close to its weakest level in about 15 months. Rising odds of a January Fed hike, a 10-year Treasury yield above 5% and a dollar near a 21-month high are all weighing on the metal. Gold is on course for roughly a 17% decline this year, which would be its worst annual showing since 2013.",
-   "pts": [
-    "Fourth straight daily decline, under $3,600/oz",
-    "Markets price ~83% odds of a January Fed hike",
-    "On pace for ~17% annual loss, worst since 2013"
-   ],
-   "why": "Higher real yields and a strong dollar that hurt gold also pressure bond funds and international stock returns in dollar terms."
-  },
-  {
-   "id": "oil-snaps-rally-trump-iran-dec23",
-   "h": "Oil falls 2-3%, snapping a five-day rally, after Trump signals no immediate Iran move",
-   "s": "RTTNews",
-   "u": "https://www.rttnews.com/3725248/futures-suggest-wall-street-to-open-mostly-up.aspx",
-   "ts": "2026-12-23T11:30:00Z",
+   "id": "btc-options-expiry-106b",
+   "h": "About $10.6 billion in bitcoin and ether options expire on Christmas Day",
+   "s": "CoinDesk",
+   "u": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+   "ts": "2026-12-23T11:05:00Z",
    "imp": "m",
-   "cat": "Commodities",
+   "cat": "Crypto",
    "rel": [
-    "XLE"
+    "BTC",
+    "ETH",
+    "IBIT"
    ],
-   "sum": "Crude prices retreated on Wednesday after a five-session climb driven by attacks on Gulf shipping. Reports that President Trump has no immediate plan for further action against Iran eased some of the war premium. WTI dropped roughly 2.7% to near $82 a barrel in early trading, while Brent also fell. Iran separately claimed two tankers struck mines near Hormuz, keeping supply risks in view.",
+   "sum": "Roughly $10.6 billion of bitcoin and ether options are set to expire on Deribit on December 25, about 44% of open interest in the two assets. Bitcoin contracts account for about $9.3 billion, and traders are still holding protective puts at $45,000, $40,000 and $35,000. Calls outnumber puts overall, and the max-pain level sits far above spot near $60,000, with bitcoin trading around $47,100.",
    "pts": [
-    "WTI down about 2.7% to around $82.10",
-    "Ends a five-day run of gains on Gulf tanker attacks",
-    "Supply risk remains with reports of mine strikes near Hormuz"
+    "$9.3B BTC and $1.3B ETH options expire Dec 25",
+    "Puts clustered at $45K, $40K and $35K",
+    "BTC near $47,100"
    ],
-   "why": "Lower oil eases inflation pressure, which matters for Fed hike odds and bond funds."
+   "why": "A large expiry can amplify bitcoin price swings over the holiday when liquidity is thin."
   },
   {
    "id": "chubb-assa-seguros",
@@ -410,7 +577,7 @@
    "s": "Yahoo Finance (Reuters)",
    "u": "https://finance.yahoo.com/economy/policy/articles/china-weighs-rare-earth-export-092512309.html",
    "ts": "2026-12-23T09:25:00Z",
-   "imp": "h",
+   "imp": "m",
    "cat": "World",
    "rel": [
     "MP",
@@ -425,25 +592,6 @@
     "MP Materials and USA Rare Earth rally again"
    ],
    "why": "Escalating US-China tech conflict is a direct risk to Nvidia, chip funds and international holdings."
-  },
-  {
-   "id": "europe-5th-session-dec23",
-   "h": "European stocks rise for a fifth straight session as oil eases; STOXX 600 up 0.5%",
-   "s": "Panthere Group",
-   "u": "https://www.pantheregroup.com/2026/12/23/european-shares-extend-gains-as-oil-prices-slide/",
-   "ts": "2026-12-23T09:10:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "European shares extended their winning run on Wednesday morning, with the STOXX 600 climbing about 0.5% to 653.81. The gains came despite renewed worries about the AI trade and expectations of more Fed tightening. Tech names were subdued after reports that President Trump is skeptical of the new chip export bill, while a pullback in oil helped sentiment.",
-   "pts": [
-    "STOXX 600 +0.5% to 653.81, fifth straight gain",
-    "Oil prices slipped, easing an inflation worry",
-    "European tech held back by US chip-policy uncertainty"
-   ],
-   "why": "Europe's steady gains support international funds like VXUS even as US tech wobbles."
   },
   {
    "id": "ecb-simkus-more-hikes",
@@ -555,6 +703,27 @@
    "why": "Attacks on Black Sea ports can affect grain and energy flows and European risk sentiment."
   },
   {
+   "id": "btc-etf-outflows-dec22-142m",
+   "h": "Spot bitcoin ETFs lose $142 million on Monday, a third straight day of outflows",
+   "s": "KuCoin News",
+   "u": "https://www.kucoin.com/news/flash/bitcoin-spot-etfs-record-142m-net-outflow-on-dec-22-third-consecutive-day-of-outflows",
+   "ts": "2026-12-23T06:46:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT",
+    "BITB"
+   ],
+   "sum": "US spot bitcoin ETFs saw net outflows of about $142 million on December 22, extending a losing streak to three sessions, according to SoSoValue data. Bitwise's BITB had the largest withdrawal at about $35 million, while BlackRock's IBIT took in a small inflow. Total assets in the funds stand near $115 billion, about 6.5% of bitcoin's market value.",
+   "pts": [
+    "Net outflow of about $142M on Dec 22",
+    "Third consecutive day of withdrawals",
+    "ETF assets near $115B"
+   ],
+   "why": "Continued ETF selling signals weak institutional demand for BTC despite this week's bounce."
+  },
+  {
    "id": "repsol-buyback-complete",
    "h": "Repsol completes a 950 million euro buyback and cancels 32.8 million shares",
    "s": "SquawkNews",
@@ -605,6 +774,42 @@
     "Eisenkot also urged a reset with Turkey"
    ],
    "why": "Signals of future US-Israel action against Iran keep geopolitical risk elevated for oil and markets."
+  },
+  {
+   "id": "asic-cyber-suspension",
+   "h": "Australia's ASIC suspends online registers until January 4 over cyber threats",
+   "s": "Cointelegraph",
+   "u": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "ts": "2026-12-23T05:57:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [],
+   "sum": "Australia's corporate and financial regulator is taking its online registers, portals and transaction services offline until January 4 due to cyber threats. The move disrupts company filings and searches over the holiday period. It comes amid a wave of seasonal security warnings across financial and crypto platforms.",
+   "pts": [
+    "ASIC online services down until Jan 4",
+    "Cited cyber threats",
+    "Affects company registers and filings"
+   ],
+   "why": "A reminder that cyber risk can disrupt market infrastructure, a minor factor for international funds."
+  },
+  {
+   "id": "coindesk-sale-talks-bullish",
+   "h": "Bullish reportedly weighs selling CoinDesk, which it bought for $72.6 million",
+   "s": "Cointelegraph",
+   "u": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "ts": "2026-12-23T05:57:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BLSH"
+   ],
+   "sum": "Crypto exchange operator Bullish has reportedly been discussing a sale of news outlet CoinDesk, with talks dating back to at least February. Bullish acquired CoinDesk in late 2023 for about $72.6 million. Its media, events and data segment generated about $56 million in the third quarter, a large share of its adjusted revenue.",
+   "pts": [
+    "CoinDesk sale talks reported",
+    "Bullish paid $72.6M in 2023",
+    "Media unit is a big share of Bullish revenue"
+   ],
+   "why": "Minor crypto-industry news with little direct effect on BTC prices."
   },
   {
    "id": "iran-surrender-or-january",
@@ -1398,212 +1603,6 @@
     "Bill awaits Trump's signature"
    ],
    "why": "NVDA is a direct holding, and a signed bill could limit one of its remaining overseas growth markets."
-  },
-  {
-   "id": "iran-third-shutdown-gas",
-   "h": "Iran shuts down for the third time in a month as gas shortages and blockade bite",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak",
-   "ts": "2026-12-22T13:45:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "BZ=F"
-   ],
-   "sum": "Iran ordered its third nationwide shutdown in a month on Tuesday to conserve natural gas, closing schools, government offices and the Tehran stock exchange, with much of the country effectively idle until Saturday. Rolling power cuts have hit cities as war damage to energy infrastructure is slowly repaired. The US naval blockade and new sanctions are adding strain, and a deadly flu season has worsened conditions.",
-   "pts": [
-    "Third national shutdown in a month",
-    "Stock exchange and offices closed",
-    "US blockade and sanctions add pressure"
-   ],
-   "why": "Iran's economic strain shapes the risk of further Gulf escalation that drives oil prices."
-  },
-  {
-   "id": "jpm-anthropic-demand-unlocks",
-   "h": "JPMorgan sees $12.7 billion of index demand for Anthropic as share lockups expire",
-   "s": "JournalArta",
-   "u": "https://journalarta.com/en/2026/12/22/jpmorgan-sees-12-7-billion-in-anthropic-demand-as-nasdaq-entry-meets-share-unlocks/",
-   "ts": "2026-12-22T13:36:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "ANT",
-    "QQQ"
-   ],
-   "sum": "JPMorgan analysts estimate roughly $12.7 billion of buying interest in Anthropic stock tied to its new Nasdaq-100 membership. That demand is set against upcoming share unlocks that will let early holders sell. The tug-of-war comes after the stock fell on its first day as an index member.",
-   "pts": [
-    "~$12.7B estimated index-linked demand",
-    "Lockup expiries add supply"
-   ],
-   "why": "Index funds tracking the Nasdaq-100 and total market now hold Anthropic, so supply-demand swings in a large new member feed into VTI-type returns."
-  },
-  {
-   "id": "mastercard-holiday-sales-57",
-   "h": "Mastercard SpendingPulse: US holiday retail sales up 5.7%, led by tech purchases",
-   "s": "StockTitan (Mastercard)",
-   "u": "https://www.stocktitan.net/news/MA/mastercard-spending-pulse-u-s-holiday-retail-sales-rise-5-7-fueled-4kftuvb7d6hk.html",
-   "ts": "2026-12-22T13:11:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "MA",
-    "AMZN",
-    "XRT",
-    "WMT"
-   ],
-   "sum": "Mastercard's SpendingPulse report estimates US holiday retail sales rose 5.7% from a year earlier. Spending on electronics and other tech products was a major driver of the gain. The data contrasts with Tuesday's sharp drop in consumer confidence, suggesting shoppers are still spending despite gloomier moods. Online sales are typically a large share of the season's growth.",
-   "pts": [
-    "Holiday sales up 5.7% year over year",
-    "Tech and electronics led growth",
-    "Spending holds up despite weak confidence"
-   ],
-   "why": "Solid holiday spending supports AMZN's key quarter and the consumer side of the economy, though strong demand also feeds Fed hike expectations."
-  },
-  {
-   "id": "treasury-10y-5pct-jan-data",
-   "h": "10-year Treasury yield holds above 5% as markets price an 83% chance of January hike",
-   "s": "Trading Economics",
-   "u": "https://tradingeconomics.com/united-states/government-bond-yield/news/611633",
-   "ts": "2026-12-22T12:00:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "BND",
-    "VTI"
-   ],
-   "sum": "The 10-year Treasury yield stayed just above 5% on Tuesday, near a two-week high, after closing Monday around 5.02%. Futures imply roughly an 83% chance the Fed raises rates by a quarter point in January, with more tightening priced by mid-2027. November core PCE inflation, due Wednesday, is expected to speed up to about 3.4%.",
-   "pts": [
-    "10-year just above 5%",
-    "About 83% odds of a January hike",
-    "Core PCE seen at 3.4% Wednesday"
-   ],
-   "why": "Yields above 5% pressure bond fund prices and raise the bar for stock valuations across VTI and growth funds."
-  },
-  {
-   "id": "fed-jan-hike-odds-williams",
-   "h": "Traders see better than 80% odds of a January Fed hike as officials flag AI-driven demand",
-   "s": "Kalkine",
-   "u": "https://kalkine.com/news/general-news/why-traders-now-see-better-than-four-in-five-odds-of-a-january-fed-rate-hike",
-   "ts": "2026-12-22T11:23:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "BND",
-    "SPY"
-   ],
-   "sum": "Futures markets now imply a more than 80% chance the Fed raises rates again in January, with roughly even-to-better odds of another move by March. New York Fed President John Williams has argued AI-related demand is running ahead of supply, while Chicago's Austan Goolsbee warned of data-center inflation but cautioned against pre-committing. The 2-year to 10-year yield spread is close to inverting and the dollar is near a 21-month high.",
-   "pts": [
-    "January hike odds above 80%, March near 60%",
-    "Williams and Goolsbee point to AI-fueled demand pressure",
-    "Yield curve near inversion, dollar near 21-month high"
-   ],
-   "why": "More hikes would weigh on bond fund prices and richly valued growth stocks."
-  },
-  {
-   "id": "europe-4th-session-reckitt-dec22",
-   "h": "European stocks gain for a fourth session as automakers rally; chipmakers and Reckitt slide",
-   "s": "Trading Economics",
-   "u": "https://tradingeconomics.com/euro-area/stock-market/news/611761",
-   "ts": "2026-12-22T11:00:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "VXUS",
-    "ASML",
-    "STLA"
-   ],
-   "sum": "The Euro Stoxx 50 and Stoxx 600 each rose about 0.6% on Tuesday, extending their winning streak to four days. Carmakers led, with Stellantis up more than 4% and Volkswagen, BMW and Mercedes each up over 2%, while big banks such as Santander, UniCredit and BNP also advanced. Chip names lagged after Congress approved tighter curbs on China's access to advanced AI chips, pulling down ASML, STMicro and Infineon. Reckitt Benckiser dropped more than 7% after trimming its sales outlook for the second time in two months.",
-   "pts": [
-    "Stoxx 600 +0.6%, fourth straight gain",
-    "ASML about -2%, Infineon -1.2%",
-    "Reckitt down 7%+ on second guidance cut"
-   ],
-   "why": "European large caps are a big slice of VXUS, and the chip-equipment drag shows US export rules hitting non-US holdings too."
-  },
-  {
-   "id": "crypto-today-dec22",
-   "h": "Bitcoin holds near $45,000 after two down days as sentiment stays at 'extreme fear'",
-   "s": "FXStreet",
-   "u": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-and-xrp-lose-ground-amid-extended-range-trading-202612220948",
-   "ts": "2026-12-22T09:48:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "sum": "Bitcoin traded around $45,000 on Tuesday after slipping on both Sunday and Monday, with ether near $1,454 and XRP near $0.74. The Crypto Fear and Greed Index read 12, deep in extreme fear. Futures pricing shows about an 85% chance the Fed raises rates by a quarter point in January, a headwind for speculative assets. One trading firm flagged $49,000 as the level to reclaim and $40,000 as a floor whose loss could spark panic selling in thin holiday trading.",
-   "pts": [
-    "BTC ~$45,000, ETH ~$1,454",
-    "Fear & Greed at 12",
-    "~85% odds of a January Fed hike"
-   ],
-   "why": "Bitcoin is stuck well below its moving averages, and rising rate-hike odds remain the main obstacle for a BTC holding."
-  },
-  {
-   "id": "ecb-kazaks-hike",
-   "h": "ECB Kazaks says some rate increase may be needed going forward",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/ecbs-kazaks-says-some-rate-hikes-may-be-needed-going-forward",
-   "ts": "2026-12-22T06:27:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "EUR=X",
-    "VXUS"
-   ],
-   "sum": "European Central Bank policymaker Martins Kazaks said some tightening of rates may be needed in the future. His comment adds to a hawkish tilt among global central banks as inflation stays firm. It follows the Bank of Japan hike and rising odds of a Fed hike in January. One member view does not set policy, but it nudges market expectations.",
-   "pts": [
-    "Hawkish signal from an ECB governor",
-    "Joins global trend toward tightening"
-   ],
-   "why": "Higher European rates could weigh on international stock and bond funds like VXUS."
-  },
-  {
-   "id": "asia-tue-chip-curbs-dec22",
-   "h": "Kospi slides 2.3% as SK Hynix drops 5% on US chip export bill; Nasdaq futures dip",
-   "s": "investingLive",
-   "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-korean-chip-shares-slide/",
-   "ts": "2026-12-22T04:32:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "NVDA",
-    "VXUS",
-    "SMH"
-   ],
-   "sum": "Selling in Asian chip stocks deepened through Tuesday's session after the US House unanimously approved tighter export controls on AI chips and chipmaking tools bound for China. South Korea's Kospi fell about 2.3%, with SK Hynix down roughly 5% and Samsung Electronics about 3%. Japan's Nikkei slipped about 0.6% while the broader Topix edged up, and Shanghai eased about 0.5%. Nasdaq 100 futures were down around 0.4%, pointing to a soft start for US tech.",
-   "pts": [
-    "House vote was 331-0; bill now awaits Trump's decision",
-    "SK Hynix about -5%, Samsung about -3%",
-    "Nasdaq 100 futures about -0.4%"
-   ],
-   "why": "Korean and Japanese chipmakers are big weights in VXUS, and pressure on the AI supply chain can spill over to NVDA and US tech."
-  },
-  {
-   "id": "chip-bill-rare-earth-truce-deadlines",
-   "h": "Chip export bill lands as US-China rare-earth truce nears Jan 10 expiry",
-   "s": "Asia Times",
-   "u": "https://asiatimes.com/2026/12/us-ai-chip-bill-tightens-squeeze-as-rare-earth-truce-nears-end/",
-   "ts": "2026-12-21T20:42:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "NVDA",
-    "AMAT",
-    "LRCX",
-    "MP"
-   ],
-   "sum": "The export-controls package Congress sent to the President bundles several measures, including limits on top AI chip sales to China, chip location verification and a ban on selling or servicing chipmaking tools there. It arrives as the US-China truce that caps US tariffs on Chinese goods at 20% and pauses Beijing's October 2025 rare-earth curbs runs out on January 10. A separate pause on China's gallium, germanium and antimony export ban lasts until January 27. Analysts see tighter rare-earth controls as Beijing's most likely response.",
-   "pts": [
-    "Truce on tariffs and rare-earth curbs expires Jan 10",
-    "Gallium/germanium/antimony pause ends Jan 27",
-    "Commerce added 47 entities to the Entity List on Dec 18"
-   ],
-   "why": "A lapse of the truce could hit chip and tech holdings like NVDA and lift volatility across VTI and VXUS in early January."
   }
  ]
 }
