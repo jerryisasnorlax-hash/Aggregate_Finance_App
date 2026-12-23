@@ -29,6 +29,16 @@
  },
  "reports": [
   {
+   "id": "2026-12-23",
+   "type": "daily",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "title": "Wednesday, Dec 23, 2026",
+   "headline": "Stocks shrug off hot PCE; Nvidia +4.4%, Dow back above 50,000, US-China truce extended",
+   "path": "news-archive/2026/12/2026-12-23.md",
+   "bytes": 4808
+  },
+  {
    "id": "2026-12-22",
    "type": "daily",
    "start": "2026-12-22",
@@ -161,16 +171,16 @@
  ],
  "log": [],
  "storage": {
-  "bytes": 61484,
+  "bytes": 66292,
   "budgetBytes": 5242880,
-  "ratio": 0.01173,
+  "ratio": 0.01264,
   "tier": "Relaxed",
   "byType": {
    "daily": {
-    "count": 13,
-    "bytes": 61484
+    "count": 14,
+    "bytes": 66292
    }
   },
-  "measured": "2026-12-22T21:54:25Z"
+  "measured": "2026-12-23T21:59:57Z"
  }
 }
