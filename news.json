@@ -1,6 +1,297 @@
 {
- "updated": "2026-12-23T05:50:00Z",
+ "updated": "2026-12-23T13:44:39Z",
  "items": [
+  {
+   "id": "wmo-el-nino-2027",
+   "h": "WMO says a super El Nino is peaking, with effects lasting through 2027",
+   "s": "RTTNews",
+   "u": "https://www.rttnews.com/3725256/as-super-el-ni-o-peaks-impact-will-last-through-2027-says-wmo.aspx",
+   "ts": "2026-12-23T13:15:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [],
+   "sum": "The World Meteorological Organization said a strong El Nino is near its peak and its weather impacts will persist into 2027. El Nino tends to disrupt rainfall patterns, affecting crops such as cocoa, coffee, sugar and palm oil. It can also raise power demand in some regions.",
+   "pts": [
+    "Strong El Nino at or near peak",
+    "Weather effects expected well into 2027"
+   ],
+   "why": "Weather-driven food and energy price swings can feed into inflation and rate expectations."
+  },
+  {
+   "id": "senate-hegseth-iran-ops",
+   "h": "Senate panel presses Defense Secretary Hegseth for an accounting of Iran war operations",
+   "s": "RTTNews",
+   "u": "https://www.rttnews.com/3725254/senate-panel-demands-hegseth-account-for-iran-war-operations.aspx",
+   "ts": "2026-12-23T13:14:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [],
+   "sum": "A Senate committee is demanding that Defense Secretary Pete Hegseth explain US military operations in the Iran conflict. The request adds congressional scrutiny as President Trump weighs a decision on Iran in January. Oversight pressure could shape the scope of future US action.",
+   "pts": [
+    "Congressional oversight of Iran war increases",
+    "Comes ahead of a possible US decision in January"
+   ],
+   "why": "Political limits on the war could affect how long Gulf supply risks last."
+  },
+  {
+   "id": "us-futures-mixed-pce-dec23",
+   "h": "Dow futures up about 160 points while Nasdaq 100 futures dip ahead of PCE and GDP data",
+   "s": "RTTNews",
+   "u": "https://www.rttnews.com/3725248/futures-suggest-wall-street-to-open-mostly-up.aspx",
+   "ts": "2026-12-23T12:55:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VTI",
+    "NVDA",
+    "AMZN"
+   ],
+   "sum": "US stock futures pointed to a split open on Wednesday, with Dow futures higher and Nasdaq 100 futures modestly lower after Tuesday's chip-led selloff. Tuesday ended with the Nasdaq down 1.1% at 24,745.98, the S&P 500 off 0.4% at 7,318.07 and the Dow nearly flat at 49,781.23. Traders are positioning ahead of a heavy batch of data before the Christmas break.",
+   "pts": [
+    "Dow futures +162 pts, S&P futures +8.5, Nasdaq 100 futures -13 around 7:40 a.m. ET",
+    "Durable goods, Q3 GDP, jobless claims and personal income/spending all due at 8:30 a.m. ET",
+    "Markets close early Thursday and are shut Friday for Christmas"
+   ],
+   "why": "A mixed open after a tech-heavy drop suggests broad funds like VTI are holding up better than chip-heavy names such as NVDA."
+  },
+  {
+   "id": "oil-snaps-rally-trump-iran-dec23",
+   "h": "Oil falls 2-3%, snapping a five-day rally, after Trump signals no immediate Iran move",
+   "s": "RTTNews",
+   "u": "https://www.rttnews.com/3725248/futures-suggest-wall-street-to-open-mostly-up.aspx",
+   "ts": "2026-12-23T11:30:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "XLE"
+   ],
+   "sum": "Crude prices retreated on Wednesday after a five-session climb driven by attacks on Gulf shipping. Reports that President Trump has no immediate plan for further action against Iran eased some of the war premium. WTI dropped roughly 2.7% to near $82 a barrel in early trading, while Brent also fell. Iran separately claimed two tankers struck mines near Hormuz, keeping supply risks in view.",
+   "pts": [
+    "WTI down about 2.7% to around $82.10",
+    "Ends a five-day run of gains on Gulf tanker attacks",
+    "Supply risk remains with reports of mine strikes near Hormuz"
+   ],
+   "why": "Lower oil eases inflation pressure, which matters for Fed hike odds and bond funds."
+  },
+  {
+   "id": "gold-steady-3600-dec23",
+   "h": "Gold holds near $3,600 as oil retreat eases rate-hike worries",
+   "s": "RTTNews",
+   "u": "https://www.rttnews.com/3725248/futures-suggest-wall-street-to-open-mostly-up.aspx",
+   "ts": "2026-12-23T11:00:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD"
+   ],
+   "sum": "Spot gold steadied around $3,604 an ounce on Wednesday after sliding to a three-week low earlier in the week. A pullback in oil prices tempered fears of further Fed tightening, giving bullion some support. Standard Chartered analysts said gold could recover in 2027 even if the Fed hikes twice more.",
+   "pts": [
+    "Spot gold about $3,604, up 0.1%",
+    "Standard Chartered sees possible 2027 rebound"
+   ],
+   "why": "Gold's pause signals markets are waiting on PCE data for the next move in rates."
+  },
+  {
+   "id": "europe-5th-session-dec23",
+   "h": "European stocks rise for a fifth straight session as oil eases; STOXX 600 up 0.5%",
+   "s": "Panthere Group",
+   "u": "https://www.pantheregroup.com/2026/12/23/european-shares-extend-gains-as-oil-prices-slide/",
+   "ts": "2026-12-23T09:10:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VXUS"
+   ],
+   "sum": "European shares extended their winning run on Wednesday morning, with the STOXX 600 climbing about 0.5% to 653.81. The gains came despite renewed worries about the AI trade and expectations of more Fed tightening. Tech names were subdued after reports that President Trump is skeptical of the new chip export bill, while a pullback in oil helped sentiment.",
+   "pts": [
+    "STOXX 600 +0.5% to 653.81, fifth straight gain",
+    "Oil prices slipped, easing an inflation worry",
+    "European tech held back by US chip-policy uncertainty"
+   ],
+   "why": "Europe's steady gains support international funds like VXUS even as US tech wobbles."
+  },
+  {
+   "id": "ecb-simkus-more-hikes",
+   "h": "ECB's Simkus says rate hikes may not be over as eurozone inflation worries persist",
+   "s": "SquawkNews",
+   "u": "https://squawknews.com/brief/livecast/2026-12-23",
+   "ts": "2026-12-23T08:40:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "VXUS"
+   ],
+   "sum": "ECB policymaker Gediminas Simkus said he remains concerned about eurozone inflation and does not believe the bank is finished raising rates. He said the timing of any further tightening will depend on incoming data. His comments echo other hawkish voices at the ECB this week.",
+   "pts": [
+    "Simkus signals more ECB hikes are possible",
+    "Timing hinges on upcoming inflation data"
+   ],
+   "why": "Rising European rates can pressure European stocks and bonds held in international funds."
+  },
+  {
+   "id": "china-tech-rally-hk-dec23",
+   "h": "Tencent, Alibaba and Meituan rally in Hong Kong; Prosus gains in Europe",
+   "s": "SquawkNews",
+   "u": "https://squawknews.com/brief/livecast/2026-12-23",
+   "ts": "2026-12-23T08:20:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "BABA"
+   ],
+   "sum": "Chinese internet giants led Hong Kong higher on Wednesday, with Tencent up nearly 5%, Meituan about 4% and Alibaba around 3%. Reports that Intel secured Chinese purchase commitments for its AI chips helped sentiment toward Chinese tech. Tencent shareholder Prosus rose about 2.6% in Amsterdam.",
+   "pts": [
+    "Tencent +4.9%, Meituan +4.2%, Alibaba +3.1%",
+    "Prosus +2.6% on Tencent strength"
+   ],
+   "why": "Chinese tech strength supports the emerging-market slice of international funds like VXUS."
+  },
+  {
+   "id": "asia-wed-mixed-chip-bill-dec23",
+   "h": "Nikkei closes down 1.3% while Hang Seng gains as chip curbs split Asian markets",
+   "s": "RTTNews",
+   "u": "https://www.rttnews.com/3725248/futures-suggest-wall-street-to-open-mostly-up.aspx",
+   "ts": "2026-12-23T08:10:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "NVDA"
+   ],
+   "sum": "Asian markets ended Wednesday mixed as investors weighed the US chip export bill, high oil and expectations for another Fed hike. Japan's Nikkei fell about 1.3% to 60,196.63 and Shanghai slipped, while Hong Kong rose as Chinese internet names such as Tencent, Alibaba and Meituan rallied. Australia's ASX 200 also finished higher. The dollar held close to a 21-month peak during the session.",
+   "pts": [
+    "Nikkei -1.34% to 60,196.63; Shanghai down about 0.7%",
+    "Hang Seng higher, led by Chinese tech platforms",
+    "ASX 200 closed up, near 8,968"
+   ],
+   "why": "Asia's split reaction shows how chip-export policy is reshaping winners and losers inside international funds like VXUS."
+  },
+  {
+   "id": "iran-tankers-mines-hormuz",
+   "h": "Iran says two oil tankers hit mines near the Strait of Hormuz",
+   "s": "SquawkNews (Press TV)",
+   "u": "https://squawknews.com/brief/livecast/2026-12-23",
+   "ts": "2026-12-23T07:50:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "XLE"
+   ],
+   "sum": "Iranian state media reported that two oil tankers struck mines near the Strait of Hormuz on Wednesday. The claim adds to a string of attacks on Gulf shipping that pushed crude higher for five straight days. Details on the vessels and damage were not independently confirmed.",
+   "pts": [
+    "Claim reported by Iranian state outlet Press TV",
+    "Follows weeks of tanker and energy-site attacks in the Gulf"
+   ],
+   "why": "Any sustained disruption at Hormuz could reignite oil and inflation, a risk for both stocks and bonds."
+  },
+  {
+   "id": "bot-azerbaijan-hold-dec23",
+   "h": "Thailand and Azerbaijan central banks hold rates steady",
+   "s": "SquawkNews",
+   "u": "https://squawknews.com/brief/livecast/2026-12-23",
+   "ts": "2026-12-23T07:09:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "VXUS"
+   ],
+   "sum": "The Bank of Thailand kept its policy rate at 1.00%, matching economists' expectations. Azerbaijan's central bank held its refinancing rate at 6.5%. Both decisions come as global central banks weigh high oil prices against slowing growth.",
+   "pts": [
+    "Thailand holds at 1.00%",
+    "Azerbaijan holds at 6.5%"
+   ],
+   "why": "Steady emerging-market policy is a minor support for international stock funds."
+  },
+  {
+   "id": "russia-strikes-ukraine-dec23",
+   "h": "Russia strikes Kyiv and Odesa-region targets; at least 10 reported killed in the capital",
+   "s": "RTTNews",
+   "u": "https://www.rttnews.com/3725248/futures-suggest-wall-street-to-open-mostly-up.aspx",
+   "ts": "2026-12-23T06:50:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [],
+   "sum": "Russian forces launched fresh strikes on Ukraine, with at least 10 people reported killed in Kyiv. Russia's defense ministry also said it hit a vessel at the port of Chornomorsk and a bridge in the Odesa region. The attacks come during the holiday period as peace efforts remain stalled.",
+   "pts": [
+    "At least 10 killed in Kyiv strikes",
+    "Port of Chornomorsk and Odesa bridge targeted"
+   ],
+   "why": "Attacks on Black Sea ports can affect grain and energy flows and European risk sentiment."
+  },
+  {
+   "id": "repsol-buyback-complete",
+   "h": "Repsol completes a 950 million euro buyback and cancels 32.8 million shares",
+   "s": "SquawkNews",
+   "u": "https://squawknews.com/brief/livecast/2026-12-23",
+   "ts": "2026-12-23T06:10:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "REPYY"
+   ],
+   "sum": "Spanish energy company Repsol finished a share repurchase worth about 950 million euros. It will cancel roughly 32.8 million shares, lifting per-share earnings for remaining holders. High oil prices this year have boosted cash available for shareholder returns.",
+   "pts": [
+    "950 million euro buyback completed",
+    "32.8 million shares to be cancelled"
+   ],
+   "why": "Energy majors returning cash is one benefit of high oil for international fund holders."
+  },
+  {
+   "id": "bbva-uk-delisting",
+   "h": "BBVA plans to delist from London, effective January 22, 2027",
+   "s": "SquawkNews",
+   "u": "https://squawknews.com/brief/livecast/2026-12-23",
+   "ts": "2026-12-23T06:10:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "BBVA"
+   ],
+   "sum": "Spanish lender BBVA said it is seeking to remove its shares from the UK market, with the delisting due to take effect on January 22, 2027. The bank also launched a new service for family offices in Spain. Its main listings are unaffected.",
+   "pts": [
+    "UK delisting effective Jan 22, 2027",
+    "New family office service launched in Spain"
+   ],
+   "why": "A housekeeping move with little effect for most international fund investors."
+  },
+  {
+   "id": "eisenkot-trump-iran-chem",
+   "h": "Israeli PM Eisenkot says he and Trump agreed to block Iran's chemical weapons program",
+   "s": "SquawkNews (Axios)",
+   "u": "https://squawknews.com/brief/livecast/2026-12-23",
+   "ts": "2026-12-23T06:05:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [],
+   "sum": "Following their Mar-a-Lago meeting, Israeli Prime Minister Gadi Eisenkot said he and President Trump agreed to act against Iran's chemical weapons program. He also called for resetting Israel's ties with Turkey. The comments come as the US weighs its next steps on Iran in January.",
+   "pts": [
+    "Agreement focused on Iran chemical weapons",
+    "Eisenkot also urged a reset with Turkey"
+   ],
+   "why": "Signals of future US-Israel action against Iran keep geopolitical risk elevated for oil and markets."
+  },
+  {
+   "id": "pce-preview-nov",
+   "h": "November PCE and final Q3 GDP land today with core inflation seen near 3.3% and hike odds near 85%",
+   "s": "Gotrade",
+   "u": "https://www.heygotrade.com/en/news/pce-data-tonight-after-nvidia-falls-4-6-percent-in-chip-selloff/",
+   "ts": "2026-12-23T06:00:00Z",
+   "imp": "h",
+   "cat": "Economy",
+   "rel": [
+    "VTI",
+    "VXUS",
+    "BTC"
+   ],
+   "sum": "The Fed's preferred inflation gauge for November is due at 8:30 a.m. ET alongside the third estimate of third-quarter GDP. Forecasters look for core PCE of about 0.2% on the month and roughly 3.3% from a year earlier, after headline PCE ran at 3.8% in October. Futures markets put the chance of a January Fed hike at about 85%, with the 10-year yield just above 5%. A hot reading would likely cement a hike; a soft one could ease pressure on bonds and growth stocks.",
+   "pts": [
+    "Core PCE seen +0.2% m/m, about 3.3% y/y",
+    "Q3 GDP third estimate expected around 4.3% annualized",
+    "10-year yield near 5.03%; January hike odds about 85%"
+   ],
+   "why": "This print will likely decide whether the Fed hikes in January, which drives bond fund prices and stock valuations across the portfolio."
+  },
   {
    "id": "iran-surrender-or-january",
    "h": "Trump tells Iran to surrender or face a US decision in January; LNG carrier struck in Gulf",
@@ -43,25 +334,62 @@
    "why": "A strong dollar reduces the US-dollar value of foreign holdings, directly hurting returns on VXUS."
   },
   {
-   "id": "asia-wed-mixed-chip-bill-dec23",
-   "h": "Taiwan stocks drop 3.4% and Nikkei slips 1% as chip curbs weigh; Hang Seng gains 2%",
-   "s": "Reuters via Investing.com",
-   "u": "https://www.investing.com/news/economy-news/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs-5101875",
-   "ts": "2026-12-23T03:54:00Z",
+   "id": "nvidia-closes-134-dec22",
+   "h": "Nvidia ends down 4.6% at $134.93 as AMD and ASML also slide on export curbs",
+   "s": "Gotrade",
+   "u": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-23-2026/",
+   "ts": "2026-12-23T03:00:00Z",
    "imp": "m",
-   "cat": "Markets",
+   "cat": "Tech",
    "rel": [
-    "VXUS",
-    "TSM",
-    "NVDA"
+    "NVDA",
+    "AMD",
+    "ASML"
    ],
-   "sum": "Asian markets turned lower on Wednesday as the US chip export bill continued to hang over technology shares. Taiwan's tech-heavy index fell 3.4% and Japan's Nikkei lost more than 1%, while South Korea's Kospi gave back early gains to finish flat. Hong Kong bucked the trend with a gain of over 2%. A broad MSCI Asia-Pacific gauge is on track for a fourth straight monthly decline.",
+   "sum": "Nvidia closed Tuesday at $134.93, down 4.6%, extending its slide after Congress sent the AI chip export bill to the president and S&P lowered its credit rating. AMD fell 5.8% and ASML about 4.2%, while the Nasdaq 100 tracker QQQ lost 1.3%. The bill would bar the most advanced AI chips from China and require tracking of chips sold abroad. Nvidia's market value is now about $3.24 trillion.",
    "pts": [
-    "Taiwan -3.4%, Nikkei -1%, Kospi flat, Hang Seng +2%",
-    "Trump has not committed to signing the chip bill",
-    "MSCI Asia-Pacific heading for about a 3.6% monthly drop"
+    "NVDA -4.6% to $134.93; AMD -5.8%, ASML -4.2%",
+    "Bill bans top AI chips to China and adds chip tracking",
+    "Nvidia guided Q4 revenue near $130 billion excluding China data center sales"
    ],
-   "why": "Taiwan and Japan are large weights in VXUS, so continued chip weakness in Asia drags on international fund returns."
+   "why": "NVDA holders face both policy and governance headwinds, even as the company's revenue keeps growing fast."
+  },
+  {
+   "id": "sandisk-falls-6-dec22",
+   "h": "Sandisk drops 6% as memory and chip stocks slide on export curbs",
+   "s": "Gotrade",
+   "u": "https://www.heygotrade.com/en/news/sandisk-sndk-stock-news-december-23-2026/",
+   "ts": "2026-12-23T02:30:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "SNDK",
+    "MU"
+   ],
+   "sum": "Sandisk shares fell about 6% on Tuesday as the chip selloff spread to memory makers. The decline followed Congress sending a broad AI chip export bill to the president. Memory stocks had already been under pressure after Micron's cautious outlook last week.",
+   "pts": [
+    "SNDK -6.0%",
+    "Memory names caught in broader chip retreat"
+   ],
+   "why": "Shows the chip selloff is broad, not limited to AI accelerator makers."
+  },
+  {
+   "id": "amazon-up-dec22",
+   "h": "Amazon rises 1.2% to $272.83, bucking Tuesday's tech selloff",
+   "s": "Gotrade",
+   "u": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-23-2026/",
+   "ts": "2026-12-23T02:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "AMZN"
+   ],
+   "sum": "Amazon shares gained about 1.2% to finish Tuesday near $272.83, even as chipmakers dragged the Nasdaq lower. The stock has drawn support from its recent nuclear power deal with Vistra and strong holiday spending data. Amazon is less exposed to chip export rules than hardware makers.",
+   "pts": [
+    "AMZN +1.2% to $272.83",
+    "Held up while chip stocks sold off"
+   ],
+   "why": "AMZN's resilience offers some balance against NVDA weakness in a tech-heavy portfolio."
   },
   {
    "id": "intel-samsung-vran-ai",
@@ -147,45 +475,6 @@
    "why": "SK Hynix is a key HBM supplier to NVDA and a large VXUS holding, so its US expansion ties the two closer together."
   },
   {
-   "id": "woodside-scarborough-first-lng",
-   "h": "Woodside ships first LNG cargo from its Scarborough project",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/woodside-energy-wds-at-loaded-and-shipped-its-first-lng-cargo-from-the-scarborough-project",
-   "ts": "2026-12-22T23:29:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "WDS",
-    "VXUS"
-   ],
-   "sum": "Australia's Woodside Energy has loaded and dispatched the first liquefied natural gas cargo from its Scarborough development off Western Australia. The milestone marks the start of production from one of the region's largest new gas projects. No volume or buyer details were given. Extra Pacific LNG supply could weigh on Asian gas prices as output ramps up.",
-   "pts": [
-    "First Scarborough cargo shipped",
-    "Adds new LNG supply to Asian markets",
-    "Ramp-up pace is the next thing to watch"
-   ],
-   "why": "New LNG supply eases energy costs for Asian economies held in VXUS at a time when Gulf disruptions are lifting fuel prices."
-  },
-  {
-   "id": "gold-dips-3600-dec22",
-   "h": "Gold slides to a three-week low near $3,600 as oil and 5% yields lift hike bets",
-   "s": "FXStreet",
-   "u": "https://www.fxstreet.com/news/gold-falls-to-three-week-low-near-3-600-ahead-us-pce-inflation-data-202612222312",
-   "ts": "2026-12-22T23:12:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "GLD"
-   ],
-   "sum": "Gold fell to about $3,600 an ounce in early Asian trading on Wednesday, its weakest level in three weeks. Higher oil prices and a 10-year Treasury yield back above 5% have strengthened expectations of more Fed tightening, which hurts non-yielding metals. Futures markets put roughly 83% odds on a January hike and close to 60% on another in March. Traders are waiting for Wednesday's November PCE inflation report.",
-   "pts": [
-    "Three-week low near $3,600",
-    "Odds of a January hike near 83%",
-    "Analysts see risk of a break below $3,600 support"
-   ],
-   "why": "Falling gold alongside rising yields signals markets bracing for tighter policy, which also pressures bond funds and growth stocks."
-  },
-  {
    "id": "crypto-stocks-rally-dec22",
    "h": "Strategy, Coinbase and Robinhood climb after hours as bitcoin nears $49,000",
    "s": "Yahoo Finance",
@@ -206,26 +495,6 @@
     "Zcash up over 30%"
    ],
    "why": "A sharp bitcoin bounce helps BTC holdings after a brutal quarter, though thin holiday liquidity can reverse such moves quickly."
-  },
-  {
-   "id": "peru-power-emergency",
-   "h": "Peru declares national electricity emergency amid heat and high demand",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/peruvian-government-declares-national-electricity-system-emergency-amid-high-demand-and-rising-temperatures",
-   "ts": "2026-12-22T22:47:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "COPX",
-    "EPU"
-   ],
-   "sum": "Peru's government has declared an emergency for its national power system as rising temperatures push electricity demand higher. No rationing or load-shedding plan was announced. Emergency decrees of this kind usually speed up procurement and relax normal market rules. Peru is a major copper producer, so any power strain on mines would be closely watched.",
-   "pts": [
-    "Emergency declared for the national grid",
-    "No rationing announced yet",
-    "Risk to watch for copper mining output"
-   ],
-   "why": "Power problems in a top copper producer could tighten metal supply, a small factor for commodity prices and inflation."
   },
   {
    "id": "trump-eisenkot-maralago",
@@ -268,64 +537,6 @@
    "why": "Builds in US stockpiles can temper an oil rally driven by Gulf tanker attacks, which matters for inflation and therefore Fed hike odds."
   },
   {
-   "id": "coles-woolworths-cyber",
-   "h": "Coles sees A$360 million sales boost after cyberattack on rival Woolworths",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/pre-market-australian-stocks-news-coles-group-col-at-estimates-a-aud-360mln-boost-to-supermarket-sales-between-december-8th-22nd-following-a-cyberattack-on-rival-woolworths-and-expects-h1-supermarket-ebit-growth-excluding-significant-items",
-   "ts": "2026-12-22T22:00:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "COL.AX",
-    "WOW.AX"
-   ],
-   "sum": "Australian grocer Coles estimated its supermarket sales got about A$360 million of extra business between December 8 and 22. The gain came as shoppers switched away from rival Woolworths after a cyberattack disrupted its operations. Coles also said it expects first-half supermarket earnings to grow. The episode shows how cyber incidents can shift market share quickly.",
-   "pts": [
-    "A$360M sales lift over two weeks",
-    "Woolworths hit by cyberattack"
-   ],
-   "why": "A small international story, relevant to Australian holdings within VXUS."
-  },
-  {
-   "id": "blackstone-q4-realizations",
-   "h": "Blackstone flags more than $1.175 billion of quarter-to-date performance revenue in filing",
-   "s": "Newsquawk",
-   "u": "https://newsquawk.com/headlines/blackstone-bx-expects-realised-performance-revenues-and-principal-investment-income-of-more-than-usd-1175bln-for-october-1st-to-december-22nd-according-to-a-preliminary-estimate-in-an-sec-filing",
-   "ts": "2026-12-22T21:42:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "BX"
-   ],
-   "sum": "Blackstone said in a regulatory filing that realized performance revenues and principal investment income from October 1 through December 22 should top $1.175 billion. The figure is a preliminary estimate ahead of its fourth-quarter report. Such disclosures give investors an early read on asset sales and exits. No comparison figure was provided.",
-   "pts": [
-    "Preliminary estimate above $1.175B",
-    "Covers Oct 1 to Dec 22"
-   ],
-   "why": "A gauge of private-market deal activity, which matters for financial stocks in broad funds."
-  },
-  {
-   "id": "pce-preview-nov",
-   "h": "November PCE due Wednesday; core seen up 0.2% with markets pricing about 83% odds of January hike",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/primer-us-pce-due-wednesday-december-23rd-at-1330gmt0830est",
-   "ts": "2026-12-22T21:38:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "BND",
-    "SPY"
-   ],
-   "sum": "The Fed preferred inflation gauge for November arrives Wednesday morning. Forecasters see headline PCE rising 0.1% on the month, easing to 3.7% annually, while core is expected up 0.2% with the annual rate edging up to 3.4%. Futures price roughly 21 basis points of tightening for the January meeting, about an 83% chance of a quarter-point hike. Durable goods, personal income and spending, and Canadian GDP are also due.",
-   "pts": [
-    "Core PCE seen +0.2% m/m, 3.4% y/y",
-    "About 83% odds of January hike priced",
-    "Durable goods and spending also out Wednesday"
-   ],
-   "why": "A hot reading would firm up a January hike and pressure bond funds and richly valued growth stocks."
-  },
-  {
    "id": "kb-home-q4-miss",
    "h": "KB Home falls about 5.5% after hours as quarterly profit and revenue miss",
    "s": "Newsquawk",
@@ -343,25 +554,6 @@
     "Revenue $1.54B vs $1.56B expected"
    ],
    "why": "Weak homebuilder results show how 5% yields are hitting rate-sensitive parts of the economy."
-  },
-  {
-   "id": "brookfield-google-hydro-3bn",
-   "h": "Brookfield reportedly sells a Google-linked hydropower stake for $3 billion",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/brookfield-reportedly-sells-a-google-googl-linked-hydropower-stake-for-usd-3bln-bloomberg-reports",
-   "ts": "2026-12-22T21:30:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "BN",
-    "GOOGL"
-   ],
-   "sum": "Brookfield has sold a stake in hydropower assets tied to a supply deal with Google for about $3 billion, Bloomberg reported. Buyer and other terms were not detailed. Clean, always-on power for data centers is in high demand. The sale shows investors paying up for assets linked to big tech energy needs.",
-   "pts": [
-    "$3B stake sale reported",
-    "Assets tied to Google power deal"
-   ],
-   "why": "Highlights how AI power demand is reshaping infrastructure valuations."
   },
   {
    "id": "sp-futures-slip-chip-curbs-dec22",
@@ -407,42 +599,6 @@
    "why": "A BTC bounce off quarterly lows helps a bitcoin holder, though the move came on thin holiday liquidity."
   },
   {
-   "id": "masco-liquid-nails",
-   "h": "Masco buys Liquid Nails brand and sells BrassCraft unit",
-   "s": "StockTitan (Masco)",
-   "u": "https://www.stocktitan.net/news/MAS/masco-buys-liquid-nails-sells-brass-craft-manufacturing-company-to-xkenh0kuzn1d.html",
-   "ts": "2026-12-22T21:15:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "MAS"
-   ],
-   "sum": "Building products maker Masco announced it is acquiring the Liquid Nails adhesives brand. At the same time it is selling its BrassCraft Manufacturing business. The moves reshape its portfolio toward branded repair and remodel products. Financial terms were not in the headline.",
-   "pts": [
-    "Adds Liquid Nails adhesives",
-    "Divests BrassCraft",
-    "Portfolio reshuffle in home improvement"
-   ],
-   "why": "Company-specific news with little effect on broad index funds."
-  },
-  {
-   "id": "bwxt-buyback-375m",
-   "h": "BWX Technologies announces a $375 million share buyback",
-   "s": "Newsquawk",
-   "u": "https://newsquawk.com/headlines/bwx-technologies-bwxt-to-repurchase-shares-for-usd-375mln",
-   "ts": "2026-12-22T21:14:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "BWXT"
-   ],
-   "sum": "Nuclear component maker BWX Technologies said it will repurchase $375 million of its shares. The company did not detail the timing or method in the initial announcement. BWXT supplies reactors for the US Navy and is part of the broader nuclear power trade. Buybacks signal management confidence in cash flow.",
-   "pts": [
-    "$375M repurchase plan"
-   ],
-   "why": "A small-cap positive that reflects strength in the nuclear energy theme."
-  },
-  {
    "id": "energy-leads-sectors-dec22",
    "h": "Energy leads as nine of 11 S&P sectors rise even as tech drags the index lower",
    "s": "TechFlow",
@@ -464,63 +620,6 @@
    "why": "The broad breadth shows the selloff was concentrated in chips, which matters for how diversified funds like VTI held up versus tech-heavy funds."
   },
   {
-   "id": "pjm-shortfall-16gw",
-   "h": "PJM power auction falls short as projected supply gap nearly doubles to 16 GW",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/largest-us-grid-pjms-power-auction-falls-short-of-target",
-   "ts": "2026-12-22T21:09:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "VST",
-    "CEG",
-    "AMZN"
-   ],
-   "sum": "The largest US power grid operator, PJM, reported that its latest capacity auction fell short of its target. The projected supply shortfall nearly doubled to about 16,300 megawatts. Surging electricity demand from data centers is a major driver of the gap. The result supports power prices and independent power producers.",
-   "pts": [
-    "Shortfall about 16,313 MW",
-    "Data center demand straining grid"
-   ],
-   "why": "Power scarcity raises costs for AI data centers run by companies like AMZN while helping power producers."
-  },
-  {
-   "id": "quantum-stocks-slide-dec22",
-   "h": "Quantum computing stocks Rigetti and IonQ fall about 10%",
-   "s": "TechFlow",
-   "u": "https://www.techflowpost.com/en-US/article/36338/us-stocks-dec-23-nasdaq-falls-1-08-nvidia-downgraded-sox-drops-4-57",
-   "ts": "2026-12-22T21:05:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "RGTI",
-    "IONQ"
-   ],
-   "sum": "Speculative quantum computing shares pulled back sharply on Tuesday. Rigetti dropped nearly 11% and IonQ lost close to 10%. The declines came on a day when the broader tech sector was hit by chip export worries. The group has been highly volatile this year.",
-   "pts": [
-    "Rigetti -10.9%",
-    "IonQ -9.7%"
-   ],
-   "why": "These moves show how risk appetite for speculative tech is fading amid rising rates."
-  },
-  {
-   "id": "trump-farm-bill-wed",
-   "h": "Trump to sign the farm bill on Wednesday, CBS reports",
-   "s": "Newsquawk",
-   "u": "https://newsquawk.com/headlines/us-president-trump-to-sign-farm-bill-on-wednesday-reports-cbs",
-   "ts": "2026-12-22T21:03:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "DBA",
-    "DE"
-   ],
-   "sum": "President Trump plans to sign the farm bill on Wednesday, according to CBS. The legislation sets crop support and nutrition program funding for the coming years. Trump had said last week he would sign it after Congress passed it. Its enactment removes a source of uncertainty for agriculture companies.",
-   "pts": [
-    "Signing expected Wednesday"
-   ],
-   "why": "Minor for markets, though it gives clarity to farm equipment and agriculture stocks."
-  },
-  {
    "id": "iran-drones-nvidia-jetson",
    "h": "NYT: Iranian drones used against US forces contained Nvidia Jetson chips",
    "s": "Newsquawk",
@@ -537,66 +636,6 @@
     "Adds to Nvidia compliance scrutiny"
    ],
    "why": "More scrutiny of Nvidia export compliance raises regulatory risk for an NVDA holder."
-  },
-  {
-   "id": "strategy-buys-1500-btc",
-   "h": "Strategy adds 1,500 bitcoin for about $68 million, lifting holdings to 855,000",
-   "s": "TechFlow",
-   "u": "https://www.techflowpost.com/en-US/article/36338/us-stocks-dec-23-nasdaq-falls-1-08-nvidia-downgraded-sox-drops-4-57",
-   "ts": "2026-12-22T21:00:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "MSTR",
-    "BTC"
-   ],
-   "sum": "Strategy disclosed that it bought another 1,500 bitcoin between December 14 and 20 for roughly $68.3 million. The purchase brings the company's total stash to about 855,000 coins. Its shares closed up about 6% on Tuesday as bitcoin rebounded. The company keeps buying even as bitcoin heads for its worst quarter since 2022.",
-   "pts": [
-    "1,500 BTC bought for about $68.3M",
-    "Total holdings near 855,000 BTC",
-    "MSTR closed up about 6%"
-   ],
-   "why": "Steady corporate buying is one of the few consistent sources of bitcoin demand while ETF flows are negative."
-  },
-  {
-   "id": "haleon-advil-fda",
-   "h": "FDA clears new Advil 12-hour extended-release and liquid forms for OTC sale",
-   "s": "StockTitan (Haleon)",
-   "u": "https://www.stocktitan.net/news/HLN/fda-approves-new-advil-12hr-extended-release-and-advil-liquid-for-sc5qi4tonbje.html",
-   "ts": "2026-12-22T20:37:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "HLN",
-    "VXUS"
-   ],
-   "sum": "Consumer-health company Haleon received FDA approval for two new Advil products for over-the-counter sale in the US. They are a 12-hour extended-release pill and a liquid version. The launches extend one of Haleon's biggest brands. Haleon is a UK-listed company with US-traded shares.",
-   "pts": [
-    "Two new Advil formats approved",
-    "Extends a flagship brand",
-    "Supports Haleon's US sales"
-   ],
-   "why": "A small positive for a European consumer-health stock held in international funds."
-  },
-  {
-   "id": "rbnz-shock-readiness-review",
-   "h": "RBNZ reportedly reviewing operations to prepare for economic shocks",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/rbnz-reportedly-reviews-operations-to-prepare-for-shocks-to-the-economy",
-   "ts": "2026-12-22T20:02:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "NZD",
-    "ENZL"
-   ],
-   "sum": "New Zealand's central bank is reportedly reviewing how it operates so it is better prepared for shocks to the economy. No specific measures or figures were reported. Analysts view it as an operational readiness exercise rather than a signal on interest rates. The kiwi dollar showed little reaction.",
-   "pts": [
-    "Operational review, not a rate signal",
-    "No details released",
-    "Minimal market reaction"
-   ],
-   "why": "A minor central bank item with little bearing on US or global funds."
   },
   {
    "id": "optical-equipment-chip-rout-dec22",
@@ -727,25 +766,6 @@
     "Shares of both companies were little changed"
    ],
    "why": "A tougher antitrust stance on big tech-platform deals can affect valuations across large-cap growth names."
-  },
-  {
-   "id": "sifco-arcline-buyout",
-   "h": "SIFCO soars 47% after Arcline agrees to buy it for $32.34 a share in cash",
-   "s": "HDFC Sky",
-   "u": "https://hdfcsky.com/news/sifco-surges-46-84percent-on-230m-takeover-sable-jumps-38-39percent-on-financing-widepoint-gains-23-43percent-dec-23-2026",
-   "ts": "2026-12-22T19:10:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "SIF"
-   ],
-   "sum": "Aerospace parts maker SIFCO Industries agreed to be acquired by Arcline Investment Management in an all-cash deal of about $230 million. The $32.34 per-share price is roughly a 90% premium to the stock's recent 30-day average. Shares jumped nearly 47% to around $31.80. Separately, Sable Offshore rose about 38% after announcing a private placement and a debt relief package.",
-   "pts": [
-    "Deal valued near $230M",
-    "About a 90% premium",
-    "Sable Offshore also jumped on new financing"
-   ],
-   "why": "Private equity's appetite for aerospace suppliers is a sign of continued deal activity despite high rates."
   },
   {
    "id": "gilead-zenddmya-approval",
@@ -954,25 +974,6 @@
    "why": "Shows private capital still paying up for energy infrastructure, relevant to international and energy holdings."
   },
   {
-   "id": "iran-vows-response-quds-strike",
-   "h": "Iran vows forceful response after drone strike kills Quds Force commanders in Iraq",
-   "s": "Iran International",
-   "u": "https://www.iranintl.com/en/liveblog/202612223424",
-   "ts": "2026-12-22T16:05:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "USO"
-   ],
-   "sum": "Iran's deputy foreign minister said Tehran will respond forcefully to a December 21 drone strike on the Baghdad-Basra highway that killed three Quds Force commanders and a Kataib Hezbollah leader. Separately, President Trump told Axios regime change in Iran is difficult. A US senator asked the defense secretary to testify on the war in January. An LNG tanker and a cargo ship were also struck off the UAE coast.",
-   "pts": [
-    "Iran promises retaliation for Iraq strike",
-    "Ships hit off UAE's Khor Fakkan",
-    "Senate seeks January testimony on the war"
-   ],
-   "why": "Threats of retaliation add to the risk premium in oil, a key driver of inflation expectations."
-  },
-  {
    "id": "abbvie-raynovent-obesity",
    "h": "AbbVie licenses a GLP-1/GIP obesity drug from China's Raynovent",
    "s": "STAT",
@@ -1083,24 +1084,6 @@
     "Bill awaits Trump's signature"
    ],
    "why": "NVDA is a direct holding, and a signed bill could limit one of its remaining overseas growth markets."
-  },
-  {
-   "id": "chubb-assa-seguros",
-   "h": "Chubb agrees to buy Central American insurer ASSA Seguros for $1.2 billion",
-   "s": "EverHint",
-   "u": "https://www.everhint.com/global-business-news-december-22-2026-midday-update-last-18-hours-pacific-time/",
-   "ts": "2026-12-22T14:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "CB"
-   ],
-   "sum": "Insurer Chubb said it will acquire ASSA Seguros from Grupo ASSA in an all-cash deal worth about $1.2 billion. The purchase expands Chubb's footprint in Latin American insurance markets. Separately, Oatly said it is selling its Greater China unit for $30 million. Both were among a busy slate of pre-holiday deal announcements.",
-   "pts": [
-    "$1.2B all-cash deal",
-    "Expands Chubb in Latin America"
-   ],
-   "why": "Steady bolt-on deals by large financials support earnings growth for broad US stock funds."
   },
   {
    "id": "iran-third-shutdown-gas",
@@ -1266,26 +1249,6 @@
    "why": "Higher European rates could weigh on international stock and bond funds like VXUS."
   },
   {
-   "id": "rba-minutes-more-hikes",
-   "h": "RBA minutes say more rate rises are possible after five hikes this year",
-   "s": "CommBank Newsroom",
-   "u": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-edge-higher-rba-minutes.html",
-   "ts": "2026-12-22T05:30:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "VXUS",
-    "EWA"
-   ],
-   "sum": "Minutes from the Reserve Bank of Australia's December meeting showed policymakers see further increases as possible, with policy likely to stay restrictive for some time. The RBA has raised its cash rate five times in 2026 to 4.85%, an 18-year high. Australian shares still edged up 0.17% to 8,890.6 on Tuesday. The Australian dollar firmed slightly.",
-   "pts": [
-    "Cash rate at 4.85% after five hikes",
-    "Minutes keep the door open to more",
-    "ASX 200 +0.17%"
-   ],
-   "why": "Hawkish central banks abroad confirm a global tightening trend that affects international stock and bond funds."
-  },
-  {
    "id": "asia-tue-chip-curbs-dec22",
    "h": "Kospi slides 2.3% as SK Hynix drops 5% on US chip export bill; Nasdaq futures dip",
    "s": "investingLive",
@@ -1332,7 +1295,7 @@
    "s": "ABC News",
    "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
    "ts": "2026-12-21T22:27:00Z",
-   "imp": "h",
+   "imp": "m",
    "cat": "Tech",
    "rel": [
     "NVDA",
@@ -1444,7 +1407,7 @@
    "s": "AP via Yahoo Finance",
    "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html",
    "ts": "2026-12-21T21:18:00Z",
-   "imp": "h",
+   "imp": "m",
    "cat": "Markets",
    "rel": [
     "SPX",
@@ -1549,6 +1512,25 @@
     "Ford +5.4%, Stellantis +7.7%"
    ],
    "why": "A sector-wide auto rally adds to value and cyclical exposure inside VTI and international funds holding Stellantis."
+  },
+  {
+   "id": "stock-issuance-fastest-1993",
+   "h": "US companies are issuing stock at the fastest pace since 1993, a historical headwind",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/stock-market-today/companies-are-issuing-stock-at-the-fastest-pace-since-1993-the-last-two-times-the-sp-500-went-nowhere-for-a-year",
+   "ts": "2026-12-21T20:15:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "VTI"
+   ],
+   "sum": "Net US equity issuance has climbed to about 4.8% of total market value, or roughly $3.7 trillion, the fastest pace since 1993. Large listings such as Anthropic and SpaceX have added heavily to share supply. The last two times issuance ran this hot, the S&P 500 went sideways for about a year.",
+   "pts": [
+    "Net issuance about 4.8% of market value",
+    "Mega IPOs are adding supply",
+    "Past episodes preceded flat index years"
+   ],
+   "why": "Heavy new share supply can cap returns for broad index funds like VTI."
   },
   {
    "id": "nvidia-hugging-face-doj-letter",
