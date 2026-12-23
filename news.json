@@ -1,6 +1,279 @@
 {
- "updated": "2026-12-23T13:44:39Z",
+ "updated": "2026-12-23T17:40:28Z",
  "items": [
+  {
+   "id": "gtcr-applied-systems",
+   "h": "GTCR to buy majority of insurance software firm Applied Systems",
+   "s": "Business Insurance",
+   "u": "https://www.businessinsurance.com/gtcr-to-acquire-majority-stake-in-applied-systems/",
+   "ts": "2026-12-23T17:19:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [],
+   "sum": "Private equity firm GTCR agreed to acquire a controlling stake in Applied Systems from Hellman & Friedman, which keeps a minority holding. Terms were not disclosed, though earlier reports valued the company at up to $10 billion. The deal is expected to close in early 2027.",
+   "pts": [
+    "Reported valuation up to $10B",
+    "Close expected Q1 2027"
+   ],
+   "why": "Large buyouts show private capital is still active despite 5% Treasury yields."
+  },
+  {
+   "id": "us-futures-mixed-pce-dec23",
+   "h": "Stocks edge higher despite hot PCE as Nasdaq gains about 0.4%",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+   "ts": "2026-12-23T17:05:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "QQQ",
+    "DIA",
+    "VTI"
+   ],
+   "sum": "Wall Street shrugged off a firmer-than-expected inflation report on Wednesday. By midday the Dow was up about 100 points near 49,880, the S&P 500 was modestly higher around 7,337 and the Nasdaq Composite gained roughly 0.4%. The VIX volatility gauge fell nearly 6%, while small caps slipped. Markets close early Thursday and are shut for Christmas.",
+   "pts": [
+    "Dow +0.2%, S&P 500 +0.3%, Nasdaq +0.4% midday",
+    "VIX down about 6% to 16.3",
+    "Early close Thursday, closed Friday"
+   ],
+   "why": "A calm session after the PCE data suggests investors had largely priced in a January hike."
+  },
+  {
+   "id": "michelin-impreg",
+   "h": "Michelin to acquire pipe-rehabilitation materials maker IMPREG",
+   "s": "Yahoo Finance (GlobeNewswire)",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/michelin-acquire-impreg-group-continuing-164500225.html",
+   "ts": "2026-12-23T16:45:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "ML.PA",
+    "VXUS"
+   ],
+   "sum": "Michelin agreed to buy German-based IMPREG Group, which makes fiberglass liners used to repair water pipes without digging. IMPREG had about 90 million euros of sales in 2025. Terms were not disclosed, and the deal should close in the first half of 2027.",
+   "pts": [
+    "Cash-financed, price undisclosed",
+    "Expands Michelin's composites unit"
+   ],
+   "why": "A small diversification move for a European industrial held in international funds."
+  },
+  {
+   "id": "eia-crude-build-dec23",
+   "h": "EIA reports surprise crude build; Brent slides near $90.66",
+   "s": "BOE Report (Reuters)",
+   "u": "https://boereport.com/2026/12/23/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/",
+   "ts": "2026-12-23T15:56:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "USO",
+    "XLE",
+    "CL=F"
+   ],
+   "sum": "Government data showed US crude stocks rose about 828,000 barrels last week when analysts expected a draw. Distillate inventories also grew more than forecast, and Cushing stocks climbed 1.2 million barrels. Oil extended its decline, with Brent near $90.66 and WTI around $81.12 by mid-morning, both down more than $3.",
+   "pts": [
+    "Crude +828K barrels vs expected draw",
+    "Refinery utilization 98.2%",
+    "Brent and WTI each down about $3.2"
+   ],
+   "why": "Lower oil eases inflation worries slightly, helping bonds and fuel-sensitive stocks."
+  },
+  {
+   "id": "djt-margin-call-dec23",
+   "h": "Trump Media sinks 7% to $2.24 on bitcoin-loan margin call",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+   "ts": "2026-12-23T15:46:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "DJT",
+    "BTC"
+   ],
+   "sum": "Shares of Trump Media fell about 7% to $2.24, extending a slide of more than 80% since January. The drop followed a margin call on a loan backed by bitcoin and a board review of a possible spin-off.",
+   "pts": [
+    "Down more than 82% this year",
+    "Bitcoin-backed loan under pressure"
+   ],
+   "why": "Shows how the crypto downturn is straining companies that borrowed against bitcoin."
+  },
+  {
+   "id": "anthropic-rebounds-9pct-dec23",
+   "h": "Anthropic jumps 9% to about $150 as analysts reiterate Buy ratings",
+   "s": "Invezz",
+   "u": "https://invezz.com/za/news/2026/12/23/why-anthropic-shares-are-rallying-over-9percent-on-wednesday/",
+   "ts": "2026-12-23T15:32:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "ANT",
+    "QQQ"
+   ],
+   "sum": "Anthropic shares rebounded more than 9% to around $150.66 on Wednesday, recovering after an 11% two-day slide following their Nasdaq-100 entry. Citi kept a Buy rating and a $185 target, and Jefferies called the stock its top pick with a $165 target. A small public float and further share unlocks due January 5 continue to add volatility.",
+   "pts": [
+    "Best performer in the Nasdaq-100 on the day",
+    "Citi target $185, Jefferies $165",
+    "Next lockup release January 5"
+   ],
+   "why": "Anthropic is now a sizable Nasdaq-100 weight, so its swings move growth funds and broad US indexes."
+  },
+  {
+   "id": "emirates-nbd-dib-stake",
+   "h": "Emirates NBD to take majority stake in Dubai Islamic Bank in $4.8B share deal",
+   "s": "The National",
+   "u": "https://www.thenationalnews.com/business/banking/2026/12/23/dubai-consolidates-banks-as-emirates-nbd-moves-to-take-majority-stake-in-dib/",
+   "ts": "2026-12-23T15:04:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "VXUS"
+   ],
+   "sum": "Emirates NBD will acquire the Dubai government investment arm's stake in Dubai Islamic Bank through an all-share transaction worth about $4.8 billion. The deal would give it roughly 51% of DIB, consolidating two of Dubai's largest lenders. It needs regulatory and shareholder approvals.",
+   "pts": [
+    "All-share deal, about 469 million new shares",
+    "Emirates NBD would own about 51.4% of DIB"
+   ],
+   "why": "Gulf bank consolidation is a modest factor for emerging-market holdings in international funds."
+  },
+  {
+   "id": "new-home-sales-nov-562k",
+   "h": "New-home sales sink to 562,000, the slowest pace since September 2022",
+   "s": "Fortune",
+   "u": "https://fortune.com/2026/12/23/new-home-sales-november-lowest-since-2022-price-gap-existing-homes/",
+   "ts": "2026-12-23T15:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "XHB",
+    "KBH",
+    "LEN"
+   ],
+   "sum": "Sales of newly built homes dropped 11% in November to a 562,000 annual rate, far below the 650,000 forecast, and October's strong figure was revised sharply lower. The median new-home price was about $411,800, now slightly above the median existing home. Inventory swelled to about 10 months of supply, and many builders are cutting prices.",
+   "pts": [
+    "Down about 26% from a year earlier",
+    "October revised to 632,000 from 701,000",
+    "Supply at 10.1 months"
+   ],
+   "why": "High mortgage rates are squeezing housing, a drag on builders and a sign of rate pain spreading through the economy."
+  },
+  {
+   "id": "nvidia-huang-rent-compute",
+   "h": "Nvidia steady near $135 as Huang outlines plan to rent out AI compute",
+   "s": "24/7 Wall St.",
+   "u": "https://247wallst.com/investing/2026/12/23/for-our-shareholders-its-gonna-turn-out-fantastic-says-jensen-huang-nvda-has-jumped-13-in-a-week-but-is-still-down-27-this-year/",
+   "ts": "2026-12-23T14:17:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "SOXX"
+   ],
+   "sum": "Nvidia shares were roughly flat around $134.77 Wednesday morning after Tuesday's 4.6% drop on the chip export bill. CEO Jensen Huang said the company will keep some servers and rent out AI computing capacity, earning a share of rental income. The stock is still down about 27% this year after an S&P credit downgrade and ongoing governance questions.",
+   "pts": [
+    "NVDA about $134.77, down 27% YTD",
+    "New compute-rental strategy",
+    "S&P cut rating to AA- on Tuesday"
+   ],
+   "why": "Nvidia is a direct holding and a top index weight, so its direction matters for both NVDA and VTI."
+  },
+  {
+   "id": "paloalto-terra-security",
+   "h": "Palo Alto Networks to acquire AI attack-testing startup Terra Security",
+   "s": "Kalkine",
+   "u": "https://kalkine.com/news/announcements/palo-alto-networks-to-acquire-terra-security",
+   "ts": "2026-12-23T14:08:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "PANW"
+   ],
+   "sum": "Palo Alto Networks plans to buy Terra Security, which uses AI agents to probe systems for weaknesses. The technology will be folded into its Cortex platform and Unit 42 services. No price was given, and closing is expected in its fiscal third quarter.",
+   "pts": [
+    "Price not disclosed",
+    "Adds agentic offensive testing"
+   ],
+   "why": "Another sign of security vendors racing to add AI capabilities."
+  },
+  {
+   "id": "treasury-10y-pce-dec23",
+   "h": "10-year yield edges up to about 5.02% after PCE; hike odds near 85%",
+   "s": "Quartz",
+   "u": "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326",
+   "ts": "2026-12-23T14:01:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "BND",
+    "IEF"
+   ],
+   "sum": "Treasury yields drifted higher after the inflation data, with the 10-year note holding just above 5%. Futures pricing put the chance of a quarter-point Fed hike in January at roughly 85%, up from about 83% a day earlier. The dollar index also firmed to its strongest level since early 2025.",
+   "pts": [
+    "10-year near 5.02-5.03%",
+    "January hike odds about 85%",
+    "Dollar index above 106"
+   ],
+   "why": "Yields above 5% keep pressure on bond fund prices and raise the bar for stock valuations."
+  },
+  {
+   "id": "pce-preview-nov",
+   "h": "Core PCE climbs to 3.4%, a three-year high; headline PCE runs at 3.8%",
+   "s": "FXEmpire",
+   "u": "https://www.fxempire.com/forecasts/article/us-pce-inflation-rises-3-8-as-consumer-spending-picks-up-in-november-1654685",
+   "ts": "2026-12-23T13:30:00Z",
+   "imp": "h",
+   "cat": "Economy",
+   "rel": [
+    "VTI",
+    "BND",
+    "TLT"
+   ],
+   "sum": "The Fed's preferred inflation gauge came in a touch hotter than forecast for November. Core prices rose 0.2% on the month and 3.4% from a year earlier, above the 3.3% many economists expected and the highest annual pace since late 2023. Headline PCE rose 0.1% for the month and 3.8% on the year. Consumers kept spending, with outlays up 0.4% and inflation-adjusted spending up 0.3%.",
+   "pts": [
+    "Core PCE 3.4% y/y vs 3.3% expected",
+    "Headline 3.8% y/y; spending +0.4%, income +0.3%",
+    "Saving rate edged up to 4.2%"
+   ],
+   "why": "A firm inflation print keeps a January Fed hike likely, which weighs on bond funds and richly valued growth stocks."
+  },
+  {
+   "id": "q3-gdp-final-43",
+   "h": "Third-quarter GDP growth confirmed at a 4.3% annual pace",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+   "ts": "2026-12-23T13:30:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "VTI",
+    "SPY"
+   ],
+   "sum": "The government's latest estimate left third-quarter economic growth at a 4.3% annualized rate. The reading points to a US economy that was still expanding briskly through the summer. Strong growth alongside sticky inflation strengthens the case that the Fed has more tightening to do.",
+   "pts": [
+    "Q3 GDP 4.3% annualized, unrevised",
+    "Released alongside November PCE data"
+   ],
+   "why": "Solid growth supports corporate earnings but also argues for higher rates, a mixed signal for stock and bond funds."
+  },
+  {
+   "id": "jobless-claims-181k-dec23",
+   "h": "Jobless claims hold at 181,000; four-week average lowest since 1969",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-unexpectedly-151835892.html",
+   "ts": "2026-12-23T13:30:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "VTI"
+   ],
+   "sum": "First-time applications for unemployment benefits were unchanged at 181,000 last week, below the roughly 190,000 economists had expected. The four-week average fell to its lowest level since 1969, and continuing claims dropped to about 1.65 million. The report came a day early because of the Christmas holiday.",
+   "pts": [
+    "Initial claims 181K vs about 190K expected",
+    "Continuing claims about 1.652 million"
+   ],
+   "why": "A very tight labor market gives the Fed room to keep raising rates, which pressures bond prices."
+  },
   {
    "id": "wmo-el-nino-2027",
    "h": "WMO says a super El Nino is peaking, with effects lasting through 2027",
@@ -34,25 +307,46 @@
    "why": "Political limits on the war could affect how long Gulf supply risks last."
   },
   {
-   "id": "us-futures-mixed-pce-dec23",
-   "h": "Dow futures up about 160 points while Nasdaq 100 futures dip ahead of PCE and GDP data",
-   "s": "RTTNews",
-   "u": "https://www.rttnews.com/3725248/futures-suggest-wall-street-to-open-mostly-up.aspx",
-   "ts": "2026-12-23T12:55:00Z",
+   "id": "btc-47k-anthropic-zcash-dec23",
+   "h": "Bitcoin trades near $47,300 after overnight spike toward $49,500",
+   "s": "The Company Chronicle",
+   "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-23-2026",
+   "ts": "2026-12-23T13:10:00Z",
    "imp": "m",
-   "cat": "Markets",
+   "cat": "Crypto",
    "rel": [
-    "VTI",
-    "NVDA",
-    "AMZN"
+    "BTC",
+    "ETH",
+    "ZEC",
+    "COIN",
+    "MSTR"
    ],
-   "sum": "US stock futures pointed to a split open on Wednesday, with Dow futures higher and Nasdaq 100 futures modestly lower after Tuesday's chip-led selloff. Tuesday ended with the Nasdaq down 1.1% at 24,745.98, the S&P 500 off 0.4% at 7,318.07 and the Dow nearly flat at 49,781.23. Traders are positioning ahead of a heavy batch of data before the Christmas break.",
+   "sum": "Bitcoin held around $47,270 Wednesday morning, up nearly 5% over 24 hours after briefly approaching $49,500 late Tuesday. Ether rose about 4% to roughly $1,523. Privacy coin Zcash gave back some of its surge but stayed up about 21%. The bounce followed Anthropic's posting of cryptography research notes on quantum-resistant wallet signatures.",
    "pts": [
-    "Dow futures +162 pts, S&P futures +8.5, Nasdaq 100 futures -13 around 7:40 a.m. ET",
-    "Durable goods, Q3 GDP, jobless claims and personal income/spending all due at 8:30 a.m. ET",
-    "Markets close early Thursday and are shut Friday for Christmas"
+    "BTC about $47,270, still roughly 21% below Dec 1",
+    "ETH about $1,523",
+    "Sentiment remains near extreme fear"
    ],
-   "why": "A mixed open after a tech-heavy drop suggests broad funds like VTI are holding up better than chip-heavy names such as NVDA."
+   "why": "Bitcoin is rebounding but remains deep in a quarterly drawdown, so volatility stays high."
+  },
+  {
+   "id": "china-ndrc-mining-rig-ban",
+   "h": "China proposes extending its crypto mining ban to rig production",
+   "s": "The Company Chronicle",
+   "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-23-2026",
+   "ts": "2026-12-23T12:00:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "MARA",
+    "RIOT"
+   ],
+   "sum": "China's top planning agency proposed widening its ban on cryptocurrency mining to cover the manufacture of mining machines. Public comment runs until January 21, 2027. The move could squeeze Chinese hardware makers that supply miners worldwide.",
+   "pts": [
+    "Comment period through Jan 21, 2027"
+   ],
+   "why": "Could disrupt the mining hardware supply chain, a minor factor for bitcoin."
   },
   {
    "id": "oil-snaps-rally-trump-iran-dec23",
@@ -90,6 +384,46 @@
     "Standard Chartered sees possible 2027 rebound"
    ],
    "why": "Gold's pause signals markets are waiting on PCE data for the next move in rates."
+  },
+  {
+   "id": "chubb-assa-seguros",
+   "h": "Chubb agrees to buy Central American insurer ASSA for about $1.2B",
+   "s": "Bernews",
+   "u": "https://bernews.com/2026/12/chubb-acquire-assa-seguros-1-2b/",
+   "ts": "2026-12-23T10:16:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "CB"
+   ],
+   "sum": "Chubb will pay roughly $1.2 billion in cash for ASSA's insurance business, the market leader in Panama with operations in six Central American countries. Chubb expects the purchase to add to earnings right away, with closing slated for 2027.",
+   "pts": [
+    "About $1B in gross premiums",
+    "Immediately accretive, says Chubb"
+   ],
+   "why": "A small bolt-on deal; limited impact on broad funds."
+  },
+  {
+   "id": "china-rare-earth-ban-weighs",
+   "h": "China weighs broader rare earth export curbs in response to US chip bill",
+   "s": "Yahoo Finance (Reuters)",
+   "u": "https://finance.yahoo.com/economy/policy/articles/china-weighs-rare-earth-export-092512309.html",
+   "ts": "2026-12-23T09:25:00Z",
+   "imp": "h",
+   "cat": "World",
+   "rel": [
+    "MP",
+    "REMX",
+    "NVDA",
+    "SOXX"
+   ],
+   "sum": "Beijing is reportedly considering sweeping new limits on rare earth exports, possibly a near ban, as retaliation for the US chip export bill awaiting President Trump's signature. China may also target foreign chipmaking equipment that contains Chinese rare earths. Trump has been noncommittal about signing, warning the bill could spark a trade war, and the US-China truce expires January 10. Rare earth miners extended gains, with MP Materials up about 5-6% on Wednesday.",
+   "pts": [
+    "Possible export ban on key minerals",
+    "Trump undecided on signing chip bill",
+    "MP Materials and USA Rare Earth rally again"
+   ],
+   "why": "Escalating US-China tech conflict is a direct risk to Nvidia, chip funds and international holdings."
   },
   {
    "id": "europe-5th-session-dec23",
@@ -270,27 +604,6 @@
     "Eisenkot also urged a reset with Turkey"
    ],
    "why": "Signals of future US-Israel action against Iran keep geopolitical risk elevated for oil and markets."
-  },
-  {
-   "id": "pce-preview-nov",
-   "h": "November PCE and final Q3 GDP land today with core inflation seen near 3.3% and hike odds near 85%",
-   "s": "Gotrade",
-   "u": "https://www.heygotrade.com/en/news/pce-data-tonight-after-nvidia-falls-4-6-percent-in-chip-selloff/",
-   "ts": "2026-12-23T06:00:00Z",
-   "imp": "h",
-   "cat": "Economy",
-   "rel": [
-    "VTI",
-    "VXUS",
-    "BTC"
-   ],
-   "sum": "The Fed's preferred inflation gauge for November is due at 8:30 a.m. ET alongside the third estimate of third-quarter GDP. Forecasters look for core PCE of about 0.2% on the month and roughly 3.3% from a year earlier, after headline PCE ran at 3.8% in October. Futures markets put the chance of a January Fed hike at about 85%, with the 10-year yield just above 5%. A hot reading would likely cement a hike; a soft one could ease pressure on bonds and growth stocks.",
-   "pts": [
-    "Core PCE seen +0.2% m/m, about 3.3% y/y",
-    "Q3 GDP third estimate expected around 4.3% annualized",
-    "10-year yield near 5.03%; January hike odds about 85%"
-   ],
-   "why": "This print will likely decide whether the Fed hikes in January, which drives bond fund prices and stock valuations across the portfolio."
   },
   {
    "id": "iran-surrender-or-january",
@@ -1151,7 +1464,7 @@
    "s": "Trading Economics",
    "u": "https://tradingeconomics.com/united-states/government-bond-yield/news/611633",
    "ts": "2026-12-22T12:00:00Z",
-   "imp": "h",
+   "imp": "m",
    "cat": "Economy",
    "rel": [
     "TLT",
@@ -1288,348 +1601,6 @@
     "SPR at its lowest level since records began in 1982"
    ],
    "why": "Oil near $90 keeps inflation pressure alive, which feeds into Fed hike odds and weighs on bond funds."
-  },
-  {
-   "id": "house-chip-export-bills-vote",
-   "h": "House passes AI chip export-control package 331-0, sending it to Trump",
-   "s": "ABC News",
-   "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
-   "ts": "2026-12-21T22:27:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "AMAT",
-    "LRCX",
-    "KLAC",
-    "SOXX"
-   ],
-   "sum": "The House unanimously approved the Export Controls Modernization Act on Monday afternoon, a day after the Senate passed it without opposition. The bill sets congressionally defined performance tiers for AI chips, with Nvidia's top Blackwell parts in a restricted tier and older H200 chips in a lower covered tier. It now heads to President Trump for signature. The vote followed hearings into the smuggling of Nvidia chips to China.",
-   "pts": [
-    "Bipartisan 331-0 House vote after unanimous Senate passage",
-    "Two chip tiers set by Congress, not the Commerce Dept.",
-    "Goes to Trump's desk"
-   ],
-   "why": "Hard-coded limits on China sales cap a source of future revenue for Nvidia and chip-equipment makers held across tech funds."
-  },
-  {
-   "id": "anthropic-ndx-passive-18b",
-   "h": "Anthropic closes down 4.2% at $148.50 on its first day in the Nasdaq-100",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html",
-   "ts": "2026-12-21T21:43:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "ANT",
-    "QQQ",
-    "AMZN",
-    "NVDA"
-   ],
-   "sum": "Anthropic shares ended Monday about 4.2% lower at $148.50 after joining the Nasdaq-100, having been down as much as roughly 11% intraday. Analysts had estimated around $12.8 billion of passive index buying, but much of that appears to have been priced in after a near 13% jump on Friday. Reports of a partial structural collapse at a large data center being built for the company in West Virginia added to caution. The stock remains about two-thirds above its $83 IPO price.",
-   "pts": [
-    "Closed $148.50, -4.2%; intraday low near $138",
-    "Index buying largely priced in after Friday's 13% pop",
-    "Still ~66% above the IPO price"
-   ],
-   "why": "Amazon is a major Anthropic backer and QQQ/VTI holders now own the stock directly, so its swings feed into both."
-  },
-  {
-   "id": "week-data-pce-confidence",
-   "h": "Consumer confidence today and core PCE Wednesday headline a holiday-shortened week",
-   "s": "JournalArta",
-   "u": "https://journalarta.com/en/2026/12/22/sp-500-gains-0-66-despite-chip-curbs-as-inflation-risks-persist/",
-   "ts": "2026-12-21T21:30:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "BND",
-    "SPY"
-   ],
-   "sum": "The Conference Board's consumer confidence index is due Tuesday morning, with forecasters expecting a dip to about 101.6 from 103.3. On Wednesday, the core PCE price index is expected to rise 0.2% for the month after 0.3% previously, alongside a final third-quarter GDP estimate near 4.3%. These are the last major data points before the Fed's January meeting, where markets lean toward a hike.",
-   "pts": [
-    "Confidence seen at 101.6 vs 103.3",
-    "Core PCE expected +0.2% m/m",
-    "Final Q3 GDP ~4.3%"
-   ],
-   "why": "A hot PCE print would cement a January rate hike, pressuring both bond funds and richly valued growth stocks."
-  },
-  {
-   "id": "alphabet-gemini-helium-rally",
-   "h": "Alphabet finishes up about 2.7% after leading megacaps on its new Gemini model",
-   "s": "Aktiencheck",
-   "u": "https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-21-12-2026",
-   "ts": "2026-12-21T21:29:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "GOOGL",
-    "AMZN",
-    "AVGO",
-    "AAPL",
-    "NVDA"
-   ],
-   "sum": "Alphabet was one of the day's biggest megacap gainers, closing up around 2.7% after being up more than 4% in the afternoon. The move followed the launch of its latest Gemini model and a reported US Army cloud contract extension. Broadcom gained about 2.2%, Amazon about 1.9% and Apple 1.2%, while Nvidia ended roughly flat. Large-cap tech provided much of the lift for the major indexes.",
-   "pts": [
-    "Alphabet +2.7% at the close",
-    "Amazon +1.9%, Broadcom +2.2%",
-    "Nvidia ends about flat"
-   ],
-   "why": "Megacap strength, including Amazon, is the main driver of VTI and growth fund returns this week."
-  },
-  {
-   "id": "chip-equipment-export-losers",
-   "h": "Chip-equipment makers KLA, Applied Materials and Lam fall 3-4% on export-control fears",
-   "s": "Aktiencheck",
-   "u": "https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-21-12-2026",
-   "ts": "2026-12-21T21:29:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "KLAC",
-    "AMAT",
-    "LRCX",
-    "SOXX",
-    "NVDA"
-   ],
-   "sum": "Semiconductor equipment stocks were among the S&P 500's weakest on Monday as Congress moved to finalize tighter chip export rules. KLA fell about 3.8% and Applied Materials about 3.2%, with Lam Research down roughly 3.1%; both KLA and Applied slipped a bit further after hours. These companies get a large share of revenue from China, about a third in KLA's case.",
-   "pts": [
-    "KLA -3.8%, Applied -3.2%, Lam -3.1%",
-    "China is 25-35% of revenue for some",
-    "Further slight losses after hours"
-   ],
-   "why": "Export curbs threaten a major revenue source for chip-equipment makers that sit in tech and growth funds."
-  },
-  {
-   "id": "us-futures-monday-dec21",
-   "h": "S&P 500 closes up 0.66% at 7,349 for a fourth straight gain; Dow adds 225 points",
-   "s": "AP via Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html",
-   "ts": "2026-12-21T21:18:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "SPX",
-    "VTI",
-    "QQQ",
-    "DIA",
-    "IWM"
-   ],
-   "sum": "US stocks finished Monday higher, extending the S&P 500's winning run to four sessions, its longest since the October record. The S&P 500 ended at 7,349.16, the Dow rose about 0.45% to 49,799.83 and the Nasdaq Composite gained about 0.5% to 25,017.28, while the Russell 2000 added 0.3%. Megacap tech and energy led, while consumer staples lagged. The gains came even as the 10-year yield held just above 5% and traders kept pricing a strong chance of a January Fed hike.",
-   "pts": [
-    "S&P 500 7,349 (+0.66%), Nasdaq 25,017 (+0.52%)",
-    "Fourth straight up day; index still ~6% below its high",
-    "Staples lagged as tech and energy led"
-   ],
-   "why": "A steady holiday-week rally lifts VTI and growth funds, though high yields and hike odds keep the bounce vulnerable to Wednesday's PCE data."
-  },
-  {
-   "id": "us-movers-micron-applovin-dec21",
-   "h": "Micron drops 6% while AppLovin and CrowdStrike jump as S&P 500 notches fourth gain",
-   "s": "JournalArta",
-   "u": "https://journalarta.com/en/2026/12/22/sp-500-gains-0-66-despite-chip-curbs-as-inflation-risks-persist/",
-   "ts": "2026-12-21T21:17:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "MU",
-    "APP",
-    "CRWD",
-    "SPY"
-   ],
-   "sum": "Monday's rally masked sharp splits beneath the surface. Micron fell about 6.2% and Lam Research also slipped as the chip export bill advanced, while AppLovin gained more than 9% and CrowdStrike rose almost 6%. The 10-year Treasury yield ended near 5.01% and the VIX held around 17.",
-   "pts": [
-    "Micron -6.2%, AppLovin +9.3%",
-    "CrowdStrike +5.8%",
-    "10-year yield ~5.01%"
-   ],
-   "why": "Chip weakness and a 5% 10-year yield are two of the biggest swing factors for NVDA and for bond funds."
-  },
-  {
-   "id": "amazon-vistra-smr-beaver-valley",
-   "h": "Vistra jumps 6.5% as Amazon signs 20-year nuclear power deal and backs 12 new reactors",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html",
-   "ts": "2026-12-21T21:16:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "AMZN",
-    "VST",
-    "XE",
-    "CEG",
-    "OKLO"
-   ],
-   "sum": "Amazon agreed to buy electricity from Vistra's Beaver Valley nuclear plant in Pennsylvania for 20 years and will fund early work on up to 12 X-energy small reactors at the site, adding as much as 960 megawatts. Vistra closed up about 6.5% near $148.90 and X-energy rose roughly 9%, with Constellation also higher. The new-reactor portion is still in the design and permitting stage, and no costs were disclosed. Amazon shares gained about 2%.",
-   "pts": [
-    "20-year power purchase from existing reactors",
-    "Up to 12 Xe-100 SMRs, 960 MW, early stage",
-    "VST +6.5%, XE +9%, AMZN +2%"
-   ],
-   "why": "Locking in long-term clean power supports Amazon's AI data-center buildout, a key driver of AWS growth."
-  },
-  {
-   "id": "brent-monday-90-dec21",
-   "h": "Oil settles higher with Brent at $90.61 as attacks on Gulf shipping continue",
-   "s": "Investrade",
-   "u": "https://investrade.com/market-review-december-21-2026/",
-   "ts": "2026-12-21T21:07:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "BZ=F",
-    "CL=F",
-    "XLE",
-    "XOM"
-   ],
-   "sum": "Crude prices rose Monday, with WTI settling up about 1.2% at $81.67 and Brent up about 0.7% at $90.61. Fresh strikes on tankers near Hormuz and off Iraq, plus a Houthi attack on a Saudi Red Sea port, kept a risk premium in place. Oil is up more than 40% this year on the Iran conflict and stalled talks. Energy stocks were among the day's leading sectors.",
-   "pts": [
-    "WTI $81.67 (+1.2%), Brent $90.61 (+0.7%)",
-    "Shipping attacks keep risk premium",
-    "Oil up 40%+ in 2026"
-   ],
-   "why": "Elevated oil keeps inflation sticky and Fed hikes in play, a headwind for bond funds and rate-sensitive stocks."
-  },
-  {
-   "id": "gm-ford-auto-rally",
-   "h": "GM jumps 7.4% on its Nasdaq-100 debut as automakers rally; Ford gains 5%",
-   "s": "Benzinga",
-   "u": "https://www.benzinga.com/trading-ideas/movers/26/12/64357589/gm-stock-jumps-on-goldmans-auto-profit-call-and-nasdaq-100-debut-whats-going-on",
-   "ts": "2026-12-21T21:00:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "GM",
-    "F",
-    "STLA",
-    "QQQ"
-   ],
-   "sum": "General Motors closed up about 7.4% at $91.43 on its first day in the Nasdaq-100, near its 52-week high. The stock also drew support from a Goldman Sachs call for roughly 20% growth in global auto profits in 2027 and a recent HSBC upgrade with a $105 target. Ford rose about 5.4% and Stellantis about 7.7% as investors piled into large automakers. GM moved its listing from the NYSE to Nasdaq in November.",
-   "pts": [
-    "GM $91.43, +7.4%, on Nasdaq-100 entry",
-    "Goldman sees ~20% auto profit growth in 2027",
-    "Ford +5.4%, Stellantis +7.7%"
-   ],
-   "why": "A sector-wide auto rally adds to value and cyclical exposure inside VTI and international funds holding Stellantis."
-  },
-  {
-   "id": "stock-issuance-fastest-1993",
-   "h": "US companies are issuing stock at the fastest pace since 1993, a historical headwind",
-   "s": "TheStreet Pro",
-   "u": "https://pro.thestreet.com/stock-market-today/companies-are-issuing-stock-at-the-fastest-pace-since-1993-the-last-two-times-the-sp-500-went-nowhere-for-a-year",
-   "ts": "2026-12-21T20:15:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "VTI"
-   ],
-   "sum": "Net US equity issuance has climbed to about 4.8% of total market value, or roughly $3.7 trillion, the fastest pace since 1993. Large listings such as Anthropic and SpaceX have added heavily to share supply. The last two times issuance ran this hot, the S&P 500 went sideways for about a year.",
-   "pts": [
-    "Net issuance about 4.8% of market value",
-    "Mega IPOs are adding supply",
-    "Past episodes preceded flat index years"
-   ],
-   "why": "Heavy new share supply can cap returns for broad index funds like VTI."
-  },
-  {
-   "id": "nvidia-hugging-face-doj-letter",
-   "h": "Senate Democrats urge DOJ to scrutinize Nvidia's roughly $13 billion Hugging Face deal",
-   "s": "DEV Community",
-   "u": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-22-2026-claude-56-ships-at-the-same-price-openai-pauses-rogue-agents-3okn",
-   "ts": "2026-12-21T20:00:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA"
-   ],
-   "sum": "A group of Senate Democrats led by Chuck Schumer, including Elizabeth Warren, Maria Cantwell and Adam Schiff, asked the Justice Department to closely review Nvidia's planned acquisition of AI model hub Hugging Face, valued at about $12.9 billion. The lawmakers raised competition concerns about Nvidia extending its dominance from chips into AI software and distribution. The request adds political pressure but does not by itself block the deal.",
-   "pts": [
-    "Deal valued around $12.9 billion",
-    "Letter led by Schumer with Warren, Cantwell and Schiff",
-    "Antitrust review risk rises"
-   ],
-   "why": "Regulatory scrutiny could delay or complicate NVDA's push into AI software."
-  },
-  {
-   "id": "claude-opus-56-launch",
-   "h": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at unchanged prices",
-   "s": "Pasquale Pillitteri",
-   "u": "https://pasqualepillitteri.it/en/news/44886/anthropic-launches-claude-opus-5-6-at-the-same",
-   "ts": "2026-12-21T19:40:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "ANT",
-    "AMZN",
-    "GOOGL"
-   ],
-   "sum": "Anthropic released Claude Opus 5.6 for paid plans and made Sonnet 5.6 the new default for free users on Monday. Opus 5.6 keeps the same API price as its predecessor and, by Anthropic's own benchmarks, shows sizable gains in coding and automation tasks. The company also added new safety classifiers for certain sensitive research areas and doubled usage limits for subscribers through early January.",
-   "pts": [
-    "Opus 5.6 priced the same as Opus 5.5",
-    "Vendor benchmarks show big coding and automation gains",
-    "Usage limits doubled through Jan 3"
-   ],
-   "why": "Model launches shape the AI race that drives spending at Amazon, Nvidia and Alphabet, all core holdings in tech funds."
-  },
-  {
-   "id": "btc-second-annual-loss",
-   "h": "Bitcoin slips back to about $45,000 and heads for its first back-to-back annual loss",
-   "s": "CoinAlert News",
-   "u": "https://coinalertnews.com/news/2026/12/21/bitcoin-second-straight-annual-loss",
-   "ts": "2026-12-21T17:00:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "ETH",
-    "IBIT",
-    "COIN"
-   ],
-   "sum": "Bitcoin fell back toward $45,000 on Monday after failing to hold a weekend rally above $47,500. With 2025 already a losing year, 2026 is set to be the first time bitcoin has fallen in two straight calendar years; it would need to nearly double to finish the year in the black. The coin is around 65% below its October 2025 peak, and the total crypto market has shrunk to about $1.7 trillion. Analysts cite the Iran war, tariffs, rising rates and AI bubble fears.",
-   "pts": [
-    "BTC near $45,000, down ~3% on the day",
-    "Set for first-ever consecutive annual loss",
-    "~65% below the October 2025 peak"
-   ],
-   "why": "A second losing year underscores bitcoin's sensitivity to rate hikes and risk appetite."
-  },
-  {
-   "id": "capital-one-cars-com",
-   "h": "Capital One to buy Cars.com for $17 a share in cash, about $1 billion",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/capital-one-cof-is-to-acquire-carscom-for-usd-17shr-in-cash",
-   "ts": "2026-12-21T13:22:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "COF",
-    "CARS"
-   ],
-   "sum": "Capital One agreed to acquire online car marketplace Cars.com for $17 per share in cash. Earlier reports put the deal value at around $993 million. The purchase would give the lender direct access to car shoppers to support its auto lending business. It extends a busy stretch of year-end dealmaking.",
-   "pts": [
-    "$17 per share all cash",
-    "Deal valued near $1B"
-   ],
-   "why": "A modest deal, but part of a pickup in M&A that supports financial-sector sentiment."
-  },
-  {
-   "id": "trane-baltimore-aircoil",
-   "h": "Trane agrees to buy Baltimore Aircoil from Amsted for $6.75 billion",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/trane-technologies-tt-agrees-to-acquire-baltimore-aircoil-company-from-amsted-industries-for-usd-675bln-or-usd-623bln-net-of-tax-benefits",
-   "ts": "2026-12-21T12:56:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "TT"
-   ],
-   "sum": "Trane Technologies agreed to acquire Baltimore Aircoil Company from Amsted Industries for $6.75 billion. Net of expected tax benefits, the price works out to about $6.23 billion. Baltimore Aircoil makes evaporative cooling equipment used in data centers and industrial sites. The deal deepens Trane exposure to cooling demand from AI data center construction.",
-   "pts": [
-    "$6.75B price, $6.23B net of tax benefits",
-    "Adds data center cooling capacity"
-   ],
-   "why": "Shows AI data center spending spreading to industrial suppliers held in broad US funds."
   }
  ]
 }
