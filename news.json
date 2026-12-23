@@ -1,6 +1,151 @@
 {
- "updated": "2026-12-22T23:40:00Z",
+ "updated": "2026-12-23T02:50:00Z",
  "items": [
+  {
+   "id": "asia-wed-mixed-chip-bill-dec23",
+   "h": "Asian stocks mixed Wednesday, shrugging off US tech slide as Trump questions chip bill",
+   "s": "Newsquawk",
+   "u": "https://www.newsquawk.com/headlines/market-analysis-asia-pac-stocks-are-mixed-and-attempt-to-shrug-off-the-tech-weakness-stateside-where-the-sector-was-pressured-by-ai-chip-export-control-legislation-and-after-sp-downgraded-nvidia-although-trump-has-expressed-reservations-about-the-bill",
+   "ts": "2026-12-23T01:30:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "EWJ",
+    "EWY",
+    "FXI"
+   ],
+   "sum": "Asia-Pacific equity markets opened Wednesday with a mixed tone. The region tried to look past Tuesday's US tech selloff, which was driven by the chip export-control bill and S&P's downgrade of Nvidia's credit rating. Reports that Trump has doubts about the legislation helped limit the damage. Trading is thin ahead of the Christmas holidays.",
+   "pts": [
+    "Region attempts to steady after Kospi's 2.2% drop on Tuesday",
+    "Trump's reported reservations on the bill cushion chip names",
+    "Holiday-thinned volumes"
+   ],
+   "why": "Asian chipmakers are a big part of VXUS, so whether the US export bill is signed matters directly for international fund returns."
+  },
+  {
+   "id": "intel-samsung-vran-ai",
+   "h": "Intel and Samsung launch AI-powered vRAN services for commercial networks",
+   "s": "Newsquawk",
+   "u": "https://www.newsquawk.com/headlines/intel-intc-and-samsung-005930-ks-launch-aipowered-vran-services-for-commercial-networks",
+   "ts": "2026-12-23T01:18:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "INTC",
+    "005930.KS"
+   ],
+   "sum": "Intel and Samsung Electronics have launched AI-driven virtualized radio access network services for commercial telecom networks. The offering runs mobile network functions in software on general-purpose chips with AI tools for optimization. No customers or financial terms were disclosed. Analysts see such launches as only an incremental boost to revenue.",
+   "pts": [
+    "Joint AI vRAN offering goes commercial",
+    "No operator or deal size named",
+    "Small revenue impact expected"
+   ],
+   "why": "A minor positive for Intel's data-center and network business, with little effect on broad index funds."
+  },
+  {
+   "id": "nio-catl-battery-deepen",
+   "h": "NIO said to deepen battery partnership with CATL",
+   "s": "Newsquawk",
+   "u": "https://www.newsquawk.com/headlines/nio-9866-hk-is-said-to-deepen-battery-partnership-with-catl-3750-hk",
+   "ts": "2026-12-23T01:15:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "NIO",
+    "3750.HK"
+   ],
+   "sum": "Chinese electric-vehicle maker NIO is reportedly expanding its battery cooperation with CATL, the world's largest EV battery producer. The report did not provide figures or name a source. A closer tie-up could help NIO secure supply and lower costs as Chinese EV price competition stays intense. Neither company had confirmed the report.",
+   "pts": [
+    "Report is unsourced and unconfirmed",
+    "Could secure battery supply for NIO",
+    "Comes amid fierce China EV price war"
+   ],
+   "why": "A small item for China-exposed holdings in VXUS; it does not move broad markets."
+  },
+  {
+   "id": "trump-chip-bill-well-see",
+   "h": "Trump reportedly wary the chip export bill could damage China trade ties",
+   "s": "Newsquawk (WSJ/Politico)",
+   "u": "https://www.newsquawk.com/headlines/pre-market-chinese-stocks-news-us-president-trump-is-concerned-that-the-ai-chip-legislation-could-damage-trade-with-china-and-does-not-want-the-bill-to-threaten-ties-with-china",
+   "ts": "2026-12-23T01:08:00Z",
+   "imp": "h",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AMD",
+    "SMH",
+    "QQQ"
+   ],
+   "sum": "Reports in the WSJ and Politico say President Trump has reservations about the AI chip export-control package Congress just sent him. He is said to be worried the bill could hurt trade with China and does not want it to undermine relations with Beijing. The bill passed the House unanimously, and China's commerce ministry has threatened countermeasures if it becomes law. Chip stocks fell sharply on Tuesday on fears the curbs would be signed.",
+   "pts": [
+    "Trump signals unease about signing the chip curbs",
+    "Bill passed the House 331-0, so a veto could face an override fight",
+    "China has warned of retaliation if it becomes law"
+   ],
+   "why": "A veto or delay would ease pressure on NVDA and the chip-heavy tech weighting in VTI, while signing it keeps export risk and possible Chinese retaliation in play."
+  },
+  {
+   "id": "sk-hynix-san-jose-demo-dc",
+   "h": "SK Hynix reportedly preparing AI demonstration data center in San Jose",
+   "s": "Newsquawk (Yonhap)",
+   "u": "https://www.newsquawk.com/headlines/pre-market-japanese-and-south-korean-stocks-news-sk-hynix-000660-ks-is-reportedly-proceeding-with-preparations-to-build-a-demonstration-data-centre-in-southern-san-jose-california",
+   "ts": "2026-12-22T23:43:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "000660.KS",
+    "NVDA",
+    "AMD"
+   ],
+   "sum": "South Korean memory maker SK Hynix is reportedly moving ahead with plans for a demonstration data center in southern San Jose, California. Yonhap says the site would host small AI data-center setups of roughly 1 to 5 megawatts built in phases. It would use AI chip platforms from several customers, including Nvidia and AMD. The aim is to showcase its high-bandwidth memory in real workloads.",
+   "pts": [
+    "Phased 1-5 MW AI test environments",
+    "Will run Nvidia and AMD platforms",
+    "Deepens SK Hynix's US presence"
+   ],
+   "why": "SK Hynix is a key HBM supplier to NVDA and a large VXUS holding, so its US expansion ties the two closer together."
+  },
+  {
+   "id": "woodside-scarborough-first-lng",
+   "h": "Woodside ships first LNG cargo from its Scarborough project",
+   "s": "Newsquawk",
+   "u": "https://www.newsquawk.com/headlines/woodside-energy-wds-at-loaded-and-shipped-its-first-lng-cargo-from-the-scarborough-project",
+   "ts": "2026-12-22T23:29:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "WDS",
+    "VXUS"
+   ],
+   "sum": "Australia's Woodside Energy has loaded and dispatched the first liquefied natural gas cargo from its Scarborough development off Western Australia. The milestone marks the start of production from one of the region's largest new gas projects. No volume or buyer details were given. Extra Pacific LNG supply could weigh on Asian gas prices as output ramps up.",
+   "pts": [
+    "First Scarborough cargo shipped",
+    "Adds new LNG supply to Asian markets",
+    "Ramp-up pace is the next thing to watch"
+   ],
+   "why": "New LNG supply eases energy costs for Asian economies held in VXUS at a time when Gulf disruptions are lifting fuel prices."
+  },
+  {
+   "id": "peru-power-emergency",
+   "h": "Peru declares national electricity emergency amid heat and high demand",
+   "s": "Newsquawk",
+   "u": "https://www.newsquawk.com/headlines/peruvian-government-declares-national-electricity-system-emergency-amid-high-demand-and-rising-temperatures",
+   "ts": "2026-12-22T22:47:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "COPX",
+    "EPU"
+   ],
+   "sum": "Peru's government has declared an emergency for its national power system as rising temperatures push electricity demand higher. No rationing or load-shedding plan was announced. Emergency decrees of this kind usually speed up procurement and relax normal market rules. Peru is a major copper producer, so any power strain on mines would be closely watched.",
+   "pts": [
+    "Emergency declared for the national grid",
+    "No rationing announced yet",
+    "Risk to watch for copper mining output"
+   ],
+   "why": "Power problems in a top copper producer could tighten metal supply, a small factor for commodity prices and inflation."
+  },
   {
    "id": "trump-eisenkot-maralago",
    "h": "Trump meets Israeli PM Eisenkot at Mar-a-Lago, says military aid is on the agenda",
@@ -21,25 +166,25 @@
    "why": "Any signal on escalation or de-escalation with Iran can move oil prices and, in turn, inflation and bond yields."
   },
   {
-   "id": "trump-chip-bill-well-see",
-   "h": "Trump says he just received the chip export bill and is reviewing it, says \"we'll see\" on signing",
+   "id": "api-crude-build-dec22",
+   "h": "Private data show surprise 2.5 million barrel US crude build; fuel stocks also jump",
    "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/us-president-trump-says-he-just-received-the-chip-export-fcontrol-bill-and-is-looking-at-the-chip-export-legislation-while-he-responded-well-see-when-asked-about-the-signing-of-the-bill",
-   "ts": "2026-12-22T22:06:00Z",
+   "u": "https://www.newsquawk.com/headlines/us-weekly-private-inventory-data-bbls-crude-25mln-exp--03mln-gasoline-41mln-exp-18mln-distillate-38mln-exp-06mln-cushing-17mln",
+   "ts": "2026-12-22T22:07:00Z",
    "imp": "m",
-   "cat": "Tech",
+   "cat": "Commodities",
    "rel": [
-    "NVDA",
-    "AMD",
-    "SMH"
+    "USO",
+    "XLE",
+    "CL=F"
    ],
-   "sum": "President Trump told reporters he has just received the AI chip export-control legislation that Congress passed unanimously and is looking it over. Asked whether he will sign it, he gave a noncommittal answer. China has said it will retaliate if the measures go ahead. The bill triggered a steep slide in chip stocks on Tuesday.",
+   "sum": "Weekly industry inventory figures showed US crude stocks rose by about 2.5 million barrels, against expectations for a small draw. Gasoline inventories climbed 4.1 million barrels and distillates 3.8 million, both well above forecasts. Stocks at the Cushing, Oklahoma hub rose 1.7 million barrels. Official government data follow, with the schedule shifted by the holiday.",
    "pts": [
-    "Trump noncommittal on signing",
-    "House vote was 331-0",
-    "Beijing threatens countermeasures"
+    "Crude +2.5M bbl vs. a 0.3M draw expected",
+    "Gasoline +4.1M and distillates +3.8M",
+    "Cushing up 1.7M bbl"
    ],
-   "why": "Whether the bill becomes law is a key swing factor for NVDA and the chip-heavy part of broad US funds."
+   "why": "Builds in US stockpiles can temper an oil rally driven by Gulf tanker attacks, which matters for inflation and therefore Fed hike odds."
   },
   {
    "id": "coles-woolworths-cyber",
@@ -181,6 +326,25 @@
    "why": "A BTC bounce off quarterly lows helps a bitcoin holder, though the move came on thin holiday liquidity."
   },
   {
+   "id": "masco-liquid-nails",
+   "h": "Masco buys Liquid Nails brand and sells BrassCraft unit",
+   "s": "StockTitan (Masco)",
+   "u": "https://www.stocktitan.net/news/MAS/masco-buys-liquid-nails-sells-brass-craft-manufacturing-company-to-xkenh0kuzn1d.html",
+   "ts": "2026-12-22T21:15:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "MAS"
+   ],
+   "sum": "Building products maker Masco announced it is acquiring the Liquid Nails adhesives brand. At the same time it is selling its BrassCraft Manufacturing business. The moves reshape its portfolio toward branded repair and remodel products. Financial terms were not in the headline.",
+   "pts": [
+    "Adds Liquid Nails adhesives",
+    "Divests BrassCraft",
+    "Portfolio reshuffle in home improvement"
+   ],
+   "why": "Company-specific news with little effect on broad index funds."
+  },
+  {
    "id": "bwxt-buyback-375m",
    "h": "BWX Technologies announces a $375 million share buyback",
    "s": "Newsquawk",
@@ -252,6 +416,46 @@
     "Adds to Nvidia compliance scrutiny"
    ],
    "why": "More scrutiny of Nvidia export compliance raises regulatory risk for an NVDA holder."
+  },
+  {
+   "id": "haleon-advil-fda",
+   "h": "FDA clears new Advil 12-hour extended-release and liquid forms for OTC sale",
+   "s": "StockTitan (Haleon)",
+   "u": "https://www.stocktitan.net/news/HLN/fda-approves-new-advil-12hr-extended-release-and-advil-liquid-for-sc5qi4tonbje.html",
+   "ts": "2026-12-22T20:37:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "HLN",
+    "VXUS"
+   ],
+   "sum": "Consumer-health company Haleon received FDA approval for two new Advil products for over-the-counter sale in the US. They are a 12-hour extended-release pill and a liquid version. The launches extend one of Haleon's biggest brands. Haleon is a UK-listed company with US-traded shares.",
+   "pts": [
+    "Two new Advil formats approved",
+    "Extends a flagship brand",
+    "Supports Haleon's US sales"
+   ],
+   "why": "A small positive for a European consumer-health stock held in international funds."
+  },
+  {
+   "id": "rbnz-shock-readiness-review",
+   "h": "RBNZ reportedly reviewing operations to prepare for economic shocks",
+   "s": "Newsquawk",
+   "u": "https://www.newsquawk.com/headlines/rbnz-reportedly-reviews-operations-to-prepare-for-shocks-to-the-economy",
+   "ts": "2026-12-22T20:02:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "NZD",
+    "ENZL"
+   ],
+   "sum": "New Zealand's central bank is reportedly reviewing how it operates so it is better prepared for shocks to the economy. No specific measures or figures were reported. Analysts view it as an operational readiness exercise rather than a signal on interest rates. The kiwi dollar showed little reaction.",
+   "pts": [
+    "Operational review, not a rate signal",
+    "No details released",
+    "Minimal market reaction"
+   ],
+   "why": "A minor central bank item with little bearing on US or global funds."
   },
   {
    "id": "optical-equipment-chip-rout-dec22",
@@ -478,6 +682,25 @@
    "why": "Small-cap biotech volatility that health-care funds may feel at the margin."
   },
   {
+   "id": "meta-section-230-ad-suit",
+   "h": "Court says Meta cannot use Section 230 shield against ad deception lawsuit",
+   "s": "Newsquawk",
+   "u": "https://www.newsquawk.com/headlines/meta-meta-cannot-use-section-230-against-ad-deception-suit",
+   "ts": "2026-12-22T17:38:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "META"
+   ],
+   "sum": "Meta has lost an attempt to use Section 230 immunity to throw out a lawsuit alleging deceptive advertising on its platforms. The ruling lets the case move toward discovery. It does not mean Meta is liable. The decision adds to legal pressure on how platforms handle scam and misleading ads.",
+   "pts": [
+    "Section 230 defense rejected",
+    "Case heads to discovery",
+    "No finding of liability yet"
+   ],
+   "why": "Adds to legal risk for a major VTI holding, though the financial impact is uncertain."
+  },
+  {
    "id": "trump-close-out-iran",
    "h": "Trump says he is very close to closing out Iran as Gulf attacks continue",
    "s": "Newsquawk",
@@ -637,6 +860,25 @@
     "Shell keeps pruning renewables"
    ],
    "why": "Shows private capital still paying up for energy infrastructure, relevant to international and energy holdings."
+  },
+  {
+   "id": "nike-durant-lebron",
+   "h": "Nike splits with Kevin Durant; LeBron James expected to stay with the brand",
+   "s": "Newsquawk (ESPN)",
+   "u": "https://www.newsquawk.com/headlines/lebron-james-is-expected-to-dissolve-his-sponsorship-of-a-youth-basketball-circuit-and-continue-his-relationship-with-nike-nke-amid-nikes-surprise-split-with-kevin-durant-espn-reports-citing-sources",
+   "ts": "2026-12-22T16:36:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "NKE"
+   ],
+   "sum": "ESPN reports that Nike has unexpectedly parted ways with NBA star Kevin Durant. LeBron James is expected to keep his relationship with Nike while ending his sponsorship of a youth basketball circuit. The report relies on unnamed sources. It comes days after Nike's disappointing quarterly results.",
+   "pts": [
+    "Surprise Nike-Durant split",
+    "LeBron expected to remain with Nike",
+    "Follows a weak earnings report"
+   ],
+   "why": "A brand story for a struggling consumer stock; minimal impact on broad funds."
   },
   {
    "id": "vix-jumps-chip-slide-dec22",
@@ -861,65 +1103,6 @@
    "why": "NVDA is a direct holding, and a signed bill could limit one of its remaining overseas growth markets."
   },
   {
-   "id": "arcline-sifco-buyout",
-   "h": "SIFCO jumps 47% premarket on $230 million Arcline buyout",
-   "s": "TokenPost",
-   "u": "https://www.tokenpost.com/news/business/80459",
-   "ts": "2026-12-22T14:10:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "SIF"
-   ],
-   "sum": "Private equity firm Arcline agreed to buy aerospace parts maker SIFCO Industries at $32.34 per share in cash, an enterprise value of about $230 million. SIFCO stock jumped nearly 47% before the open.",
-   "pts": [
-    "$32.34 per share cash",
-    "About $230M enterprise value"
-   ],
-   "why": "A small-cap deal with no direct portfolio impact, but it signals continued private equity appetite."
-  },
-  {
-   "id": "kaiser-nurses-ai-strike",
-   "h": "Kaiser nurses begin 48-hour strike over use of AI in patient care",
-   "s": "AI Weekly",
-   "u": "https://aiweekly.co/ai-news-today/edition/2026-12-22",
-   "ts": "2026-12-22T14:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [],
-   "sum": "Nurses at nearly two dozen Kaiser Permanente facilities in California started a two-day strike over the health system's use of artificial intelligence in clinical work. The California Nurses Association represents about 25,000 nurses and nurse practitioners at Kaiser.",
-   "pts": [
-    "48-hour strike at about two dozen sites",
-    "Dispute centers on AI in clinical work",
-    "Union represents about 25,000 workers"
-   ],
-   "why": "Labor pushback could slow AI adoption in health care, a theme for health and tech investors."
-  },
-  {
-   "id": "defensives-premarket-rotation",
-   "h": "Walmart, Coca-Cola and Visa rise as investors rotate into defensive stocks",
-   "s": "Trading Economics",
-   "u": "https://tradingeconomics.com/united-states/stock-market/news/611827",
-   "ts": "2026-12-22T13:45:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "WMT",
-    "KO",
-    "JNJ",
-    "LLY",
-    "V",
-    "MA"
-   ],
-   "sum": "While chip shares slumped before the open, investors bought defensive names. Walmart and Coca-Cola rose about 2%, Johnson & Johnson and Eli Lilly gained around 1.5%, and Mastercard and Visa added roughly 2%. Dow futures rose even as Nasdaq 100 futures fell about 1%.",
-   "pts": [
-    "Staples and payments stocks up about 2%",
-    "Health care names gained",
-    "Dow outperformed the Nasdaq"
-   ],
-   "why": "Rotation into defensives softens the hit to broad funds like VTI and benefits health care fund PRHCX."
-  },
-  {
    "id": "iran-third-shutdown-gas",
    "h": "Iran shuts down for the third time in a month as gas shortages and blockade bite",
    "s": "Al Jazeera",
@@ -958,98 +1141,26 @@
    "why": "Index funds tracking the Nasdaq-100 and total market now hold Anthropic, so supply-demand swings in a large new member feed into VTI-type returns."
   },
   {
-   "id": "ether-etf-inflow-streak",
-   "h": "Ether ETFs log third day of inflows while bitcoin funds bleed",
-   "s": "The Company Chronicle",
-   "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026",
-   "ts": "2026-12-22T13:20:00Z",
-   "imp": "l",
-   "cat": "Crypto",
+   "id": "mastercard-holiday-sales-57",
+   "h": "Mastercard SpendingPulse: US holiday retail sales up 5.7%, led by tech purchases",
+   "s": "StockTitan (Mastercard)",
+   "u": "https://www.stocktitan.net/news/MA/mastercard-spending-pulse-u-s-holiday-retail-sales-rise-5-7-fueled-4kftuvb7d6hk.html",
+   "ts": "2026-12-22T13:11:00Z",
+   "imp": "m",
+   "cat": "Economy",
    "rel": [
-    "ETH",
-    "BTC"
+    "MA",
+    "AMZN",
+    "XRT",
+    "WMT"
    ],
-   "sum": "US spot ether ETFs took in about $27 million on Monday, their third straight day of inflows and nearly $119 million over the stretch. Bitcoin funds lost about $217 million the same day. Ether is still about $1,464 and down for the day, but it has gained ground against bitcoin this week.",
+   "sum": "Mastercard's SpendingPulse report estimates US holiday retail sales rose 5.7% from a year earlier. Spending on electronics and other tech products was a major driver of the gain. The data contrasts with Tuesday's sharp drop in consumer confidence, suggesting shoppers are still spending despite gloomier moods. Online sales are typically a large share of the season's growth.",
    "pts": [
-    "Ether ETFs +$27M Monday",
-    "Three straight inflow days",
-    "ETH/BTC up about 7% since Dec 15"
+    "Holiday sales up 5.7% year over year",
+    "Tech and electronics led growth",
+    "Spending holds up despite weak confidence"
    ],
-   "why": "A shift of flows toward ether shows crypto investors rotating rather than fully exiting."
-  },
-  {
-   "id": "bitgo-galaxy-100m-ruling",
-   "h": "Judge rules Galaxy Digital owes BitGo $100 million over failed 2022 merger",
-   "s": "The Company Chronicle",
-   "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026",
-   "ts": "2026-12-22T13:15:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "GLXY",
-    "BTC"
-   ],
-   "sum": "A Delaware judge found that Galaxy Digital must pay BitGo $100 million plus interest for walking away from their planned 2022 merger. The ruling closes a long-running dispute between the two crypto firms.",
-   "pts": [
-    "$100M plus interest owed",
-    "Tied to the 2022 merger collapse"
-   ],
-   "why": "A minor crypto-industry item with little direct portfolio impact."
-  },
-  {
-   "id": "russia-crypto-mining-penalties",
-   "h": "Russia's Duma passes bill with criminal penalties for illegal crypto mining",
-   "s": "The Company Chronicle",
-   "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026",
-   "ts": "2026-12-22T13:10:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC"
-   ],
-   "sum": "Russia's lower house approved a bill that adds criminal penalties for illegal crypto mining, with prison terms of up to five years in the worst cases. It still needs approval from the upper house and the president.",
-   "pts": [
-    "Up to five years for serious cases",
-    "Needs upper house and president"
-   ],
-   "why": "Tighter rules on Russian miners are a small factor for bitcoin's hash rate and supply."
-  },
-  {
-   "id": "intel-ai-collab-lawsuit",
-   "h": "Intel edges up 0.7% as an AI partnership offsets lawsuit risk",
-   "s": "JournalArta",
-   "u": "https://journalarta.com/en/2026/12/22/intel-intc-edges-up-0-68-as-ai-collaboration-meets-lawsuit-risk/",
-   "ts": "2026-12-22T13:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "INTC"
-   ],
-   "sum": "Intel shares ticked up about 0.7% as investors weighed a new AI collaboration against pending legal risk. The move was modest compared with the wider chip selloff tied to export controls.",
-   "pts": [
-    "INTC +0.68%",
-    "AI deal vs lawsuit risk"
-   ],
-   "why": "Intel's relative resilience shows how US-focused chipmakers may fare differently from exporters under new curbs."
-  },
-  {
-   "id": "eth-below-1500-etf-inflows",
-   "h": "Ether slides further below $1,500 for a third day despite modest spot ETF inflows",
-   "s": "FXStreet",
-   "u": "https://www.fxstreet.com/cryptocurrencies/news/ethereum-price-forecast-eth-correction-extends-below-1-500-despite-spot-etf-inflows-202612221227",
-   "ts": "2026-12-22T12:27:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "ETH",
-    "BTC"
-   ],
-   "sum": "Ether fell for a third straight session, extending its drop below the $1,500 mark. US spot ether funds still took in about $27 million on Monday after inflows late last week, but that buying has not offset selling in spot markets. Analysts see little chart support until the mid-$1,400s.",
-   "pts": [
-    "Third straight daily decline",
-    "ETF inflows ~$27M Monday"
-   ],
-   "why": "Weakness across major tokens confirms crypto's broad risk-off mood that also weighs on bitcoin."
+   "why": "Solid holiday spending supports AMZN's key quarter and the consumer side of the economy, though strong demand also feeds Fed hike expectations."
   },
   {
    "id": "treasury-10y-5pct-jan-data",
@@ -1071,42 +1182,6 @@
     "Core PCE seen at 3.4% Wednesday"
    ],
    "why": "Yields above 5% pressure bond fund prices and raise the bar for stock valuations across VTI and growth funds."
-  },
-  {
-   "id": "meta-muse-ad-targeting",
-   "h": "Meta will use prompts to its Muse AI agent to target ads",
-   "s": "JournalArta",
-   "u": "https://journalarta.com/en/2026/12/22/meta-muse-agent-prompt-data-ad-targeting/",
-   "ts": "2026-12-22T11:39:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "META"
-   ],
-   "sum": "Meta plans to draw on what users ask its Muse AI agent to help decide which ads they see. The step ties the company's AI assistant directly to its core advertising business. It may also draw privacy scrutiny, especially in Europe.",
-   "pts": [
-    "Agent prompts feed ad targeting",
-    "Possible privacy pushback"
-   ],
-   "why": "Monetizing AI agents through ads is a key test of whether megacap AI spending pays off, a big theme for VTI."
-  },
-  {
-   "id": "starship-flight16-orbit",
-   "h": "SpaceX catches the booster as Starship Flight 16 reaches orbit",
-   "s": "JournalArta",
-   "u": "https://journalarta.com/en/2026/12/22/spacex-starship-flight-16-booster-catch-orbit/",
-   "ts": "2026-12-22T11:33:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "SPCX"
-   ],
-   "sum": "SpaceX flew Starship Flight 16 after a weekend scrub, sending the ship into orbit and catching the Super Heavy booster back at the launch tower. The success follows a delay caused by a ground propellant leak. It keeps SpaceX's reusable heavy-launch program on track.",
-   "pts": [
-    "Booster caught after launch",
-    "Ship reached orbit"
-   ],
-   "why": "Progress at SpaceX matters for space and satellite stocks now held in broad US index funds."
   },
   {
    "id": "fed-jan-hike-odds-williams",
@@ -1151,25 +1226,6 @@
    "why": "European large caps are a big slice of VXUS, and the chip-equipment drag shows US export rules hitting non-US holdings too."
   },
   {
-   "id": "reckitt-second-guidance-cut",
-   "h": "Reckitt Benckiser sinks over 7% after its second sales-forecast cut in two months",
-   "s": "Trading Economics",
-   "u": "https://tradingeconomics.com/euro-area/stock-market/news/611761",
-   "ts": "2026-12-22T10:30:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "RKT.L",
-    "VXUS"
-   ],
-   "sum": "Shares of the Lysol and Dettol maker fell more than 7% in London after it lowered its full-year sales growth forecast again. It was the company's second downgrade in roughly two months, after an October cut tied to cost-squeezed shoppers trading down. The move made Reckitt one of the worst performers in Europe on a day when the broader market rose.",
-   "pts": [
-    "Second outlook cut since October",
-    "Shares down 7%+"
-   ],
-   "why": "A consumer-staples warning in Europe hints at pressure on household spending that also matters for staples names inside broad international funds."
-  },
-  {
    "id": "crypto-today-dec22",
    "h": "Bitcoin holds near $45,000 after two down days as sentiment stays at 'extreme fear'",
    "s": "FXStreet",
@@ -1189,44 +1245,6 @@
     "~85% odds of a January Fed hike"
    ],
    "why": "Bitcoin is stuck well below its moving averages, and rising rate-hike odds remain the main obstacle for a BTC holding."
-  },
-  {
-   "id": "nvidia-huang-compliance-letter",
-   "h": "Jensen Huang tells Nvidia staff the company made mistakes, backs compliance overhaul",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
-   "ts": "2026-12-22T09:04:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "NVDA"
-   ],
-   "sum": "Nvidia CEO Jensen Huang sent employees a letter acknowledging the company had made mistakes and saying he is fully committed to the work ahead. The message accompanies a board-supported push on compliance and security as Nvidia faces export-control investigations and a tougher China policy.",
-   "pts": [
-    "Huang admits mistakes in staff letter",
-    "Board-backed compliance and security effort",
-    "Comes amid export probes and new chip bill"
-   ],
-   "why": "Management tone matters as NVDA works through governance questions raised by regulators and S&P."
-  },
-  {
-   "id": "ftse-sterling-yields-dec22",
-   "h": "FTSE 100 faces higher gilt yields after a 0.64% gain as the pound slips",
-   "s": "JournalArta",
-   "u": "https://journalarta.com/en/2026/12/22/ftse-100-faces-higher-yields-after-0-64-gain-as-sterling-slips/",
-   "ts": "2026-12-22T07:18:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "EWU",
-    "VXUS"
-   ],
-   "sum": "London's blue-chip index came into Tuesday after a gain of about 0.64% in the prior session. Rising UK borrowing costs and a softer pound are the main cross-currents for the index heading into the holiday-thinned week. A weaker pound tends to flatter the FTSE's many overseas earners.",
-   "pts": [
-    "FTSE up 0.64% previous session",
-    "Gilt yields rising, sterling weaker"
-   ],
-   "why": "UK stocks are a sizable part of developed international funds, and currency moves change returns for dollar-based holders."
   },
   {
    "id": "ecb-kazaks-hike",
