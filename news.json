@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:40:28Z",
+ "updated": "2026-12-23T20:43:01Z",
  "items": [
   {
    "id": "gtcr-applied-systems",
@@ -349,6 +349,25 @@
    "why": "Could disrupt the mining hardware supply chain, a minor factor for bitcoin."
   },
   {
+   "id": "gold-steady-3600-dec23",
+   "h": "Gold slips for a fourth session below $3,600, near a 15-month low",
+   "s": "Trading Economics",
+   "u": "https://tradingeconomics.com/commodity/gold/news/611941",
+   "ts": "2026-12-23T12:00:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD"
+   ],
+   "sum": "Gold extended its losing streak to four sessions, trading under $3,600 an ounce and hovering close to its weakest level in about 15 months. Rising odds of a January Fed hike, a 10-year Treasury yield above 5% and a dollar near a 21-month high are all weighing on the metal. Gold is on course for roughly a 17% decline this year, which would be its worst annual showing since 2013.",
+   "pts": [
+    "Fourth straight daily decline, under $3,600/oz",
+    "Markets price ~83% odds of a January Fed hike",
+    "On pace for ~17% annual loss, worst since 2013"
+   ],
+   "why": "Higher real yields and a strong dollar that hurt gold also pressure bond funds and international stock returns in dollar terms."
+  },
+  {
    "id": "oil-snaps-rally-trump-iran-dec23",
    "h": "Oil falls 2-3%, snapping a five-day rally, after Trump signals no immediate Iran move",
    "s": "RTTNews",
@@ -366,24 +385,6 @@
     "Supply risk remains with reports of mine strikes near Hormuz"
    ],
    "why": "Lower oil eases inflation pressure, which matters for Fed hike odds and bond funds."
-  },
-  {
-   "id": "gold-steady-3600-dec23",
-   "h": "Gold holds near $3,600 as oil retreat eases rate-hike worries",
-   "s": "RTTNews",
-   "u": "https://www.rttnews.com/3725248/futures-suggest-wall-street-to-open-mostly-up.aspx",
-   "ts": "2026-12-23T11:00:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "GLD"
-   ],
-   "sum": "Spot gold steadied around $3,604 an ounce on Wednesday after sliding to a three-week low earlier in the week. A pullback in oil prices tempered fears of further Fed tightening, giving bullion some support. Standard Chartered analysts said gold could recover in 2027 even if the Fed hikes twice more.",
-   "pts": [
-    "Spot gold about $3,604, up 0.1%",
-    "Standard Chartered sees possible 2027 rebound"
-   ],
-   "why": "Gold's pause signals markets are waiting on PCE data for the next move in rates."
   },
   {
    "id": "chubb-assa-seguros",
@@ -882,7 +883,7 @@
     "VTI",
     "NVDA"
    ],
-   "sum": "US stocks finished lower Tuesday, with the S&P 500 off 0.47% at about 7,315 and the Nasdaq 100 down 1.33% near 27,528, while the Dow was roughly flat. Technology was the worst sector, falling about 2%, after the House sent a sweeping AI chip export-control package to the president. Energy was the best performer, up about 1.5%, as Gulf tanker attacks lifted crude. A sharp miss in consumer confidence added to the cautious mood ahead of Wednesday inflation data.",
+   "sum": "US stocks finished lower Tuesday, with the S&P 500 off 0.47% at about 7,315 and the Nasdaq 100 down 1.33% near 27,528, while the Dow was roughly flat. Technology was the worst sector, falling about 2%, after the House sent a sweeping AI chip export-control package to the president. Energy was the best performer, up about 1.5%, as Gulf tanker attacks lifted crude. A sharp miss in consumer confidence added to the cautious mood ahead of Wednesday inflation data. The Dow finished essentially flat, down about 3 points at roughly 49,797, as gains in Chevron and Visa offset Nvidia's drop.",
    "pts": [
     "S&P 500 -0.47%, Nasdaq 100 -1.33%, Dow about flat",
     "Tech sector -2%, energy +1.5%",
@@ -1583,24 +1584,26 @@
    "why": "Korean and Japanese chipmakers are big weights in VXUS, and pressure on the AI supply chain can spill over to NVDA and US tech."
   },
   {
-   "id": "oil-steady-saudi-exports-spr",
-   "h": "Oil holds near $90 as Hormuz attacks offset a jump in Saudi exports; US reserve hits record low",
-   "s": "Business Standard",
-   "u": "https://www.business-standard.com/amp/markets/commodities/oil-prices-steady-as-hormuz-attacks-offset-by-higher-saudi-crude-exports-126122200073_1.html",
-   "ts": "2026-12-22T02:08:00Z",
+   "id": "chip-bill-rare-earth-truce-deadlines",
+   "h": "Chip export bill lands as US-China rare-earth truce nears Jan 10 expiry",
+   "s": "Asia Times",
+   "u": "https://asiatimes.com/2026/12/us-ai-chip-bill-tightens-squeeze-as-rare-earth-truce-nears-end/",
+   "ts": "2026-12-21T20:42:00Z",
    "imp": "m",
-   "cat": "Commodities",
+   "cat": "World",
    "rel": [
-    "XLE",
-    "USO"
+    "NVDA",
+    "AMAT",
+    "LRCX",
+    "MP"
    ],
-   "sum": "Crude prices were little changed early Tuesday, with Brent around $90.70 and WTI near $81.70 a barrel. Fresh attacks on ships in the Strait of Hormuz and threats in Kuwait and at a Saudi port kept a risk premium in place. Offsetting that, Saudi crude exports rose about 16.5% in October to their highest since February. The US Strategic Petroleum Reserve also fell to about 259 million barrels, the lowest in records going back to 1982.",
+   "sum": "The export-controls package Congress sent to the President bundles several measures, including limits on top AI chip sales to China, chip location verification and a ban on selling or servicing chipmaking tools there. It arrives as the US-China truce that caps US tariffs on Chinese goods at 20% and pauses Beijing's October 2025 rare-earth curbs runs out on January 10. A separate pause on China's gallium, germanium and antimony export ban lasts until January 27. Analysts see tighter rare-earth controls as Beijing's most likely response.",
    "pts": [
-    "Brent about $90.7, WTI about $81.7",
-    "Saudi October exports rose to about 6.27 million barrels a day",
-    "SPR at its lowest level since records began in 1982"
+    "Truce on tariffs and rare-earth curbs expires Jan 10",
+    "Gallium/germanium/antimony pause ends Jan 27",
+    "Commerce added 47 entities to the Entity List on Dec 18"
    ],
-   "why": "Oil near $90 keeps inflation pressure alive, which feeds into Fed hike odds and weighs on bond funds."
+   "why": "A lapse of the truce could hit chip and tech holdings like NVDA and lift volatility across VTI and VXUS in early January."
   }
  ]
 }
