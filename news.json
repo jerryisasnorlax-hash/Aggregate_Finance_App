@@ -1,6 +1,151 @@
 {
- "updated": "2026-12-23T23:40:00Z",
+ "updated": "2026-12-24T02:55:00Z",
  "items": [
+  {
+   "id": "hang-seng-xmas-eve-open",
+   "h": "Hang Seng dips at open of Christmas Eve half-day; Tencent and Meituan slip",
+   "s": "Dimsum Daily",
+   "u": "https://www.dimsumdaily.hk/hang-seng-index-opens-81-points-lower-on-christmas-eve-half-day-session-as-tencent-and-meituan-slip-1/",
+   "ts": "2026-12-24T01:49:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "TCEHY"
+   ],
+   "sum": "Hong Kong stocks opened slightly lower in a shortened Christmas Eve session, with the Hang Seng down about 81 points near 22,512. The tech index slipped about 0.4%, and Tencent and Meituan each lost around 1%. The benchmark soon pared losses and edged into positive territory. Chinese AI names MiniMax and Z.AI posted gains.",
+   "pts": [
+    "Hang Seng opened about 81 points lower",
+    "Half-day session for Christmas Eve",
+    "AI stocks MiniMax, Z.AI higher"
+   ],
+   "why": "Hong Kong tech is a key part of the emerging-market slice of international funds like VXUS."
+  },
+  {
+   "id": "wti-below-81-asia-dec24",
+   "h": "WTI slips below $81 in Asian trade after Trump signals no imminent Iran strike",
+   "s": "FXStreet via TMGM",
+   "u": "https://www.tmgm.com/en/analysis/market-news/article/wti-drifts-lower-below-8100-as-trump-says-no-near-plan-to-strike-iran-202612240018",
+   "ts": "2026-12-24T00:18:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "USO",
+    "XOM"
+   ],
+   "sum": "US crude hovered just under $81 early Thursday in Asia, extending Wednesday's drop. Trump said after meeting Israel's prime minister that there is no immediate plan to attack Iran. Government data also showed an unexpected 828,000-barrel rise in US crude stocks. The pullback eases some of the inflation pressure from recent Gulf tanker attacks.",
+   "pts": [
+    "WTI near $80.95 in Asia",
+    "No immediate US strike on Iran planned",
+    "Surprise US crude stock build"
+   ],
+   "why": "Lower oil eases inflation risk that has pushed the Fed toward more hikes."
+  },
+  {
+   "id": "asia-open-truce-dec24",
+   "h": "Nikkei opens near 60,750 and Kospi jumps 1.3% as US-China truce lifts Asia",
+   "s": "MLQ.ai",
+   "u": "https://mlq.ai/news/nikkei-opens-09-higher-and-kospi-13-as-us-china-truce-lifts-asia/",
+   "ts": "2026-12-24T00:05:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "EWJ"
+   ],
+   "sum": "Asian markets started Thursday higher after the US and China extended their trade truce to July 10 and the Dow closed above 50,000. Japan's Nikkei 225 rose about 0.9% early to around 60,750 and the Topix gained about 0.6%. South Korea's Kospi opened up about 1.3% near 5,293, while Australia's ASX 200 added about 0.6%. Trading is expected to be thin ahead of the Christmas holiday.",
+   "pts": [
+    "Nikkei up 0.9%, Kospi up 1.3% at open",
+    "Truce extension eases chip-war fears",
+    "Thin holiday volumes expected"
+   ],
+   "why": "A calmer US-China backdrop supports Japanese and Korean stocks, big parts of VXUS."
+  },
+  {
+   "id": "trump-chip-bill-well-see",
+   "h": "Trump says chip export bill could spark a large-scale trade war; deadline Jan. 1",
+   "s": "Eurasia Business News",
+   "u": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/",
+   "ts": "2026-12-23T23:36:00Z",
+   "imp": "h",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AMD",
+    "SMH",
+    "QQQ"
+   ],
+   "sum": "Trump told the Wall Street Journal the China chip export bill would likely trigger a broad trade war, deepening doubt he will sign it. He received the bill Dec. 21 and has until Jan. 1 to act. The House passed it 331-0, so a veto could face an override attempt. His comments, along with the extended trade truce, helped chip stocks recover Wednesday.",
+   "pts": [
+    "Trump warns of large-scale trade war",
+    "Must act by Jan. 1",
+    "House vote was 331-0"
+   ],
+   "why": "A veto or delay would ease pressure on NVDA and the chip-heavy tech weighting in VTI, while signing it keeps export risk and possible Chinese retaliation in play."
+  },
+  {
+   "id": "btc-47k-anthropic-zcash-dec23",
+   "h": "Bitcoin slips to about $47,000 as late-Tuesday rally fades; sentiment at extreme fear",
+   "s": "BBN Times",
+   "u": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-47000-christmas-options-expiry",
+   "ts": "2026-12-23T23:30:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "ETH",
+    "ZEC",
+    "COIN",
+    "MSTR"
+   ],
+   "sum": "Bitcoin traded near $47,000 late Wednesday, down about 2.5% on the day after touching roughly $49,600 late Tuesday. A widely watched fear-and-greed gauge sat at 10 out of 100, deep in extreme fear. US spot bitcoin ETFs lost close to $300 million across Monday and Tuesday. Bitcoin is down around 46% this year and about 63% below its record.",
+   "pts": [
+    "BTC near $47,000, down 2.5% on day",
+    "Fear gauge at 10/100",
+    "Down ~46% in 2026"
+   ],
+   "why": "Bitcoin is rebounding but remains deep in a quarterly drawdown, so volatility stays high."
+  },
+  {
+   "id": "nvidia-spacex-250b-order",
+   "h": "Nvidia gains on report SpaceX plans about $250 billion of chip purchases",
+   "s": "The Motley Fool",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/",
+   "ts": "2026-12-23T22:50:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "SPCX"
+   ],
+   "sum": "Nvidia finished Wednesday at $140.81, up about 4.4%, helped by a report that SpaceX intends to buy roughly $250 billion of its AI chips. That would make SpaceX Nvidia's largest customer next year and represent around a third of projected 2027 sales. Easing worry that the chip export bill becomes law also helped. Tigress Financial kept its top rating but lowered its target to $360 from $425.",
+   "pts": [
+    "Reported SpaceX order near $250B for 2027",
+    "NVDA closed $140.81, up 4.4%",
+    "Tigress target cut to $360, rating kept"
+   ],
+   "why": "A single mega-customer of this size would underpin Nvidia's 2027 revenue, a large weight in VTI and growth funds."
+  },
+  {
+   "id": "commerce-apollo-takeover",
+   "h": "Commerce.com agrees to $4.15-a-share cash buyout by Apollo affiliate",
+   "s": "Kalkine Media",
+   "u": "https://kalkine.com/news/announcements/commercecom-signs-415-per-share-merger-agreement",
+   "ts": "2026-12-23T22:33:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "CMRC",
+    "APO"
+   ],
+   "sum": "E-commerce software company Commerce.com signed a deal to be bought by an Apollo-backed entity for $4.15 per share in cash. A tender offer will run at least 20 business days and needs more than half of voting power to succeed. The board unanimously backed the deal and recommends shareholders tender. A merger without a shareholder vote would follow if the offer succeeds.",
+   "pts": [
+    "$4.15 per share all-cash tender",
+    "Board unanimously recommends",
+    "Needs over 50% of votes tendered"
+   ],
+   "why": "Another sign private equity is buying beaten-down software firms, a theme across small-cap holdings."
+  },
   {
    "id": "us-china-truce-extended-jul10",
    "h": "US and China extend trade truce six months to July 10, 2027",
@@ -23,6 +168,27 @@
     "Rare-earth stocks gave back some gains"
    ],
    "why": "Easing US-China trade risk is a relief for NVDA, AMZN and broad US and international stock funds exposed to global supply chains."
+  },
+  {
+   "id": "rare-earth-reverse-truce",
+   "h": "Rare-earth stocks give back gains after US-China truce extension",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/trading-ideas/movers/26/12/64423687/rare-earth-stocks-pull-back-after-the-bell-heres-why",
+   "ts": "2026-12-23T22:06:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "MP",
+    "USAR",
+    "CRML"
+   ],
+   "sum": "Rare-earth miners reversed course late Wednesday once Treasury Secretary Bessent and trade chief Greer announced a six-month extension of the US-China truce to July 10, 2027. The group had rallied on reports Beijing was weighing broad new mineral export curbs. MP Materials fell about 5% after hours, and Critical Metals and USA Rare Earth each slid around 6% after strong regular sessions. The chip export bill still awaits Trump's decision.",
+   "pts": [
+    "Truce extension cuts retaliation fears",
+    "MP down ~5% after hours",
+    "Chip bill passed House 331-0, unsigned"
+   ],
+   "why": "Signals markets see less risk of a mineral supply shock that could hit chipmakers and industrials."
   },
   {
    "id": "gold-steady-3600-dec23",
@@ -126,6 +292,66 @@
    "why": "NVDA holders saw a partial rebound, but the stock stays volatile until Trump decides on the chip bill."
   },
   {
+   "id": "vix-sp-highest-since-dec3",
+   "h": "S&P 500 ends at highest since Dec. 3 with all 11 sectors up; VIX drops below 16",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/stock-market-today/2026-12-23",
+   "ts": "2026-12-23T21:27:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "VTI"
+   ],
+   "sum": "Every S&P 500 sector finished higher on Wednesday as the index reached its best close since early December. The VIX volatility gauge fell nearly 10% to about 15.7, signaling calmer markets heading into the holiday. Small caps lagged slightly, with the Russell 2000 up 0.4%. Oil's 3.5% slide and the trade truce helped sentiment.",
+   "pts": [
+    "All 11 sectors gained",
+    "VIX fell 9.6% to 15.68",
+    "S&P best close since Dec. 3"
+   ],
+   "why": "Broad-based gains and falling volatility are supportive for total-market funds like VTI."
+  },
+  {
+   "id": "hub-group-auditor-exit",
+   "h": "Hub Group sinks 12% after auditor Ernst & Young declines reappointment",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026",
+   "ts": "2026-12-23T21:24:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "HUBG"
+   ],
+   "sum": "Freight company Hub Group fell about 11.6% after disclosing that Ernst and Young will not stand for reappointment as its auditor. The company also sought a Nasdaq extension to Feb. 26, 2027 to address filing requirements. Auditor departures often raise concerns about accounting controls. Elsewhere, MiMedx rose about 20% after regulators cleared its Sanara MedTech deal.",
+   "pts": [
+    "HUBG down 11.6%",
+    "EY declines reappointment",
+    "Nasdaq extension sought to Feb. 26"
+   ],
+   "why": "Auditor exits are a red flag; small-cap funds may hold names like this."
+  },
+  {
+   "id": "bonds-first-losing-year-2022",
+   "h": "US bonds on track for first losing year since 2022 as 10-year holds near 5%",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/stock-market-today/2026-12-23",
+   "ts": "2026-12-23T20:29:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "AGG",
+    "BND",
+    "TLT"
+   ],
+   "sum": "The broad US investment-grade bond index was down about 0.7% for the year through Tuesday, putting it on course for its first annual loss since 2022. Long-dated Treasury funds have fared worse, with TLT down nearly 4%. The 10-year yield sat around 5.03% Wednesday afternoon. The Fed has raised rates twice this fall, lifting its target range to 4% to 4.25%.",
+   "pts": [
+    "Aggregate bond index -0.7% year to date",
+    "TLT down about 3.9% this year",
+    "Fed hiked in September and December"
+   ],
+   "why": "Directly affects bond fund holdings: higher yields hurt prices now but lift future income."
+  },
+  {
    "id": "oil-snaps-rally-trump-iran-dec23",
    "h": "WTI crude settles down 3.6% at $81.29, snapping a five-day rally",
    "s": "investingLive",
@@ -146,6 +372,67 @@
    "why": "Lower oil eases inflation pressure that has been pushing bond yields and Fed hike odds higher."
   },
   {
+   "id": "fed-path-split-ms-citi",
+   "h": "Wall Street split on Fed path after PCE: Morgan Stanley sees three hikes, Citi one",
+   "s": "CTOL Digital",
+   "u": "https://www.ctol.digital/news/us-pce-inflation-fed-rate-hike-bets-2027-treasury-market-outlook/",
+   "ts": "2026-12-23T19:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "AGG",
+    "SPY"
+   ],
+   "sum": "After core PCE hit 3.4%, futures held around 85% odds of a quarter-point Fed hike on Jan. 27. Swaps imply about 38 basis points of tightening by March and nearly 58 by June. Morgan Stanley expects hikes in January, March and April, while Citigroup sees one January move followed by cuts later. The gap shows how uncertain the 2027 rate outlook remains.",
+   "pts": [
+    "~85% odds of a January 27 hike",
+    "Morgan Stanley: Jan, Mar, Apr hikes",
+    "Citi: one hike, then cuts"
+   ],
+   "why": "The number of 2027 hikes will drive bond fund returns and valuations of growth stocks."
+  },
+  {
+   "id": "nuai-ai-lease-anthropic",
+   "h": "New Era Energy signs $5.2B Texas data center lease, likely with Anthropic",
+   "s": "24/7 Wall St.",
+   "u": "https://247wallst.com/investing/2026/12/23/cathie-woods-ark-holds-anthropic-in-four-funds-today-ant-is-jumping-10-as-vanecks-matthew-sigel-ties-it-to-a-5-2-billion-data-center-lease/",
+   "ts": "2026-12-23T18:53:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "ANT",
+    "NUAI"
+   ],
+   "sum": "New Era Energy and Digital announced a 15-year lease for 180 megawatts of computing capacity in Ector County, Texas, with an unnamed leading AI company. The deal carries about $5.2 billion in contracted revenue, roughly $348 million a year. A VanEck strategist said the tenant is probably Anthropic, though neither side confirmed it. Anthropic shares jumped about 11% on the day, and several ARK funds have added the stock.",
+   "pts": [
+    "180 MW, 15-year lease worth about $5.2B",
+    "Tenant unconfirmed; analysts point to Anthropic",
+    "ARK holds ANT in four funds"
+   ],
+   "why": "Shows AI firms keep locking in long-term compute, supporting chip and power demand behind NVDA and AMZN."
+  },
+  {
+   "id": "chip-5pct-days-record",
+   "h": "Chip stocks have had more 5% swing days this year than any year since 2002",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/stock-market-today/2026-12-23",
+   "ts": "2026-12-23T18:15:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "SOXX",
+    "NVDA"
+   ],
+   "sum": "The Philadelphia semiconductor index has moved more than 5% in a single day 33 times in 2026, the most since 2002. Those big days split roughly evenly, with 18 gains and 15 losses. Tuesday's 4.6% drop on the chip export bill was the latest sharp swing. The figures highlight how volatile the AI hardware trade has become.",
+   "pts": [
+    "33 days of 5%+ moves in 2026",
+    "18 up days, 15 down days",
+    "Most volatile year since 2002"
+   ],
+   "why": "Heavy semiconductor exposure, including NVDA, means bigger swings in growth fund values."
+  },
+  {
    "id": "gdpnow-q4-cut-08",
    "h": "Atlanta Fed GDPNow cuts fourth-quarter growth estimate to 0.8% from 1.5%",
    "s": "investingLive",
@@ -164,6 +451,26 @@
     "Contrasts with 4.3% Q3 growth"
    ],
    "why": "Slowing growth with sticky inflation is a tough mix for both stock and bond funds if the Fed still hikes."
+  },
+  {
+   "id": "spacex-starship-double-catch",
+   "h": "SpaceX shares rise 3% after Starship booster and ship are both caught",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/stocks/article/spacex-stock-pops-after-unprecedented-starship-double-catch-reported-nvidia-chip-plan-172203851.html",
+   "ts": "2026-12-23T17:21:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "SPCX",
+    "NVDA"
+   ],
+   "sum": "SpaceX stock closed at $154.91, up about 3%, after its 16th Starship flight ended with the launch tower catching both the Super Heavy booster and the ship itself. Musk said both vehicles are in good condition and will fly again. The rally also reflected the report that SpaceX plans huge Nvidia chip purchases next year. Reusing the full stack is seen as key to cutting launch costs for its satellite network.",
+   "pts": [
+    "First catch of both booster and ship",
+    "SPCX closed $154.91, up 3%",
+    "Reusable stack could lower Starlink costs"
+   ],
+   "why": "SpaceX is now a large public company whose spending plans ripple into Nvidia and broad US index funds."
   },
   {
    "id": "gtcr-applied-systems",
@@ -222,6 +529,47 @@
    "why": "A steady European rally supports international stock funds like VXUS heading into year-end."
   },
   {
+   "id": "btc-options-expiry-106b",
+   "h": "About $9 billion of Deribit bitcoin options expire Christmas Day as ETF outflows near $8B",
+   "s": "TipRanks",
+   "u": "https://www.tipranks.com/news/bitcoin-confronts-9-billion-in-expiring-deribit-options-on-christmas-as-btc-etf-outflows-near-8-billion",
+   "ts": "2026-12-23T16:29:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "ETH",
+    "IBIT"
+   ],
+   "sum": "Roughly $9 billion of bitcoin options on Deribit expire early on Christmas Day, about 41% of the exchange's open interest. Large bearish bets sit at the $35,000 and $40,000 strikes. US spot bitcoin ETFs have seen close to $8 billion of net outflows in 2026. Implied volatility has eased to around 72 from near 145 earlier this month.",
+   "pts": [
+    "~$9B options expire Dec. 25",
+    "Puts clustered at $35K and $40K",
+    "2026 ETF outflows near $8B"
+   ],
+   "why": "A large expiry can amplify bitcoin price swings over the holiday when liquidity is thin."
+  },
+  {
+   "id": "falcon9-starlink-resume",
+   "h": "SpaceX targets first Falcon 9 Starlink launch in nearly eight weeks",
+   "s": "Tesla North",
+   "u": "https://teslanorth.com/2026/12/23/spacex-falcon-9-starlink-launch-december-23-2026/",
+   "ts": "2026-12-23T16:20:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "SPCX",
+    "AMZN"
+   ],
+   "sum": "SpaceX planned a Falcon 9 launch carrying 27 Starlink satellites from California on Wednesday, its first dedicated Starlink Falcon mission since Oct. 30. In recent weeks the rocket instead flew customer missions, including Amazon's Leo satellites on Dec. 19. Starship's latest flight also deployed 24 larger V3 satellites. Another Starlink launch is scheduled for Dec. 30.",
+   "pts": [
+    "27 Starlink satellites on the manifest",
+    "First since Oct. 30",
+    "Falcon 9 also launched Amazon Leo craft"
+   ],
+   "why": "Launch cadence matters for SpaceX's valuation and for Amazon's rival Leo network."
+  },
+  {
    "id": "eia-crude-build-dec23",
    "h": "EIA reports surprise crude build; Brent slides near $90.66",
    "s": "BOE Report (Reuters)",
@@ -241,6 +589,27 @@
     "Brent and WTI each down about $3.2"
    ],
    "why": "Lower oil eases inflation worries slightly, helping bonds and fuel-sensitive stocks."
+  },
+  {
+   "id": "redbook-holiday-sales-116",
+   "h": "Big-box holiday sales accelerate, with Redbook same-store sales up 11.6%",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/stock-market-today/2026-12-23",
+   "ts": "2026-12-23T15:55:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "AMZN",
+    "WMT",
+    "XRT"
+   ],
+   "sum": "Redbook's weekly tally of large retailers showed same-store sales up 11.6% from a year earlier in the week to Dec. 19. That was faster than the prior week's 9.8% pace. The data point to solid late holiday spending despite weak consumer confidence. Personal spending also rose 0.4% in November.",
+   "pts": [
+    "Same-store sales +11.6% year over year",
+    "Up from 9.8% the week before",
+    "Spending holding up despite sour mood"
+   ],
+   "why": "Strong holiday spending supports retailers like Amazon even as confidence surveys slump."
   },
   {
    "id": "djt-margin-call-dec23",
@@ -380,6 +749,26 @@
    "why": "Another sign of security vendors racing to add AI capabilities."
   },
   {
+   "id": "imperial-brands-final-bid",
+   "h": "Altria and Japan Tobacco make final 40-pound-a-share bid for Imperial Brands",
+   "s": "Quartz",
+   "u": "https://qz.com/altria-japan-tobacco-imperial-brands-final-bid-122326",
+   "ts": "2026-12-23T14:04:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "MO",
+    "IMBBY"
+   ],
+   "sum": "Altria and Japan Tobacco raised their cash proposal for Imperial Brands to 40 pounds per share, valuing it near 30 billion pounds, and called it their best and final offer. They urged Imperial investors to press the board to extend Thursday's UK takeover deadline for a firm bid. Imperial shares rose about 7% on the news. A deal would be one of the largest tobacco tie-ups in years.",
+   "pts": [
+    "Offer raised to 40 pounds a share, labeled final",
+    "Deal valued near 30 billion pounds (~$40B)",
+    "UK firm-offer deadline is Thursday"
+   ],
+   "why": "A big cash deal by Altria could affect its dividend and debt, relevant to value and income holdings."
+  },
+  {
    "id": "treasury-10y-pce-dec23",
    "h": "10-year yield edges up to about 5.02% after PCE; hike odds near 85%",
    "s": "Quartz",
@@ -473,103 +862,6 @@
     "Weather effects expected well into 2027"
    ],
    "why": "Weather-driven food and energy price swings can feed into inflation and rate expectations."
-  },
-  {
-   "id": "senate-hegseth-iran-ops",
-   "h": "Senate panel presses Defense Secretary Hegseth for an accounting of Iran war operations",
-   "s": "RTTNews",
-   "u": "https://www.rttnews.com/3725254/senate-panel-demands-hegseth-account-for-iran-war-operations.aspx",
-   "ts": "2026-12-23T13:14:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [],
-   "sum": "A Senate committee is demanding that Defense Secretary Pete Hegseth explain US military operations in the Iran conflict. The request adds congressional scrutiny as President Trump weighs a decision on Iran in January. Oversight pressure could shape the scope of future US action.",
-   "pts": [
-    "Congressional oversight of Iran war increases",
-    "Comes ahead of a possible US decision in January"
-   ],
-   "why": "Political limits on the war could affect how long Gulf supply risks last."
-  },
-  {
-   "id": "btc-47k-anthropic-zcash-dec23",
-   "h": "Bitcoin trades near $47,300 after overnight spike toward $49,500",
-   "s": "The Company Chronicle",
-   "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-23-2026",
-   "ts": "2026-12-23T13:10:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "ETH",
-    "ZEC",
-    "COIN",
-    "MSTR"
-   ],
-   "sum": "Bitcoin held around $47,270 Wednesday morning, up nearly 5% over 24 hours after briefly approaching $49,500 late Tuesday. Ether rose about 4% to roughly $1,523. Privacy coin Zcash gave back some of its surge but stayed up about 21%. The bounce followed Anthropic's posting of cryptography research notes on quantum-resistant wallet signatures.",
-   "pts": [
-    "BTC about $47,270, still roughly 21% below Dec 1",
-    "ETH about $1,523",
-    "Sentiment remains near extreme fear"
-   ],
-   "why": "Bitcoin is rebounding but remains deep in a quarterly drawdown, so volatility stays high."
-  },
-  {
-   "id": "china-ndrc-mining-rig-ban",
-   "h": "China proposes extending its crypto mining ban to rig production",
-   "s": "The Company Chronicle",
-   "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-23-2026",
-   "ts": "2026-12-23T12:00:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "MARA",
-    "RIOT"
-   ],
-   "sum": "China's top planning agency proposed widening its ban on cryptocurrency mining to cover the manufacture of mining machines. Public comment runs until January 21, 2027. The move could squeeze Chinese hardware makers that supply miners worldwide.",
-   "pts": [
-    "Comment period through Jan 21, 2027"
-   ],
-   "why": "Could disrupt the mining hardware supply chain, a minor factor for bitcoin."
-  },
-  {
-   "id": "btc-options-expiry-106b",
-   "h": "About $10.6 billion in bitcoin and ether options expire on Christmas Day",
-   "s": "CoinDesk",
-   "u": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
-   "ts": "2026-12-23T11:05:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "ETH",
-    "IBIT"
-   ],
-   "sum": "Roughly $10.6 billion of bitcoin and ether options are set to expire on Deribit on December 25, about 44% of open interest in the two assets. Bitcoin contracts account for about $9.3 billion, and traders are still holding protective puts at $45,000, $40,000 and $35,000. Calls outnumber puts overall, and the max-pain level sits far above spot near $60,000, with bitcoin trading around $47,100.",
-   "pts": [
-    "$9.3B BTC and $1.3B ETH options expire Dec 25",
-    "Puts clustered at $45K, $40K and $35K",
-    "BTC near $47,100"
-   ],
-   "why": "A large expiry can amplify bitcoin price swings over the holiday when liquidity is thin."
-  },
-  {
-   "id": "chubb-assa-seguros",
-   "h": "Chubb agrees to buy Central American insurer ASSA for about $1.2B",
-   "s": "Bernews",
-   "u": "https://bernews.com/2026/12/chubb-acquire-assa-seguros-1-2b/",
-   "ts": "2026-12-23T10:16:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "CB"
-   ],
-   "sum": "Chubb will pay roughly $1.2 billion in cash for ASSA's insurance business, the market leader in Panama with operations in six Central American countries. Chubb expects the purchase to add to earnings right away, with closing slated for 2027.",
-   "pts": [
-    "About $1B in gross premiums",
-    "Immediately accretive, says Chubb"
-   ],
-   "why": "A small bolt-on deal; limited impact on broad funds."
   },
   {
    "id": "china-rare-earth-ban-weighs",
@@ -669,149 +961,6 @@
    "why": "Any sustained disruption at Hormuz could reignite oil and inflation, a risk for both stocks and bonds."
   },
   {
-   "id": "bot-azerbaijan-hold-dec23",
-   "h": "Thailand and Azerbaijan central banks hold rates steady",
-   "s": "SquawkNews",
-   "u": "https://squawknews.com/brief/livecast/2026-12-23",
-   "ts": "2026-12-23T07:09:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "The Bank of Thailand kept its policy rate at 1.00%, matching economists' expectations. Azerbaijan's central bank held its refinancing rate at 6.5%. Both decisions come as global central banks weigh high oil prices against slowing growth.",
-   "pts": [
-    "Thailand holds at 1.00%",
-    "Azerbaijan holds at 6.5%"
-   ],
-   "why": "Steady emerging-market policy is a minor support for international stock funds."
-  },
-  {
-   "id": "russia-strikes-ukraine-dec23",
-   "h": "Russia strikes Kyiv and Odesa-region targets; at least 10 reported killed in the capital",
-   "s": "RTTNews",
-   "u": "https://www.rttnews.com/3725248/futures-suggest-wall-street-to-open-mostly-up.aspx",
-   "ts": "2026-12-23T06:50:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [],
-   "sum": "Russian forces launched fresh strikes on Ukraine, with at least 10 people reported killed in Kyiv. Russia's defense ministry also said it hit a vessel at the port of Chornomorsk and a bridge in the Odesa region. The attacks come during the holiday period as peace efforts remain stalled.",
-   "pts": [
-    "At least 10 killed in Kyiv strikes",
-    "Port of Chornomorsk and Odesa bridge targeted"
-   ],
-   "why": "Attacks on Black Sea ports can affect grain and energy flows and European risk sentiment."
-  },
-  {
-   "id": "btc-etf-outflows-dec22-142m",
-   "h": "Spot bitcoin ETFs lose $142 million on Monday, a third straight day of outflows",
-   "s": "KuCoin News",
-   "u": "https://www.kucoin.com/news/flash/bitcoin-spot-etfs-record-142m-net-outflow-on-dec-22-third-consecutive-day-of-outflows",
-   "ts": "2026-12-23T06:46:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "IBIT",
-    "BITB"
-   ],
-   "sum": "US spot bitcoin ETFs saw net outflows of about $142 million on December 22, extending a losing streak to three sessions, according to SoSoValue data. Bitwise's BITB had the largest withdrawal at about $35 million, while BlackRock's IBIT took in a small inflow. Total assets in the funds stand near $115 billion, about 6.5% of bitcoin's market value.",
-   "pts": [
-    "Net outflow of about $142M on Dec 22",
-    "Third consecutive day of withdrawals",
-    "ETF assets near $115B"
-   ],
-   "why": "Continued ETF selling signals weak institutional demand for BTC despite this week's bounce."
-  },
-  {
-   "id": "repsol-buyback-complete",
-   "h": "Repsol completes a 950 million euro buyback and cancels 32.8 million shares",
-   "s": "SquawkNews",
-   "u": "https://squawknews.com/brief/livecast/2026-12-23",
-   "ts": "2026-12-23T06:10:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "REPYY"
-   ],
-   "sum": "Spanish energy company Repsol finished a share repurchase worth about 950 million euros. It will cancel roughly 32.8 million shares, lifting per-share earnings for remaining holders. High oil prices this year have boosted cash available for shareholder returns.",
-   "pts": [
-    "950 million euro buyback completed",
-    "32.8 million shares to be cancelled"
-   ],
-   "why": "Energy majors returning cash is one benefit of high oil for international fund holders."
-  },
-  {
-   "id": "bbva-uk-delisting",
-   "h": "BBVA plans to delist from London, effective January 22, 2027",
-   "s": "SquawkNews",
-   "u": "https://squawknews.com/brief/livecast/2026-12-23",
-   "ts": "2026-12-23T06:10:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "BBVA"
-   ],
-   "sum": "Spanish lender BBVA said it is seeking to remove its shares from the UK market, with the delisting due to take effect on January 22, 2027. The bank also launched a new service for family offices in Spain. Its main listings are unaffected.",
-   "pts": [
-    "UK delisting effective Jan 22, 2027",
-    "New family office service launched in Spain"
-   ],
-   "why": "A housekeeping move with little effect for most international fund investors."
-  },
-  {
-   "id": "eisenkot-trump-iran-chem",
-   "h": "Israeli PM Eisenkot says he and Trump agreed to block Iran's chemical weapons program",
-   "s": "SquawkNews (Axios)",
-   "u": "https://squawknews.com/brief/livecast/2026-12-23",
-   "ts": "2026-12-23T06:05:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [],
-   "sum": "Following their Mar-a-Lago meeting, Israeli Prime Minister Gadi Eisenkot said he and President Trump agreed to act against Iran's chemical weapons program. He also called for resetting Israel's ties with Turkey. The comments come as the US weighs its next steps on Iran in January.",
-   "pts": [
-    "Agreement focused on Iran chemical weapons",
-    "Eisenkot also urged a reset with Turkey"
-   ],
-   "why": "Signals of future US-Israel action against Iran keep geopolitical risk elevated for oil and markets."
-  },
-  {
-   "id": "asic-cyber-suspension",
-   "h": "Australia's ASIC suspends online registers until January 4 over cyber threats",
-   "s": "Cointelegraph",
-   "u": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "ts": "2026-12-23T05:57:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [],
-   "sum": "Australia's corporate and financial regulator is taking its online registers, portals and transaction services offline until January 4 due to cyber threats. The move disrupts company filings and searches over the holiday period. It comes amid a wave of seasonal security warnings across financial and crypto platforms.",
-   "pts": [
-    "ASIC online services down until Jan 4",
-    "Cited cyber threats",
-    "Affects company registers and filings"
-   ],
-   "why": "A reminder that cyber risk can disrupt market infrastructure, a minor factor for international funds."
-  },
-  {
-   "id": "coindesk-sale-talks-bullish",
-   "h": "Bullish reportedly weighs selling CoinDesk, which it bought for $72.6 million",
-   "s": "Cointelegraph",
-   "u": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "ts": "2026-12-23T05:57:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BLSH"
-   ],
-   "sum": "Crypto exchange operator Bullish has reportedly been discussing a sale of news outlet CoinDesk, with talks dating back to at least February. Bullish acquired CoinDesk in late 2023 for about $72.6 million. Its media, events and data segment generated about $56 million in the third quarter, a large share of its adjusted revenue.",
-   "pts": [
-    "CoinDesk sale talks reported",
-    "Bullish paid $72.6M in 2023",
-    "Media unit is a big share of Bullish revenue"
-   ],
-   "why": "Minor crypto-industry news with little direct effect on BTC prices."
-  },
-  {
    "id": "iran-surrender-or-january",
    "h": "Trump tells Iran to surrender or face a US decision in January; LNG carrier struck in Gulf",
    "s": "Gulf News",
@@ -872,126 +1021,6 @@
     "Nvidia guided Q4 revenue near $130 billion excluding China data center sales"
    ],
    "why": "NVDA holders face both policy and governance headwinds, even as the company's revenue keeps growing fast."
-  },
-  {
-   "id": "sandisk-falls-6-dec22",
-   "h": "Sandisk drops 6% as memory and chip stocks slide on export curbs",
-   "s": "Gotrade",
-   "u": "https://www.heygotrade.com/en/news/sandisk-sndk-stock-news-december-23-2026/",
-   "ts": "2026-12-23T02:30:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "SNDK",
-    "MU"
-   ],
-   "sum": "Sandisk shares fell about 6% on Tuesday as the chip selloff spread to memory makers. The decline followed Congress sending a broad AI chip export bill to the president. Memory stocks had already been under pressure after Micron's cautious outlook last week.",
-   "pts": [
-    "SNDK -6.0%",
-    "Memory names caught in broader chip retreat"
-   ],
-   "why": "Shows the chip selloff is broad, not limited to AI accelerator makers."
-  },
-  {
-   "id": "amazon-up-dec22",
-   "h": "Amazon rises 1.2% to $272.83, bucking Tuesday's tech selloff",
-   "s": "Gotrade",
-   "u": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-23-2026/",
-   "ts": "2026-12-23T02:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "AMZN"
-   ],
-   "sum": "Amazon shares gained about 1.2% to finish Tuesday near $272.83, even as chipmakers dragged the Nasdaq lower. The stock has drawn support from its recent nuclear power deal with Vistra and strong holiday spending data. Amazon is less exposed to chip export rules than hardware makers.",
-   "pts": [
-    "AMZN +1.2% to $272.83",
-    "Held up while chip stocks sold off"
-   ],
-   "why": "AMZN's resilience offers some balance against NVDA weakness in a tech-heavy portfolio."
-  },
-  {
-   "id": "intel-samsung-vran-ai",
-   "h": "Intel and Samsung launch AI-powered vRAN services for commercial networks",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/intel-intc-and-samsung-005930-ks-launch-aipowered-vran-services-for-commercial-networks",
-   "ts": "2026-12-23T01:18:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "INTC",
-    "005930.KS"
-   ],
-   "sum": "Intel and Samsung Electronics have launched AI-driven virtualized radio access network services for commercial telecom networks. The offering runs mobile network functions in software on general-purpose chips with AI tools for optimization. No customers or financial terms were disclosed. Analysts see such launches as only an incremental boost to revenue.",
-   "pts": [
-    "Joint AI vRAN offering goes commercial",
-    "No operator or deal size named",
-    "Small revenue impact expected"
-   ],
-   "why": "A minor positive for Intel's data-center and network business, with little effect on broad index funds."
-  },
-  {
-   "id": "nio-catl-battery-deepen",
-   "h": "NIO said to deepen battery partnership with CATL",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/nio-9866-hk-is-said-to-deepen-battery-partnership-with-catl-3750-hk",
-   "ts": "2026-12-23T01:15:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "NIO",
-    "3750.HK"
-   ],
-   "sum": "Chinese electric-vehicle maker NIO is reportedly expanding its battery cooperation with CATL, the world's largest EV battery producer. The report did not provide figures or name a source. A closer tie-up could help NIO secure supply and lower costs as Chinese EV price competition stays intense. Neither company had confirmed the report.",
-   "pts": [
-    "Report is unsourced and unconfirmed",
-    "Could secure battery supply for NIO",
-    "Comes amid fierce China EV price war"
-   ],
-   "why": "A small item for China-exposed holdings in VXUS; it does not move broad markets."
-  },
-  {
-   "id": "trump-chip-bill-well-see",
-   "h": "Trump reportedly wary the chip export bill could damage China trade ties",
-   "s": "Newsquawk (WSJ/Politico)",
-   "u": "https://www.newsquawk.com/headlines/pre-market-chinese-stocks-news-us-president-trump-is-concerned-that-the-ai-chip-legislation-could-damage-trade-with-china-and-does-not-want-the-bill-to-threaten-ties-with-china",
-   "ts": "2026-12-23T01:08:00Z",
-   "imp": "h",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "AMD",
-    "SMH",
-    "QQQ"
-   ],
-   "sum": "Reports in the WSJ and Politico say President Trump has reservations about the AI chip export-control package Congress just sent him. He is said to be worried the bill could hurt trade with China and does not want it to undermine relations with Beijing. The bill passed the House unanimously, and China's commerce ministry has threatened countermeasures if it becomes law. Chip stocks fell sharply on Tuesday on fears the curbs would be signed.",
-   "pts": [
-    "Trump signals unease about signing the chip curbs",
-    "Bill passed the House 331-0, so a veto could face an override fight",
-    "China has warned of retaliation if it becomes law"
-   ],
-   "why": "A veto or delay would ease pressure on NVDA and the chip-heavy tech weighting in VTI, while signing it keeps export risk and possible Chinese retaliation in play."
-  },
-  {
-   "id": "sk-hynix-san-jose-demo-dc",
-   "h": "SK Hynix reportedly preparing AI demonstration data center in San Jose",
-   "s": "Newsquawk (Yonhap)",
-   "u": "https://www.newsquawk.com/headlines/pre-market-japanese-and-south-korean-stocks-news-sk-hynix-000660-ks-is-reportedly-proceeding-with-preparations-to-build-a-demonstration-data-centre-in-southern-san-jose-california",
-   "ts": "2026-12-22T23:43:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "000660.KS",
-    "NVDA",
-    "AMD"
-   ],
-   "sum": "South Korean memory maker SK Hynix is reportedly moving ahead with plans for a demonstration data center in southern San Jose, California. Yonhap says the site would host small AI data-center setups of roughly 1 to 5 megawatts built in phases. It would use AI chip platforms from several customers, including Nvidia and AMD. The aim is to showcase its high-bandwidth memory in real workloads.",
-   "pts": [
-    "Phased 1-5 MW AI test environments",
-    "Will run Nvidia and AMD platforms",
-    "Deepens SK Hynix's US presence"
-   ],
-   "why": "SK Hynix is a key HBM supplier to NVDA and a large VXUS holding, so its US expansion ties the two closer together."
   },
   {
    "id": "crypto-stocks-rally-dec22",
