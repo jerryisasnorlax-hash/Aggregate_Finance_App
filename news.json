@@ -1,6 +1,261 @@
 {
- "updated": "2026-12-24T14:05:00Z",
+ "updated": "2026-12-24T17:45:00Z",
  "items": [
+  {
+   "id": "btc-48k-dec24",
+   "h": "Bitcoin jumps about 6% to near $49,800 ahead of a $10 billion Christmas options expiry",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally",
+   "ts": "2026-12-24T17:08:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT",
+    "COIN",
+    "MSTR"
+   ],
+   "sum": "Bitcoin rallied roughly 6% Thursday to around $49,800, its second gain of that size this week, after briefly breaking above $49,000 in the morning. Short sellers covering positions ahead of about $10 billion in bitcoin options expiring on Christmas Day helped fuel the move. The jump comes even though sentiment gauges had been sitting in extreme fear. The $50,000 level is now the next obvious test.",
+   "pts": [
+    "BTC ~$49,800, up ~6%",
+    "Short covering before Dec. 25 expiry",
+    "Second 6%+ day this week"
+   ],
+   "why": "BTC holders get a sharp bounce, but moves driven by options positioning in thin holiday trade can reverse quickly."
+  },
+  {
+   "id": "us-futures-xmas-eve-dec24",
+   "h": "S&P 500 climbs 0.7% to 7,431 and Dow tops 50,500 in Christmas Eve Santa rally",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally",
+   "ts": "2026-12-24T17:08:00Z",
+   "imp": "h",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "QQQ",
+    "DIA",
+    "VTI"
+   ],
+   "sum": "Stocks extended their holiday rally into the half-day session, with the S&P 500 up about 0.7% near 7,431 and the Dow gaining roughly 414 points to about 50,513 by midday. The Nasdaq 100 rose about 0.8% and the Russell 2000 about 0.6%, while every one of the 11 S&P sectors traded higher. The S&P 500 has gained close to 8% over seven sessions, its strongest such stretch since April 2025. Trading ends at 1 p.m. ET and markets are closed Friday for Christmas.",
+   "pts": [
+    "S&P 500 ~7,431, Dow ~50,513",
+    "Best seven-session run since April 2025",
+    "VIX slips below 15"
+   ],
+   "why": "Broad funds like VTI are finishing the holiday week near highs, though thin volume means the move may not say much about January."
+  },
+  {
+   "id": "treasury-10y-5pct-dec24",
+   "h": "10-year yield edges up to 5.03% and 30-year hits 5.43% before early bond close",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally",
+   "ts": "2026-12-24T17:08:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "BND",
+    "IEF"
+   ],
+   "sum": "Treasury yields drifted slightly higher in holiday trade, with the 10-year up about one basis point to 5.03% and holding above 5% for the week. The 30-year rose about two basis points to 5.43%, while the 2-year was steady near 4.86%. Last week's hot PCE inflation reading keeps markets braced for a possible January Fed hike. The bond market closes early at 2 p.m. ET.",
+   "pts": [
+    "10-year 5.03%, 30-year 5.43%",
+    "2-year steady near 4.86%",
+    "Bond market shuts 2 p.m. ET"
+   ],
+   "why": "Yields stuck above 5% keep pressure on bond fund prices and stock valuations while lifting income on new bond purchases."
+  },
+  {
+   "id": "anthropic-nears-double-dec24",
+   "h": "Anthropic rises over 4% to about $159, nearly doubling a month after its debut",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally",
+   "ts": "2026-12-24T17:05:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "ANT",
+    "QQQ"
+   ],
+   "sum": "Anthropic shares climbed roughly 4.3% to about $159.53 in Thursday's shortened session, building on Wednesday's double-digit rebound. The stock opened about 3% higher and is now close to twice where it started trading after its Nov. 19 Nasdaq debut. It joined the Nasdaq-100 only this week, putting it in index funds that track the benchmark. Swings have been large in both directions since listing.",
+   "pts": [
+    "ANT ~$159.53, up ~4.3%",
+    "Near double its post-IPO level",
+    "Recent Nasdaq-100 entrant"
+   ],
+   "why": "As a new Nasdaq-100 member, Anthropic's big moves now feed directly into tech-heavy and broad US index funds."
+  },
+  {
+   "id": "xenergy-amazon-smr-jump-dec24",
+   "h": "X-Energy jumps nearly 10% as Amazon-Vistra nuclear plan keeps lifting the stock",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally",
+   "ts": "2026-12-24T17:00:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "XE",
+    "AMZN",
+    "VST",
+    "NLR"
+   ],
+   "sum": "Shares of reactor developer X-Energy rose about 9.7% Thursday, extending gains tied to this week's plan with Amazon and Vistra. The companies agreed to study a 960-megawatt small modular reactor project at Vistra's Beaver Valley site in Pennsylvania. The deal is still exploratory, with no final investment decision. The nuclear energy fund NLR gained about 1.3%.",
+   "pts": [
+    "XE up ~9.7%",
+    "960 MW SMR study at Beaver Valley",
+    "No final go-ahead yet"
+   ],
+   "why": "Shows Amazon is still pushing to lock in long-term carbon-free power for its AI data centers, a key AWS cost and capacity issue."
+  },
+  {
+   "id": "crypto-stocks-jump-dec24",
+   "h": "Crypto stocks surge with bitcoin: IREN, Galaxy and Strategy gain 7-8%",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally",
+   "ts": "2026-12-24T17:00:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "IREN",
+    "GLXY",
+    "MSTR",
+    "COIN"
+   ],
+   "sum": "Bitcoin-linked equities rallied alongside the token's 6% jump. Miner and AI-hosting firm IREN rose about 8.1%, Galaxy Digital about 8% and Strategy about 7.5%. Coinbase and Circle were also higher in early trade. The group tends to amplify bitcoin's moves in both directions.",
+   "pts": [
+    "IREN +8.1%, Galaxy +8%",
+    "Strategy +7.5%",
+    "Moves track bitcoin's 6% rise"
+   ],
+   "why": "Crypto stocks act as leveraged bitcoin bets, so they magnify gains and losses for anyone holding BTC exposure."
+  },
+  {
+   "id": "visa-record-dec24",
+   "h": "Visa hits a record near $446 on a seventh straight gain",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally",
+   "ts": "2026-12-24T17:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "V",
+    "MA"
+   ],
+   "sum": "Visa rose about 1.1% to a record close to $445.58, its seventh consecutive daily gain. The payments giant is on pace for its best quarter relative to the S&P 500 since 2008. Steady consumer spending through the holidays has supported card networks. The move helped financials join the broad sector rally.",
+   "pts": [
+    "V ~$445.58, all-time high",
+    "Seven-day winning streak",
+    "Best relative quarter since 2008"
+   ],
+   "why": "Visa is a large weight in US stock funds and growth funds like FACGX, and its strength signals resilient consumer spending."
+  },
+  {
+   "id": "generac-doe-rule-dec24",
+   "h": "Generac jumps about 7% as DOE grid-equipment rule looks milder than feared",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally",
+   "ts": "2026-12-24T17:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "GNRC"
+   ],
+   "sum": "Generac shares rose roughly 6.9% after Piper Sandler said a proposed Energy Department rule on foreign-made grid equipment was less strict than investors had worried. The rule had been seen as a possible supply-chain headache for power equipment makers. Analysts said the draft leaves more room for existing sourcing. Final rules could still change.",
+   "pts": [
+    "GNRC up ~6.9%",
+    "Piper Sandler: rule less restrictive",
+    "Rule is still a proposal"
+   ],
+   "why": "A softer rule eases cost risks for grid and power suppliers benefiting from AI-driven electricity demand."
+  },
+  {
+   "id": "chip-stocks-lag-dec24",
+   "h": "Chipmakers lag the rally as Credo, Marvell and Semtech slip",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally",
+   "ts": "2026-12-24T17:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "CRDO",
+    "MRVL",
+    "SMTC",
+    "NVDA",
+    "SOXX"
+   ],
+   "sum": "Semiconductors were a rare soft spot Thursday, with the SOXX chip fund roughly flat to slightly lower. Credo fell about 2%, Semtech about 1.8% and Marvell about 1.5%. Nvidia traded around flat after its sharp swings earlier in the week. The chip export bill awaiting Trump's decision continues to hang over the group.",
+   "pts": [
+    "SOXX about -0.1%",
+    "Credo -2%, Marvell -1.5%",
+    "Export bill still pending"
+   ],
+   "why": "Chip weakness matters for NVDA holders and tech-heavy funds while the export-control bill remains unresolved."
+  },
+  {
+   "id": "retail-five-below-dec24",
+   "h": "Five Below and Burlington slide as discount retailers stay under pressure",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally",
+   "ts": "2026-12-24T17:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "FIVE",
+    "BURL",
+    "XRT"
+   ],
+   "sum": "Five Below fell about 3.4% Thursday, adding to an 8% drop on Monday. Off-price retailer Burlington slipped about 1.7%. The broader retail fund XRT edged up only about 0.2%, lagging the market. Investors are watching how holiday promotions hit margins.",
+   "pts": [
+    "FIVE -3.4% after Monday's 8% drop",
+    "BURL -1.7%",
+    "XRT lags the market"
+   ],
+   "why": "Weakness in discount retailers can hint at stretched lower-income consumers heading into 2027."
+  },
+  {
+   "id": "natgas-drops-dec24",
+   "h": "Natural gas slides about 4% to $3.41 on mild holiday demand outlook",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally",
+   "ts": "2026-12-24T17:00:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "UNG",
+    "NG"
+   ],
+   "sum": "US natural gas futures fell roughly 3.8% to about $3.41 per million British thermal units. Oil also eased, with WTI down about 0.5% near $80.88 and Brent near $88. Energy stocks still rose with the broader market. Weather forecasts remain the main driver for gas into January.",
+   "pts": [
+    "Nat gas ~$3.41, down ~3.8%",
+    "WTI ~$80.88, Brent ~$88",
+    "Energy stocks still higher"
+   ],
+   "why": "Cheaper gas helps utilities and keeps household energy inflation in check."
+  },
+  {
+   "id": "megacaps-open-dec24",
+   "h": "Microsoft and Tesla lead megacaps at the open while Nvidia slips",
+   "s": "Lookonchain",
+   "u": "https://www.lookonchain.com/feeds/87541",
+   "ts": "2026-12-24T14:33:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "MSFT",
+    "TSLA",
+    "GOOGL",
+    "AMZN",
+    "NVDA"
+   ],
+   "sum": "All three major US indexes opened modestly higher Thursday. Among the largest tech names, Tesla gained about 1.1%, Microsoft about 1% and Alphabet about 1%, while Amazon rose roughly 0.6%. Nvidia was the lone laggard, down about 0.25%. Crypto-linked stocks such as Strategy and Coinbase were up 2-3% early.",
+   "pts": [
+    "Tesla, Microsoft, Alphabet up ~1%",
+    "Amazon +0.6%",
+    "Nvidia -0.25% at open"
+   ],
+   "why": "Shows the holiday gains were broad across megacaps, with AMZN participating and NVDA lagging."
+  },
   {
    "id": "stoxx-five-week-high-dec24",
    "h": "European stocks close at five-week high; STOXX 600 posts best week in a month",
@@ -23,26 +278,126 @@
    "why": "Europe's outperformance this year has been a tailwind for international funds like VXUS relative to US-only holdings."
   },
   {
-   "id": "btc-48k-dec24",
-   "h": "Bitcoin climbs about 3% to near $48,600 even as sentiment stays in extreme fear",
-   "s": "EconoTimes",
-   "u": "https://econotimes.com/Bitcoin-Trades-Above-48-000-as-Fear-Gauge-Remains-in-Extreme-Fear-1789554",
-   "ts": "2026-12-24T13:04:00Z",
+   "id": "rare-earth-reverse-truce",
+   "h": "Rare-earth stocks extend slide as US-China truce extension eases supply fears",
+   "s": "ZeroHedge",
+   "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides",
+   "ts": "2026-12-24T13:24:00Z",
    "imp": "m",
-   "cat": "Crypto",
+   "cat": "Commodities",
    "rel": [
-    "BTC",
-    "IBIT",
-    "COIN",
-    "MSTR"
+    "MP",
+    "USAR",
+    "CRML"
    ],
-   "sum": "Bitcoin rebounded to roughly $48,600 Thursday morning, up about 3% over 24 hours, while trading volume fell sharply. The Crypto Fear and Greed Index edged up to 13, still in extreme fear territory. Ether gained close to 3% toward $1,570. A large options expiry on Christmas Day could add volatility in thin holiday liquidity.",
+   "sum": "Rare-earth miners kept falling in Thursday premarket trade after the US and China extended their trade truce by six months to July 10, 2027. USA Rare Earth dropped roughly 9%, Critical Metals about 6% and MP Materials around 5%. The group had soared earlier in the week on fears Beijing would answer the chip export bill with mineral curbs. China has still threatened retaliation if the chip bill becomes law.",
    "pts": [
-    "BTC ~$48,600, +3% in 24 hours",
-    "Fear and Greed index at 13",
-    "ETH up nearly 3% near $1,570"
+    "USA Rare Earth down ~9% premarket",
+    "MP Materials off ~5%",
+    "Truce now runs to July 10, 2027"
    ],
-   "why": "BTC holders get a bounce, but the token remains far below its highs and ETF outflows have yet to reverse."
+   "why": "Signals markets see less risk of a mineral supply shock that could hit chipmakers and industrials."
+  },
+  {
+   "id": "copper-12000-dec24",
+   "h": "Copper holds above $12,000 a ton as metals rally into the holiday",
+   "s": "ZeroHedge",
+   "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides",
+   "ts": "2026-12-24T13:24:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "HG",
+    "FCX",
+    "COPX"
+   ],
+   "sum": "Copper traded above $12,000 per metric ton Thursday, staying near historically high levels. Precious metals also firmed, with silver up more than 1% and gold near $3,650. A softer dollar and the US-China truce extension helped industrial metals. Supply disruptions at major mines have kept the market tight.",
+   "pts": [
+    "Copper above $12,000/t",
+    "Gold near $3,650",
+    "Mine disruptions keep supply tight"
+   ],
+   "why": "Strong copper prices help miners in global funds but add to input costs for manufacturers."
+  },
+  {
+   "id": "diesel-below-5-dec24",
+   "h": "US diesel falls below $5 a gallon as oil retreats from Gulf-driven highs",
+   "s": "ZeroHedge",
+   "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides",
+   "ts": "2026-12-24T13:24:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "USO",
+    "XLE"
+   ],
+   "sum": "US diesel prices slipped under $5 per gallon, giving truckers and farmers some relief. WTI crude edged down about 0.3% near $81 Thursday after snapping a five-day rally earlier in the week. Tanker attacks in the Gulf continue to keep a risk premium in prices. Brent hovered around $88-90.",
+   "pts": [
+    "Diesel under $5/gal",
+    "WTI ~$81",
+    "Gulf risk premium remains"
+   ],
+   "why": "Lower fuel costs ease inflation pressure slightly, which matters for bond funds watching the Fed."
+  },
+  {
+   "id": "essilor-new-look-dec24",
+   "h": "EssilorLuxottica agrees to buy Canadian eyewear retailer New Look Vision",
+   "s": "ZeroHedge",
+   "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides",
+   "ts": "2026-12-24T13:24:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "EL.PA"
+   ],
+   "sum": "EssilorLuxottica announced a deal to acquire New Look Vision, a Canadian optical retail chain. The purchase extends the eyewear giant's string of bolt-on acquisitions in retail and eye-care services. Terms were not highlighted in early reports. The deal adds to a busy year of European consumer M&A.",
+   "pts": [
+    "EssilorLuxottica buys New Look Vision",
+    "Expands North American retail",
+    "Part of ongoing bolt-on strategy"
+   ],
+   "why": "Minor for portfolios, though EssilorLuxottica is a sizable holding in European and international funds."
+  },
+  {
+   "id": "goldman-tmap-dec24",
+   "h": "Goldman Sachs to take control of Korea's Tmap Mobility for about 600 billion won",
+   "s": "ZeroHedge",
+   "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides",
+   "ts": "2026-12-24T13:24:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "GS",
+    "402340.KS"
+   ],
+   "sum": "Goldman Sachs agreed to buy a controlling stake in Tmap Mobility, the South Korean navigation app operator spun out of SK, for around 600 billion won. Talks had been reported since October with a goal of closing by year-end. The deal gives Goldman's private investing arm a leading Korean mobility platform. SK Square is a key seller.",
+   "pts": [
+    "~600bn won for control",
+    "Seller includes SK Square",
+    "Year-end close targeted"
+   ],
+   "why": "Small for markets but shows global private capital still hunting assets in Korea."
+  },
+  {
+   "id": "sk-hynix-ai-fund-dec24",
+   "h": "SK Hynix plans a roughly $10 billion fund to back AI chip growth",
+   "s": "ZeroHedge",
+   "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides",
+   "ts": "2026-12-24T13:24:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "000660.KS",
+    "NVDA",
+    "MU"
+   ],
+   "sum": "SK Hynix is planning a fund of about 13.4 trillion won, near $10 billion, aimed at AI chip investments. The memory maker is the main supplier of high-bandwidth memory used in Nvidia's AI accelerators. The move signals continued heavy spending to meet AI demand. Details on structure and timing were limited.",
+   "pts": [
+    "~13.4 trillion won (~$10B)",
+    "Focus on AI chips",
+    "Key HBM supplier to Nvidia"
+   ],
+   "why": "More HBM capacity supports Nvidia's supply chain and is relevant to Korean holdings in VXUS."
   },
   {
    "id": "gold-silver-rebound-dec24",
@@ -63,28 +418,6 @@
     "Gold 20% lower than a year ago"
    ],
    "why": "Gold's slump this year reflects high real yields; a softer dollar offers some relief for commodity holdings."
-  },
-  {
-   "id": "us-futures-xmas-eve-dec24",
-   "h": "US stock futures edge up ahead of 1 p.m. Christmas Eve close",
-   "s": "JBizNews",
-   "u": "https://jbiznews.com/wall-street-futures-rise-ahead-of-1-p-m-christmas-eve-close/",
-   "ts": "2026-12-24T12:43:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "QQQ",
-    "DIA",
-    "VTI"
-   ],
-   "sum": "US index futures were modestly higher early Thursday as traders prepared for a shortened session that ends at 1 p.m. ET. S&P 500 futures were up roughly 0.2% near 7,458 and Dow futures about 0.25% near 50,610, extending Wednesday's broad rally. Volume is expected to be very thin, and markets are shut Friday for Christmas.",
-   "pts": [
-    "S&P 500 futures +0.2%, Nasdaq-100 futures +0.3%",
-    "Cash market closes at 1 p.m. ET; closed Dec. 25",
-    "Follows Wednesday's 0.8% S&P 500 gain"
-   ],
-   "why": "A calm holiday session keeps broad funds like VTI near three-week highs, but thin liquidity can exaggerate any surprise move."
   },
   {
    "id": "ftse-sixth-gain-dec24",
@@ -148,27 +481,6 @@
    "why": "Any hawkish signal from Cook would reinforce January hike bets that weigh on bonds and rate-sensitive stocks."
   },
   {
-   "id": "treasury-10y-5pct-dec24",
-   "h": "10-year Treasury yield holds near 5.02% in holiday trade; bond market shuts at 2 p.m.",
-   "s": "The Company Chronicle",
-   "u": "https://thecompanychronicle.com/story/before-the-bell-december-24-2026",
-   "ts": "2026-12-24T11:42:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "BND",
-    "IEF"
-   ],
-   "sum": "Treasury yields were little changed early Thursday after the 10-year ended Wednesday at about 5.03% and the 2-year at 4.86%. Hot PCE inflation data have kept futures pricing a strong chance of a January Fed hike. Bond trading is scheduled to close early at 2 p.m. ET, and the Treasury will also announce sizes for next week's 2-, 5- and 7-year note sales.",
-   "pts": [
-    "10-year near 5.02%, 2-year 4.86%",
-    "January hike odds around 85%",
-    "Early 2 p.m. ET close for bonds"
-   ],
-   "why": "Yields near 5% keep pressure on bond fund prices and on richly valued growth stocks, while offering higher income on new money."
-  },
-  {
    "id": "santa-rally-window-opens",
    "h": "Santa Claus rally window opens; S&P 500 has missed it three years running",
    "s": "TipRanks",
@@ -227,6 +539,26 @@
     "Firm-offer deadline moved to Jan. 15"
    ],
    "why": "One of the largest tobacco deals in years would reshape the sector and is a notable driver of UK index gains."
+  },
+  {
+   "id": "anglo-los-bronces-dec24",
+   "h": "Anglo American suspends Chile's Los Bronces copper mine for 15 business days",
+   "s": "ZeroHedge",
+   "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides",
+   "ts": "2026-12-24T09:00:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "AAL.L",
+    "HG"
+   ],
+   "sum": "Anglo American said operations at its Los Bronces copper mine in Chile will be suspended for 15 business days. Shares still rose about 1.3% in London, helped by firm copper prices. The halt removes some supply from an already tight copper market. Anglo is in the middle of a major corporate overhaul.",
+   "pts": [
+    "Los Bronces halted 15 business days",
+    "Anglo shares +1.3%",
+    "Adds to copper supply squeeze"
+   ],
+   "why": "Mine outages support copper prices, which matter for materials stocks held in international funds."
   },
   {
    "id": "yen-161-warnings-dec24",
@@ -289,6 +621,26 @@
     "Foreigners net sellers"
    ],
    "why": "Korean chipmakers are a key slice of VXUS and move with the same AI demand that drives NVDA."
+  },
+  {
+   "id": "nissan-toyota-engine-dec24",
+   "h": "Nissan shares jump as much as 14% on report of engine talks with Toyota",
+   "s": "ZeroHedge",
+   "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides",
+   "ts": "2026-12-24T06:00:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "7201.T",
+    "TM"
+   ],
+   "sum": "Nissan stock surged as much as 14% in Tokyo on Thursday on reports that it is discussing an engine partnership with Toyota. The move helped the Nikkei finish about 0.7% higher. Nissan has been restructuring after a failed merger attempt with Honda. Neither company has announced a deal.",
+   "pts": [
+    "Nissan up as much as 14%",
+    "Reported engine tie-up talks",
+    "No deal confirmed"
+   ],
+   "why": "A Toyota tie-up would reshape Japan's auto sector, a sizable part of international funds like VXUS."
   },
   {
    "id": "us-china-truce-extended-jul10",
@@ -374,6 +726,27 @@
     "Market shut until Dec. 29"
    ],
    "why": "Resource-heavy Australian stocks are part of international funds and move with China demand signals."
+  },
+  {
+   "id": "yuan-strongest-2022-dec24",
+   "h": "China sets yuan fix at 6.7040, strongest since July 2022",
+   "s": "ZeroHedge",
+   "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides",
+   "ts": "2026-12-24T01:15:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "CNY",
+    "FXI",
+    "UUP"
+   ],
+   "sum": "The People's Bank of China set its daily yuan reference rate at 6.7040 per dollar, the firmest level since July 2022. The steady climb comes as the US-China trade truce was extended to mid-2027. A stronger yuan reduces pressure on Chinese assets and can support emerging-market currencies. The dollar index still hovered near 106.",
+   "pts": [
+    "Fix at 6.7040 per dollar",
+    "Strongest since July 2022",
+    "Comes with truce extension"
+   ],
+   "why": "A firmer yuan supports Chinese and EM stocks inside international funds like VXUS."
   },
   {
    "id": "wti-below-81-asia-dec24",
@@ -479,27 +852,6 @@
     "Needs over 50% of votes tendered"
    ],
    "why": "Another sign private equity is buying beaten-down software firms, a theme across small-cap holdings."
-  },
-  {
-   "id": "rare-earth-reverse-truce",
-   "h": "Rare-earth stocks give back gains after US-China truce extension",
-   "s": "Benzinga",
-   "u": "https://www.benzinga.com/trading-ideas/movers/26/12/64423687/rare-earth-stocks-pull-back-after-the-bell-heres-why",
-   "ts": "2026-12-23T22:06:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "MP",
-    "USAR",
-    "CRML"
-   ],
-   "sum": "Rare-earth miners reversed course late Wednesday once Treasury Secretary Bessent and trade chief Greer announced a six-month extension of the US-China truce to July 10, 2027. The group had rallied on reports Beijing was weighing broad new mineral export curbs. MP Materials fell about 5% after hours, and Critical Metals and USA Rare Earth each slid around 6% after strong regular sessions. The chip export bill still awaits Trump's decision.",
-   "pts": [
-    "Truce extension cuts retaliation fears",
-    "MP down ~5% after hours",
-    "Chip bill passed House 331-0, unsigned"
-   ],
-   "why": "Signals markets see less risk of a mineral supply shock that could hit chipmakers and industrials."
   },
   {
    "id": "us-futures-mixed-pce-dec23",
@@ -1189,7 +1541,7 @@
    "s": "Newsquawk",
    "u": "https://www.newsquawk.com/headlines/us-market-wrap---indices-hit-on-tech-slide-after-house-passed-chip-export-bill",
    "ts": "2026-12-22T21:27:00Z",
-   "imp": "h",
+   "imp": "m",
    "cat": "Markets",
    "rel": [
     "SPY",
@@ -1291,318 +1643,6 @@
     "TSMC, Broadcom, ASML lower by 3-4.5%"
    ],
    "why": "Losses spread through the AI hardware supply chain that dominates growth and tech fund holdings."
-  },
-  {
-   "id": "rare-earth-stocks-surge-dec22",
-   "h": "Rare-earth miners soar, MP Materials up about 16%, on fears China retaliates with mineral curbs",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
-   "ts": "2026-12-22T20:01:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "MP",
-    "USAR",
-    "NB",
-    "UAMY",
-    "CRML"
-   ],
-   "sum": "US rare-earth and critical-mineral stocks rallied hard on Tuesday after Congress sent the chip export bill to the president. MP Materials gained about 16%, NioCorp jumped about 16% and United States Antimony surged more than 30%. Investors are betting that China could answer the bill by limiting exports of critical minerals, which would raise the value of domestic supply, and a reported push for tighter Pentagon limits on Chinese magnets added fuel.",
-   "pts": [
-    "MP Materials up about 16%, NioCorp up about 16%",
-    "US Antimony up more than 30%",
-    "Traders price risk of Chinese mineral export curbs"
-   ],
-   "why": "A sign that a US-China trade escalation is being priced in, a risk for global and international funds."
-  },
-  {
-   "id": "fmc-dividend-suspension",
-   "h": "FMC sinks about 11% after suspending its dividend and pulling cash-flow guidance",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
-   "ts": "2026-12-22T20:01:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "FMC"
-   ],
-   "sum": "Crop-chemicals maker FMC fell roughly 11% on Tuesday after it suspended its quarterly dividend and withdrew its 2026 free-cash-flow outlook. The company also amended its credit facility with lenders' agreement, a sign it is working to shore up its finances.",
-   "pts": [
-    "Quarterly dividend suspended",
-    "2026 free-cash-flow guidance withdrawn",
-    "Credit facility amended"
-   ],
-   "why": "A reminder that stretched balance sheets are being punished in a high-rate environment."
-  },
-  {
-   "id": "cadence-synopsys-eda-slide",
-   "h": "Chip-design software makers Cadence and Synopsys tumble 10-13% on export-bill spillover",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
-   "ts": "2026-12-22T19:30:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "CDNS",
-    "SNPS"
-   ],
-   "sum": "Electronic design software providers were caught up in the semiconductor selloff on Tuesday. Cadence fell close to 13% and Synopsys dropped around 10% as investors worried that tighter rules on China could reach design tools and services. China accounted for roughly a sixth of Cadence's third-quarter revenue.",
-   "pts": [
-    "Cadence down about 13%",
-    "Synopsys down about 10%",
-    "China was about 16% of Cadence's Q3 revenue"
-   ],
-   "why": "Shows the export curbs could hit software tied to chips, not only hardware makers."
-  },
-  {
-   "id": "oil-brent-92-tanker-attacks",
-   "h": "Oil settles up more than 3%, Brent at $91.34 and WTI at $84.34, on Gulf tanker attacks",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/us-market-wrap---indices-hit-on-tech-slide-after-house-passed-chip-export-bill",
-   "ts": "2026-12-22T19:30:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "CL=F",
-    "BZ=F",
-    "XLE"
-   ],
-   "sum": "Crude futures closed sharply higher Tuesday, with WTI gaining $2.67 to about $84.34 and Brent adding $2.75 to roughly $91.34 per barrel. The move followed reports of tanker fires near the Strait of Hormuz and Houthi claims of strikes on Saudi energy sites. Energy shares outperformed the rest of the market as a result. Higher oil keeps pressure on inflation expectations at a time when markets already lean toward a Fed hike.",
-   "pts": [
-    "WTI +$2.67 to $84.34",
-    "Brent +$2.75 to $91.34",
-    "Energy was the top S&P sector"
-   ],
-   "why": "Rising oil feeds inflation worries that push yields up, which weighs on bond funds and rate-sensitive stocks."
-  },
-  {
-   "id": "doordash-instacart-doj",
-   "h": "DOJ seeks more information on DoorDash's $17 billion Instacart deal",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/stocks/article/doordashs-instacart-deal-will-undergo-more-review-by-the-justice-department-192429113.html",
-   "ts": "2026-12-22T19:24:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "DASH",
-    "CART"
-   ],
-   "sum": "The Justice Department has asked DoorDash for more information about its planned $17 billion purchase of Instacart, extending the antitrust review. DoorDash still expects to close between late 2027 and the first half of 2028. Democratic senators have urged scrutiny, arguing the combined firm would control more than three-quarters of delivery app spending. California's attorney general is running a separate review.",
-   "pts": [
-    "DOJ issues a deeper information request",
-    "Close still targeted late 2027 to mid-2028",
-    "Shares of both companies were little changed"
-   ],
-   "why": "A tougher antitrust stance on big tech-platform deals can affect valuations across large-cap growth names."
-  },
-  {
-   "id": "gilead-zenddmya-approval",
-   "h": "Gilead rises nearly 4% on FDA accelerated approval of its CAR-T therapy; Legend drops",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
-   "ts": "2026-12-22T19:00:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "GILD",
-    "LEGN"
-   ],
-   "sum": "Gilead gained close to 4% on Tuesday after the FDA granted accelerated approval to its CAR-T cell therapy Zenddmya. Rival Legend Biotech fell sharply, down about 13% at one point in the morning, on worries about the new competition. Healthcare names also benefited from a rotation into defensive stocks as tech sold off.",
-   "pts": [
-    "FDA accelerated approval for Zenddmya",
-    "Gilead up about 4%",
-    "Legend Biotech down as much as about 13%"
-   ],
-   "why": "Relevant for health-care fund holders like PRHCX, which typically own large biotech names."
-  },
-  {
-   "id": "nvidia-sp-credit-cut-aa-minus",
-   "h": "S&P cuts Nvidia's credit rating to AA- with a negative outlook over oversight concerns",
-   "s": "The National",
-   "u": "https://www.thenationalnews.com/future/technology/2026/12/22/nvidia-stock-sp-rating-aa-/",
-   "ts": "2026-12-22T18:38:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA"
-   ],
-   "sum": "S&P Global lowered Nvidia's long-term credit rating one notch to AA- from AA and assigned a negative outlook. The agency cited worries about internal controls, executive oversight and ongoing congressional probes into whether export rules were circumvented. The cut came a day after CEO Jensen Huang again apologized to employees for his personal failings. Nvidia shares fell about 4.6% on Tuesday.",
-   "pts": [
-    "Rating cut to AA- with negative outlook",
-    "Governance and export-compliance concerns cited",
-    "Shares down about 4.6% Tuesday"
-   ],
-   "why": "Governance and export questions add a new layer of risk for NVDA holders beyond the China sales ban."
-  },
-  {
-   "id": "china-countermeasures-truce-jan10",
-   "h": "China vows countermeasures over chip bill as US trade truce nears its January 10 expiry",
-   "s": "StockAnalysis",
-   "u": "https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill/",
-   "ts": "2026-12-22T17:44:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "NVDA",
-    "AMAT",
-    "LRCX",
-    "MP"
-   ],
-   "sum": "China's Commerce Ministry said it would take firm measures if the US enacts the chip export bill, though it did not say what they would be. The threat comes as the US-China trade truce, and China's pause on rare-earth export curbs, both expire on January 10. A Chinese chip industry group floated tariffs on US chips and sanctions on supporters of the curbs before pulling the statement. Analysts expect retaliation but say Beijing may take its time.",
-   "pts": [
-    "Commerce Ministry promises countermeasures, no details",
-    "Trade truce and rare-earth pause end Jan 10",
-    "EU officials also signaled pushback"
-   ],
-   "why": "A breakdown of the truce could revive tariffs and mineral curbs that hit both US and international stock funds."
-  },
-  {
-   "id": "houthi-saudi-aramco-claims",
-   "h": "Houthis claim strikes on Saudi energy sites as Iran's Guards say four tankers are ablaze",
-   "s": "Arbiterz",
-   "u": "https://arbiterz.com/oil-prices-today-brent-climbs-to-93-56-wti-hits-84-36",
-   "ts": "2026-12-22T17:30:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "BZ=F",
-    "XOM"
-   ],
-   "sum": "The Gulf conflict widened on Tuesday as Yemen's Houthi movement reportedly claimed attacks on Saudi energy infrastructure, including the Jazan port and Aramco facilities near Riyadh. Iran's Revolutionary Guards separately said four tankers were on fire near the Strait of Hormuz. The reports come as Israel's prime minister meets President Trump at Mar-a-Lago with Iran high on the agenda.",
-   "pts": [
-    "Houthis reportedly target Jazan port and Aramco sites",
-    "Iran's Guards say four tankers burning",
-    "Escalation coincides with Trump-Eisenkot talks"
-   ],
-   "why": "Any threat to Saudi output raises the risk of an oil spike that would hurt stocks and bonds alike."
-  },
-  {
-   "id": "anthropic-slides-7pct-dec22",
-   "h": "Anthropic slides more than 7% in its second Nasdaq-100 session",
-   "s": "Around Prague",
-   "u": "https://aroundprague.cz/en/news/us/stock-market-today-dow-slips-66-points-s-p-500-falls-0-8-and-nasdaq-drops-1-4",
-   "ts": "2026-12-22T17:10:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "ANT",
-    "QQQ"
-   ],
-   "sum": "Anthropic shares fell about 7.7% to near $137 around midday Tuesday, extending losses after the stock joined the Nasdaq-100 on Monday. The drop came as AI-linked shares sold off broadly on the chip export bill. Another large block of locked-up shares becomes eligible for sale on January 5.",
-   "pts": [
-    "ANT about -7.7% near $137",
-    "Second day in the Nasdaq-100",
-    "Next lockup release Jan 5"
-   ],
-   "why": "Anthropic is now in major tech indexes, so its swings feed into Nasdaq and growth fund returns."
-  },
-  {
-   "id": "chip-index-6pct-dec22",
-   "h": "Chip index sinks 6.2% as Intel drops 6% despite reported China AI chip orders",
-   "s": "Shattered",
-   "u": "https://shattered.io/wall-st-falls-chip-export-curbs-jolt-ai-trade-chips-index-6-2-percent-dec-22/",
-   "ts": "2026-12-22T16:44:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "AMD",
-    "INTC",
-    "AVGO",
-    "SMH"
-   ],
-   "sum": "A broad semiconductor index fell about 6.2% early Tuesday and the S&P 500 technology sector lost roughly 2.6%. The bill heading to the president would give Congress more say over advanced chip exports, require tracking of exported chips and press allies to limit chipmaking tool sales to China. Intel fell about 6% even as it was reported to have secured large purchase commitments for new AI chips in China. Microsoft and Apple held slight gains, cushioning the wider market.",
-   "pts": [
-    "Chip index about -6.2%, tech sector -2.6%",
-    "Bill adds chip tracking and congressional oversight",
-    "Intel down despite China order reports"
-   ],
-   "why": "Semiconductors are a big slice of VTI and growth funds, and NVDA is directly exposed to tighter China rules."
-  },
-  {
-   "id": "abbvie-raynovent-obesity",
-   "h": "AbbVie licenses a Chinese obesity drug; rival Viking Therapeutics plunges about 28%",
-   "s": "Stocktwits",
-   "u": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-after-four-day-rally-nvda-orcl-intc-vktx-in-focus/cNdhfVzRa4m",
-   "ts": "2026-12-22T15:47:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "ABBV",
-    "VKTX"
-   ],
-   "sum": "AbbVie licensed a dual GLP-1/GIP weight-loss candidate from China's Guangdong Raynovent, paying $150 million upfront with up to $2.05 billion more in milestones plus royalties. The move hit Viking Therapeutics, whose own obesity drug had made it a takeover favorite; Viking shares fell nearly 28% to about $28 on Monday. Analysts at William Blair said a Viking buyout now looks unlikely before its Phase 3 data arrive in the second half of 2027.",
-   "pts": [
-    "$150M upfront, up to $2.05B in milestones",
-    "Viking down ~28% to about $28",
-    "Viking Phase 3 readouts due 2H 2027"
-   ],
-   "why": "Big pharma keeps sourcing cheaper drug candidates from China, which matters for the biotech and pharma names inside health-care funds like PRHCX."
-  },
-  {
-   "id": "consumer-confidence-dec-922",
-   "h": "Consumer confidence plunges 10.2 points to 92.2 in December, well below forecasts",
-   "s": "Quartz",
-   "u": "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226",
-   "ts": "2026-12-22T15:00:00Z",
-   "imp": "h",
-   "cat": "Economy",
-   "rel": [
-    "SPY",
-    "VTI",
-    "AMZN",
-    "WMT"
-   ],
-   "sum": "The Conference Board's consumer confidence index dropped 10.2 points to 92.2 in December, coming in well short of economists' expectations. The decline wiped out the bump in sentiment seen after the election. Americans grew more worried about jobs and inflation, and plans for big purchases and vacations softened. The data lands a day before the Fed's preferred inflation gauge.",
-   "pts": [
-    "Index 92.2, down 10.2 points",
-    "Well below forecasts",
-    "Job and inflation worries rose"
-   ],
-   "why": "Weaker consumer mood can hit spending-driven names like AMZN and complicates the Fed's hiking path that drives bond fund returns."
-  },
-  {
-   "id": "chip-bill-pocket-veto-window",
-   "h": "Chip export bill could die unsigned if presentment slips past Tuesday, creating pocket-veto risk",
-   "s": "Tech Times",
-   "u": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm",
-   "ts": "2026-12-22T12:38:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "AMD",
-    "INTC"
-   ],
-   "sum": "The Export Controls Modernization Act passed the House 331-0 after unanimous Senate approval, but its fate depends on timing. The president has 10 days excluding Sundays to act, and if the bill is presented on or after Wednesday the window runs past the January 3 end of this Congress, opening the door to a pocket veto. The bill would deny licenses for the most advanced AI chips to China and cap China shipments of lesser chips at half of US-bound volumes. It also quadruples maximum civil penalties.",
-   "pts": [
-    "House vote was 331-0",
-    "Late presentment raises pocket-veto risk",
-    "China shipments of covered chips capped at 50% of US volume"
-   ],
-   "why": "Whether the bill becomes law decides how much China revenue Nvidia and other chipmakers can keep in 2027."
-  },
-  {
-   "id": "intel-china-crescent-island",
-   "h": "Intel lines up reported $20B+ China AI chip interest as Nvidia halts several China products",
-   "s": "Benzinga",
-   "u": "https://www.benzinga.com/node/64366364",
-   "ts": "2026-12-22T09:48:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "INTC",
-    "NVDA",
-    "BABA",
-    "TCEHY"
-   ],
-   "sum": "ByteDance, Alibaba and Tencent have reportedly backed commitments for more than two million of Intel's Crescent Island AI chips, a potential business above $20 billion, though these are not firm orders. Mass production is slated for the second quarter of 2027. At the same time, Nvidia has reportedly suspended shipments of four AI chip products to China and canceled trial shipments of another. Intel still fell more than 6% on Tuesday as the chip export bill weighed on the whole sector.",
-   "pts": [
-    "Reported 2M+ chip commitments from three Chinese tech giants",
-    "Not firm purchase orders; production from Q2 2027",
-    "Nvidia pauses several China-bound products"
-   ],
-   "why": "China demand shifting away from Nvidia is a direct revenue risk for NVDA and a swing factor for chip weightings in VTI."
   }
  ]
 }
