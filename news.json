@@ -1,6 +1,77 @@
 {
- "updated": "2026-12-24T17:45:00Z",
+ "updated": "2026-12-24T20:55:00Z",
  "items": [
+  {
+   "id": "us-futures-xmas-eve-dec24",
+   "h": "Dow closes at 50,544 and S&P 500 at 7,431 as every sector rises in Christmas Eve rally",
+   "s": "investingLive",
+   "u": "https://investinglive.com/stocks/us-stocks-close-higher-as-the-santa-claus-rally-gets-off-to-a-positive-start/",
+   "ts": "2026-12-24T18:10:00Z",
+   "imp": "h",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "DIA",
+    "QQQ",
+    "VTI",
+    "IWM"
+   ],
+   "sum": "US stocks finished the shortened Christmas Eve session firmly higher, with the Dow up about 0.9% to 50,544 and the S&P 500 up 0.7% to 7,431. The Nasdaq Composite added 0.7% and the Russell 2000 gained about 0.5%. All 11 S&P sectors closed in the green, led by communication services and real estate, while technology lagged. Indexes gave back a little of their intraday highs into the 1 p.m. close, and markets stay shut until Monday.",
+   "pts": [
+    "Dow +0.86%, S&P 500 +0.71%, Nasdaq +0.66%",
+    "All 11 sectors up; tech among the smallest gainers",
+    "Markets closed Dec 25, reopen Monday Dec 28"
+   ],
+   "why": "A broad, all-sector advance lifts total-market funds like VTI and opens the Santa rally window on a positive note."
+  },
+  {
+   "id": "megacaps-open-dec24",
+   "h": "Microsoft and Alphabet lead megacaps at the close; Nvidia ends at $141.83, Tesla slips",
+   "s": "investingLive",
+   "u": "https://investinglive.com/stocks/us-stocks-close-higher-as-the-santa-claus-rally-gets-off-to-a-positive-start/",
+   "ts": "2026-12-24T18:10:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "MSFT",
+    "GOOGL",
+    "AAPL",
+    "META",
+    "NVDA",
+    "AMZN",
+    "TSLA"
+   ],
+   "sum": "Six of the Magnificent Seven ended Christmas Eve higher. Microsoft gained about 1.4% and Alphabet 1.2%, with Apple and Meta each up close to 1%. Nvidia rose about 0.7% to close at $141.83 and Amazon added roughly 0.4%. Tesla was the lone decliner, edging down about 0.1%.",
+   "pts": [
+    "MSFT +1.4%, GOOGL +1.2%, AAPL +0.95%",
+    "NVDA +0.72% to $141.83; AMZN +0.35%",
+    "TSLA the only megacap in the red"
+   ],
+   "why": "Steady but modest megacap gains for NVDA and AMZN kept the large-cap growth names in step with the broader rally."
+  },
+  {
+   "id": "trump-to-sign-chip-bill-dec24",
+   "h": "Trump tells NBC he intends to sign AI chip export curbs, putting China's response in focus",
+   "s": "investingLive",
+   "u": "https://investinglive.com/stocks/us-stocks-close-higher-as-the-santa-claus-rally-gets-off-to-a-positive-start/",
+   "ts": "2026-12-24T17:30:00Z",
+   "imp": "h",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AMD",
+    "ASML",
+    "SOXX",
+    "VXUS"
+   ],
+   "sum": "President Trump said in an NBC interview that he plans to sign the bill tightening exports of AI chips and chipmaking equipment, after earlier saying only that he would see. Congress passed the measure without opposition, and he faces a Jan. 1 decision window. The bigger open question for markets is how Beijing reacts, including possible limits on rare earth exports. The comments came on the same day China confirmed a six-month trade truce extension.",
+   "pts": [
+    "Shift from earlier 'we'll see' stance on the bill",
+    "Curbs cover advanced AI chips and chip tools",
+    "Chinese retaliation, such as rare earth limits, is the key risk"
+   ],
+   "why": "Signing locks in tighter limits on Nvidia's China sales and raises the risk of a tit-for-tat that could unsettle chip stocks and international funds."
+  },
   {
    "id": "btc-48k-dec24",
    "h": "Bitcoin jumps about 6% to near $49,800 ahead of a $10 billion Christmas options expiry",
@@ -22,28 +93,6 @@
     "Second 6%+ day this week"
    ],
    "why": "BTC holders get a sharp bounce, but moves driven by options positioning in thin holiday trade can reverse quickly."
-  },
-  {
-   "id": "us-futures-xmas-eve-dec24",
-   "h": "S&P 500 climbs 0.7% to 7,431 and Dow tops 50,500 in Christmas Eve Santa rally",
-   "s": "Benzinga",
-   "u": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally",
-   "ts": "2026-12-24T17:08:00Z",
-   "imp": "h",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "QQQ",
-    "DIA",
-    "VTI"
-   ],
-   "sum": "Stocks extended their holiday rally into the half-day session, with the S&P 500 up about 0.7% near 7,431 and the Dow gaining roughly 414 points to about 50,513 by midday. The Nasdaq 100 rose about 0.8% and the Russell 2000 about 0.6%, while every one of the 11 S&P sectors traded higher. The S&P 500 has gained close to 8% over seven sessions, its strongest such stretch since April 2025. Trading ends at 1 p.m. ET and markets are closed Friday for Christmas.",
-   "pts": [
-    "S&P 500 ~7,431, Dow ~50,513",
-    "Best seven-session run since April 2025",
-    "VIX slips below 15"
-   ],
-   "why": "Broad funds like VTI are finishing the holiday week near highs, though thin volume means the move may not say much about January."
   },
   {
    "id": "treasury-10y-5pct-dec24",
@@ -232,29 +281,6 @@
     "Energy stocks still higher"
    ],
    "why": "Cheaper gas helps utilities and keeps household energy inflation in check."
-  },
-  {
-   "id": "megacaps-open-dec24",
-   "h": "Microsoft and Tesla lead megacaps at the open while Nvidia slips",
-   "s": "Lookonchain",
-   "u": "https://www.lookonchain.com/feeds/87541",
-   "ts": "2026-12-24T14:33:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "MSFT",
-    "TSLA",
-    "GOOGL",
-    "AMZN",
-    "NVDA"
-   ],
-   "sum": "All three major US indexes opened modestly higher Thursday. Among the largest tech names, Tesla gained about 1.1%, Microsoft about 1% and Alphabet about 1%, while Amazon rose roughly 0.6%. Nvidia was the lone laggard, down about 0.25%. Crypto-linked stocks such as Strategy and Coinbase were up 2-3% early.",
-   "pts": [
-    "Tesla, Microsoft, Alphabet up ~1%",
-    "Amazon +0.6%",
-    "Nvidia -0.25% at open"
-   ],
-   "why": "Shows the holiday gains were broad across megacaps, with AMZN participating and NVDA lagging."
   },
   {
    "id": "stoxx-five-week-high-dec24",
@@ -621,6 +647,27 @@
     "Foreigners net sellers"
    ],
    "why": "Korean chipmakers are a key slice of VXUS and move with the same AI demand that drives NVDA."
+  },
+  {
+   "id": "btc-etf-inflow-ibit-dec23",
+   "h": "Bitcoin ETFs snap two-day outflow streak as BlackRock's IBIT takes in $58.7 million",
+   "s": "crypto.news",
+   "u": "https://crypto.news/bitcoin-etfs-snap-two-day-outflow-streak-as-blackrock-draws-58-7m/",
+   "ts": "2026-12-24T06:38:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT",
+    "GBTC"
+   ],
+   "sum": "US spot bitcoin ETFs recorded net inflows of about $20 million on Wednesday, ending two days of withdrawals that totaled nearly $294 million. BlackRock's IBIT drew $58.7 million, its biggest daily intake since Dec. 9, while Grayscale's GBTC lost about $39 million. The funds are still down roughly $274 million for the holiday week and about $7.7 billion for 2026. Around $10 billion of bitcoin options expire on Deribit on Christmas morning.",
+   "pts": [
+    "Net inflow about $19.8M after $294M of outflows",
+    "IBIT +$58.7M; GBTC -$39.2M",
+    "2026 spot ETF outflows near $7.7B"
+   ],
+   "why": "A return of ETF buying would help support bitcoin's rebound, but flows remain negative for the week and year."
   },
   {
    "id": "nissan-toyota-engine-dec24",
@@ -1598,51 +1645,6 @@
     "Dow nearly flat at 49,781"
    ],
    "why": "The broad breadth shows the selloff was concentrated in chips, which matters for how diversified funds like VTI held up versus tech-heavy funds."
-  },
-  {
-   "id": "iran-drones-nvidia-jetson",
-   "h": "NYT: Iranian drones used against US forces contained Nvidia Jetson chips",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/iranian-drones-used-in-attacks-on-us-forces-and-allies-in-the-middle-east-over-the-past-six-months-contained-nvidia-nvda-jetson-chips-reports-nyt-citing-us-defense-officials",
-   "ts": "2026-12-22T21:01:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA"
-   ],
-   "sum": "The New York Times, citing US defense officials, reported that Iranian drones used in attacks on US forces and allies over the past six months contained Nvidia Jetson modules. Jetson chips are small computing boards used for robotics and edge AI. The report lands as Nvidia already faces a credit downgrade and new export legislation. It could add political pressure on the company over how its products reach restricted buyers.",
-   "pts": [
-    "Chips found in drones over the past six months",
-    "Adds to Nvidia compliance scrutiny"
-   ],
-   "why": "More scrutiny of Nvidia export compliance raises regulatory risk for an NVDA holder."
-  },
-  {
-   "id": "optical-equipment-chip-rout-dec22",
-   "h": "Coherent sinks 14% and Marvell, Lumentum and AMD drop 7-9% in broad chip selloff",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
-   "ts": "2026-12-22T20:01:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "COHR",
-    "MRVL",
-    "LITE",
-    "AMD",
-    "LRCX",
-    "AMAT",
-    "ASML",
-    "TSM",
-    "AVGO"
-   ],
-   "sum": "The chip export bill hit a wide range of semiconductor suppliers on Tuesday, not just Nvidia. Optical-networking names Coherent and Lumentum were among the worst performers, while Marvell, AMD, Lam Research and Applied Materials each lost around 6% to 9%. Larger names such as TSMC, Broadcom and ASML fell a more modest 3% to 4.5%. Lam's heavy reliance on China for revenue made equipment makers a focus of the selling.",
-   "pts": [
-    "Coherent about -14%, Lumentum about -9%, Marvell about -8%",
-    "AMD, Lam and Applied Materials down roughly 6-7%",
-    "TSMC, Broadcom, ASML lower by 3-4.5%"
-   ],
-   "why": "Losses spread through the AI hardware supply chain that dominates growth and tech fund holdings."
   }
  ]
 }
