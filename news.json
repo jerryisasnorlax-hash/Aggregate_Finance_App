@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:55:00Z",
+ "updated": "2026-12-24T06:00:00Z",
  "items": [
   {
    "id": "hang-seng-xmas-eve-open",
@@ -413,26 +413,6 @@
    "why": "Shows AI firms keep locking in long-term compute, supporting chip and power demand behind NVDA and AMZN."
   },
   {
-   "id": "chip-5pct-days-record",
-   "h": "Chip stocks have had more 5% swing days this year than any year since 2002",
-   "s": "TheStreet Pro",
-   "u": "https://pro.thestreet.com/stock-market-today/2026-12-23",
-   "ts": "2026-12-23T18:15:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "SOXX",
-    "NVDA"
-   ],
-   "sum": "The Philadelphia semiconductor index has moved more than 5% in a single day 33 times in 2026, the most since 2002. Those big days split roughly evenly, with 18 gains and 15 losses. Tuesday's 4.6% drop on the chip export bill was the latest sharp swing. The figures highlight how volatile the AI hardware trade has become.",
-   "pts": [
-    "33 days of 5%+ moves in 2026",
-    "18 up days, 15 down days",
-    "Most volatile year since 2002"
-   ],
-   "why": "Heavy semiconductor exposure, including NVDA, means bigger swings in growth fund values."
-  },
-  {
    "id": "gdpnow-q4-cut-08",
    "h": "Atlanta Fed GDPNow cuts fourth-quarter growth estimate to 0.8% from 1.5%",
    "s": "investingLive",
@@ -589,27 +569,6 @@
     "Brent and WTI each down about $3.2"
    ],
    "why": "Lower oil eases inflation worries slightly, helping bonds and fuel-sensitive stocks."
-  },
-  {
-   "id": "redbook-holiday-sales-116",
-   "h": "Big-box holiday sales accelerate, with Redbook same-store sales up 11.6%",
-   "s": "TheStreet Pro",
-   "u": "https://pro.thestreet.com/stock-market-today/2026-12-23",
-   "ts": "2026-12-23T15:55:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "AMZN",
-    "WMT",
-    "XRT"
-   ],
-   "sum": "Redbook's weekly tally of large retailers showed same-store sales up 11.6% from a year earlier in the week to Dec. 19. That was faster than the prior week's 9.8% pace. The data point to solid late holiday spending despite weak consumer confidence. Personal spending also rose 0.4% in November.",
-   "pts": [
-    "Same-store sales +11.6% year over year",
-    "Up from 9.8% the week before",
-    "Spending holding up despite sour mood"
-   ],
-   "why": "Strong holiday spending supports retailers like Amazon even as confidence surveys slump."
   },
   {
    "id": "djt-margin-call-dec23",
@@ -1355,6 +1314,25 @@
    "why": "Governance and export questions add a new layer of risk for NVDA holders beyond the China sales ban."
   },
   {
+   "id": "btc-christmas-puts-edge",
+   "h": "Bearish puts dominate the $12 billion Christmas bitcoin options expiry",
+   "s": "Crypto Briefing",
+   "u": "https://cryptobriefing.com/bitcoin-options-expiry-christmas-puts-advantage/",
+   "ts": "2026-12-22T17:59:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC"
+   ],
+   "sum": "About $12 billion of bitcoin options expire on December 25, most of them on Deribit. Put options outweigh calls so heavily that bears would keep an edge of roughly $738 million even if bitcoin climbed about 9% to $49,100 by settlement. The biggest put positions sit between $35,000 and $45,000, while large call bets cluster at $80,000 and above. Settlement uses an index average taken just before 08:00 UTC.",
+   "pts": [
+    "~$12B notional expiring Dec 25",
+    "Puts lead even with a 9% rally",
+    "Heavy put strikes at $35K-$45K"
+   ],
+   "why": "Large expiries can cause sharp, short-lived price swings in BTC during thin holiday trading."
+  },
+  {
    "id": "china-countermeasures-truce-jan10",
    "h": "China vows countermeasures over chip bill as US trade truce nears its January 10 expiry",
    "s": "StockAnalysis",
@@ -1377,47 +1355,6 @@
    "why": "A breakdown of the truce could revive tariffs and mineral curbs that hit both US and international stock funds."
   },
   {
-   "id": "lam-amat-8pct-export-bill",
-   "h": "Lam Research and Applied Materials sink about 8% as chip bill threatens China tool sales",
-   "s": "Tech Times",
-   "u": "https://www.techtimes.com/articles/332874/20261222/chip-export-bill-lam-research-applied-materials-fall-8-china-threatens-countermeasures.htm",
-   "ts": "2026-12-22T17:33:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "LRCX",
-    "AMAT",
-    "ASML",
-    "NVDA"
-   ],
-   "sum": "Chip-equipment makers were among Tuesday's worst performers, with Lam Research and Applied Materials each down roughly 8% by midday and ASML off about 5%. The export bill would require licenses to service chipmaking tools at covered Chinese facilities and give allies 150 days to align their rules. China has been a large customer for these firms, accounting for 28% of Applied Materials' systems and services revenue last fiscal year. Jefferies estimates tens of billions of dollars of Nvidia data-center sales could also be at risk.",
-   "pts": [
-    "LRCX -8.1%, AMAT -7.9%, ASML -5.1% at midday",
-    "Bill restricts servicing of tools in China",
-    "China was 28% of AMAT systems and services revenue"
-   ],
-   "why": "Equipment makers are big index weights in tech, so their China exposure can hit VTI and growth-oriented funds like FACGX."
-  },
-  {
-   "id": "trump-close-out-iran",
-   "h": "Trump says he is very close to closing out Iran as Gulf attacks continue",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/us-president-trump-says-he-is-very-close-to-closing-out-iran",
-   "ts": "2026-12-22T17:31:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "CL=F",
-    "BZ=F"
-   ],
-   "sum": "In a social media post, President Trump said he is very close to wrapping up the Iran situation, without saying whether he meant a deal or an end to military action. The comment came as Iran Revolutionary Guards claimed strikes on a base in Kuwait and US Patriot sites. Another tanker fire was reported in the Strait of Hormuz. Oil still closed sharply higher on the day.",
-   "pts": [
-    "Unclear whether a deal or military end is meant",
-    "IRGC claimed strikes on Kuwait base"
-   ],
-   "why": "A real resolution could pull oil and inflation expectations lower, which would help bonds; continued conflict does the opposite."
-  },
-  {
    "id": "houthi-saudi-aramco-claims",
    "h": "Houthis claim strikes on Saudi energy sites as Iran's Guards say four tankers are ablaze",
    "s": "Arbiterz",
@@ -1436,27 +1373,6 @@
     "Escalation coincides with Trump-Eisenkot talks"
    ],
    "why": "Any threat to Saudi output raises the risk of an oil spike that would hurt stocks and bonds alike."
-  },
-  {
-   "id": "btc-etf-outflows-dec21",
-   "h": "Bitcoin slips below $45,000 as spot ETFs lose $217 million on Monday",
-   "s": "CryptoTicker",
-   "u": "https://cryptoticker.io/en/bitcoin-etf-outflows-blackrock-fidelity-price-below-45000/",
-   "ts": "2026-12-22T17:17:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "IBIT",
-    "FBTC"
-   ],
-   "sum": "US spot bitcoin ETFs saw about $217 million of net outflows on Monday, led by BlackRock and Fidelity funds at roughly $100 million each. Bitcoin dipped under $45,000 on Tuesday morning after briefly topping $45,900 overnight. ETFs have lost money on five of the last six sessions, about $1.1 billion in total. Sentiment gauges remain at extreme fear.",
-   "pts": [
-    "ETF outflows about $217M Monday",
-    "BTC near $44,900",
-    "Five of six sessions negative"
-   ],
-   "why": "Persistent ETF selling keeps pressure on BTC holdings heading into year-end."
   },
   {
    "id": "anthropic-slides-7pct-dec22",
@@ -1502,46 +1418,24 @@
    "why": "Semiconductors are a big slice of VTI and growth funds, and NVDA is directly exposed to tighter China rules."
   },
   {
-   "id": "apollo-silicon-ranch-shell",
-   "h": "Apollo funds buy Shell's 32% Silicon Ranch stake for about $1.5 billion",
-   "s": "MarketScreener",
-   "u": "https://www.marketscreener.com/news/funds-managed-by-apollo-global-management-inc-signed-an-agreement-to-acquire-32-35-stake-in-silic-ce7959dad98df125",
-   "ts": "2026-12-22T16:36:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "APO",
-    "SHEL"
-   ],
-   "sum": "Funds managed by Apollo agreed to buy Shell's entire 32.35% stake in solar developer Silicon Ranch for about $1.46 billion in cash. Apollo is expected to become the largest shareholder once the deal closes, likely in the first half of 2027. Shell expects about $1.28 billion net after adjustments, part of its push to sell non-core assets.",
-   "pts": [
-    "About $1.46B cash for 32.35%",
-    "Close expected first half 2027",
-    "Shell keeps pruning renewables"
-   ],
-   "why": "Shows private capital still paying up for energy infrastructure, relevant to international and energy holdings."
-  },
-  {
    "id": "abbvie-raynovent-obesity",
-   "h": "AbbVie licenses a GLP-1/GIP obesity drug from China's Raynovent",
-   "s": "STAT",
-   "u": "https://statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company",
+   "h": "AbbVie licenses a Chinese obesity drug; rival Viking Therapeutics plunges about 28%",
+   "s": "Stocktwits",
+   "u": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-after-four-day-rally-nvda-orcl-intc-vktx-in-focus/cNdhfVzRa4m",
    "ts": "2026-12-22T15:47:00Z",
    "imp": "m",
    "cat": "Business",
    "rel": [
     "ABBV",
-    "LLY",
-    "NVO",
-    "PRHCX"
+    "VKTX"
    ],
-   "sum": "AbbVie has licensed an experimental obesity treatment that targets the GLP-1 and GIP hormones from Guangdong Raynovent Biotech. The deal makes AbbVie the latest big drugmaker to look to China for weight-loss candidates as it tries to catch up with Eli Lilly and Novo Nordisk. Financial terms were not disclosed publicly. In other biotech news, AstraZeneca dropped its volrustomig program after a head-and-neck cancer study.",
+   "sum": "AbbVie licensed a dual GLP-1/GIP weight-loss candidate from China's Guangdong Raynovent, paying $150 million upfront with up to $2.05 billion more in milestones plus royalties. The move hit Viking Therapeutics, whose own obesity drug had made it a takeover favorite; Viking shares fell nearly 28% to about $28 on Monday. Analysts at William Blair said a Viking buyout now looks unlikely before its Phase 3 data arrive in the second half of 2027.",
    "pts": [
-    "Dual GLP-1/GIP drug licensed from Raynovent",
-    "Terms not disclosed",
-    "AstraZeneca scraps volrustomig"
+    "$150M upfront, up to $2.05B in milestones",
+    "Viking down ~28% to about $28",
+    "Viking Phase 3 readouts due 2H 2027"
    ],
-   "why": "Big pharma's push into obesity drugs and China licensing is a key theme for health-care funds like PRHCX."
+   "why": "Big pharma keeps sourcing cheaper drug candidates from China, which matters for the biotech and pharma names inside health-care funds like PRHCX."
   },
   {
    "id": "consumer-confidence-dec-922",
@@ -1566,72 +1460,167 @@
    "why": "Weaker consumer mood can hit spending-driven names like AMZN and complicates the Fed's hiking path that drives bond fund returns."
   },
   {
-   "id": "btc-worst-quarter-since-2022",
-   "h": "Bitcoin sits near $45,100, down about 46% this quarter, its worst since 2022",
-   "s": "Bitcoin Magazine",
-   "u": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-45000-heads",
-   "ts": "2026-12-22T14:33:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "MSTR",
-    "MARA",
-    "RIOT",
-    "IREN"
-   ],
-   "sum": "Bitcoin traded around $45,100 on Tuesday after briefly dipping below $44,600 overnight, leaving it roughly 46% below where it began the quarter. December alone accounts for a drop of about 24%, driven by worries over quantum-computing risks to cryptography, high US interest rates and a strong dollar. Mining stocks fell in early trading, and Wednesday's PCE data is the next catalyst.",
-   "pts": [
-    "Down about 46% since Oct. 1, worst quarter since Q2 2022",
-    "December decline about 24%; quarter low near $40,800 on Dec. 5",
-    "Miners Riot and IREN down 3-4% early"
-   ],
-   "why": "BTC holders face a deep drawdown with rate-hike pressure still a headwind into year-end."
-  },
-  {
-   "id": "export-act-provisions-china",
-   "h": "Chip bill would bar top AI chips to China; Beijing threatens countermeasures",
-   "s": "JournalArta",
-   "u": "https://journalarta.com/en/2026/12/22/nvidia-amd-stocks-fall-china-chip-export-bill/",
-   "ts": "2026-12-22T14:28:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "NVDA",
-    "AMD",
-    "LRCX",
-    "ASML"
-   ],
-   "sum": "The export package passed the House 331-0 and would deny licenses for the most powerful data center chips to China. It also requires notice to Congress before other advanced chip licenses, a tracking feature for exported AI chips and licenses for key chipmaking tools. China's Commerce Ministry said the bill would disrupt supply chains and promised countermeasures if it becomes law. Nvidia's China and Hong Kong sales were about $11 billion, or roughly 9.5% of revenue, last quarter.",
-   "pts": [
-    "Top AI chips barred, tool exports need licenses",
-    "China warns of retaliation",
-    "China about 9.5% of Nvidia revenue"
-   ],
-   "why": "Retaliation risk adds a trade-war overhang to NVDA, chip-equipment names and international funds like VXUS."
-  },
-  {
-   "id": "nvidia-premarket-export-act",
-   "h": "Nvidia falls about 5% before the bell as Congress sends export bill to Trump",
-   "s": "Forbes",
-   "u": "https://www.forbes.com/sites/zacharyfolk/2026/12/22/nvidia-down-in-premarket-after-congress-passes-export-control-bill/",
-   "ts": "2026-12-22T14:10:00Z",
+   "id": "chip-bill-pocket-veto-window",
+   "h": "Chip export bill could die unsigned if presentment slips past Tuesday, creating pocket-veto risk",
+   "s": "Tech Times",
+   "u": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm",
+   "ts": "2026-12-22T12:38:00Z",
    "imp": "m",
    "cat": "Tech",
    "rel": [
     "NVDA",
     "AMD",
-    "MU",
-    "INTC",
-    "AVGO"
+    "INTC"
    ],
-   "sum": "Nvidia shares were down about 5.1% in early premarket trading after the House followed the Senate in passing the Export Controls Modernization Act. The bipartisan bill would impose stricter rules on chip sales to China and now needs the president's signature. Other chipmakers also fell before the open, with AMD and Micron each down about 5.7%, Intel about 4% and Broadcom near 3.7%.",
+   "sum": "The Export Controls Modernization Act passed the House 331-0 after unanimous Senate approval, but its fate depends on timing. The president has 10 days excluding Sundays to act, and if the bill is presented on or after Wednesday the window runs past the January 3 end of this Congress, opening the door to a pocket veto. The bill would deny licenses for the most advanced AI chips to China and cap China shipments of lesser chips at half of US-bound volumes. It also quadruples maximum civil penalties.",
    "pts": [
-    "NVDA about -5% premarket",
-    "AMD and Micron near -5.7%",
-    "Bill awaits Trump's signature"
+    "House vote was 331-0",
+    "Late presentment raises pocket-veto risk",
+    "China shipments of covered chips capped at 50% of US volume"
    ],
-   "why": "NVDA is a direct holding, and a signed bill could limit one of its remaining overseas growth markets."
+   "why": "Whether the bill becomes law decides how much China revenue Nvidia and other chipmakers can keep in 2027."
+  },
+  {
+   "id": "voyager-nasa-lunar",
+   "h": "Voyager Technologies rises on about $160 million NASA lunar payload contract",
+   "s": "Stocktwits",
+   "u": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-after-four-day-rally-nvda-orcl-intc-vktx-in-focus/cNdhfVzRa4m",
+   "ts": "2026-12-22T10:53:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "VOYG"
+   ],
+   "sum": "Voyager Technologies gained more than 4% before the bell after winning a NASA contract worth about $160 million. The work involves delivering a payload to the Moon's south pole by 2029. The stock is up about 22% this month. The award adds to a busy stretch for space-related stocks.",
+   "pts": [
+    "Contract worth ~$160M",
+    "Lunar south pole delivery by 2029",
+    "Stock up ~22% in December"
+   ],
+   "why": "A small-cap space name; minor for broad funds but part of the space-sector momentum around SpaceX."
+  },
+  {
+   "id": "intel-china-crescent-island",
+   "h": "Intel lines up reported $20B+ China AI chip interest as Nvidia halts several China products",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/node/64366364",
+   "ts": "2026-12-22T09:48:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "INTC",
+    "NVDA",
+    "BABA",
+    "TCEHY"
+   ],
+   "sum": "ByteDance, Alibaba and Tencent have reportedly backed commitments for more than two million of Intel's Crescent Island AI chips, a potential business above $20 billion, though these are not firm orders. Mass production is slated for the second quarter of 2027. At the same time, Nvidia has reportedly suspended shipments of four AI chip products to China and canceled trial shipments of another. Intel still fell more than 6% on Tuesday as the chip export bill weighed on the whole sector.",
+   "pts": [
+    "Reported 2M+ chip commitments from three Chinese tech giants",
+    "Not firm purchase orders; production from Q2 2027",
+    "Nvidia pauses several China-bound products"
+   ],
+   "why": "China demand shifting away from Nvidia is a direct revenue risk for NVDA and a swing factor for chip weightings in VTI."
+  },
+  {
+   "id": "bofa-sp-double-bottom",
+   "h": "BofA strategist says an S&P 500 close above 7,428 would confirm a bullish double bottom",
+   "s": "Stocktwits",
+   "u": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-futures-climb-nasdaq-futures-slip-overnight-as-markets-hope-for-santa-claus-rally-spcx-pltr-gld-skhy-in-focus/cNdhRTCRaEH",
+   "ts": "2026-12-22T03:39:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "VTI"
+   ],
+   "sum": "Bank of America technical strategist Paul Ciana said a close above 7,428 on the S&P 500 could confirm a double-bottom pattern, with an upside target near 7,960 in the first half of 2027. Oppenheimer's Ari Wald sees resistance in the 7,700 to 7,800 area. The index closed at 7,349 on Monday after a fourth straight gain. Chart levels like these are often watched by short-term traders.",
+   "pts": [
+    "Confirmation level: 7,428",
+    "Target ~7,960 in 1H 2027",
+    "Oppenheimer flags 7,700-7,800 resistance"
+   ],
+   "why": "Gives broad-market fund holders a sense of the levels traders are watching for a year-end breakout."
+  },
+  {
+   "id": "asts-carrier-jv-d2d",
+   "h": "AST SpaceMobile soars about 17% after carrier venture picks it for satellite-to-phone service",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/node/64363914",
+   "ts": "2026-12-21T21:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "ASTS",
+    "T",
+    "TMUS",
+    "VZ"
+   ],
+   "sum": "A joint venture of AT&T, T-Mobile and Verizon chose AST SpaceMobile as its first direct-to-device satellite partner. The arrangement is an agreement in principle, with commercial service targeted for 2027. AST shares jumped about 17% to near $33 on Monday. The deal signals that the big US carriers want a shared space-based coverage option.",
+   "pts": [
+    "All three big US carriers involved",
+    "Agreement in principle; service targeted 2027",
+    "Shares up ~17%"
+   ],
+   "why": "A sign of growing commercial demand for satellite connectivity, a theme that also touches SpaceX's valuation."
+  },
+  {
+   "id": "roblox-oppenheimer-84",
+   "h": "Roblox jumps nearly 9% after Oppenheimer lifts price target to $84",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/node/64363914",
+   "ts": "2026-12-21T21:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "RBLX"
+   ],
+   "sum": "Oppenheimer analyst Martin Yang raised his Roblox price target to $84 from $55 and kept an Outperform rating. The shares rose about 8.7% to around $78 on Monday. The upgrade came during a broader rebound in growth and tech stocks. Roblox remains a volatile, sentiment-driven name.",
+   "pts": [
+    "Target raised to $84 from $55",
+    "Shares up ~8.7%",
+    "Outperform rating kept"
+   ],
+   "why": "A minor single-stock move, relevant mainly as a read on risk appetite in growth stocks."
+  },
+  {
+   "id": "strategy-buys-1500-btc",
+   "h": "Strategy triples weekly bitcoin buying to 1,500 BTC, lifting holdings to 855,000",
+   "s": "Cointelegraph",
+   "u": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million",
+   "ts": "2026-12-21T13:28:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "MSTR",
+    "BTC"
+   ],
+   "sum": "Strategy bought 1,500 bitcoin for about $68 million at an average near $45,550, taking its stash to 855,000 coins. It funded the purchase with roughly $630 million of common stock sales, part of which also went to buying back $328 million of its STRC preferred shares. The company's average cost is around $75,000 per coin, leaving the treasury well under water at current prices. Its cash reserve rose to about $1.08 billion.",
+   "pts": [
+    "1,500 BTC at ~$45,550 average",
+    "Holdings now 855,000 BTC",
+    "Average cost near $75,000 per coin"
+   ],
+   "why": "The largest corporate bitcoin buyer is still adding, a modest support for BTC, but its paper losses show the risk of leveraged crypto treasuries."
+  },
+  {
+   "id": "amazon-vistra-beaver-valley",
+   "h": "Amazon signs 20-year nuclear power deal with Vistra and backs a 960 MW X-energy reactor plan",
+   "s": "POWER Magazine",
+   "u": "https://powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley",
+   "ts": "2026-12-21T12:37:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "AMZN",
+    "VST"
+   ],
+   "sum": "Vistra will supply Amazon with the full 1,872 MW output of its Beaver Valley nuclear plant in Pennsylvania under a 20-year agreement that starts in January 2027 and reaches full volume by 2029. Separately, Vistra and X-energy plan a 12-unit, 960 MW small modular reactor project at the same site, with Amazon helping fund development. Final investment decisions on the new reactors have not been made. Vistra shares jumped about 6.5% on the news.",
+   "pts": [
+    "1,872 MW of existing nuclear output locked up for 20 years",
+    "Proposed 12-reactor, 960 MW Xe-100 build at the site",
+    "Vistra rose about 6.5%"
+   ],
+   "why": "Amazon is securing long-term power for AI data centers, a key cost and capacity input behind AWS growth for AMZN holders."
   }
  ]
 }
