@@ -1,25 +1,379 @@
 {
- "updated": "2026-12-24T06:00:00Z",
+ "updated": "2026-12-24T14:05:00Z",
  "items": [
   {
-   "id": "hang-seng-xmas-eve-open",
-   "h": "Hang Seng dips at open of Christmas Eve half-day; Tencent and Meituan slip",
-   "s": "Dimsum Daily",
-   "u": "https://www.dimsumdaily.hk/hang-seng-index-opens-81-points-lower-on-christmas-eve-half-day-session-as-tencent-and-meituan-slip-1/",
-   "ts": "2026-12-24T01:49:00Z",
+   "id": "stoxx-five-week-high-dec24",
+   "h": "European stocks close at five-week high; STOXX 600 posts best week in a month",
+   "s": "Reuters via Devdiscourse",
+   "u": "https://www.devdiscourse.com/article/international/4025699-european-shares-scale-five-week-peak-in-christmas-eve-rally",
+   "ts": "2026-12-24T13:33:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VGK",
+    "VXUS",
+    "ASML"
+   ],
+   "sum": "The STOXX 600 rose about 0.2% to 658 in a shortened session, its highest close since mid-November and capping its biggest weekly gain in four weeks. German, Swiss and Italian exchanges were shut. Chip equipment names such as ASML and BE Semiconductor rose, and defense stocks had their best week in six months with Rheinmetall up 3.6%.",
+   "pts": [
+    "STOXX 600 at 658, highest since Nov. 16",
+    "European stocks up 11.2% in 2026 vs 7.8% for S&P 500",
+    "Rheinmetall +3.6%; ASML +0.8%"
+   ],
+   "why": "Europe's outperformance this year has been a tailwind for international funds like VXUS relative to US-only holdings."
+  },
+  {
+   "id": "btc-48k-dec24",
+   "h": "Bitcoin climbs about 3% to near $48,600 even as sentiment stays in extreme fear",
+   "s": "EconoTimes",
+   "u": "https://econotimes.com/Bitcoin-Trades-Above-48-000-as-Fear-Gauge-Remains-in-Extreme-Fear-1789554",
+   "ts": "2026-12-24T13:04:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT",
+    "COIN",
+    "MSTR"
+   ],
+   "sum": "Bitcoin rebounded to roughly $48,600 Thursday morning, up about 3% over 24 hours, while trading volume fell sharply. The Crypto Fear and Greed Index edged up to 13, still in extreme fear territory. Ether gained close to 3% toward $1,570. A large options expiry on Christmas Day could add volatility in thin holiday liquidity.",
+   "pts": [
+    "BTC ~$48,600, +3% in 24 hours",
+    "Fear and Greed index at 13",
+    "ETH up nearly 3% near $1,570"
+   ],
+   "why": "BTC holders get a bounce, but the token remains far below its highs and ETF outflows have yet to reverse."
+  },
+  {
+   "id": "gold-silver-rebound-dec24",
+   "h": "Gold rises 1.7% to about $3,643 and silver climbs past $42 as the dollar eases",
+   "s": "BullionVault",
+   "u": "https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-christmas-dollar-122420261",
+   "ts": "2026-12-24T13:02:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD",
+    "SLV"
+   ],
+   "sum": "Precious metals rallied in thin Christmas Eve trade, with gold fixing around $3,643 an ounce in London and silver near $42.40. The dollar pulled back from near a 21-month high, slipping against the yuan after the trade truce was confirmed. Gold is still about 20% below last Christmas Eve, and silver is down more than 40% from a year ago.",
+   "pts": [
+    "Gold ~$3,643, up 1.7% on the day",
+    "Silver ~$42.40",
+    "Gold 20% lower than a year ago"
+   ],
+   "why": "Gold's slump this year reflects high real yields; a softer dollar offers some relief for commodity holdings."
+  },
+  {
+   "id": "us-futures-xmas-eve-dec24",
+   "h": "US stock futures edge up ahead of 1 p.m. Christmas Eve close",
+   "s": "JBizNews",
+   "u": "https://jbiznews.com/wall-street-futures-rise-ahead-of-1-p-m-christmas-eve-close/",
+   "ts": "2026-12-24T12:43:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "QQQ",
+    "DIA",
+    "VTI"
+   ],
+   "sum": "US index futures were modestly higher early Thursday as traders prepared for a shortened session that ends at 1 p.m. ET. S&P 500 futures were up roughly 0.2% near 7,458 and Dow futures about 0.25% near 50,610, extending Wednesday's broad rally. Volume is expected to be very thin, and markets are shut Friday for Christmas.",
+   "pts": [
+    "S&P 500 futures +0.2%, Nasdaq-100 futures +0.3%",
+    "Cash market closes at 1 p.m. ET; closed Dec. 25",
+    "Follows Wednesday's 0.8% S&P 500 gain"
+   ],
+   "why": "A calm holiday session keeps broad funds like VTI near three-week highs, but thin liquidity can exaggerate any surprise move."
+  },
+  {
+   "id": "ftse-sixth-gain-dec24",
+   "h": "FTSE 100 rises 0.4% to 10,946 for a sixth straight gain, near record",
+   "s": "BritBrief",
+   "u": "https://britbrief.co.uk/business/markets/ftse-100-extends-santa-rally-on-takeover-activity.html",
+   "ts": "2026-12-24T12:35:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "EWU",
+    "VXUS"
+   ],
+   "sum": "London's blue-chip index closed its half-day session up about 0.4% at 10,946, extending its winning run to six sessions. Takeover activity led the way, with Imperial Brands jumping about 5% after its board signaled support for a bid. Miners and financials also helped lift the index toward record territory.",
+   "pts": [
+    "FTSE 100 closes at 10,946",
+    "Six straight gains",
+    "Imperial Brands +5%"
+   ],
+   "why": "UK large caps are a meaningful part of international funds and benefit from deal activity and resource strength."
+  },
+  {
+   "id": "oil-tankers-oman-iraq-dec24",
+   "h": "Brent steadies near $90 as new tanker strikes off Oman and Iraq offset Trump's Iran restraint",
+   "s": "Cornerstone Futures",
+   "u": "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-holds-above-90-into-christmas-as-tanker-attacks-reach-the-transfer-hubs",
+   "ts": "2026-12-24T12:07:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "USO",
+    "XLE",
+    "BNO"
+   ],
+   "sum": "Oil was roughly flat Thursday morning after Wednesday's sharp drop, with Brent near $90.66 and WTI around $81.13. Fresh attacks on tankers anchored off Oman and near Basra kept supply worries alive even as Trump said Hormuz flows were robust. Estimates suggest Hormuz exports are still running at about half of pre-war levels, while US crude and fuel inventories unexpectedly rose last week.",
+   "pts": [
+    "Brent ~$90.66, WTI ~$81.13",
+    "Tankers hit off Oman's Sohar and south of Basra",
+    "Hormuz flows estimated near 10 million barrels a day"
+   ],
+   "why": "Oil in the $80-$90 range keeps inflation sticky, feeding Fed hike expectations that weigh on bonds and stocks."
+  },
+  {
+   "id": "fed-cook-xmas-eve-calendar",
+   "h": "Fed Governor Cook speaks as T-bill auctions and mortgage data fill a short session",
+   "s": "TipRanks",
+   "u": "https://www.tipranks.com/news/wall-street-enters-3-5-hour-christmas-eve-session-caught-between-easing-u-s-china-trade-tensions-and-high-borrowing-costs",
+   "ts": "2026-12-24T11:45:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "BND"
+   ],
+   "sum": "Fed Governor Lisa Cook, who earlier this month argued the Fed has more tightening to do, is scheduled to speak at 9:30 a.m. ET. The Treasury sells $100 billion of 4-week and $95 billion of 8-week bills at 10 a.m., and Freddie Mac releases weekly mortgage rates at noon. The 30-year fixed rate last stood at 7.15%.",
+   "pts": [
+    "Cook has backed further hikes",
+    "$195 billion of short-term bills on offer",
+    "30-year mortgage rate last at 7.15%"
+   ],
+   "why": "Any hawkish signal from Cook would reinforce January hike bets that weigh on bonds and rate-sensitive stocks."
+  },
+  {
+   "id": "treasury-10y-5pct-dec24",
+   "h": "10-year Treasury yield holds near 5.02% in holiday trade; bond market shuts at 2 p.m.",
+   "s": "The Company Chronicle",
+   "u": "https://thecompanychronicle.com/story/before-the-bell-december-24-2026",
+   "ts": "2026-12-24T11:42:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "BND",
+    "IEF"
+   ],
+   "sum": "Treasury yields were little changed early Thursday after the 10-year ended Wednesday at about 5.03% and the 2-year at 4.86%. Hot PCE inflation data have kept futures pricing a strong chance of a January Fed hike. Bond trading is scheduled to close early at 2 p.m. ET, and the Treasury will also announce sizes for next week's 2-, 5- and 7-year note sales.",
+   "pts": [
+    "10-year near 5.02%, 2-year 4.86%",
+    "January hike odds around 85%",
+    "Early 2 p.m. ET close for bonds"
+   ],
+   "why": "Yields near 5% keep pressure on bond fund prices and on richly valued growth stocks, while offering higher income on new money."
+  },
+  {
+   "id": "santa-rally-window-opens",
+   "h": "Santa Claus rally window opens; S&P 500 has missed it three years running",
+   "s": "TipRanks",
+   "u": "https://www.tipranks.com/news/wall-street-enters-3-5-hour-christmas-eve-session-caught-between-easing-u-s-china-trade-tensions-and-high-borrowing-costs",
+   "ts": "2026-12-24T11:41:00Z",
    "imp": "l",
    "cat": "Markets",
    "rel": [
-    "VXUS",
-    "TCEHY"
+    "SPY",
+    "VTI"
    ],
-   "sum": "Hong Kong stocks opened slightly lower in a shortened Christmas Eve session, with the Hang Seng down about 81 points near 22,512. The tech index slipped about 0.4%, and Tencent and Meituan each lost around 1%. The benchmark soon pared losses and edged into positive territory. Chinese AI names MiniMax and Z.AI posted gains.",
+   "sum": "Thursday marks the start of the seven-session seasonal stretch running through Jan. 5 that historically tends to favor stocks. The S&P 500 failed to gain in this window in each of the last three years. The index ended Wednesday at 7,378, still about 5.6% below its October record, so a year-end push is in play but far from assured.",
    "pts": [
-    "Hang Seng opened about 81 points lower",
-    "Half-day session for Christmas Eve",
-    "AI stocks MiniMax, Z.AI higher"
+    "Window runs through Jan. 5",
+    "S&P 500 about 5.6% below Oct. 6 record",
+    "Holiday volume typically about a third of normal"
    ],
-   "why": "Hong Kong tech is a key part of the emerging-market slice of international funds like VXUS."
+   "why": "Seasonal patterns are weak signals, but a year-end rally would help broad equity funds finish a choppy year on firmer footing."
+  },
+  {
+   "id": "amazon-openai-film-neon",
+   "h": "Amazon MGM drops release of $45 million OpenAI film 'Artificial'; Neon takes it on",
+   "s": "El Fondo",
+   "u": "https://el-fondo.com/en/news/amazon-shelves-45-million-openai-film-as-partnership-grows",
+   "ts": "2026-12-24T11:07:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "AMZN"
+   ],
+   "sum": "Amazon MGM Studios decided not to release its film about OpenAI and Sam Altman, handing distribution to indie studio Neon for no upfront fee. Neon plans a theatrical run with at least $10 million in marketing. The move comes as Amazon deepens its business ties with OpenAI, including a large AWS cloud commitment.",
+   "pts": [
+    "$45 million film passed to Neon",
+    "Neon pledges $10M+ marketing",
+    "Amazon-OpenAI cloud ties keep growing"
+   ],
+   "why": "Minor for AMZN financially, but it highlights how closely Amazon's AWS growth is now tied to OpenAI."
+  },
+  {
+   "id": "imperial-brands-final-bid",
+   "h": "Imperial Brands board leans toward backing £30bn Altria-Japan Tobacco offer; shares jump 5%",
+   "s": "Reuters via Devdiscourse",
+   "u": "https://www.devdiscourse.com/article/international/4025699-european-shares-scale-five-week-peak-in-christmas-eve-rally",
+   "ts": "2026-12-24T10:00:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "MO",
+    "IMBBY",
+    "JAPAY"
+   ],
+   "sum": "Imperial Brands said it is inclined to recommend the joint cash proposal from Altria and Japan Tobacco valuing the company at roughly £30 billion, or 40 pounds a share. The shares rose almost 5% to their highest level since 2017. The deadline for the bidders to make a firm offer has been pushed back to Jan. 15.",
+   "pts": [
+    "Board 'minded' to recommend 40-pound-a-share offer",
+    "Shares at highest since April 2017",
+    "Firm-offer deadline moved to Jan. 15"
+   ],
+   "why": "One of the largest tobacco deals in years would reshape the sector and is a notable driver of UK index gains."
+  },
+  {
+   "id": "yen-161-warnings-dec24",
+   "h": "Yen firms to about 161.75 per dollar as Japanese officials repeat volatility warnings",
+   "s": "FinScans",
+   "u": "https://finscans.com/news/2026/12/24/usdjpy-slips-to-16175-as-japan-officials-warn-against-yen",
+   "ts": "2026-12-24T08:30:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "FXY",
+    "EWJ"
+   ],
+   "sum": "The dollar slipped back below 162 yen on Thursday as Tokyo officials again cautioned against rapid currency moves. The yen remains near the level that prompted intervention earlier, keeping traders wary of action during thin holiday markets. Ueda's comments on AI-driven inflation added to bets on further BOJ tightening.",
+   "pts": [
+    "USD/JPY near 161.75",
+    "Officials repeat warnings on excessive moves",
+    "Intervention risk elevated in thin trade"
+   ],
+   "why": "A sudden yen rebound would raise the dollar value of Japanese stocks in VXUS but could jolt global risk assets."
+  },
+  {
+   "id": "asia-open-truce-dec24",
+   "h": "Asia closes higher on truce extension: Nikkei up 0.7%, Taiwan jumps 2.1%",
+   "s": "AP",
+   "u": "https://www.click2houston.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
+   "ts": "2026-12-24T07:30:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VXUS",
+    "EWJ",
+    "EWT",
+    "TSM"
+   ],
+   "sum": "Asian markets finished Christmas Eve mostly higher as China confirmed the six-month extension of its trade truce with the US and chip stocks tracked Wall Street's rebound. Japan's Nikkei 225 rose 0.7% to 60,615, Taiwan's Taiex gained 2.1% with TSMC up 2.7%, and Hong Kong's Hang Seng added 0.5% in a half-day session. Shanghai edged up 0.1%.",
+   "pts": [
+    "Nikkei 60,615 (+0.7%); SoftBank +2%",
+    "Taiex +2.1%; TSMC +2.7%",
+    "Hang Seng +0.5%, Shanghai +0.1%"
+   ],
+   "why": "Broad Asian gains support international funds like VXUS, which have heavy weights in Japan and Taiwan chipmakers."
+  },
+  {
+   "id": "kospi-fades-5300-dec24",
+   "h": "Kospi fades from 5,300 to close up 0.4%; Hyundai and LG Electronics rally",
+   "s": "Seoul Economic Daily",
+   "u": "https://en.sedaily.com/market/2026/12/24/kospi-pulls-back-at-5300-threshold-on-christmas-eve-closes",
+   "ts": "2026-12-24T07:12:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "EWY",
+    "VXUS"
+   ],
+   "sum": "South Korea's Kospi opened more than 1% higher on the truce news but gave back most of the gain to close at 5,246. Institutions were heavy buyers while foreigners and retail investors sold. Samsung Electronics rose 1.6%, Hyundai Motor 3.2% and LG Electronics more than 5% on robotics enthusiasm ahead of CES, while the Kosdaq slipped 0.45%.",
+   "pts": [
+    "Kospi closes at 5,246 (+0.44%)",
+    "Samsung +1.6%; SK hynix nearly flat",
+    "Foreigners net sellers"
+   ],
+   "why": "Korean chipmakers are a key slice of VXUS and move with the same AI demand that drives NVDA."
+  },
+  {
+   "id": "us-china-truce-extended-jul10",
+   "h": "China confirms six-month extension of US trade truce to July 10, 2027",
+   "s": "AP",
+   "u": "https://www.click2houston.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
+   "ts": "2026-12-24T05:03:00Z",
+   "imp": "h",
+   "cat": "World",
+   "rel": [
+    "SPY",
+    "VXUS",
+    "FXI",
+    "NVDA",
+    "AMZN"
+   ],
+   "sum": "Beijing's commerce ministry confirmed Thursday that key parts of the US-China trade truce will run to July 10, 2027, rather than expiring Jan. 10, with details to follow. The deal caps tariffs and keeps Chinese critical-mineral supplies flowing. It does not resolve the pending US chip export bill, which Trump has until Jan. 1 to act on and which China has threatened to answer with rare-earth curbs.",
+   "pts": [
+    "Truce now runs to July 10, 2027",
+    "China confirmed Thursday after US announced Wednesday",
+    "Chip export bill still unresolved"
+   ],
+   "why": "Removing a January tariff cliff lowers trade-war risk for VTI, VXUS and import-heavy AMZN, though NVDA still faces chip-bill uncertainty."
+  },
+  {
+   "id": "boj-ueda-ai-inflation",
+   "h": "BOJ's Ueda says AI demand is lifting Japan's inflation and will shape rate-hike timing",
+   "s": "Reuters via Yahoo Finance",
+   "u": "https://finance.yahoo.com/economy/policy/articles/boj-chief-highlights-ai-key-040608303.html",
+   "ts": "2026-12-24T04:16:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "EWJ",
+    "FXY",
+    "VXUS"
+   ],
+   "sum": "Bank of Japan Governor Kazuo Ueda said global AI investment is boosting Japanese exports and profits while pushing up prices for memory chips, copper and electronics. Combined with the weak yen, that has driven producer prices sharply higher. He said AI trends will be among the main factors deciding how fast and when the BOJ raises rates.",
+   "pts": [
+    "AI demand lifting exports and profits",
+    "Memory and copper costs plus weak yen push up prices",
+    "AI now a key input for rate-hike pace"
+   ],
+   "why": "A faster BOJ could strengthen the yen and shift global bond yields, affecting Japanese holdings in VXUS and carry-trade flows."
+  },
+  {
+   "id": "hang-seng-xmas-eve-open",
+   "h": "Hang Seng recovers from early dip to close 0.5% higher in half-day session",
+   "s": "AP",
+   "u": "https://www.click2houston.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
+   "ts": "2026-12-24T04:10:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "EWH",
+    "FXI",
+    "VXUS"
+   ],
+   "sum": "Hong Kong stocks shook off a soft start to finish Christmas Eve's shortened session up about 0.5% at 22,697. The turn came as Beijing's commerce ministry confirmed the trade truce extension with Washington. Mainland markets were nearly flat, with the Shanghai Composite up 0.1%.",
+   "pts": [
+    "Hang Seng closes at 22,697",
+    "Early losses in Tencent and Meituan faded",
+    "Shanghai Composite +0.1%"
+   ],
+   "why": "China-linked holdings in international funds benefit from reduced trade-war risk, though the chip bill remains a threat."
+  },
+  {
+   "id": "asx-close-fortescue-dec24",
+   "h": "Australia's ASX 200 gains 0.7% to 9,027 in shortened session; Fortescue jumps 6.5%",
+   "s": "ABC News",
+   "u": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
+   "ts": "2026-12-24T03:36:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "EWA",
+    "VXUS"
+   ],
+   "sum": "Australian shares rose for the day in a holiday-shortened session, led by materials stocks as iron ore climbed above $85 a ton. Fortescue was the top gainer, up 6.5%, and advancers outnumbered decliners about two to one. The local market is closed until Dec. 29.",
+   "pts": [
+    "ASX 200 closes at 9,027 (+0.7%)",
+    "Iron ore +1.2%",
+    "Market shut until Dec. 29"
+   ],
+   "why": "Resource-heavy Australian stocks are part of international funds and move with China demand signals."
   },
   {
    "id": "wti-below-81-asia-dec24",
@@ -40,26 +394,6 @@
     "Surprise US crude stock build"
    ],
    "why": "Lower oil eases inflation risk that has pushed the Fed toward more hikes."
-  },
-  {
-   "id": "asia-open-truce-dec24",
-   "h": "Nikkei opens near 60,750 and Kospi jumps 1.3% as US-China truce lifts Asia",
-   "s": "MLQ.ai",
-   "u": "https://mlq.ai/news/nikkei-opens-09-higher-and-kospi-13-as-us-china-truce-lifts-asia/",
-   "ts": "2026-12-24T00:05:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "VXUS",
-    "EWJ"
-   ],
-   "sum": "Asian markets started Thursday higher after the US and China extended their trade truce to July 10 and the Dow closed above 50,000. Japan's Nikkei 225 rose about 0.9% early to around 60,750 and the Topix gained about 0.6%. South Korea's Kospi opened up about 1.3% near 5,293, while Australia's ASX 200 added about 0.6%. Trading is expected to be thin ahead of the Christmas holiday.",
-   "pts": [
-    "Nikkei up 0.9%, Kospi up 1.3% at open",
-    "Truce extension eases chip-war fears",
-    "Thin holiday volumes expected"
-   ],
-   "why": "A calmer US-China backdrop supports Japanese and Korean stocks, big parts of VXUS."
   },
   {
    "id": "trump-chip-bill-well-see",
@@ -147,29 +481,6 @@
    "why": "Another sign private equity is buying beaten-down software firms, a theme across small-cap holdings."
   },
   {
-   "id": "us-china-truce-extended-jul10",
-   "h": "US and China extend trade truce six months to July 10, 2027",
-   "s": "investingLive",
-   "u": "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/",
-   "ts": "2026-12-23T22:08:00Z",
-   "imp": "h",
-   "cat": "World",
-   "rel": [
-    "SPY",
-    "NVDA",
-    "FXI",
-    "MP",
-    "VXUS"
-   ],
-   "sum": "Treasury Secretary Bessent and Trade Representative Greer said late Wednesday that the US-China trade truce, due to lapse January 10, will run until July 10, 2027. The extension lowers the immediate risk of tariff and rare-earth escalation that had hung over markets this week. A key test remains: Trump has until January 1 to act on the chip export bill Congress passed 331-0, and he has not said whether he will sign it. US stocks added to gains on the news, while rare-earth miner MP Materials closed lower.",
-   "pts": [
-    "Truce extended from Jan 10 to July 10, 2027",
-    "Trump still must act on chip bill by Jan 1",
-    "Rare-earth stocks gave back some gains"
-   ],
-   "why": "Easing US-China trade risk is a relief for NVDA, AMZN and broad US and international stock funds exposed to global supply chains."
-  },
-  {
    "id": "rare-earth-reverse-truce",
    "h": "Rare-earth stocks give back gains after US-China truce extension",
    "s": "Benzinga",
@@ -189,45 +500,6 @@
     "Chip bill passed House 331-0, unsigned"
    ],
    "why": "Signals markets see less risk of a mineral supply shock that could hit chipmakers and industrials."
-  },
-  {
-   "id": "gold-steady-3600-dec23",
-   "h": "Gold recovers to about $3,621 and silver gains 1% as Wall Street rallies",
-   "s": "Kitco",
-   "u": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us",
-   "ts": "2026-12-23T21:47:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "GLD",
-    "SLV"
-   ],
-   "sum": "Gold reversed an early slide to finish around $3,621 an ounce, up about 0.6%, while silver rose roughly 1.1% to near $41.91. Earlier in the session gold had dipped below $3,580 after solid GDP and jobless claims data. Metals traders weighed a three-year high in core PCE against weak durable goods and housing numbers, while the market still prices strong odds of a January Fed hike.",
-   "pts": [
-    "Spot gold about $3,621, up 0.6%",
-    "Silver up about 1.1% near $41.91",
-    "Earlier dip below $3,580 was bought"
-   ],
-   "why": "Gold remains near a 15-month low as high real yields weigh on non-yielding assets."
-  },
-  {
-   "id": "christmas-eve-early-close",
-   "h": "US stock market closes early at 1 p.m. ET on Christmas Eve",
-   "s": "investingLive",
-   "u": "https://investinglive.com/stocks/us-stocks-close-higher-as-ai-shares-rebound-but-the-rally-lacks-fireworks/",
-   "ts": "2026-12-23T21:30:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "SPY"
-   ],
-   "sum": "US stock exchanges will close at 1 p.m. Eastern on Thursday, December 24, and stay shut for Christmas Day. Thin holiday volumes can exaggerate moves in either direction. Trading resumes normally on Monday after the long weekend.",
-   "pts": [
-    "Early 1 p.m. ET close on Dec 24",
-    "Markets closed Dec 25",
-    "Thin volume can magnify moves"
-   ],
-   "why": "Holiday liquidity can make price moves in stocks and BTC less reliable as signals."
   },
   {
    "id": "us-futures-mixed-pce-dec23",
@@ -290,45 +562,6 @@
     "Credit rating cut to AA- a day earlier"
    ],
    "why": "NVDA holders saw a partial rebound, but the stock stays volatile until Trump decides on the chip bill."
-  },
-  {
-   "id": "vix-sp-highest-since-dec3",
-   "h": "S&P 500 ends at highest since Dec. 3 with all 11 sectors up; VIX drops below 16",
-   "s": "TheStreet Pro",
-   "u": "https://pro.thestreet.com/stock-market-today/2026-12-23",
-   "ts": "2026-12-23T21:27:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "VTI"
-   ],
-   "sum": "Every S&P 500 sector finished higher on Wednesday as the index reached its best close since early December. The VIX volatility gauge fell nearly 10% to about 15.7, signaling calmer markets heading into the holiday. Small caps lagged slightly, with the Russell 2000 up 0.4%. Oil's 3.5% slide and the trade truce helped sentiment.",
-   "pts": [
-    "All 11 sectors gained",
-    "VIX fell 9.6% to 15.68",
-    "S&P best close since Dec. 3"
-   ],
-   "why": "Broad-based gains and falling volatility are supportive for total-market funds like VTI."
-  },
-  {
-   "id": "hub-group-auditor-exit",
-   "h": "Hub Group sinks 12% after auditor Ernst & Young declines reappointment",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026",
-   "ts": "2026-12-23T21:24:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "HUBG"
-   ],
-   "sum": "Freight company Hub Group fell about 11.6% after disclosing that Ernst and Young will not stand for reappointment as its auditor. The company also sought a Nasdaq extension to Feb. 26, 2027 to address filing requirements. Auditor departures often raise concerns about accounting controls. Elsewhere, MiMedx rose about 20% after regulators cleared its Sanara MedTech deal.",
-   "pts": [
-    "HUBG down 11.6%",
-    "EY declines reappointment",
-    "Nasdaq extension sought to Feb. 26"
-   ],
-   "why": "Auditor exits are a red flag; small-cap funds may hold names like this."
   },
   {
    "id": "bonds-first-losing-year-2022",
@@ -469,25 +702,6 @@
    "why": "Large buyouts show private capital is still active despite 5% Treasury yields."
   },
   {
-   "id": "michelin-impreg",
-   "h": "Michelin to acquire pipe-rehabilitation materials maker IMPREG",
-   "s": "Yahoo Finance (GlobeNewswire)",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/michelin-acquire-impreg-group-continuing-164500225.html",
-   "ts": "2026-12-23T16:45:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "ML.PA",
-    "VXUS"
-   ],
-   "sum": "Michelin agreed to buy German-based IMPREG Group, which makes fiberglass liners used to repair water pipes without digging. IMPREG had about 90 million euros of sales in 2025. Terms were not disclosed, and the deal should close in the first half of 2027.",
-   "pts": [
-    "Cash-financed, price undisclosed",
-    "Expands Michelin's composites unit"
-   ],
-   "why": "A small diversification move for a European industrial held in international funds."
-  },
-  {
    "id": "europe-5th-session-dec23",
    "h": "European stocks close higher for a fifth session; DAX jumps 1.4%",
    "s": "investingLive",
@@ -530,26 +744,6 @@
    "why": "A large expiry can amplify bitcoin price swings over the holiday when liquidity is thin."
   },
   {
-   "id": "falcon9-starlink-resume",
-   "h": "SpaceX targets first Falcon 9 Starlink launch in nearly eight weeks",
-   "s": "Tesla North",
-   "u": "https://teslanorth.com/2026/12/23/spacex-falcon-9-starlink-launch-december-23-2026/",
-   "ts": "2026-12-23T16:20:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "SPCX",
-    "AMZN"
-   ],
-   "sum": "SpaceX planned a Falcon 9 launch carrying 27 Starlink satellites from California on Wednesday, its first dedicated Starlink Falcon mission since Oct. 30. In recent weeks the rocket instead flew customer missions, including Amazon's Leo satellites on Dec. 19. Starship's latest flight also deployed 24 larger V3 satellites. Another Starlink launch is scheduled for Dec. 30.",
-   "pts": [
-    "27 Starlink satellites on the manifest",
-    "First since Oct. 30",
-    "Falcon 9 also launched Amazon Leo craft"
-   ],
-   "why": "Launch cadence matters for SpaceX's valuation and for Amazon's rival Leo network."
-  },
-  {
    "id": "eia-crude-build-dec23",
    "h": "EIA reports surprise crude build; Brent slides near $90.66",
    "s": "BOE Report (Reuters)",
@@ -569,25 +763,6 @@
     "Brent and WTI each down about $3.2"
    ],
    "why": "Lower oil eases inflation worries slightly, helping bonds and fuel-sensitive stocks."
-  },
-  {
-   "id": "djt-margin-call-dec23",
-   "h": "Trump Media sinks 7% to $2.24 on bitcoin-loan margin call",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-   "ts": "2026-12-23T15:46:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "DJT",
-    "BTC"
-   ],
-   "sum": "Shares of Trump Media fell about 7% to $2.24, extending a slide of more than 80% since January. The drop followed a margin call on a loan backed by bitcoin and a board review of a possible spin-off.",
-   "pts": [
-    "Down more than 82% this year",
-    "Bitcoin-backed loan under pressure"
-   ],
-   "why": "Shows how the crypto downturn is straining companies that borrowed against bitcoin."
   },
   {
    "id": "yen-162-pce-dec23",
@@ -690,44 +865,6 @@
    "why": "Nvidia is a direct holding and a top index weight, so its direction matters for both NVDA and VTI."
   },
   {
-   "id": "paloalto-terra-security",
-   "h": "Palo Alto Networks to acquire AI attack-testing startup Terra Security",
-   "s": "Kalkine",
-   "u": "https://kalkine.com/news/announcements/palo-alto-networks-to-acquire-terra-security",
-   "ts": "2026-12-23T14:08:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "PANW"
-   ],
-   "sum": "Palo Alto Networks plans to buy Terra Security, which uses AI agents to probe systems for weaknesses. The technology will be folded into its Cortex platform and Unit 42 services. No price was given, and closing is expected in its fiscal third quarter.",
-   "pts": [
-    "Price not disclosed",
-    "Adds agentic offensive testing"
-   ],
-   "why": "Another sign of security vendors racing to add AI capabilities."
-  },
-  {
-   "id": "imperial-brands-final-bid",
-   "h": "Altria and Japan Tobacco make final 40-pound-a-share bid for Imperial Brands",
-   "s": "Quartz",
-   "u": "https://qz.com/altria-japan-tobacco-imperial-brands-final-bid-122326",
-   "ts": "2026-12-23T14:04:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "MO",
-    "IMBBY"
-   ],
-   "sum": "Altria and Japan Tobacco raised their cash proposal for Imperial Brands to 40 pounds per share, valuing it near 30 billion pounds, and called it their best and final offer. They urged Imperial investors to press the board to extend Thursday's UK takeover deadline for a firm bid. Imperial shares rose about 7% on the news. A deal would be one of the largest tobacco tie-ups in years.",
-   "pts": [
-    "Offer raised to 40 pounds a share, labeled final",
-    "Deal valued near 30 billion pounds (~$40B)",
-    "UK firm-offer deadline is Thursday"
-   ],
-   "why": "A big cash deal by Altria could affect its dividend and debt, relevant to value and income holdings."
-  },
-  {
    "id": "treasury-10y-pce-dec23",
    "h": "10-year yield edges up to about 5.02% after PCE; hike odds near 85%",
    "s": "Quartz",
@@ -805,22 +942,6 @@
     "Continuing claims about 1.652 million"
    ],
    "why": "A very tight labor market gives the Fed room to keep raising rates, which pressures bond prices."
-  },
-  {
-   "id": "wmo-el-nino-2027",
-   "h": "WMO says a super El Nino is peaking, with effects lasting through 2027",
-   "s": "RTTNews",
-   "u": "https://www.rttnews.com/3725256/as-super-el-ni-o-peaks-impact-will-last-through-2027-says-wmo.aspx",
-   "ts": "2026-12-23T13:15:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [],
-   "sum": "The World Meteorological Organization said a strong El Nino is near its peak and its weather impacts will persist into 2027. El Nino tends to disrupt rainfall patterns, affecting crops such as cocoa, coffee, sugar and palm oil. It can also raise power demand in some regions.",
-   "pts": [
-    "Strong El Nino at or near peak",
-    "Weather effects expected well into 2027"
-   ],
-   "why": "Weather-driven food and energy price swings can feed into inflation and rate expectations."
   },
   {
    "id": "china-rare-earth-ban-weighs",
@@ -1314,25 +1435,6 @@
    "why": "Governance and export questions add a new layer of risk for NVDA holders beyond the China sales ban."
   },
   {
-   "id": "btc-christmas-puts-edge",
-   "h": "Bearish puts dominate the $12 billion Christmas bitcoin options expiry",
-   "s": "Crypto Briefing",
-   "u": "https://cryptobriefing.com/bitcoin-options-expiry-christmas-puts-advantage/",
-   "ts": "2026-12-22T17:59:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC"
-   ],
-   "sum": "About $12 billion of bitcoin options expire on December 25, most of them on Deribit. Put options outweigh calls so heavily that bears would keep an edge of roughly $738 million even if bitcoin climbed about 9% to $49,100 by settlement. The biggest put positions sit between $35,000 and $45,000, while large call bets cluster at $80,000 and above. Settlement uses an index average taken just before 08:00 UTC.",
-   "pts": [
-    "~$12B notional expiring Dec 25",
-    "Puts lead even with a 9% rally",
-    "Heavy put strikes at $35K-$45K"
-   ],
-   "why": "Large expiries can cause sharp, short-lived price swings in BTC during thin holiday trading."
-  },
-  {
    "id": "china-countermeasures-truce-jan10",
    "h": "China vows countermeasures over chip bill as US trade truce nears its January 10 expiry",
    "s": "StockAnalysis",
@@ -1481,25 +1583,6 @@
    "why": "Whether the bill becomes law decides how much China revenue Nvidia and other chipmakers can keep in 2027."
   },
   {
-   "id": "voyager-nasa-lunar",
-   "h": "Voyager Technologies rises on about $160 million NASA lunar payload contract",
-   "s": "Stocktwits",
-   "u": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-after-four-day-rally-nvda-orcl-intc-vktx-in-focus/cNdhfVzRa4m",
-   "ts": "2026-12-22T10:53:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "VOYG"
-   ],
-   "sum": "Voyager Technologies gained more than 4% before the bell after winning a NASA contract worth about $160 million. The work involves delivering a payload to the Moon's south pole by 2029. The stock is up about 22% this month. The award adds to a busy stretch for space-related stocks.",
-   "pts": [
-    "Contract worth ~$160M",
-    "Lunar south pole delivery by 2029",
-    "Stock up ~22% in December"
-   ],
-   "why": "A small-cap space name; minor for broad funds but part of the space-sector momentum around SpaceX."
-  },
-  {
    "id": "intel-china-crescent-island",
    "h": "Intel lines up reported $20B+ China AI chip interest as Nvidia halts several China products",
    "s": "Benzinga",
@@ -1520,107 +1603,6 @@
     "Nvidia pauses several China-bound products"
    ],
    "why": "China demand shifting away from Nvidia is a direct revenue risk for NVDA and a swing factor for chip weightings in VTI."
-  },
-  {
-   "id": "bofa-sp-double-bottom",
-   "h": "BofA strategist says an S&P 500 close above 7,428 would confirm a bullish double bottom",
-   "s": "Stocktwits",
-   "u": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-futures-climb-nasdaq-futures-slip-overnight-as-markets-hope-for-santa-claus-rally-spcx-pltr-gld-skhy-in-focus/cNdhRTCRaEH",
-   "ts": "2026-12-22T03:39:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "VTI"
-   ],
-   "sum": "Bank of America technical strategist Paul Ciana said a close above 7,428 on the S&P 500 could confirm a double-bottom pattern, with an upside target near 7,960 in the first half of 2027. Oppenheimer's Ari Wald sees resistance in the 7,700 to 7,800 area. The index closed at 7,349 on Monday after a fourth straight gain. Chart levels like these are often watched by short-term traders.",
-   "pts": [
-    "Confirmation level: 7,428",
-    "Target ~7,960 in 1H 2027",
-    "Oppenheimer flags 7,700-7,800 resistance"
-   ],
-   "why": "Gives broad-market fund holders a sense of the levels traders are watching for a year-end breakout."
-  },
-  {
-   "id": "asts-carrier-jv-d2d",
-   "h": "AST SpaceMobile soars about 17% after carrier venture picks it for satellite-to-phone service",
-   "s": "Benzinga",
-   "u": "https://www.benzinga.com/node/64363914",
-   "ts": "2026-12-21T21:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "ASTS",
-    "T",
-    "TMUS",
-    "VZ"
-   ],
-   "sum": "A joint venture of AT&T, T-Mobile and Verizon chose AST SpaceMobile as its first direct-to-device satellite partner. The arrangement is an agreement in principle, with commercial service targeted for 2027. AST shares jumped about 17% to near $33 on Monday. The deal signals that the big US carriers want a shared space-based coverage option.",
-   "pts": [
-    "All three big US carriers involved",
-    "Agreement in principle; service targeted 2027",
-    "Shares up ~17%"
-   ],
-   "why": "A sign of growing commercial demand for satellite connectivity, a theme that also touches SpaceX's valuation."
-  },
-  {
-   "id": "roblox-oppenheimer-84",
-   "h": "Roblox jumps nearly 9% after Oppenheimer lifts price target to $84",
-   "s": "Benzinga",
-   "u": "https://www.benzinga.com/node/64363914",
-   "ts": "2026-12-21T21:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "RBLX"
-   ],
-   "sum": "Oppenheimer analyst Martin Yang raised his Roblox price target to $84 from $55 and kept an Outperform rating. The shares rose about 8.7% to around $78 on Monday. The upgrade came during a broader rebound in growth and tech stocks. Roblox remains a volatile, sentiment-driven name.",
-   "pts": [
-    "Target raised to $84 from $55",
-    "Shares up ~8.7%",
-    "Outperform rating kept"
-   ],
-   "why": "A minor single-stock move, relevant mainly as a read on risk appetite in growth stocks."
-  },
-  {
-   "id": "strategy-buys-1500-btc",
-   "h": "Strategy triples weekly bitcoin buying to 1,500 BTC, lifting holdings to 855,000",
-   "s": "Cointelegraph",
-   "u": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million",
-   "ts": "2026-12-21T13:28:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "MSTR",
-    "BTC"
-   ],
-   "sum": "Strategy bought 1,500 bitcoin for about $68 million at an average near $45,550, taking its stash to 855,000 coins. It funded the purchase with roughly $630 million of common stock sales, part of which also went to buying back $328 million of its STRC preferred shares. The company's average cost is around $75,000 per coin, leaving the treasury well under water at current prices. Its cash reserve rose to about $1.08 billion.",
-   "pts": [
-    "1,500 BTC at ~$45,550 average",
-    "Holdings now 855,000 BTC",
-    "Average cost near $75,000 per coin"
-   ],
-   "why": "The largest corporate bitcoin buyer is still adding, a modest support for BTC, but its paper losses show the risk of leveraged crypto treasuries."
-  },
-  {
-   "id": "amazon-vistra-beaver-valley",
-   "h": "Amazon signs 20-year nuclear power deal with Vistra and backs a 960 MW X-energy reactor plan",
-   "s": "POWER Magazine",
-   "u": "https://powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley",
-   "ts": "2026-12-21T12:37:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "AMZN",
-    "VST"
-   ],
-   "sum": "Vistra will supply Amazon with the full 1,872 MW output of its Beaver Valley nuclear plant in Pennsylvania under a 20-year agreement that starts in January 2027 and reaches full volume by 2029. Separately, Vistra and X-energy plan a 12-unit, 960 MW small modular reactor project at the same site, with Amazon helping fund development. Final investment decisions on the new reactors have not been made. Vistra shares jumped about 6.5% on the news.",
-   "pts": [
-    "1,872 MW of existing nuclear output locked up for 20 years",
-    "Proposed 12-reactor, 960 MW Xe-100 build at the site",
-    "Vistra rose about 6.5%"
-   ],
-   "why": "Amazon is securing long-term power for AI data centers, a key cost and capacity input behind AWS growth for AMZN holders."
   }
  ]
 }
