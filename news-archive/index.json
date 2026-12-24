@@ -29,6 +29,16 @@
  },
  "reports": [
   {
+   "id": "2026-12-24",
+   "type": "daily",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "title": "Thursday, Dec 24, 2026",
+   "headline": "Christmas Eve rally: S&P 500 +0.7% to 7,431, Dow 50,544; bitcoin jumps 6% near $49,800",
+   "path": "news-archive/2026/12/2026-12-24.md",
+   "bytes": 5088
+  },
+  {
    "id": "2026-12-23",
    "type": "daily",
    "start": "2026-12-23",
@@ -171,16 +181,16 @@
  ],
  "log": [],
  "storage": {
-  "bytes": 66292,
+  "bytes": 71380,
   "budgetBytes": 5242880,
-  "ratio": 0.01264,
+  "ratio": 0.01361,
   "tier": "Relaxed",
   "byType": {
    "daily": {
-    "count": 14,
-    "bytes": 66292
+    "count": 15,
+    "bytes": 71380
    }
   },
-  "measured": "2026-12-23T21:59:57Z"
+  "measured": "2026-12-24T21:59:00Z"
  }
 }
