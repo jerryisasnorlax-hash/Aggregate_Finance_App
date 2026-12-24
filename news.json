@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:55:00Z",
+ "updated": "2026-12-24T23:39:22Z",
  "items": [
   {
    "id": "us-futures-xmas-eve-dec24",
@@ -1122,6 +1122,25 @@
    "why": "A steady European rally supports international stock funds like VXUS heading into year-end."
   },
   {
+   "id": "tbill-17wk-auction-dec23",
+   "h": "Treasury sells $75 billion of 17-week bills at 4.435% ahead of $185 billion more on Christmas Eve",
+   "s": "Newsquawk",
+   "u": "https://www.newsquawk.com/headlines/us-to-sell-usd-90bln-of-4-week-bills-and-usd-95bln-of-8-week-bills-on-december-24th-and-usd-75bln-of-17-week-bills-on-december-23rd-all-to-settle-on-december-29th",
+   "ts": "2026-12-23T16:35:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "BND"
+   ],
+   "sum": "The Treasury auctioned $75 billion of 17-week bills on Wednesday at a high rate of 4.435%, with bids covering the offer nearly three times. It scheduled $90 billion of 4-week and $95 billion of 8-week bills for Christmas Eve, all settling December 29. Heavy year-end bill supply keeps short-term rates firm as markets price a likely January Fed hike.",
+   "pts": [
+    "17-week high rate 4.435%, bid-to-cover 2.96x",
+    "$185 billion of 4- and 8-week bills on Dec. 24",
+    "All settle Dec. 29"
+   ],
+   "why": "Short-term Treasury yields near 4.4% set the floor for money-market and bond fund returns and reflect expectations of further Fed tightening."
+  },
+  {
    "id": "btc-options-expiry-106b",
    "h": "About $9 billion of Deribit bitcoin options expire Christmas Day as ETF outflows near $8B",
    "s": "TipRanks",
@@ -1502,28 +1521,6 @@
    "why": "NVDA holders face both policy and governance headwinds, even as the company's revenue keeps growing fast."
   },
   {
-   "id": "crypto-stocks-rally-dec22",
-   "h": "Strategy, Coinbase and Robinhood climb after hours as bitcoin nears $49,000",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-rally-bitcoin-jumps-230422562.html",
-   "ts": "2026-12-22T23:04:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "MSTR",
-    "COIN",
-    "HOOD"
-   ],
-   "sum": "Crypto-linked shares rallied in late trading Tuesday as bitcoin extended its rebound to near $49,000, up close to 9% on the day. Strategy gained more than 6%, Coinbase over 4% and Robinhood and MARA about 3.7%. The move followed Anthropic research notes on quantum-resistant cryptography that traders read as easing fears about bitcoin's long-term security. Zcash jumped more than 30% after the notes praised its design.",
-   "pts": [
-    "Bitcoin up nearly 9% toward $49,000",
-    "MSTR +6%, COIN +4%, HOOD +3.7%",
-    "Zcash up over 30%"
-   ],
-   "why": "A sharp bitcoin bounce helps BTC holdings after a brutal quarter, though thin holiday liquidity can reverse such moves quickly."
-  },
-  {
    "id": "trump-eisenkot-maralago",
    "h": "Trump meets Israeli PM Eisenkot at Mar-a-Lago, says military aid is on the agenda",
    "s": "Newsquawk",
@@ -1541,27 +1538,6 @@
     "Military aid and Iran top the agenda"
    ],
    "why": "Any signal on escalation or de-escalation with Iran can move oil prices and, in turn, inflation and bond yields."
-  },
-  {
-   "id": "api-crude-build-dec22",
-   "h": "Private data show surprise 2.5 million barrel US crude build; fuel stocks also jump",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/us-weekly-private-inventory-data-bbls-crude-25mln-exp--03mln-gasoline-41mln-exp-18mln-distillate-38mln-exp-06mln-cushing-17mln",
-   "ts": "2026-12-22T22:07:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "USO",
-    "XLE",
-    "CL=F"
-   ],
-   "sum": "Weekly industry inventory figures showed US crude stocks rose by about 2.5 million barrels, against expectations for a small draw. Gasoline inventories climbed 4.1 million barrels and distillates 3.8 million, both well above forecasts. Stocks at the Cushing, Oklahoma hub rose 1.7 million barrels. Official government data follow, with the schedule shifted by the holiday.",
-   "pts": [
-    "Crude +2.5M bbl vs. a 0.3M draw expected",
-    "Gasoline +4.1M and distillates +3.8M",
-    "Cushing up 1.7M bbl"
-   ],
-   "why": "Builds in US stockpiles can temper an oil rally driven by Gulf tanker attacks, which matters for inflation and therefore Fed hike odds."
   },
   {
    "id": "kb-home-q4-miss",
@@ -1626,25 +1602,45 @@
    "why": "A BTC bounce off quarterly lows helps a bitcoin holder, though the move came on thin holiday liquidity."
   },
   {
-   "id": "energy-leads-sectors-dec22",
-   "h": "Energy leads as nine of 11 S&P sectors rise even as tech drags the index lower",
-   "s": "TechFlow",
-   "u": "https://www.techflowpost.com/en-US/article/36338/us-stocks-dec-23-nasdaq-falls-1-08-nvidia-downgraded-sox-drops-4-57",
-   "ts": "2026-12-22T21:10:00Z",
+   "id": "mastercard-holiday-sales-57",
+   "h": "Holiday retail sales up 5.7%, strongest since 2022, led by electronics and online buying",
+   "s": "Mastercard",
+   "u": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
+   "ts": "2026-12-22T13:00:00Z",
    "imp": "m",
-   "cat": "Markets",
+   "cat": "Business",
    "rel": [
-    "VTI",
-    "XOM",
-    "SPY"
+    "AMZN",
+    "VTI"
    ],
-   "sum": "Beneath Tuesday's index decline, most of the market actually rose: nine of 11 S&P 500 sectors finished higher. Energy led with a gain of about 1.5% as oil jumped on Gulf tanker attacks, with Range Resources and EQT up more than 4%. Communication services, staples, real estate and utilities also gained. Information technology fell about 2.3% and alone pulled the S&P down 0.42% and the Nasdaq down about 1.1%.",
+   "sum": "Mastercard SpendingPulse data show US retail sales excluding autos and gas grew 5.7% from Nov. 1 to Dec. 20 versus a year earlier, the best holiday showing since 2022. Electronics and software spending jumped about 18%, and online sales rose 13.7% while store sales grew under 3%. Mastercard's economists expect real consumer spending to grow 2.4% in 2027.",
    "pts": [
-    "Energy +1.5%, tech -2.3%",
-    "Philadelphia chip index fell 4.57%",
-    "Dow nearly flat at 49,781"
+    "Online sales +13.7% vs. in-store +2.9%",
+    "Electronics and software +18.4%",
+    "2027 real spending growth forecast 2.4%"
    ],
-   "why": "The broad breadth shows the selloff was concentrated in chips, which matters for how diversified funds like VTI held up versus tech-heavy funds."
+   "why": "Strong, online-heavy holiday spending supports Amazon's fourth quarter and the consumer side of broad US stock funds, though it also keeps inflation pressure in play for the Fed."
+  },
+  {
+   "id": "china-countermeasures-chip-bill-asml",
+   "h": "China threatens countermeasures over US chip bill; analysts see possible curbs on foreign chip tools",
+   "s": "The Star",
+   "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/22/china-threatens-countermeasures-over-us-chip-bill-but-analysts-say-beijing-may-bide-its-time",
+   "ts": "2026-12-22T12:09:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "NVDA",
+    "ASML",
+    "VXUS"
+   ],
+   "sum": "China's commerce ministry accused Washington of putting domestic law ahead of trade rules and warned of countermeasures after Congress passed tighter AI chip export curbs. Analysts said one option is extending Chinese export-control reach to foreign-made semiconductor equipment, which could touch firms like ASML. Others expect Beijing to retaliate but take its time, since the law leaves room for exemptions and the trade truce runs to January 10.",
+   "pts": [
+    "Bill awaits Trump's signature",
+    "Retaliation could target chip-equipment supply chains",
+    "Rare-earth rule suspension tied to truce timeline"
+   ],
+   "why": "Chinese retaliation against chip export curbs is a direct risk for Nvidia and for semiconductor-heavy international holdings in VXUS."
   }
  ]
 }
