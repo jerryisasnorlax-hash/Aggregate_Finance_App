@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T21:30:00Z",
+"updated": "2026-12-25T18:30:00Z",
 "q": {
 "NVDA": {
 "p": 140.81,
@@ -30,11 +30,11 @@
 "src": "NetXInvestor"
 },
 "GPRO": {
-"p": 0.478,
-"pc": 0.484,
-"t": "2026-12-17T17:55:00Z",
-"s": "regular",
-"src": "NetXInvestor"
+"p": 0.7122,
+"pc": 0.73,
+"t": "2026-12-24T18:00:00Z",
+"s": "close",
+"src": "CoinGlass"
 },
 "FACGX": {
 "p": 157.94,
@@ -51,10 +51,17 @@
 "src": "NetXInvestor"
 },
 "BTC": {
-"p": 45321.1,
-"t": "2026-12-22T16:20:00Z",
+"p": 49380.6,
+"t": "2026-12-25T18:17:00Z",
 "s": "regular",
-"src": "CoinDesk"
+"src": "CoinGlass"
+},
+"TSLA": {
+"p": 393.52,
+"pc": 394.02,
+"t": "2026-12-24T18:00:00Z",
+"s": "close",
+"src": "Cryptonomist"
 }
 }
 }
