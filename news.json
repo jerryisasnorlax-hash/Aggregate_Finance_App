@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:39:22Z",
+ "updated": "2026-12-25T02:38:14Z",
  "items": [
   {
    "id": "us-futures-xmas-eve-dec24",
@@ -1521,44 +1521,6 @@
    "why": "NVDA holders face both policy and governance headwinds, even as the company's revenue keeps growing fast."
   },
   {
-   "id": "trump-eisenkot-maralago",
-   "h": "Trump meets Israeli PM Eisenkot at Mar-a-Lago, says military aid is on the agenda",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/us-president-trump-meets-israeli-pm-eisenkot-and-says-they-will-discuss-military-aid-to-israel-while-he-thinks-they-will-do-very-well-and-that-eisenkot-seems-to-be-a-nice-man-to-him",
-   "ts": "2026-12-22T22:08:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "CL=F",
-    "LMT"
-   ],
-   "sum": "President Trump hosted Israeli Prime Minister Eisenkot in Florida on Tuesday evening and said the two would discuss US military aid to Israel. He spoke warmly about the new prime minister at the start of the talks. A US security official had flagged Iran as the most pressing topic for the meeting. Earlier in the day Trump also posted that he is very close to finishing the Iran situation.",
-   "pts": [
-    "Meeting began around 21:00 GMT Tuesday",
-    "Military aid and Iran top the agenda"
-   ],
-   "why": "Any signal on escalation or de-escalation with Iran can move oil prices and, in turn, inflation and bond yields."
-  },
-  {
-   "id": "kb-home-q4-miss",
-   "h": "KB Home falls about 5.5% after hours as quarterly profit and revenue miss",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/kb-home-kbh-q4-2026-usd-eps-107-exp-121-revenue-154bln-exp-156bln",
-   "ts": "2026-12-22T21:34:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "KBH",
-    "XHB"
-   ],
-   "sum": "Homebuilder KB Home reported fourth-quarter earnings of $1.07 per share, short of the roughly $1.21 analysts expected. Revenue came in at about $1.54 billion, slightly below forecasts. The shares dropped around 5.5% in extended trading. High mortgage rates with the 10-year yield near 5% continue to squeeze housing demand.",
-   "pts": [
-    "EPS $1.07 vs $1.21 expected",
-    "Revenue $1.54B vs $1.56B expected"
-   ],
-   "why": "Weak homebuilder results show how 5% yields are hitting rate-sensitive parts of the economy."
-  },
-  {
    "id": "sp-futures-slip-chip-curbs-dec22",
    "h": "S&P 500 ends down 0.47% and Nasdaq 100 drops 1.33% as tech sinks on chip export bill",
    "s": "Newsquawk",
@@ -1622,25 +1584,64 @@
    "why": "Strong, online-heavy holiday spending supports Amazon's fourth quarter and the consumer side of broad US stock funds, though it also keeps inflation pressure in play for the Fed."
   },
   {
-   "id": "china-countermeasures-chip-bill-asml",
-   "h": "China threatens countermeasures over US chip bill; analysts see possible curbs on foreign chip tools",
-   "s": "The Star",
-   "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/22/china-threatens-countermeasures-over-us-chip-bill-but-analysts-say-beijing-may-bide-its-time",
-   "ts": "2026-12-22T12:09:00Z",
-   "imp": "m",
+   "id": "chip-bill-pocket-veto-window",
+   "h": "Chip export bill's signing clock could run past the end of Congress, allowing a pocket veto",
+   "s": "Tech Times",
+   "u": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm",
+   "ts": "2026-12-22T12:38:00Z",
+   "imp": "l",
    "cat": "World",
    "rel": [
     "NVDA",
-    "ASML",
-    "VXUS"
+    "AMD",
+    "ASML"
    ],
-   "sum": "China's commerce ministry accused Washington of putting domestic law ahead of trade rules and warned of countermeasures after Congress passed tighter AI chip export curbs. Analysts said one option is extending Chinese export-control reach to foreign-made semiconductor equipment, which could touch firms like ASML. Others expect Beijing to retaliate but take its time, since the law leaves room for exemptions and the trade truce runs to January 10.",
+   "sum": "The House sent the Export Controls Modernization Act to the White House on a 331-0 vote after unanimous Senate passage. Because the president gets ten days excluding Sundays once a bill is presented, delivery after Dec. 22 would push the deadline beyond the Jan. 3 end of this Congress, so the bill could die unsigned. The measure sets performance thresholds for restricted and covered AI chips, caps China shipments of covered chips relative to US use, and quadruples the civil penalty cap to $1.2 million.",
    "pts": [
-    "Bill awaits Trump's signature",
-    "Retaliation could target chip-equipment supply chains",
-    "Rare-earth rule suspension tied to truce timeline"
+    "House vote was 331-0",
+    "Late presentment opens pocket-veto path",
+    "Civil penalty cap rises to $1.2M"
    ],
-   "why": "Chinese retaliation against chip export curbs is a direct risk for Nvidia and for semiconductor-heavy international holdings in VXUS."
+   "why": "Whether the bill becomes law shapes the outlook for NVDA's China sales and broader US-China trade risk for stock funds."
+  },
+  {
+   "id": "china-countermeasures-chip-bill-asml",
+   "h": "EU joins China in criticizing US chip export bill; ASML's China sales seen at risk",
+   "s": "Let's Data Science",
+   "u": "https://letsdatascience.com/news/eu-and-china-criticize-us-chip-export-bill-awaiting-trumps-s-3e993858",
+   "ts": "2026-12-22T12:34:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "ASML",
+    "NVDA",
+    "AMD"
+   ],
+   "sum": "The European Commission objected to the US chip export bill now awaiting President Trump's signature, arguing it would push extraterritorial controls onto close allies, and singled out the chip-equipment provisions drawn from the MATCH Act. China's foreign ministry again condemned what it called abuse of export controls and promised firm countermeasures. Under a draft of the 98-page bill, Nvidia's Blackwell chips would sit in the strictest tier and H200 in a lower licensed tier. JPMorgan estimates the equipment rules could trim ASML revenue by about a tenth, given China supplies roughly a fifth of its 2026 sales.",
+   "pts": [
+    "EU says bill imposes controls on partners",
+    "China vows resolute response",
+    "JPMorgan sees ~10% ASML revenue hit"
+   ],
+   "why": "Allied pushback and Chinese retaliation risk keep pressure on chip stocks that are heavy weights in VTI, VXUS and FACGX, including NVDA."
+  },
+  {
+   "id": "voyager-nasa-contract-dec22",
+   "h": "Voyager Technologies rises after winning a NASA contract worth about $160 million",
+   "s": "Stocktwits",
+   "u": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-after-four-day-rally-nvda-orcl-intc-vktx-in-focus/cNdhfVzRa4m",
+   "ts": "2026-12-22T10:53:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "VOYG"
+   ],
+   "sum": "Space and defense company Voyager Technologies climbed more than 4% in premarket trading on Tuesday after landing a NASA award valued at roughly $160 million. The move stood out on a morning when Nvidia, Oracle and Intel were lower ahead of the open on chip export worries. The contract adds to a busy stretch for space-related stocks.",
+   "pts": [
+    "NASA award near $160 million",
+    "Shares up over 4% premarket"
+   ],
+   "why": "A small-cap space name with little direct effect on broad index funds, but a sign of continued government spending on space."
   }
  ]
 }
