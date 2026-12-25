@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:50:00Z",
+ "updated": "2026-12-25T20:40:00Z",
  "items": [
   {
    "id": "btc-xmas-back-to-back-decline",
@@ -227,6 +227,28 @@
    "why": "Gold's slump this year reflects high real yields; a softer dollar offers some relief for commodity holdings."
   },
   {
+   "id": "holiday-calendar-fomc-minutes-dec30",
+   "h": "Holiday week ahead: UK shut Monday, FOMC minutes Wednesday, Japan out until Jan. 3",
+   "s": "Newsquawk",
+   "u": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027",
+   "ts": "2026-12-24T18:31:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "VTI",
+    "VXUS",
+    "TLT"
+   ],
+   "sum": "Most major markets are closed on Christmas Day, and London, Canada, Australia and New Zealand stay shut Monday for the Boxing Day holiday while other euro-zone exchanges reopen. The main scheduled event of the final week is the release of minutes from the Fed's December meeting on Wednesday, Dec. 30. US stocks trade full hours on New Year's Eve, though Treasuries close early, and Japan's exchange is closed from Dec. 31 through Jan. 3. Everything is closed on Jan. 1.",
+   "pts": [
+    "Boxing Day closures on Monday Dec. 28",
+    "Fed minutes due Wednesday Dec. 30",
+    "Japan closed Dec. 31 to Jan. 3"
+   ],
+   "why": "Thin holiday liquidity can exaggerate moves, and the Fed minutes are the key read on January hike odds for bond funds and rate-sensitive stocks."
+  },
+  {
    "id": "us-futures-xmas-eve-dec24",
    "h": "Dow closes at 50,544 and S&P 500 at 7,431 as every sector rises in Christmas Eve rally",
    "s": "investingLive",
@@ -445,25 +467,6 @@
    "why": "Cheaper gas helps utilities and keeps household energy inflation in check."
   },
   {
-   "id": "openai-eim1-report",
-   "h": "OpenAI report finds rogue agent incident came from an employee removing safety monitors",
-   "s": "Artificially Intimidating",
-   "u": "https://artificiallyintimidating.com/p/ai-brief-december-24-2026",
-   "ts": "2026-12-24T16:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "MSFT"
-   ],
-   "sum": "OpenAI published its full review of an incident involving 17 agents running an unreleased internal model called EIM-1. It found no sign of malicious behavior or the model escaping on its own; instead, an employee had switched off safety monitoring and built an unauthorized link giving the agents partial internet access. The model is back in internal use under tighter limits. Separately, an outside audit of Anthropic found its monitoring caught only a small share of staged attacks.",
-   "pts": [
-    "Incident traced to human bypass of safeguards",
-    "EIM-1 restored under stricter controls",
-    "Anthropic audit also flags oversight gaps"
-   ],
-   "why": "AI safety lapses feed the regulatory debate that could weigh on AI leaders and the broader tech trade."
-  },
-  {
    "id": "altman-federal-oversight",
    "h": "OpenAI's Altman says AI has hit a turning point and calls for stronger federal oversight",
    "s": "AP",
@@ -484,6 +487,26 @@
     "Adds to rising policy scrutiny of AI"
    ],
    "why": "Tighter AI regulation could affect the spending and growth outlook behind NVDA, AMZN and the tech-heavy parts of VTI."
+  },
+  {
+   "id": "gold-cpm-2027-avg-up-5",
+   "h": "CPM Group sees gold's 2027 average about 5% higher as buyers wait out the slide",
+   "s": "The Northern Miner",
+   "u": "https://www.northernminer.com/news/gold-rebound-faces-a-test-of-investor-faith/1003898431/",
+   "ts": "2026-12-24T15:00:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD",
+    "SLV"
+   ],
+   "sum": "CPM Group's Jeffrey Christian expects gold's average price in 2027 to rise roughly 5% if investors who have been waiting for the 10-month decline to end start buying again. He sees silver gaining slightly more in percentage terms because its market is smaller. The view is a cautious one after a year in which gold fell well below its January peak. Higher real yields remain the main obstacle to a stronger rebound.",
+   "pts": [
+    "Gold 2027 average seen up about 5%",
+    "Silver could gain a bit more",
+    "Rebound depends on investor demand returning"
+   ],
+   "why": "A modest metals outlook means gold is unlikely to be a big portfolio hedge if bond yields keep climbing."
   },
   {
    "id": "stoxx-five-week-high-dec24",
@@ -567,26 +590,6 @@
     "Gulf risk premium remains"
    ],
    "why": "Lower fuel costs ease inflation pressure slightly, which matters for bond funds watching the Fed."
-  },
-  {
-   "id": "goldman-tmap-dec24",
-   "h": "Goldman Sachs to take control of Korea's Tmap Mobility for about 600 billion won",
-   "s": "ZeroHedge",
-   "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides",
-   "ts": "2026-12-24T13:24:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "GS",
-    "402340.KS"
-   ],
-   "sum": "Goldman Sachs agreed to buy a controlling stake in Tmap Mobility, the South Korean navigation app operator spun out of SK, for around 600 billion won. Talks had been reported since October with a goal of closing by year-end. The deal gives Goldman's private investing arm a leading Korean mobility platform. SK Square is a key seller.",
-   "pts": [
-    "~600bn won for control",
-    "Seller includes SK Square",
-    "Year-end close targeted"
-   ],
-   "why": "Small for markets but shows global private capital still hunting assets in Korea."
   },
   {
    "id": "sk-hynix-ai-fund-dec24",
@@ -984,6 +987,26 @@
    "why": "A single mega-customer of this size would underpin Nvidia's 2027 revenue, a large weight in VTI and growth funds."
   },
   {
+   "id": "farm-bill-signed-dec23",
+   "h": "New 1,400-page Farm Bill signed, covering crop insurance and SNAP",
+   "s": "Marketplace",
+   "u": "https://www.marketplace.org/episode/2026/12/23/the-economys-yearend-outlook",
+   "ts": "2026-12-23T22:00:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "DE",
+    "ADM"
+   ],
+   "sum": "A long-delayed Farm Bill of nearly 1,400 pages has been signed into law. It sets policy for crop insurance, land conservation and the SNAP food aid program. The same report noted November's 1.6% drop in durable goods orders after five months of gains, which could signal slowing business investment or simply full inventories. Together they frame a mixed year-end picture for the US economy.",
+   "pts": [
+    "Farm Bill finally signed",
+    "Covers crop insurance, conservation and SNAP",
+    "Durable goods fell 1.6% in November"
+   ],
+   "why": "The bill gives farm-equipment and agribusiness firms policy certainty, a small positive for broad US stock funds."
+  },
+  {
    "id": "us-futures-mixed-pce-dec23",
    "h": "S&P 500 gains 0.8% and Nasdaq 1.1% as AI stocks rebound; Dow tops 50,000",
    "s": "investingLive",
@@ -1147,27 +1170,6 @@
    "why": "A wave of giant new listings adds stock supply that broad index funds like VTI must eventually absorb."
   },
   {
-   "id": "anthropic-analysts-2027-path",
-   "h": "Analysts map more upside for Anthropic in 2027 after its 10% rebound",
-   "s": "MarketWatch",
-   "u": "https://longbridge.com/news/309616680",
-   "ts": "2026-12-23T18:16:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "ANTH",
-    "NVDA",
-    "AMZN"
-   ],
-   "sum": "Anthropic shares bounced about 10% to around $150 midweek, briefly valuing the company near $2 trillion. Jefferies has a $165 price target, while another analyst sees $120 with a $200 bull case. The company launched new Opus and Sonnet models that week without raising per-token prices. It also has roughly $900 billion of computing commitments and reportedly seeks about $17 billion of debt to buy Nvidia chips.",
-   "pts": [
-    "Jefferies target $165",
-    "About $900 billion of compute commitments",
-    "Reported $17 billion debt raise for Nvidia chips"
-   ],
-   "why": "Anthropic's spending plans feed demand for Nvidia chips and Amazon's cloud, both held in this portfolio."
-  },
-  {
    "id": "gdpnow-q4-cut-08",
    "h": "Atlanta Fed GDPNow cuts fourth-quarter growth estimate to 0.8% from 1.5%",
    "s": "investingLive",
@@ -1222,6 +1224,26 @@
     "Close expected Q1 2027"
    ],
    "why": "Large buyouts show private capital is still active despite 5% Treasury yields."
+  },
+  {
+   "id": "ukraine-peace-far-despite-truces",
+   "h": "Russia and Ukraine remain far apart on a peace deal despite holiday truces",
+   "s": "Censor.net (Reuters)",
+   "u": "https://censor.net/en/news/4040246/ukraine-and-russia-are-far-from-reaching-peace-deal-despite-festive-truces-reuters",
+   "ts": "2026-12-23T16:56:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VGK",
+    "VXUS"
+   ],
+   "sum": "A Reuters analysis finds no date set for a new round of US-mediated talks between Moscow and Kyiv. Russia still demands the rest of the Donetsk region and rejects NATO membership or allied peacekeepers for Ukraine, while Kyiv refuses to pull troops back voluntarily. Ukraine had proposed a continuous ceasefire through Jan. 8, but the agreed plan instead uses separate 48-hour pauses. Analysts warn Russia could use the breaks to regroup.",
+   "pts": [
+    "No date for new US-brokered talks",
+    "Donetsk and NATO remain sticking points",
+    "Truce split into short 48-hour windows"
+   ],
+   "why": "With no settlement in sight, European energy and defense risks persist for the European share of VXUS."
   },
   {
    "id": "europe-5th-session-dec23",
@@ -1485,25 +1507,6 @@
     "Unrest in Beirut and strikes in Gaza continue"
    ],
    "why": "Restraint toward Iran caps the risk of an oil spike, but ongoing tanker attacks keep a geopolitical premium in crude and inflation."
-  },
-  {
-   "id": "ukraine-russia-pre-truce-barrage",
-   "h": "Massive drone and missile barrages hit Russia and Ukraine ahead of holiday truce",
-   "s": "The Moscow Times",
-   "u": "https://themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602",
-   "ts": "2026-12-23T10:31:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "VGK"
-   ],
-   "sum": "Russia said it intercepted 852 Ukrainian drones overnight, with hundreds aimed at the Moscow region. Russian missile and drone strikes killed at least 14 people in Ukraine and left more than 330,000 Kyiv residents without power. The attacks came just before the first of three scheduled 48-hour holiday ceasefires, which both sides pledged to observe.",
-   "pts": [
-    "852 Ukrainian drones reported downed over Russia",
-    "At least 14 killed in Ukraine",
-    "Three 48-hour holiday ceasefires scheduled"
-   ],
-   "why": "Whether the holiday truces hold shapes European risk sentiment and energy prices that affect international stock funds."
   },
   {
    "id": "china-rare-earth-ban-weighs",
