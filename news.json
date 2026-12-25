@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:50:00Z",
+ "updated": "2026-12-25T13:39:40Z",
  "items": [
   {
    "id": "asia-xmas-day-dec25",
@@ -980,26 +980,6 @@
    "why": "A firmer yuan supports Chinese and EM stocks inside international funds like VXUS."
   },
   {
-   "id": "wti-below-81-asia-dec24",
-   "h": "WTI slips below $81 in Asian trade after Trump signals no imminent Iran strike",
-   "s": "FXStreet via TMGM",
-   "u": "https://www.tmgm.com/en/analysis/market-news/article/wti-drifts-lower-below-8100-as-trump-says-no-near-plan-to-strike-iran-202612240018",
-   "ts": "2026-12-24T00:18:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "USO",
-    "XOM"
-   ],
-   "sum": "US crude hovered just under $81 early Thursday in Asia, extending Wednesday's drop. Trump said after meeting Israel's prime minister that there is no immediate plan to attack Iran. Government data also showed an unexpected 828,000-barrel rise in US crude stocks. The pullback eases some of the inflation pressure from recent Gulf tanker attacks.",
-   "pts": [
-    "WTI near $80.95 in Asia",
-    "No immediate US strike on Iran planned",
-    "Surprise US crude stock build"
-   ],
-   "why": "Lower oil eases inflation risk that has pushed the Fed toward more hikes."
-  },
-  {
    "id": "trump-chip-bill-well-see",
    "h": "Trump says chip export bill could spark a large-scale trade war; deadline Jan. 1",
    "s": "Eurasia Business News",
@@ -1063,26 +1043,6 @@
     "Tigress target cut to $360, rating kept"
    ],
    "why": "A single mega-customer of this size would underpin Nvidia's 2027 revenue, a large weight in VTI and growth funds."
-  },
-  {
-   "id": "commerce-apollo-takeover",
-   "h": "Commerce.com agrees to $4.15-a-share cash buyout by Apollo affiliate",
-   "s": "Kalkine Media",
-   "u": "https://kalkine.com/news/announcements/commercecom-signs-415-per-share-merger-agreement",
-   "ts": "2026-12-23T22:33:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "CMRC",
-    "APO"
-   ],
-   "sum": "E-commerce software company Commerce.com signed a deal to be bought by an Apollo-backed entity for $4.15 per share in cash. A tender offer will run at least 20 business days and needs more than half of voting power to succeed. The board unanimously backed the deal and recommends shareholders tender. A merger without a shareholder vote would follow if the offer succeeds.",
-   "pts": [
-    "$4.15 per share all-cash tender",
-    "Board unanimously recommends",
-    "Needs over 50% of votes tendered"
-   ],
-   "why": "Another sign private equity is buying beaten-down software firms, a theme across small-cap holdings."
   },
   {
    "id": "us-futures-mixed-pce-dec23",
@@ -1304,25 +1264,6 @@
     "Lower oil helped the mood"
    ],
    "why": "A steady European rally supports international stock funds like VXUS heading into year-end."
-  },
-  {
-   "id": "tbill-17wk-auction-dec23",
-   "h": "Treasury sells $75 billion of 17-week bills at 4.435% ahead of $185 billion more on Christmas Eve",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/us-to-sell-usd-90bln-of-4-week-bills-and-usd-95bln-of-8-week-bills-on-december-24th-and-usd-75bln-of-17-week-bills-on-december-23rd-all-to-settle-on-december-29th",
-   "ts": "2026-12-23T16:35:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "BND"
-   ],
-   "sum": "The Treasury auctioned $75 billion of 17-week bills on Wednesday at a high rate of 4.435%, with bids covering the offer nearly three times. It scheduled $90 billion of 4-week and $95 billion of 8-week bills for Christmas Eve, all settling December 29. Heavy year-end bill supply keeps short-term rates firm as markets price a likely January Fed hike.",
-   "pts": [
-    "17-week high rate 4.435%, bid-to-cover 2.96x",
-    "$185 billion of 4- and 8-week bills on Dec. 24",
-    "All settle Dec. 29"
-   ],
-   "why": "Short-term Treasury yields near 4.4% set the floor for money-market and bond fund returns and reflect expectations of further Fed tightening."
   },
   {
    "id": "btc-options-expiry-106b",
@@ -1641,6 +1582,68 @@
     "Follows weeks of tanker and energy-site attacks in the Gulf"
    ],
    "why": "Any sustained disruption at Hormuz could reignite oil and inflation, a risk for both stocks and bonds."
+  },
+  {
+   "id": "trump-disappointed-warsh",
+   "h": "Trump says he is disappointed in Fed Chair Warsh after a second rate hike",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/news/politics/26/12/64383402/disappointed-so-far-trump-sours-on-fed-chair-kevin-warsh-his-own-pick-after-second-rate-hike",
+   "ts": "2026-12-22T17:15:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "BND",
+    "VTI"
+   ],
+   "sum": "President Trump said he is disappointed so far with Kevin Warsh, the Fed chair he picked, after the central bank raised rates again this month. The Fed voted unanimously on December 9 to lift its target range to 4% to 4.25%. Trump argued that lower rates would help pay down the roughly $40 trillion national debt. Fed projections still show rates rising further in 2027 as inflation stays near 3.7%.",
+   "pts": [
+    "Fed funds now 4%-4.25% after Dec 9 hike",
+    "Trump publicly pressures his own appointee",
+    "Fed sees rates near 4.6% by end-2027"
+   ],
+   "why": "Political pressure on the Fed adds uncertainty for bond funds and long-term yields, which already sit near 5% on the 10-year."
+  },
+  {
+   "id": "mastercard-holiday-sales-57",
+   "h": "Holiday retail sales up 5.7%, strongest since 2022, Mastercard SpendingPulse says",
+   "s": "Mastercard",
+   "u": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
+   "ts": "2026-12-22T15:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "AMZN",
+    "XRT",
+    "VTI"
+   ],
+   "sum": "Preliminary Mastercard SpendingPulse data show US retail sales excluding autos and gas rose 5.7% year over year between November 1 and December 20. That is the strongest holiday growth since 2022, despite high rates and inflation. Online sales grew about 13.7%, far outpacing a roughly 2.9% gain in stores, and electronics was the hottest category at about 18%. The figures are not adjusted for inflation.",
+   "pts": [
+    "Holiday sales +5.7% y/y, Nov 1-Dec 20",
+    "E-commerce +13.7% vs in-store +2.9%",
+    "Electronics and software up about 18%"
+   ],
+   "why": "Strong online spending supports Amazon's holiday quarter and suggests consumers are still resilient, which matters for earnings across VTI."
+  },
+  {
+   "id": "strategists-trim-2027-targets",
+   "h": "Strategists trim 2027 S&P 500 targets after Fed hikes but still see about 13% upside",
+   "s": "The Star (Bloomberg)",
+   "u": "https://www.thestar.com.my/business/business-news/2026/12/22/stock-watchers-see-rocky-path-to-eventual-gains",
+   "ts": "2026-12-22T05:30:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "VTI"
+   ],
+   "sum": "Several Wall Street strategists have lowered their end-2027 S&P 500 forecasts after two Fed rate hikes pushed the index into a correction. Jefferies cut its target to 8,200 from 9,000 and JPMorgan also trimmed its call. The average of about two dozen forecasters is near 8,250, roughly 13% above recent levels, with Deutsche Bank highest at 9,000. Some see a bumpy first half, with Bank of America expecting at least two more Fed hikes.",
+   "pts": [
+    "Average 2027 target about 8,250",
+    "Jefferies cut to 8,200 from 9,000",
+    "Risks: more Fed hikes, Iran war, AI valuations"
+   ],
+   "why": "Forecasts still point to gains for broad funds like VTI, but the cuts show rising worry about higher rates and AI-stock valuations."
   }
  ]
 }
