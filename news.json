@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-25T20:40:00Z",
+ "updated": "2026-12-25T23:40:00Z",
  "items": [
+  {
+   "id": "trump-xmas-post-crime",
+   "h": "Trump's Christmas post touts falling crime and record deportations",
+   "s": "Fox News",
+   "u": "https://foxnews.com/politics/trump-says-america-is-great-again-calling-out-blue-state-crime-christmas-post",
+   "ts": "2026-12-25T16:48:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [],
+   "sum": "In a Christmas Day social media post, Trump declared the country great again and singled out violent criminals, particularly in Democratic-run cities, as excluded from his holiday wishes. He claimed murder rates are at historic lows and pointed to federal crime efforts in Washington, Memphis and New Orleans. He also highlighted deportation numbers and blamed the prior administration for border problems. The post contained no economic or trade announcements.",
+   "pts": [
+    "Holiday message focused on crime and immigration",
+    "No new policy or trade moves announced"
+   ],
+   "why": "Largely political messaging with no direct market impact; notable mainly for the absence of trade or tariff news."
+  },
+  {
+   "id": "trump-hormuz-control-dec25",
+   "h": "Iran says 14 ships hit Hormuz mines as Kuwait intercepts drones; Trump warns Tehran",
+   "s": "Gulf News",
+   "u": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
+   "ts": "2026-12-25T16:30:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "USO",
+    "BZ=F",
+    "XLE"
+   ],
+   "sum": "Iran's army claimed that 14 vessels have struck naval mines near the Strait of Hormuz over two days, up from 11, a figure Treasury Secretary Bessent rejected and that has not been verified. Kuwait said its air defenses were engaging hostile drones on Christmas Day, and Iran's Guards maintain they downed three US drones. Trump, who says the US now controls Iran's oil and the strait, warned Iran it would not last long if it failed to behave. Two Indian sailors remain missing after a tanker was hit off Oman.",
+   "pts": [
+    "Iran claims 14 ships hit mines; US disputes it",
+    "Kuwait intercepts drones on Christmas Day",
+    "Trump escalates warnings to Tehran"
+   ],
+   "why": "Ongoing Gulf shipping and drone attacks keep an oil risk premium in place, feeding inflation worries and pressure on bond funds."
+  },
   {
    "id": "btc-xmas-back-to-back-decline",
    "h": "Bitcoin logs back-to-back Christmas declines for the first time since 2013",
@@ -59,6 +96,28 @@
     "Agencies waive penalties during the pause"
    ],
    "why": "Governments pre-emptively shutting systems over AI-enabled attacks underlines rising cyber risk and spending, a theme for tech and security stocks."
+  },
+  {
+   "id": "wall-st-closed-xmas-reopen-dec28",
+   "h": "Wall Street closed for Christmas; Christmas Eve volume ran far below average",
+   "s": "VuFine",
+   "u": "https://vufine.com/stock-market-today-december-25-2026/",
+   "ts": "2026-12-25T11:21:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "DIA",
+    "QQQ",
+    "VTI"
+   ],
+   "sum": "US stock and bond markets were shut on Friday for Christmas, with trading resuming Monday, Dec. 28. Wednesday's half-day session saw roughly 10.4 billion shares change hands, well under the 18.6 billion daily average of the prior month. The Dow finished that session near 50,539 and the S&P 500 near 7,431. Light holiday liquidity can exaggerate moves in the final days of the year.",
+   "pts": [
+    "Markets reopen Monday, Dec. 28",
+    "Christmas Eve volume about 44% below average",
+    "Thin trading can amplify year-end swings"
+   ],
+   "why": "Low holiday volume means index moves this week may be less meaningful and more prone to sharp swings."
   },
   {
    "id": "sbi-jpysc-stablecoin-jan6",
@@ -144,6 +203,23 @@
    "why": "BTC is near a key $50,000 level, but ETF outflows and thin holiday liquidity make the rally fragile."
   },
   {
+   "id": "trump-cuba-guantanamo-dec25",
+   "h": "Trump calls Cuba a failed nation; Rubio in talks as Pentagon eyes bigger Guantanamo presence",
+   "s": "KTRH / iHeart",
+   "u": "https://woai.iheart.com/featured/houston-texas-news/content/2026-12-25-trump-warns-iran-weighs-in-on-cuba-during-christmas-remarks/",
+   "ts": "2026-12-25T02:00:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [],
+   "sum": "In holiday remarks, Trump described Cuba as a failed state following Nicolas Maduro's removal in Venezuela and said Secretary of State Marco Rubio is in contact with Cuban officials. Reports indicate the Pentagon plans to expand the US military footprint at Guantanamo Bay. Trump did not announce any military action or timeline. He also repeated warnings to Iran in the same appearance.",
+   "pts": [
+    "Rubio talking with Cuban officials",
+    "Pentagon reportedly expanding Guantanamo presence",
+    "No action or timeline announced"
+   ],
+   "why": "A widening list of US geopolitical flashpoints adds to background risk, though Cuba itself has little direct market weight."
+  },
+  {
    "id": "crypto-short-squeeze-dec25",
    "h": "Short squeeze lifts altcoins on Christmas; Zcash up about 15%, XRP and Solana gain 5%",
    "s": "TradingKey",
@@ -166,6 +242,26 @@
    "why": "Squeeze-driven gains in thin markets can reverse quickly, so BTC holders should treat the move cautiously."
   },
   {
+   "id": "trump-nvidia-iran-drone-chips",
+   "h": "Trump plays down reports of Nvidia chips inside Iranian attack drones",
+   "s": "IBTimes UK",
+   "u": "https://www.ibtimes.co.uk/trump-warns-iran-after-norad-santa-calls-1840893",
+   "ts": "2026-12-25T01:00:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "SOXX"
+   ],
+   "sum": "Speaking to reporters at Mar-a-Lago after Christmas Eve Santa-tracking calls, Trump brushed off reports that Nvidia processors were found in Iranian drones used against US forces, saying the chips were not causing much harm. The New York Times reported earlier this week that recovered drones contained Nvidia Jetson parts that reached Iran through middlemen in Southeast Asia and China. Nvidia has said it opposes any military misuse of its products. The episode lands just as Trump says he will sign the new AI chip export curbs.",
+   "pts": [
+    "Trump minimizes the Nvidia drone-chip findings",
+    "Chips reportedly diverted via Southeast Asia and China",
+    "Adds to export-control scrutiny on Nvidia"
+   ],
+   "why": "Diversion of Nvidia chips to Iran strengthens the case for tighter export rules, a headline risk for NVDA and chip-heavy growth funds."
+  },
+  {
    "id": "tokyo-cpi-dec-31",
    "h": "Tokyo core inflation climbs to 3.1% in December, fastest since mid-2025",
    "s": "ActionForex",
@@ -184,27 +280,6 @@
     "Analysts see more BOJ tightening, likely by March"
    ],
    "why": "Firmer Japanese inflation keeps BOJ hikes in play, which can lift the yen and Japanese yields and affect the Japan slice of VXUS."
-  },
-  {
-   "id": "trump-hormuz-control-dec25",
-   "h": "Trump says US controls Iran's oil and Hormuz; Iran claims it downed three US drones",
-   "s": "Gulf News",
-   "u": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
-   "ts": "2026-12-24T23:00:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "USO",
-    "BZ=F",
-    "XLE"
-   ],
-   "sum": "Speaking at Mar-a-Lago on Christmas Eve, Trump said the US naval blockade has given it control of Iran's oil and the Strait of Hormuz and that victory is close, while warning of further action. Iran's Revolutionary Guards said they downed or disabled three US drones, a claim the US has not confirmed. Iranian outlets also reported more tankers hit by mines or burning near Hormuz, though details are disputed. A projectile hit another tanker off Oman, leaving two crew missing.",
-   "pts": [
-    "Trump claims control of Hormuz as blockade continues",
-    "Unverified Iranian claims of US drone losses",
-    "More tanker incidents keep shipping risk high"
-   ],
-   "why": "Ongoing Gulf shipping attacks keep an oil risk premium in place, which feeds inflation worries and pressure on bond funds."
   },
   {
    "id": "gold-silver-rebound-dec24",
@@ -756,47 +831,6 @@
    "why": "Broad Asian gains support international funds like VXUS, which have heavy weights in Japan and Taiwan chipmakers."
   },
   {
-   "id": "kospi-fades-5300-dec24",
-   "h": "Kospi fades from 5,300 to close up 0.4%; Hyundai and LG Electronics rally",
-   "s": "Seoul Economic Daily",
-   "u": "https://en.sedaily.com/market/2026/12/24/kospi-pulls-back-at-5300-threshold-on-christmas-eve-closes",
-   "ts": "2026-12-24T07:12:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "EWY",
-    "VXUS"
-   ],
-   "sum": "South Korea's Kospi opened more than 1% higher on the truce news but gave back most of the gain to close at 5,246. Institutions were heavy buyers while foreigners and retail investors sold. Samsung Electronics rose 1.6%, Hyundai Motor 3.2% and LG Electronics more than 5% on robotics enthusiasm ahead of CES, while the Kosdaq slipped 0.45%.",
-   "pts": [
-    "Kospi closes at 5,246 (+0.44%)",
-    "Samsung +1.6%; SK hynix nearly flat",
-    "Foreigners net sellers"
-   ],
-   "why": "Korean chipmakers are a key slice of VXUS and move with the same AI demand that drives NVDA."
-  },
-  {
-   "id": "btc-etf-inflow-ibit-dec23",
-   "h": "Bitcoin ETFs snap two-day outflow streak as BlackRock's IBIT takes in $58.7 million",
-   "s": "crypto.news",
-   "u": "https://crypto.news/bitcoin-etfs-snap-two-day-outflow-streak-as-blackrock-draws-58-7m/",
-   "ts": "2026-12-24T06:38:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "IBIT",
-    "GBTC"
-   ],
-   "sum": "US spot bitcoin ETFs recorded net inflows of about $20 million on Wednesday, ending two days of withdrawals that totaled nearly $294 million. BlackRock's IBIT drew $58.7 million, its biggest daily intake since Dec. 9, while Grayscale's GBTC lost about $39 million. The funds are still down roughly $274 million for the holiday week and about $7.7 billion for 2026. Around $10 billion of bitcoin options expire on Deribit on Christmas morning.",
-   "pts": [
-    "Net inflow about $19.8M after $294M of outflows",
-    "IBIT +$58.7M; GBTC -$39.2M",
-    "2026 spot ETF outflows near $7.7B"
-   ],
-   "why": "A return of ETF buying would help support bitcoin's rebound, but flows remain negative for the week and year."
-  },
-  {
    "id": "nissan-toyota-engine-dec24",
    "h": "Nissan shares jump as much as 14% on report of engine talks with Toyota",
    "s": "ZeroHedge",
@@ -879,26 +913,6 @@
     "AI now a key input for rate-hike pace"
    ],
    "why": "A faster BOJ could strengthen the yen and shift global bond yields, affecting Japanese holdings in VXUS and carry-trade flows."
-  },
-  {
-   "id": "asx-close-fortescue-dec24",
-   "h": "Australia's ASX 200 gains 0.7% to 9,027 in shortened session; Fortescue jumps 6.5%",
-   "s": "ABC News",
-   "u": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
-   "ts": "2026-12-24T03:36:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "EWA",
-    "VXUS"
-   ],
-   "sum": "Australian shares rose for the day in a holiday-shortened session, led by materials stocks as iron ore climbed above $85 a ton. Fortescue was the top gainer, up 6.5%, and advancers outnumbered decliners about two to one. The local market is closed until Dec. 29.",
-   "pts": [
-    "ASX 200 closes at 9,027 (+0.7%)",
-    "Iron ore +1.2%",
-    "Market shut until Dec. 29"
-   ],
-   "why": "Resource-heavy Australian stocks are part of international funds and move with China demand signals."
   },
   {
    "id": "yuan-strongest-2022-dec24",
@@ -985,26 +999,6 @@
     "Tigress target cut to $360, rating kept"
    ],
    "why": "A single mega-customer of this size would underpin Nvidia's 2027 revenue, a large weight in VTI and growth funds."
-  },
-  {
-   "id": "farm-bill-signed-dec23",
-   "h": "New 1,400-page Farm Bill signed, covering crop insurance and SNAP",
-   "s": "Marketplace",
-   "u": "https://www.marketplace.org/episode/2026/12/23/the-economys-yearend-outlook",
-   "ts": "2026-12-23T22:00:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "DE",
-    "ADM"
-   ],
-   "sum": "A long-delayed Farm Bill of nearly 1,400 pages has been signed into law. It sets policy for crop insurance, land conservation and the SNAP food aid program. The same report noted November's 1.6% drop in durable goods orders after five months of gains, which could signal slowing business investment or simply full inventories. Together they frame a mixed year-end picture for the US economy.",
-   "pts": [
-    "Farm Bill finally signed",
-    "Covers crop insurance, conservation and SNAP",
-    "Durable goods fell 1.6% in November"
-   ],
-   "why": "The bill gives farm-equipment and agribusiness firms policy certainty, a small positive for broad US stock funds."
   },
   {
    "id": "us-futures-mixed-pce-dec23",
@@ -1627,24 +1621,27 @@
    "why": "Any sustained disruption at Hormuz could reignite oil and inflation, a risk for both stocks and bonds."
   },
   {
-   "id": "nvidia-sp-downgrade-aa-minus",
-   "h": "S&P cuts Nvidia's credit rating to AA- citing governance gaps and export probes",
-   "s": "Honolulu Star-Advertiser (Reuters)",
-   "u": "https://www.staradvertiser.com/2026/12/22/breaking-news/sp-downgrades-nvidia-amid-governance-concerns-export-scrutiny/",
-   "ts": "2026-12-22T21:00:00Z",
+   "id": "holiday-sales-strongest-since-2022",
+   "h": "US holiday retail sales up 5.7%, the strongest season since 2022, Mastercard data shows",
+   "s": "Mastercard",
+   "u": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
+   "ts": "2026-12-22T14:00:00Z",
    "imp": "m",
-   "cat": "Tech",
+   "cat": "Economy",
    "rel": [
-    "NVDA",
-    "SOXX"
+    "AMZN",
+    "WMT",
+    "COST",
+    "TGT",
+    "XRT"
    ],
-   "sum": "S&P Global Ratings lowered Nvidia one notch to AA- from AA and kept a negative outlook. The agency pointed to weak internal controls and governance and to investigations into export-control compliance, rather than to the company's finances. It said another downgrade is possible. Analysts noted Nvidia remains well above any rating level that would trigger its roughly $118 billion of AI-related guarantees.",
+   "sum": "Mastercard SpendingPulse estimates US retail sales excluding autos and gas grew 5.7% from Nov. 1 through Dec. 20 versus a year earlier, the best holiday stretch since 2022. Online sales jumped 13.7% while in-store sales rose only 2.9%, and electronics led categories with an 18.4% gain. Visa's separate tracker showed about 5% growth. Mastercard's economists expect real consumer spending to grow 2.4% in 2027.",
    "pts": [
-    "One-notch cut to AA-, outlook negative",
-    "Driven by governance and export probes, not finances",
-    "Rating still far above guarantee triggers"
+    "Holiday sales ex-autos and gas up 5.7%",
+    "E-commerce up 13.7% vs 2.9% in stores",
+    "Electronics the top category at +18.4%"
    ],
-   "why": "NVDA is a direct holding, and governance and export scrutiny add to chip-bill risk hanging over the stock."
+   "why": "Strong online-led holiday spending supports Amazon's retail results and suggests consumers are holding up despite high rates."
   }
  ]
 }
