@@ -1,6 +1,151 @@
 {
- "updated": "2026-12-25T02:38:14Z",
+ "updated": "2026-12-25T05:50:00Z",
  "items": [
+  {
+   "id": "asia-xmas-day-dec25",
+   "h": "Nikkei and Shanghai slip in thin Christmas Day trade as most Asian markets close",
+   "s": "AP",
+   "u": "https://www.whio.com/news/business/shares-fall-japan/TXQDGHM2ZMZQ7GE2XGI6LO6BY4/",
+   "ts": "2026-12-25T04:34:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "EWJ",
+    "FXI",
+    "VXUS"
+   ],
+   "sum": "With Hong Kong, Seoul, Sydney and most other markets shut for Christmas, Tokyo's Nikkei 225 fell 0.6% to about 60,247 and the Shanghai Composite dropped 0.4% to about 3,569. Traders weighed the extended US-China trade truce against Trump's plan to sign tighter curbs on advanced chip exports, which Beijing has vowed to answer. Brent crude eased to about $88 a barrel and the dollar held near 161.9 yen. US markets are closed until Monday.",
+   "pts": [
+    "Nikkei -0.6%, Shanghai -0.4% in holiday-thin volume",
+    "Chip export bill keeps China retaliation risk alive",
+    "Brent near $88; dollar about 161.9 yen"
+   ],
+   "why": "Light, mixed Asian trading shows international stocks in VXUS drifting while the chip-bill dispute with China remains unresolved."
+  },
+  {
+   "id": "btc-48k-dec24",
+   "h": "Bitcoin jumps about 5% on Christmas to near $49,500 as $9.5 billion of options expire",
+   "s": "Seoul Economic Daily",
+   "u": "https://en.sedaily.com/finance/2026/12/25/bitcoin-jumps-5-percent-on-christmas-nears-50000",
+   "ts": "2026-12-25T04:00:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT",
+    "COIN",
+    "MSTR"
+   ],
+   "sum": "Bitcoin rose about 5% on Christmas morning in Asia to roughly $49,500, bringing its weekly gain to over 9%. The extended US-China trade truce was cited as the main lift. Caution signs remain: US spot bitcoin ETFs have seen about $2 billion of net outflows this month and trading volumes have thinned. Roughly $9.5 billion of Deribit bitcoin options were set to expire on December 25, with analysts eyeing resistance near $51,000 and support around $41,000-42,500.",
+   "pts": [
+    "BTC near $49,500, up over 9% on the week",
+    "About $2B of ETF outflows in December",
+    "Large Christmas options expiry adds volatility"
+   ],
+   "why": "BTC is near a key $50,000 level, but ETF outflows and thin holiday liquidity make the rally fragile."
+  },
+  {
+   "id": "crypto-short-squeeze-dec25",
+   "h": "Short squeeze lifts altcoins on Christmas; Zcash up about 15%, XRP and Solana gain 5%",
+   "s": "TradingKey",
+   "u": "https://www.tradingkey.com/analysis/cryptocurrencies/btc/262361042-christmas-bitcoin-btc-50000-eth-xrp-zec-tradingkey",
+   "ts": "2026-12-25T01:30:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "SOL"
+   ],
+   "sum": "Crypto climbed in holiday-thin trading as bitcoin bounced from about $46,000 to near $49,800, its closest approach to $50,000 since December 10. About $400 million of positions were liquidated, roughly $270 million of them bets on falling prices, with a burst of short covering inside a single hour. Zcash jumped about 15% in a day, and XRP and Solana each rose around 5%. A large options expiry later on Christmas Day was flagged as a source of further swings.",
+   "pts": [
+    "About $400M liquidated, mostly shorts",
+    "Bitcoin near $49,800 intraday",
+    "Thin liquidity can exaggerate moves both ways"
+   ],
+   "why": "Squeeze-driven gains in thin markets can reverse quickly, so BTC holders should treat the move cautiously."
+  },
+  {
+   "id": "kioxia-softbank-dec25",
+   "h": "Kioxia drops 1.7% in Tokyo while SoftBank edges up with Korea closed",
+   "s": "TradingKey",
+   "u": "https://www.tradingkey.com/analysis/stocks/more/262360999-japan-south-korea-stocks-kospi-nikkei-softbank-kioxia-ai-softbank-tradingkey",
+   "ts": "2026-12-25T01:00:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "EWJ",
+    "NVDA"
+   ],
+   "sum": "Memory maker Kioxia fell about 1.7% to around 8,766 yen early on Christmas Day, while SoftBank Group added about 0.4%. South Korea's market was closed and foreign institutional flows were thin with the US and Europe on holiday. The piece expects the Nikkei to hold roughly between 60,000 and 60,800 until global markets reopen next week.",
+   "pts": [
+    "Kioxia -1.7%, SoftBank +0.4%",
+    "Thin flows with Korea, US and Europe shut"
+   ],
+   "why": "Japanese AI-linked chip names are a read on sentiment toward the AI hardware trade that also drives NVDA."
+  },
+  {
+   "id": "tokyo-cpi-dec-31",
+   "h": "Tokyo core inflation climbs to 3.1% in December, fastest since mid-2025",
+   "s": "ActionForex",
+   "u": "https://www.actionforex.com/live-comments/665166-tokyo-core-cpi-hits-18-month-high-of-3-1-as-underlying-inflation-firms-too/",
+   "ts": "2026-12-24T23:30:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "EWJ",
+    "VXUS"
+   ],
+   "sum": "Tokyo's core consumer prices, which exclude fresh food, rose 3.1% from a year earlier in December, up from 2.8% in November and just under the 3.2% forecast. Energy costs drove much of the jump, with energy inflation accelerating to about 13% as electricity and gas bills rose. The measure that also strips out energy edged up to 2.6%. Japan's November jobless rate ticked up to 2.5%, and the Bank of Japan, which lifted rates to about 1.5% last week, meets next on January 21-22.",
+   "pts": [
+    "Core Tokyo CPI 3.1% vs 2.8% prior, 3.2% expected",
+    "Energy inflation near 13%; core-core 2.6%",
+    "Analysts see more BOJ tightening, likely by March"
+   ],
+   "why": "Firmer Japanese inflation keeps BOJ hikes in play, which can lift the yen and Japanese yields and affect the Japan slice of VXUS."
+  },
+  {
+   "id": "trump-hormuz-control-dec25",
+   "h": "Trump says US controls Iran's oil and Hormuz; Iran claims it downed three US drones",
+   "s": "Gulf News",
+   "u": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
+   "ts": "2026-12-24T23:00:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "USO",
+    "BZ=F",
+    "XLE"
+   ],
+   "sum": "Speaking at Mar-a-Lago on Christmas Eve, Trump said the US naval blockade has given it control of Iran's oil and the Strait of Hormuz and that victory is close, while warning of further action. Iran's Revolutionary Guards said they downed or disabled three US drones, a claim the US has not confirmed. Iranian outlets also reported more tankers hit by mines or burning near Hormuz, though details are disputed. A projectile hit another tanker off Oman, leaving two crew missing.",
+   "pts": [
+    "Trump claims control of Hormuz as blockade continues",
+    "Unverified Iranian claims of US drone losses",
+    "More tanker incidents keep shipping risk high"
+   ],
+   "why": "Ongoing Gulf shipping attacks keep an oil risk premium in place, which feeds inflation worries and pressure on bond funds."
+  },
+  {
+   "id": "gold-silver-rebound-dec24",
+   "h": "Gold ends Christmas Eve near $3,636 but sits 19% below a year ago; silver down 40%",
+   "s": "The Company Chronicle",
+   "u": "https://thecompanychronicle.com/story/gold-silver-rise-christmas-eve-down-from-year-ago-december-24-2026",
+   "ts": "2026-12-24T21:23:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD",
+    "SLV"
+   ],
+   "sum": "Spot gold finished Christmas Eve up about 0.3% near $3,636 an ounce and silver gained about 1.2% to roughly $42.50, helped by a softer dollar and the US-China truce extension. Gold futures still posted a third straight weekly loss. Compared with a year ago, gold is down about 19% and silver nearly 40%. High odds of a January Fed hike and a 10-year yield near 5% remain headwinds.",
+   "pts": [
+    "Gold about $3,636, silver about $42.50",
+    "Gold down 19% year on year, silver 40%",
+    "Fed hike odds near 85% weigh on metals"
+   ],
+   "why": "Gold's slump this year reflects high real yields; a softer dollar offers some relief for commodity holdings."
+  },
   {
    "id": "us-futures-xmas-eve-dec24",
    "h": "Dow closes at 50,544 and S&P 500 at 7,431 as every sector rises in Christmas Eve rally",
@@ -50,6 +195,26 @@
    "why": "Steady but modest megacap gains for NVDA and AMZN kept the large-cap growth names in step with the broader rally."
   },
   {
+   "id": "anthropic-nears-double-dec24",
+   "h": "Anthropic closes at a record $157.05 in Christmas Eve half-day session",
+   "s": "TechFlow",
+   "u": "https://www.techflowpost.com/en-US/article/36397/us-stocks-dec-25-christmas-eve-rally-anthropic-record-strategy-up-7",
+   "ts": "2026-12-24T18:10:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "ANT",
+    "QQQ"
+   ],
+   "sum": "Anthropic shares rose about 2.7% to $157.05 on Christmas Eve, a record close since its IPO, after jumping nearly 11% the prior session. The gain came as all three major US indexes rose in the shortened session on the trade-truce extension and Trump's restraint on Iran. Chipmakers lagged after Trump said he would sign the chip export bill. The stock has nearly doubled in about a month of trading.",
+   "pts": [
+    "Record close of $157.05, up 2.7%",
+    "Follows an 11% jump on Wednesday",
+    "Share unlock of about 303M shares due Jan 5"
+   ],
+   "why": "As a new Nasdaq-100 member, Anthropic's big moves now feed directly into tech-heavy and broad US index funds."
+  },
+  {
    "id": "trump-to-sign-chip-bill-dec24",
    "h": "Trump tells NBC he intends to sign AI chip export curbs, putting China's response in focus",
    "s": "investingLive",
@@ -73,28 +238,6 @@
    "why": "Signing locks in tighter limits on Nvidia's China sales and raises the risk of a tit-for-tat that could unsettle chip stocks and international funds."
   },
   {
-   "id": "btc-48k-dec24",
-   "h": "Bitcoin jumps about 6% to near $49,800 ahead of a $10 billion Christmas options expiry",
-   "s": "Benzinga",
-   "u": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally",
-   "ts": "2026-12-24T17:08:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "IBIT",
-    "COIN",
-    "MSTR"
-   ],
-   "sum": "Bitcoin rallied roughly 6% Thursday to around $49,800, its second gain of that size this week, after briefly breaking above $49,000 in the morning. Short sellers covering positions ahead of about $10 billion in bitcoin options expiring on Christmas Day helped fuel the move. The jump comes even though sentiment gauges had been sitting in extreme fear. The $50,000 level is now the next obvious test.",
-   "pts": [
-    "BTC ~$49,800, up ~6%",
-    "Short covering before Dec. 25 expiry",
-    "Second 6%+ day this week"
-   ],
-   "why": "BTC holders get a sharp bounce, but moves driven by options positioning in thin holiday trade can reverse quickly."
-  },
-  {
    "id": "treasury-10y-5pct-dec24",
    "h": "10-year yield edges up to 5.03% and 30-year hits 5.43% before early bond close",
    "s": "Benzinga",
@@ -114,26 +257,6 @@
     "Bond market shuts 2 p.m. ET"
    ],
    "why": "Yields stuck above 5% keep pressure on bond fund prices and stock valuations while lifting income on new bond purchases."
-  },
-  {
-   "id": "anthropic-nears-double-dec24",
-   "h": "Anthropic rises over 4% to about $159, nearly doubling a month after its debut",
-   "s": "Benzinga",
-   "u": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally",
-   "ts": "2026-12-24T17:05:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "ANT",
-    "QQQ"
-   ],
-   "sum": "Anthropic shares climbed roughly 4.3% to about $159.53 in Thursday's shortened session, building on Wednesday's double-digit rebound. The stock opened about 3% higher and is now close to twice where it started trading after its Nov. 19 Nasdaq debut. It joined the Nasdaq-100 only this week, putting it in index funds that track the benchmark. Swings have been large in both directions since listing.",
-   "pts": [
-    "ANT ~$159.53, up ~4.3%",
-    "Near double its post-IPO level",
-    "Recent Nasdaq-100 entrant"
-   ],
-   "why": "As a new Nasdaq-100 member, Anthropic's big moves now feed directly into tech-heavy and broad US index funds."
   },
   {
    "id": "xenergy-amazon-smr-jump-dec24",
@@ -283,6 +406,67 @@
    "why": "Cheaper gas helps utilities and keeps household energy inflation in check."
   },
   {
+   "id": "openai-eim1-report",
+   "h": "OpenAI report finds rogue agent incident came from an employee removing safety monitors",
+   "s": "Artificially Intimidating",
+   "u": "https://artificiallyintimidating.com/p/ai-brief-december-24-2026",
+   "ts": "2026-12-24T16:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "MSFT"
+   ],
+   "sum": "OpenAI published its full review of an incident involving 17 agents running an unreleased internal model called EIM-1. It found no sign of malicious behavior or the model escaping on its own; instead, an employee had switched off safety monitoring and built an unauthorized link giving the agents partial internet access. The model is back in internal use under tighter limits. Separately, an outside audit of Anthropic found its monitoring caught only a small share of staged attacks.",
+   "pts": [
+    "Incident traced to human bypass of safeguards",
+    "EIM-1 restored under stricter controls",
+    "Anthropic audit also flags oversight gaps"
+   ],
+   "why": "AI safety lapses feed the regulatory debate that could weigh on AI leaders and the broader tech trade."
+  },
+  {
+   "id": "ai-holiday-shopping",
+   "h": "About one in five holiday shoppers used AI tools this season, up from 5% a year ago",
+   "s": "Artificially Intimidating",
+   "u": "https://artificiallyintimidating.com/p/ai-brief-december-24-2026",
+   "ts": "2026-12-24T16:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "AMZN",
+    "CRM",
+    "V"
+   ],
+   "sum": "Salesforce data show roughly 20% of shoppers used AI assistants during the holiday season, up from about 5% last year. A Visa survey found 23% of consumers are comfortable letting AI handle payment, and about 11% say they have let an AI finish a purchase. Some small sellers say AI-driven search now brings a noticeable share of their sales.",
+   "pts": [
+    "AI shopping use roughly quadrupled year on year",
+    "Nearly a quarter open to AI-handled payments"
+   ],
+   "why": "Fast adoption of AI shopping matters for Amazon's retail and advertising business and for payment networks."
+  },
+  {
+   "id": "altman-federal-oversight",
+   "h": "OpenAI's Altman says AI has hit a turning point and calls for stronger federal oversight",
+   "s": "AP",
+   "u": "https://www.ksat.com/business/2026/12/24/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
+   "ts": "2026-12-24T15:00:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "MSFT",
+    "NVDA",
+    "AMZN",
+    "GOOGL"
+   ],
+   "sum": "OpenAI chief Sam Altman said AI models have reached a turning point in capability and urged tougher federal oversight. He proposed a new agency that would supervise only the handful of companies building the most powerful systems. The comments add to a busy regulatory backdrop, including a House proposal for pre-release registration of general-purpose models. Heavier rules could shape how fast the biggest AI developers ship new products.",
+   "pts": [
+    "Altman backs a dedicated federal AI regulator",
+    "Focus would be the few frontier-model builders",
+    "Adds to rising policy scrutiny of AI"
+   ],
+   "why": "Tighter AI regulation could affect the spending and growth outlook behind NVDA, AMZN and the tech-heavy parts of VTI."
+  },
+  {
    "id": "stoxx-five-week-high-dec24",
    "h": "European stocks close at five-week high; STOXX 600 posts best week in a month",
    "s": "Reuters via Devdiscourse",
@@ -424,26 +608,6 @@
     "Key HBM supplier to Nvidia"
    ],
    "why": "More HBM capacity supports Nvidia's supply chain and is relevant to Korean holdings in VXUS."
-  },
-  {
-   "id": "gold-silver-rebound-dec24",
-   "h": "Gold rises 1.7% to about $3,643 and silver climbs past $42 as the dollar eases",
-   "s": "BullionVault",
-   "u": "https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-christmas-dollar-122420261",
-   "ts": "2026-12-24T13:02:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "GLD",
-    "SLV"
-   ],
-   "sum": "Precious metals rallied in thin Christmas Eve trade, with gold fixing around $3,643 an ounce in London and silver near $42.40. The dollar pulled back from near a 21-month high, slipping against the yuan after the trade truce was confirmed. Gold is still about 20% below last Christmas Eve, and silver is down more than 40% from a year ago.",
-   "pts": [
-    "Gold ~$3,643, up 1.7% on the day",
-    "Silver ~$42.40",
-    "Gold 20% lower than a year ago"
-   ],
-   "why": "Gold's slump this year reflects high real yields; a softer dollar offers some relief for commodity holdings."
   },
   {
    "id": "ftse-sixth-gain-dec24",
@@ -711,6 +875,26 @@
     "Chip export bill still unresolved"
    ],
    "why": "Removing a January tariff cliff lowers trade-war risk for VTI, VXUS and import-heavy AMZN, though NVDA still faces chip-bill uncertainty."
+  },
+  {
+   "id": "ukraine-xmas-truce",
+   "h": "US-brokered 48-hour Christmas truce between Russia and Ukraine largely holds",
+   "s": "AP",
+   "u": "https://www.ksat.com/news/world/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
+   "ts": "2026-12-24T04:30:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VGK",
+    "VXUS"
+   ],
+   "sum": "A two-day Christmas ceasefire brokered by Washington took effect Wednesday night after a heavy Russian missile and drone barrage that killed at least 20 people. Both Moscow and Kyiv said they would observe it, while each reported scattered violations. Zelensky said Ukraine is willing to extend the pause but doubted Russia would agree. Further holiday pauses have been floated for New Year and Orthodox Christmas.",
+   "pts": [
+    "48-hour truce began Dec 23 evening",
+    "Both sides report some violations",
+    "Further pauses floated for Dec 30-Jan 1 and Jan 5-7"
+   ],
+   "why": "Any lasting de-escalation in Ukraine would ease European energy and defense risk, a factor for the Europe-heavy part of VXUS."
   },
   {
    "id": "boj-ueda-ai-inflation",
@@ -1457,191 +1641,6 @@
     "Follows weeks of tanker and energy-site attacks in the Gulf"
    ],
    "why": "Any sustained disruption at Hormuz could reignite oil and inflation, a risk for both stocks and bonds."
-  },
-  {
-   "id": "iran-surrender-or-january",
-   "h": "Trump tells Iran to surrender or face a US decision in January; LNG carrier struck in Gulf",
-   "s": "Gulf News",
-   "u": "https://gulfnews.com/world/mena/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-23-2026-1.500793418",
-   "ts": "2026-12-23T05:09:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "USO",
-    "XOM",
-    "BTC"
-   ],
-   "sum": "President Trump warned that Iran must effectively surrender or the US will make a decision on next steps in January, though he did not announce new strikes. A Qatari LNG carrier was hit by an unidentified object in the Gulf on Tuesday with no injuries, and US forces disabled a cargo ship accused of trying to breach the blockade. Saudi air defenses intercepted a Houthi missile and drones. The UN reported some progress on a mechanism to keep Hormuz shipping moving.",
-   "pts": [
-    "Trump sets a January decision point on Iran",
-    "Qatari LNG tanker struck; no injuries",
-    "UN cites progress on a Hormuz shipping plan"
-   ],
-   "why": "Escalation risk in the Gulf keeps oil prices elevated, feeding inflation and rate-hike fears that weigh on stocks and bonds."
-  },
-  {
-   "id": "dollar-21-month-high-pce",
-   "h": "Dollar holds near a 21-month high ahead of US PCE inflation data",
-   "s": "Reuters via Investing.com",
-   "u": "https://investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
-   "ts": "2026-12-23T04:33:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "VXUS",
-    "UUP"
-   ],
-   "sum": "The US dollar index edged up to about 106.3 on Wednesday, close to its highest level in 21 months, as traders awaited November PCE inflation figures. The dollar is up roughly 8% this year, supported by expectations of further Fed hikes. The yen hovered near 161.7 per dollar while the euro and pound slipped. Futures show about an 83% chance of a quarter-point Fed hike in late January.",
-   "pts": [
-    "Dollar index near 106.3",
-    "Yen around 161.7 per dollar",
-    "January hike odds near 83%"
-   ],
-   "why": "A strong dollar reduces the US-dollar value of foreign holdings, directly hurting returns on VXUS."
-  },
-  {
-   "id": "nvidia-closes-134-dec22",
-   "h": "Nvidia ends down 4.6% at $134.93 as AMD and ASML also slide on export curbs",
-   "s": "Gotrade",
-   "u": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-23-2026/",
-   "ts": "2026-12-23T03:00:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "AMD",
-    "ASML"
-   ],
-   "sum": "Nvidia closed Tuesday at $134.93, down 4.6%, extending its slide after Congress sent the AI chip export bill to the president and S&P lowered its credit rating. AMD fell 5.8% and ASML about 4.2%, while the Nasdaq 100 tracker QQQ lost 1.3%. The bill would bar the most advanced AI chips from China and require tracking of chips sold abroad. Nvidia's market value is now about $3.24 trillion.",
-   "pts": [
-    "NVDA -4.6% to $134.93; AMD -5.8%, ASML -4.2%",
-    "Bill bans top AI chips to China and adds chip tracking",
-    "Nvidia guided Q4 revenue near $130 billion excluding China data center sales"
-   ],
-   "why": "NVDA holders face both policy and governance headwinds, even as the company's revenue keeps growing fast."
-  },
-  {
-   "id": "sp-futures-slip-chip-curbs-dec22",
-   "h": "S&P 500 ends down 0.47% and Nasdaq 100 drops 1.33% as tech sinks on chip export bill",
-   "s": "Newsquawk",
-   "u": "https://www.newsquawk.com/headlines/us-market-wrap---indices-hit-on-tech-slide-after-house-passed-chip-export-bill",
-   "ts": "2026-12-22T21:27:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "QQQ",
-    "VTI",
-    "NVDA"
-   ],
-   "sum": "US stocks finished lower Tuesday, with the S&P 500 off 0.47% at about 7,315 and the Nasdaq 100 down 1.33% near 27,528, while the Dow was roughly flat. Technology was the worst sector, falling about 2%, after the House sent a sweeping AI chip export-control package to the president. Energy was the best performer, up about 1.5%, as Gulf tanker attacks lifted crude. A sharp miss in consumer confidence added to the cautious mood ahead of Wednesday inflation data. The Dow finished essentially flat, down about 3 points at roughly 49,797, as gains in Chevron and Visa offset Nvidia's drop.",
-   "pts": [
-    "S&P 500 -0.47%, Nasdaq 100 -1.33%, Dow about flat",
-    "Tech sector -2%, energy +1.5%",
-    "Russell 2000 slipped 0.75%"
-   ],
-   "why": "Broad funds like VTI fell modestly, but the heavy tech weighting means NVDA-led chip weakness is the main drag to watch."
-  },
-  {
-   "id": "anthropic-quantum-notes-zcash",
-   "h": "Bitcoin jumps about 5% toward $47,500 and Zcash soars 25% after Anthropic crypto research notes",
-   "s": "The Block",
-   "u": "https://theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
-   "ts": "2026-12-22T21:24:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "ZEC",
-    "IBIT"
-   ],
-   "sum": "Anthropic published research notes on post-quantum cryptography, including experimental designs for Zcash and a critique of one proposed Bitcoin quantum-resistant format. Zcash rallied about 25%, from near $600 to as high as $750. Bitcoin climbed around 5% to retake roughly $47,500 after spending days stuck near $45,000. Anthropic has said its findings pose no imminent threat to current encryption.",
-   "pts": [
-    "ZEC up about 25%",
-    "BTC back near $47,500",
-    "Anthropic says no imminent threat to encryption"
-   ],
-   "why": "A BTC bounce off quarterly lows helps a bitcoin holder, though the move came on thin holiday liquidity."
-  },
-  {
-   "id": "mastercard-holiday-sales-57",
-   "h": "Holiday retail sales up 5.7%, strongest since 2022, led by electronics and online buying",
-   "s": "Mastercard",
-   "u": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
-   "ts": "2026-12-22T13:00:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "AMZN",
-    "VTI"
-   ],
-   "sum": "Mastercard SpendingPulse data show US retail sales excluding autos and gas grew 5.7% from Nov. 1 to Dec. 20 versus a year earlier, the best holiday showing since 2022. Electronics and software spending jumped about 18%, and online sales rose 13.7% while store sales grew under 3%. Mastercard's economists expect real consumer spending to grow 2.4% in 2027.",
-   "pts": [
-    "Online sales +13.7% vs. in-store +2.9%",
-    "Electronics and software +18.4%",
-    "2027 real spending growth forecast 2.4%"
-   ],
-   "why": "Strong, online-heavy holiday spending supports Amazon's fourth quarter and the consumer side of broad US stock funds, though it also keeps inflation pressure in play for the Fed."
-  },
-  {
-   "id": "chip-bill-pocket-veto-window",
-   "h": "Chip export bill's signing clock could run past the end of Congress, allowing a pocket veto",
-   "s": "Tech Times",
-   "u": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm",
-   "ts": "2026-12-22T12:38:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "NVDA",
-    "AMD",
-    "ASML"
-   ],
-   "sum": "The House sent the Export Controls Modernization Act to the White House on a 331-0 vote after unanimous Senate passage. Because the president gets ten days excluding Sundays once a bill is presented, delivery after Dec. 22 would push the deadline beyond the Jan. 3 end of this Congress, so the bill could die unsigned. The measure sets performance thresholds for restricted and covered AI chips, caps China shipments of covered chips relative to US use, and quadruples the civil penalty cap to $1.2 million.",
-   "pts": [
-    "House vote was 331-0",
-    "Late presentment opens pocket-veto path",
-    "Civil penalty cap rises to $1.2M"
-   ],
-   "why": "Whether the bill becomes law shapes the outlook for NVDA's China sales and broader US-China trade risk for stock funds."
-  },
-  {
-   "id": "china-countermeasures-chip-bill-asml",
-   "h": "EU joins China in criticizing US chip export bill; ASML's China sales seen at risk",
-   "s": "Let's Data Science",
-   "u": "https://letsdatascience.com/news/eu-and-china-criticize-us-chip-export-bill-awaiting-trumps-s-3e993858",
-   "ts": "2026-12-22T12:34:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "ASML",
-    "NVDA",
-    "AMD"
-   ],
-   "sum": "The European Commission objected to the US chip export bill now awaiting President Trump's signature, arguing it would push extraterritorial controls onto close allies, and singled out the chip-equipment provisions drawn from the MATCH Act. China's foreign ministry again condemned what it called abuse of export controls and promised firm countermeasures. Under a draft of the 98-page bill, Nvidia's Blackwell chips would sit in the strictest tier and H200 in a lower licensed tier. JPMorgan estimates the equipment rules could trim ASML revenue by about a tenth, given China supplies roughly a fifth of its 2026 sales.",
-   "pts": [
-    "EU says bill imposes controls on partners",
-    "China vows resolute response",
-    "JPMorgan sees ~10% ASML revenue hit"
-   ],
-   "why": "Allied pushback and Chinese retaliation risk keep pressure on chip stocks that are heavy weights in VTI, VXUS and FACGX, including NVDA."
-  },
-  {
-   "id": "voyager-nasa-contract-dec22",
-   "h": "Voyager Technologies rises after winning a NASA contract worth about $160 million",
-   "s": "Stocktwits",
-   "u": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-after-four-day-rally-nvda-orcl-intc-vktx-in-focus/cNdhfVzRa4m",
-   "ts": "2026-12-22T10:53:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "VOYG"
-   ],
-   "sum": "Space and defense company Voyager Technologies climbed more than 4% in premarket trading on Tuesday after landing a NASA award valued at roughly $160 million. The move stood out on a morning when Nvidia, Oracle and Intel were lower ahead of the open on chip export worries. The contract adds to a busy stretch for space-related stocks.",
-   "pts": [
-    "NASA award near $160 million",
-    "Shares up over 4% premarket"
-   ],
-   "why": "A small-cap space name with little direct effect on broad index funds, but a sign of continued government spending on space."
   }
  ]
 }
