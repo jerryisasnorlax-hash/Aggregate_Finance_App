@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-25T13:39:40Z",
+ "updated": "2026-12-25T17:50:00Z",
  "items": [
+  {
+   "id": "btc-xmas-back-to-back-decline",
+   "h": "Bitcoin logs back-to-back Christmas declines for the first time since 2013",
+   "s": "Crypto Briefing",
+   "u": "https://cryptobriefing.com/bitcoin-back-to-back-christmas-declines-2013/",
+   "ts": "2026-12-25T15:33:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT",
+    "MSTR"
+   ],
+   "sum": "Bitcoin hovered around $49,300 on Christmas Day, roughly 43% under where it stood a year earlier. It also traded below its Christmas 2024 level near $99,300, marking two straight yearly holiday declines for the first time since 2013. Over the holiday it moved in a band of about $46,800 to $50,500, with a short squeeze providing only a brief lift. Thin liquidity, ETF outflows and tight macro conditions were cited as the drags.",
+   "pts": [
+    "BTC near $49,300 on Christmas, about 43% below last year",
+    "Holiday range roughly $46,800 to $50,500",
+    "ETF outflows and macro strain weigh on demand"
+   ],
+   "why": "A BTC holder is sitting on a steep one-year drawdown, and the holiday bounce has not yet changed the downtrend."
+  },
+  {
+   "id": "coinbase-bug-80m-withdrawals",
+   "h": "Coinbase blames a platform bug after about $80 million in unusual withdrawals",
+   "s": "Crypto Briefing",
+   "u": "https://cryptobriefing.com/coinbase-80m-withdrawal-zachxbt-hack/",
+   "ts": "2026-12-25T11:58:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "COIN",
+    "ETH",
+    "USDC"
+   ],
+   "sum": "On-chain analysts spotted roughly $80 million of crypto, mostly USDC, leaving Coinbase-linked wallets early on Christmas morning. The funds were swapped into about 38,000 ETH and 18.7 million DAI. Coinbase said a since-patched platform bug cost it a small amount of corporate cash and that customer funds and accounts were untouched. Investigator ZachXBT likened the pattern to a November bank breach in France.",
+   "pts": [
+    "About $80 million moved out, mostly USDC",
+    "Coinbase says customer funds were not affected",
+    "Bug has been patched, per the company"
+   ],
+   "why": "Security incidents at the largest US exchange can dent confidence in crypto platforms and weigh on Coinbase shares when markets reopen."
+  },
+  {
+   "id": "australia-cyber-service-pause",
+   "h": "Australian agencies including the ATO and ASIC take online services offline over AI-driven cyber threats",
+   "s": "Crypto Briefing",
+   "u": "https://cryptobriefing.com/australia-suspends-online-services-ai-cyber-threats/",
+   "ts": "2026-12-25T11:37:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [],
+   "sum": "Several Australian federal agencies, including Treasury, the tax office and the securities regulator, began suspending online services on December 23 on advice from the country's signals agency. Services are due back on January 4, 2027. Cyber incident reports to the agency rose about 70% from a year earlier in the second half of 2026. Late fees are being waived for deadlines that fall during the shutdown.",
+   "pts": [
+    "Services offline Dec. 23 to Jan. 4",
+    "Cyber incident reports up about 70% year over year",
+    "Agencies waive penalties during the pause"
+   ],
+   "why": "Governments pre-emptively shutting systems over AI-enabled attacks underlines rising cyber risk and spending, a theme for tech and security stocks."
+  },
+  {
+   "id": "sbi-jpysc-stablecoin-jan6",
+   "h": "SBI and Startale to open yen stablecoin JPYSC to outside wallets on Jan. 6",
+   "s": "Crypto Briefing",
+   "u": "https://cryptobriefing.com/sbi-startale-jpysc-yen-stablecoin-ethereum/",
+   "ts": "2026-12-25T10:34:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "ETH"
+   ],
+   "sum": "SBI Holdings and Startale plan to let their yen-backed stablecoin move to external Ethereum wallets starting January 6. Until now the token could only circulate inside SBI's own exchange. Japan's fiscal 2027 tax reform outline cleared the way for the change. About 32.5 billion yen of the token was in circulation as of December 24.",
+   "pts": [
+    "External transfers on Ethereum begin Jan. 6",
+    "Supply about 32.5 billion yen",
+    "No SBI fees on deposits or withdrawals"
+   ],
+   "why": "Regulated non-dollar stablecoins are a slow-building shift in how money moves on blockchains, relevant mainly to crypto exposure."
+  },
+  {
+   "id": "hype-top-gainer-2026",
+   "h": "Hyperliquid's HYPE tops 2026 crypto gainers as bitcoin and ether fall about 50%",
+   "s": "Crypto Briefing",
+   "u": "https://cryptobriefing.com/hyperliquid-hype-leads-top-20-crypto-2026/",
+   "ts": "2026-12-25T08:31:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "sum": "Only three of the 20 largest crypto assets are up for 2026, led by Hyperliquid's HYPE with a gain of about 146%. NEAR and Zcash are the other two winners. Bitcoin, ether and solana have each lost roughly half their value this year. Hyperliquid used most of about $644 million in fees for buybacks and token burns.",
+   "pts": [
+    "HYPE up about 146% year to date",
+    "NEAR and ZEC the only other top-20 gainers",
+    "BTC, ETH and SOL each down about 50%"
+   ],
+   "why": "It shows how broad the 2026 crypto bear market has been, which frames the risk in a BTC position."
+  },
   {
    "id": "asia-xmas-day-dec25",
    "h": "Nikkei and Shanghai slip in thin Christmas Day trade as most Asian markets close",
@@ -65,25 +164,6 @@
     "Thin liquidity can exaggerate moves both ways"
    ],
    "why": "Squeeze-driven gains in thin markets can reverse quickly, so BTC holders should treat the move cautiously."
-  },
-  {
-   "id": "kioxia-softbank-dec25",
-   "h": "Kioxia drops 1.7% in Tokyo while SoftBank edges up with Korea closed",
-   "s": "TradingKey",
-   "u": "https://www.tradingkey.com/analysis/stocks/more/262360999-japan-south-korea-stocks-kospi-nikkei-softbank-kioxia-ai-softbank-tradingkey",
-   "ts": "2026-12-25T01:00:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "EWJ",
-    "NVDA"
-   ],
-   "sum": "Memory maker Kioxia fell about 1.7% to around 8,766 yen early on Christmas Day, while SoftBank Group added about 0.4%. South Korea's market was closed and foreign institutional flows were thin with the US and Europe on holiday. The piece expects the Nikkei to hold roughly between 60,000 and 60,800 until global markets reopen next week.",
-   "pts": [
-    "Kioxia -1.7%, SoftBank +0.4%",
-    "Thin flows with Korea, US and Europe shut"
-   ],
-   "why": "Japanese AI-linked chip names are a read on sentiment toward the AI hardware trade that also drives NVDA."
   },
   {
    "id": "tokyo-cpi-dec-31",
@@ -303,26 +383,6 @@
    "why": "Crypto stocks act as leveraged bitcoin bets, so they magnify gains and losses for anyone holding BTC exposure."
   },
   {
-   "id": "visa-record-dec24",
-   "h": "Visa hits a record near $446 on a seventh straight gain",
-   "s": "Benzinga",
-   "u": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally",
-   "ts": "2026-12-24T17:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "V",
-    "MA"
-   ],
-   "sum": "Visa rose about 1.1% to a record close to $445.58, its seventh consecutive daily gain. The payments giant is on pace for its best quarter relative to the S&P 500 since 2008. Steady consumer spending through the holidays has supported card networks. The move helped financials join the broad sector rally.",
-   "pts": [
-    "V ~$445.58, all-time high",
-    "Seven-day winning streak",
-    "Best relative quarter since 2008"
-   ],
-   "why": "Visa is a large weight in US stock funds and growth funds like FACGX, and its strength signals resilient consumer spending."
-  },
-  {
    "id": "generac-doe-rule-dec24",
    "h": "Generac jumps about 7% as DOE grid-equipment rule looks milder than feared",
    "s": "Benzinga",
@@ -365,27 +425,6 @@
    "why": "Chip weakness matters for NVDA holders and tech-heavy funds while the export-control bill remains unresolved."
   },
   {
-   "id": "retail-five-below-dec24",
-   "h": "Five Below and Burlington slide as discount retailers stay under pressure",
-   "s": "Benzinga",
-   "u": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally",
-   "ts": "2026-12-24T17:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "FIVE",
-    "BURL",
-    "XRT"
-   ],
-   "sum": "Five Below fell about 3.4% Thursday, adding to an 8% drop on Monday. Off-price retailer Burlington slipped about 1.7%. The broader retail fund XRT edged up only about 0.2%, lagging the market. Investors are watching how holiday promotions hit margins.",
-   "pts": [
-    "FIVE -3.4% after Monday's 8% drop",
-    "BURL -1.7%",
-    "XRT lags the market"
-   ],
-   "why": "Weakness in discount retailers can hint at stretched lower-income consumers heading into 2027."
-  },
-  {
    "id": "natgas-drops-dec24",
    "h": "Natural gas slides about 4% to $3.41 on mild holiday demand outlook",
    "s": "Benzinga",
@@ -423,26 +462,6 @@
     "Anthropic audit also flags oversight gaps"
    ],
    "why": "AI safety lapses feed the regulatory debate that could weigh on AI leaders and the broader tech trade."
-  },
-  {
-   "id": "ai-holiday-shopping",
-   "h": "About one in five holiday shoppers used AI tools this season, up from 5% a year ago",
-   "s": "Artificially Intimidating",
-   "u": "https://artificiallyintimidating.com/p/ai-brief-december-24-2026",
-   "ts": "2026-12-24T16:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "AMZN",
-    "CRM",
-    "V"
-   ],
-   "sum": "Salesforce data show roughly 20% of shoppers used AI assistants during the holiday season, up from about 5% last year. A Visa survey found 23% of consumers are comfortable letting AI handle payment, and about 11% say they have let an AI finish a purchase. Some small sellers say AI-driven search now brings a noticeable share of their sales.",
-   "pts": [
-    "AI shopping use roughly quadrupled year on year",
-    "Nearly a quarter open to AI-handled payments"
-   ],
-   "why": "Fast adoption of AI shopping matters for Amazon's retail and advertising business and for payment networks."
   },
   {
    "id": "altman-federal-oversight",
@@ -550,25 +569,6 @@
    "why": "Lower fuel costs ease inflation pressure slightly, which matters for bond funds watching the Fed."
   },
   {
-   "id": "essilor-new-look-dec24",
-   "h": "EssilorLuxottica agrees to buy Canadian eyewear retailer New Look Vision",
-   "s": "ZeroHedge",
-   "u": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides",
-   "ts": "2026-12-24T13:24:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "EL.PA"
-   ],
-   "sum": "EssilorLuxottica announced a deal to acquire New Look Vision, a Canadian optical retail chain. The purchase extends the eyewear giant's string of bolt-on acquisitions in retail and eye-care services. Terms were not highlighted in early reports. The deal adds to a busy year of European consumer M&A.",
-   "pts": [
-    "EssilorLuxottica buys New Look Vision",
-    "Expands North American retail",
-    "Part of ongoing bolt-on strategy"
-   ],
-   "why": "Minor for portfolios, though EssilorLuxottica is a sizable holding in European and international funds."
-  },
-  {
    "id": "goldman-tmap-dec24",
    "h": "Goldman Sachs to take control of Korea's Tmap Mobility for about 600 billion won",
    "s": "ZeroHedge",
@@ -649,46 +649,6 @@
     "Hormuz flows estimated near 10 million barrels a day"
    ],
    "why": "Oil in the $80-$90 range keeps inflation sticky, feeding Fed hike expectations that weigh on bonds and stocks."
-  },
-  {
-   "id": "fed-cook-xmas-eve-calendar",
-   "h": "Fed Governor Cook speaks as T-bill auctions and mortgage data fill a short session",
-   "s": "TipRanks",
-   "u": "https://www.tipranks.com/news/wall-street-enters-3-5-hour-christmas-eve-session-caught-between-easing-u-s-china-trade-tensions-and-high-borrowing-costs",
-   "ts": "2026-12-24T11:45:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "BND"
-   ],
-   "sum": "Fed Governor Lisa Cook, who earlier this month argued the Fed has more tightening to do, is scheduled to speak at 9:30 a.m. ET. The Treasury sells $100 billion of 4-week and $95 billion of 8-week bills at 10 a.m., and Freddie Mac releases weekly mortgage rates at noon. The 30-year fixed rate last stood at 7.15%.",
-   "pts": [
-    "Cook has backed further hikes",
-    "$195 billion of short-term bills on offer",
-    "30-year mortgage rate last at 7.15%"
-   ],
-   "why": "Any hawkish signal from Cook would reinforce January hike bets that weigh on bonds and rate-sensitive stocks."
-  },
-  {
-   "id": "santa-rally-window-opens",
-   "h": "Santa Claus rally window opens; S&P 500 has missed it three years running",
-   "s": "TipRanks",
-   "u": "https://www.tipranks.com/news/wall-street-enters-3-5-hour-christmas-eve-session-caught-between-easing-u-s-china-trade-tensions-and-high-borrowing-costs",
-   "ts": "2026-12-24T11:41:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "VTI"
-   ],
-   "sum": "Thursday marks the start of the seven-session seasonal stretch running through Jan. 5 that historically tends to favor stocks. The S&P 500 failed to gain in this window in each of the last three years. The index ended Wednesday at 7,378, still about 5.6% below its October record, so a year-end push is in play but far from assured.",
-   "pts": [
-    "Window runs through Jan. 5",
-    "S&P 500 about 5.6% below Oct. 6 record",
-    "Holiday volume typically about a third of normal"
-   ],
-   "why": "Seasonal patterns are weak signals, but a year-end rally would help broad equity funds finish a choppy year on firmer footing."
   },
   {
    "id": "amazon-openai-film-neon",
@@ -916,27 +876,6 @@
     "AI now a key input for rate-hike pace"
    ],
    "why": "A faster BOJ could strengthen the yen and shift global bond yields, affecting Japanese holdings in VXUS and carry-trade flows."
-  },
-  {
-   "id": "hang-seng-xmas-eve-open",
-   "h": "Hang Seng recovers from early dip to close 0.5% higher in half-day session",
-   "s": "AP",
-   "u": "https://www.click2houston.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
-   "ts": "2026-12-24T04:10:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "EWH",
-    "FXI",
-    "VXUS"
-   ],
-   "sum": "Hong Kong stocks shook off a soft start to finish Christmas Eve's shortened session up about 0.5% at 22,697. The turn came as Beijing's commerce ministry confirmed the trade truce extension with Washington. Mainland markets were nearly flat, with the Shanghai Composite up 0.1%.",
-   "pts": [
-    "Hang Seng closes at 22,697",
-    "Early losses in Tencent and Meituan faded",
-    "Shanghai Composite +0.1%"
-   ],
-   "why": "China-linked holdings in international funds benefit from reduced trade-war risk, though the chip bill remains a threat."
   },
   {
    "id": "asx-close-fortescue-dec24",
@@ -1187,6 +1126,46 @@
     "ARK holds ANT in four funds"
    ],
    "why": "Shows AI firms keep locking in long-term compute, supporting chip and power demand behind NVDA and AMZN."
+  },
+  {
+   "id": "ipo-2027-watchlist",
+   "h": "OpenAI, Databricks, Kalshi and Stripe lead the list of potential 2027 IPOs",
+   "s": "Fast Company",
+   "u": "https://fastcompany.com/91663110/openai-kalshi-stripe-stock-listings-could-top-2027-ipo-news",
+   "ts": "2026-12-23T18:35:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "ANTH"
+   ],
+   "sum": "After mega-listings by SpaceX, Anthropic and SK Hynix in 2026, attention is turning to which giants could list next year. Databricks is reportedly valued around $236 billion, and Kalshi and Plaid are said to be eyeing debuts. EY data show only 12 US IPOs in the fourth quarter, but proceeds jumped to about $95 billion because of a few huge deals. Stripe and OpenAI are also seen as candidates.",
+   "pts": [
+    "Q4 2026 US IPO count fell 70% but proceeds soared",
+    "Databricks valued near $236 billion",
+    "Kalshi and Plaid reportedly eyeing listings"
+   ],
+   "why": "A wave of giant new listings adds stock supply that broad index funds like VTI must eventually absorb."
+  },
+  {
+   "id": "anthropic-analysts-2027-path",
+   "h": "Analysts map more upside for Anthropic in 2027 after its 10% rebound",
+   "s": "MarketWatch",
+   "u": "https://longbridge.com/news/309616680",
+   "ts": "2026-12-23T18:16:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "ANTH",
+    "NVDA",
+    "AMZN"
+   ],
+   "sum": "Anthropic shares bounced about 10% to around $150 midweek, briefly valuing the company near $2 trillion. Jefferies has a $165 price target, while another analyst sees $120 with a $200 bull case. The company launched new Opus and Sonnet models that week without raising per-token prices. It also has roughly $900 billion of computing commitments and reportedly seeks about $17 billion of debt to buy Nvidia chips.",
+   "pts": [
+    "Jefferies target $165",
+    "About $900 billion of compute commitments",
+    "Reported $17 billion debt raise for Nvidia chips"
+   ],
+   "why": "Anthropic's spending plans feed demand for Nvidia chips and Amazon's cloud, both held in this portfolio."
   },
   {
    "id": "gdpnow-q4-cut-08",
@@ -1487,6 +1466,46 @@
    "why": "A very tight labor market gives the Fed room to keep raising rates, which pressures bond prices."
   },
   {
+   "id": "mideast-eisenkot-trump-no-iran-strike",
+   "h": "Trump and Israel's Eisenkot see no immediate need to strike Iran as Gulf tanker attacks continue",
+   "s": "CP24 (AP)",
+   "u": "https://www.cp24.com/news/world/2026/12/23/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/",
+   "ts": "2026-12-23T11:30:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "CL",
+    "BZ",
+    "XLE"
+   ],
+   "sum": "Israeli Prime Minister Gadi Eisenkot and President Trump agreed there was no pressing need for a new strike on Iran, and Trump said no immediate military action is planned. The same day two oil tankers were hit by drones off Basra, Iraq, with no injuries and no claim of responsibility. Protests by Hezbollah supporters grew in Beirut, and Israeli strikes killed three people in central Gaza.",
+   "pts": [
+    "No immediate US-Israel plan for new Iran strikes",
+    "Two tankers hit by drones off Basra",
+    "Unrest in Beirut and strikes in Gaza continue"
+   ],
+   "why": "Restraint toward Iran caps the risk of an oil spike, but ongoing tanker attacks keep a geopolitical premium in crude and inflation."
+  },
+  {
+   "id": "ukraine-russia-pre-truce-barrage",
+   "h": "Massive drone and missile barrages hit Russia and Ukraine ahead of holiday truce",
+   "s": "The Moscow Times",
+   "u": "https://themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602",
+   "ts": "2026-12-23T10:31:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "VGK"
+   ],
+   "sum": "Russia said it intercepted 852 Ukrainian drones overnight, with hundreds aimed at the Moscow region. Russian missile and drone strikes killed at least 14 people in Ukraine and left more than 330,000 Kyiv residents without power. The attacks came just before the first of three scheduled 48-hour holiday ceasefires, which both sides pledged to observe.",
+   "pts": [
+    "852 Ukrainian drones reported downed over Russia",
+    "At least 14 killed in Ukraine",
+    "Three 48-hour holiday ceasefires scheduled"
+   ],
+   "why": "Whether the holiday truces hold shapes European risk sentiment and energy prices that affect international stock funds."
+  },
+  {
    "id": "china-rare-earth-ban-weighs",
    "h": "China weighs broader rare earth export curbs in response to US chip bill",
    "s": "Yahoo Finance (Reuters)",
@@ -1546,6 +1565,27 @@
    "why": "Chinese tech strength supports the emerging-market slice of international funds like VXUS."
   },
   {
+   "id": "japan-record-budget-fy27",
+   "h": "Japan readies record 151.7 trillion yen budget, with cabinet approval set for Friday",
+   "s": "The Standard (Reuters)",
+   "u": "https://www.thestandard.com.hk/finance/article/352162/Japan-eyes-record-1517-trillion-yen-budget-limits-borrowing-on-strong-tax-revenue",
+   "ts": "2026-12-23T08:20:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "EWJ",
+    "VXUS",
+    "JPY"
+   ],
+   "sum": "Prime Minister Sanae Takaichi's government drafted a record 151.7 trillion yen initial budget for fiscal 2027, about 24% above this year's. Rising debt-service and defense costs, plus folding extra spending into the main budget, drove the jump. New bond issuance is held to 39.5 trillion yen as tax revenue nears a record 100 trillion yen. The cabinet planned to sign off on the draft on Friday.",
+   "pts": [
+    "Spending up about 24% to 151.7 trillion yen",
+    "New debt capped at 39.5 trillion yen",
+    "Tax take seen near 100 trillion yen"
+   ],
+   "why": "Japan's fiscal path affects JGB yields, the yen and Japanese stocks, a large slice of international funds like VXUS."
+  },
+  {
    "id": "asia-wed-mixed-chip-bill-dec23",
    "h": "Nikkei closes down 1.3% while Hang Seng gains as chip curbs split Asian markets",
    "s": "RTTNews",
@@ -1584,66 +1624,24 @@
    "why": "Any sustained disruption at Hormuz could reignite oil and inflation, a risk for both stocks and bonds."
   },
   {
-   "id": "trump-disappointed-warsh",
-   "h": "Trump says he is disappointed in Fed Chair Warsh after a second rate hike",
-   "s": "Benzinga",
-   "u": "https://www.benzinga.com/news/politics/26/12/64383402/disappointed-so-far-trump-sours-on-fed-chair-kevin-warsh-his-own-pick-after-second-rate-hike",
-   "ts": "2026-12-22T17:15:00Z",
+   "id": "nvidia-sp-downgrade-aa-minus",
+   "h": "S&P cuts Nvidia's credit rating to AA- citing governance gaps and export probes",
+   "s": "Honolulu Star-Advertiser (Reuters)",
+   "u": "https://www.staradvertiser.com/2026/12/22/breaking-news/sp-downgrades-nvidia-amid-governance-concerns-export-scrutiny/",
+   "ts": "2026-12-22T21:00:00Z",
    "imp": "m",
-   "cat": "Economy",
+   "cat": "Tech",
    "rel": [
-    "TLT",
-    "BND",
-    "VTI"
+    "NVDA",
+    "SOXX"
    ],
-   "sum": "President Trump said he is disappointed so far with Kevin Warsh, the Fed chair he picked, after the central bank raised rates again this month. The Fed voted unanimously on December 9 to lift its target range to 4% to 4.25%. Trump argued that lower rates would help pay down the roughly $40 trillion national debt. Fed projections still show rates rising further in 2027 as inflation stays near 3.7%.",
+   "sum": "S&P Global Ratings lowered Nvidia one notch to AA- from AA and kept a negative outlook. The agency pointed to weak internal controls and governance and to investigations into export-control compliance, rather than to the company's finances. It said another downgrade is possible. Analysts noted Nvidia remains well above any rating level that would trigger its roughly $118 billion of AI-related guarantees.",
    "pts": [
-    "Fed funds now 4%-4.25% after Dec 9 hike",
-    "Trump publicly pressures his own appointee",
-    "Fed sees rates near 4.6% by end-2027"
+    "One-notch cut to AA-, outlook negative",
+    "Driven by governance and export probes, not finances",
+    "Rating still far above guarantee triggers"
    ],
-   "why": "Political pressure on the Fed adds uncertainty for bond funds and long-term yields, which already sit near 5% on the 10-year."
-  },
-  {
-   "id": "mastercard-holiday-sales-57",
-   "h": "Holiday retail sales up 5.7%, strongest since 2022, Mastercard SpendingPulse says",
-   "s": "Mastercard",
-   "u": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
-   "ts": "2026-12-22T15:00:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "AMZN",
-    "XRT",
-    "VTI"
-   ],
-   "sum": "Preliminary Mastercard SpendingPulse data show US retail sales excluding autos and gas rose 5.7% year over year between November 1 and December 20. That is the strongest holiday growth since 2022, despite high rates and inflation. Online sales grew about 13.7%, far outpacing a roughly 2.9% gain in stores, and electronics was the hottest category at about 18%. The figures are not adjusted for inflation.",
-   "pts": [
-    "Holiday sales +5.7% y/y, Nov 1-Dec 20",
-    "E-commerce +13.7% vs in-store +2.9%",
-    "Electronics and software up about 18%"
-   ],
-   "why": "Strong online spending supports Amazon's holiday quarter and suggests consumers are still resilient, which matters for earnings across VTI."
-  },
-  {
-   "id": "strategists-trim-2027-targets",
-   "h": "Strategists trim 2027 S&P 500 targets after Fed hikes but still see about 13% upside",
-   "s": "The Star (Bloomberg)",
-   "u": "https://www.thestar.com.my/business/business-news/2026/12/22/stock-watchers-see-rocky-path-to-eventual-gains",
-   "ts": "2026-12-22T05:30:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "VTI"
-   ],
-   "sum": "Several Wall Street strategists have lowered their end-2027 S&P 500 forecasts after two Fed rate hikes pushed the index into a correction. Jefferies cut its target to 8,200 from 9,000 and JPMorgan also trimmed its call. The average of about two dozen forecasters is near 8,250, roughly 13% above recent levels, with Deutsche Bank highest at 9,000. Some see a bumpy first half, with Bank of America expecting at least two more Fed hikes.",
-   "pts": [
-    "Average 2027 target about 8,250",
-    "Jefferies cut to 8,200 from 9,000",
-    "Risks: more Fed hikes, Iran war, AI valuations"
-   ],
-   "why": "Forecasts still point to gains for broad funds like VTI, but the cuts show rising worry about higher rates and AI-stock valuations."
+   "why": "NVDA is a direct holding, and governance and export scrutiny add to chip-bill risk hanging over the stock."
   }
  ]
 }
