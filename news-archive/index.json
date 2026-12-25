@@ -29,6 +29,16 @@
  },
  "reports": [
   {
+   "id": "2026-12-25",
+   "type": "daily",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "title": "Friday, Dec 25, 2026",
+   "headline": "Markets shut for Christmas; bitcoin squeezes toward $50K as chip-bill risk awaits Monday",
+   "path": "news-archive/2026/12/2026-12-25.md",
+   "bytes": 5082
+  },
+  {
    "id": "2026-12-24",
    "type": "daily",
    "start": "2026-12-24",
@@ -181,16 +191,16 @@
  ],
  "log": [],
  "storage": {
-  "bytes": 71380,
+  "bytes": 76462,
   "budgetBytes": 5242880,
-  "ratio": 0.01361,
+  "ratio": 0.01458,
   "tier": "Relaxed",
   "byType": {
    "daily": {
-    "count": 15,
-    "bytes": 71380
+    "count": 16,
+    "bytes": 76462
    }
   },
-  "measured": "2026-12-24T21:59:00Z"
+  "measured": "2026-12-25T21:53:25Z"
  }
 }
