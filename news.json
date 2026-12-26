@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:40:00Z",
+ "updated": "2026-12-26T02:45:00Z",
  "items": [
   {
    "id": "trump-xmas-post-crime",
@@ -789,26 +789,6 @@
    "why": "Mine outages support copper prices, which matter for materials stocks held in international funds."
   },
   {
-   "id": "yen-161-warnings-dec24",
-   "h": "Yen firms to about 161.75 per dollar as Japanese officials repeat volatility warnings",
-   "s": "FinScans",
-   "u": "https://finscans.com/news/2026/12/24/usdjpy-slips-to-16175-as-japan-officials-warn-against-yen",
-   "ts": "2026-12-24T08:30:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "FXY",
-    "EWJ"
-   ],
-   "sum": "The dollar slipped back below 162 yen on Thursday as Tokyo officials again cautioned against rapid currency moves. The yen remains near the level that prompted intervention earlier, keeping traders wary of action during thin holiday markets. Ueda's comments on AI-driven inflation added to bets on further BOJ tightening.",
-   "pts": [
-    "USD/JPY near 161.75",
-    "Officials repeat warnings on excessive moves",
-    "Intervention risk elevated in thin trade"
-   ],
-   "why": "A sudden yen rebound would raise the dollar value of Japanese stocks in VXUS but could jolt global risk assets."
-  },
-  {
    "id": "asia-open-truce-dec24",
    "h": "Asia closes higher on truce extension: Nikkei up 0.7%, Taiwan jumps 2.1%",
    "s": "AP",
@@ -1282,6 +1262,26 @@
    "why": "A large expiry can amplify bitcoin price swings over the holiday when liquidity is thin."
   },
   {
+   "id": "kyiv-strikes-before-ceasefire-dec23",
+   "h": "Russia pounds Kyiv with missiles and drones hours before Christmas ceasefire, killing at least seven",
+   "s": "Meduza",
+   "u": "https://meduza.io/en/feature/2026/12/23/russia-pounds-ukraine-with-missiles-and-drones-all-day-long-right-before-christmas-ceasefire-begins-seven-killed-in-kyiv-alone",
+   "ts": "2026-12-23T16:14:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "VXUS",
+    "EZU"
+   ],
+   "sum": "Russian forces launched drone and missile attacks on Kyiv throughout December 23, the day before the first holiday ceasefire took effect. Local officials reported at least seven dead and 14 injured in the capital, with further casualties in the Dnipropetrovsk and Zaporizhzhia regions. Russia and Ukraine have agreed to three separate pauses covering the Christmas and New Year holidays, the first starting just after midnight Moscow time on December 24.",
+   "pts": [
+    "At least 7 killed and 14 hurt in Kyiv",
+    "Strikes also hit Dnipro and Zaporizhzhia",
+    "Three holiday ceasefires agreed, first began Dec 24"
+   ],
+   "why": "The heavy barrage right before the truce shows how fragile peace hopes remain, a risk for European stocks and energy prices in international funds."
+  },
+  {
    "id": "eia-crude-build-dec23",
    "h": "EIA reports surprise crude build; Brent slides near $90.66",
    "s": "BOE Report (Reuters)",
@@ -1621,27 +1621,25 @@
    "why": "Any sustained disruption at Hormuz could reignite oil and inflation, a risk for both stocks and bonds."
   },
   {
-   "id": "holiday-sales-strongest-since-2022",
-   "h": "US holiday retail sales up 5.7%, the strongest season since 2022, Mastercard data shows",
-   "s": "Mastercard",
-   "u": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
-   "ts": "2026-12-22T14:00:00Z",
-   "imp": "m",
-   "cat": "Economy",
+   "id": "kospi-chip-stabilize-dec23",
+   "h": "KOSPI gains about 1% to 5,223 as Korean chipmakers steady despite US chip-stock sell-off",
+   "s": "The Korea Times",
+   "u": "https://www.koreatimes.co.kr/economy/20261223/kospi-shrugs-off-wall-street-slump-as-korean-chip-stocks-stabilize",
+   "ts": "2026-12-23T07:28:00Z",
+   "imp": "l",
+   "cat": "Markets",
    "rel": [
-    "AMZN",
-    "WMT",
-    "COST",
-    "TGT",
-    "XRT"
+    "VXUS",
+    "NVDA",
+    "EWY"
    ],
-   "sum": "Mastercard SpendingPulse estimates US retail sales excluding autos and gas grew 5.7% from Nov. 1 through Dec. 20 versus a year earlier, the best holiday stretch since 2022. Online sales jumped 13.7% while in-store sales rose only 2.9%, and electronics led categories with an 18.4% gain. Visa's separate tracker showed about 5% growth. Mastercard's economists expect real consumer spending to grow 2.4% in 2027.",
+   "sum": "South Korea's benchmark KOSPI rose 0.97% to 5,223.44 on Wednesday even after a steep overnight drop in US semiconductor shares. Domestic institutions were heavy buyers while foreign investors were roughly flat. Samsung Electronics edged up about 1% while SK hynix slipped slightly. The won finished near 1,339 per dollar.",
    "pts": [
-    "Holiday sales ex-autos and gas up 5.7%",
-    "E-commerce up 13.7% vs 2.9% in stores",
-    "Electronics the top category at +18.4%"
+    "KOSPI up 0.97% to 5,223",
+    "Institutions net bought about 960 billion won",
+    "Samsung up 1%, SK hynix down 0.4%"
    ],
-   "why": "Strong online-led holiday spending supports Amazon's retail results and suggests consumers are holding up despite high rates."
+   "why": "Korea is a large weight in international funds like VXUS, and its chipmakers' resilience suggests the US chip-export fight is not hitting every Asian supplier equally."
   }
  ]
 }
