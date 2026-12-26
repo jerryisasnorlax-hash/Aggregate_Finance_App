@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:38:59Z",
+ "updated": "2026-12-26T17:50:00Z",
  "items": [
   {
    "id": "trump-xmas-post-crime",
@@ -1436,6 +1436,27 @@
    "why": "Directly affects bond fund holdings: higher yields hurt prices now but lift future income."
   },
   {
+   "id": "btc-2026-lost-half-review",
+   "h": "Bitcoin heads for a roughly 50% loss in 2026 after war, Fed hikes and quantum-era security fears",
+   "s": "Crypto Briefing",
+   "u": "https://cryptobriefing.com/bitcoin-loses-nearly-half-value-2026/",
+   "ts": "2026-12-23T20:21:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT",
+    "MSTR"
+   ],
+   "sum": "A year-end review relayed by Crypto Briefing finds bitcoin has shed close to half its value in 2026, trading in the mid-$40,000s late in December versus a peak above $126,000 in October 2025. The slide was driven by the Iran war, a return to Fed rate increases in September and December after US inflation reached 4.2% in May, and worries that AI-assisted cryptography research could weaken bitcoin's security. Some December sessions dipped below $41,000, and realized losses this month ran close to double earlier records.",
+   "pts": [
+    "BTC down nearly 50% for 2026",
+    "Fed hikes and the Iran war were key drags",
+    "December realized losses near record levels"
+   ],
+   "why": "For a BTC holder it frames the scale of the drawdown and shows the asset has not acted as a hedge during this year's macro shocks."
+  },
+  {
    "id": "oil-snaps-rally-trump-iran-dec23",
    "h": "WTI crude settles down 3.6% at $81.29, snapping a five-day rally",
    "s": "investingLive",
@@ -1534,125 +1555,6 @@
     "Contrasts with 4.3% Q3 growth"
    ],
    "why": "Slowing growth with sticky inflation is a tough mix for both stock and bond funds if the Fed still hikes."
-  },
-  {
-   "id": "spacex-starship-double-catch",
-   "h": "SpaceX shares rise 3% after Starship booster and ship are both caught",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/stocks/article/spacex-stock-pops-after-unprecedented-starship-double-catch-reported-nvidia-chip-plan-172203851.html",
-   "ts": "2026-12-23T17:21:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "SPCX",
-    "NVDA"
-   ],
-   "sum": "SpaceX stock closed at $154.91, up about 3%, after its 16th Starship flight ended with the launch tower catching both the Super Heavy booster and the ship itself. Musk said both vehicles are in good condition and will fly again. The rally also reflected the report that SpaceX plans huge Nvidia chip purchases next year. Reusing the full stack is seen as key to cutting launch costs for its satellite network.",
-   "pts": [
-    "First catch of both booster and ship",
-    "SPCX closed $154.91, up 3%",
-    "Reusable stack could lower Starlink costs"
-   ],
-   "why": "SpaceX is now a large public company whose spending plans ripple into Nvidia and broad US index funds."
-  },
-  {
-   "id": "ukraine-peace-far-despite-truces",
-   "h": "Russia and Ukraine remain far apart on a peace deal despite holiday truces",
-   "s": "Censor.net (Reuters)",
-   "u": "https://censor.net/en/news/4040246/ukraine-and-russia-are-far-from-reaching-peace-deal-despite-festive-truces-reuters",
-   "ts": "2026-12-23T16:56:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "VGK",
-    "VXUS"
-   ],
-   "sum": "A Reuters analysis finds no date set for a new round of US-mediated talks between Moscow and Kyiv. Russia still demands the rest of the Donetsk region and rejects NATO membership or allied peacekeepers for Ukraine, while Kyiv refuses to pull troops back voluntarily. Ukraine had proposed a continuous ceasefire through Jan. 8, but the agreed plan instead uses separate 48-hour pauses. Analysts warn Russia could use the breaks to regroup.",
-   "pts": [
-    "No date for new US-brokered talks",
-    "Donetsk and NATO remain sticking points",
-    "Truce split into short 48-hour windows"
-   ],
-   "why": "With no settlement in sight, European energy and defense risks persist for the European share of VXUS."
-  },
-  {
-   "id": "emirates-nbd-dib-stake",
-   "h": "Emirates NBD to take majority stake in Dubai Islamic Bank in $4.8B share deal",
-   "s": "The National",
-   "u": "https://www.thenationalnews.com/business/banking/2026/12/23/dubai-consolidates-banks-as-emirates-nbd-moves-to-take-majority-stake-in-dib/",
-   "ts": "2026-12-23T15:04:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "Emirates NBD will acquire the Dubai government investment arm's stake in Dubai Islamic Bank through an all-share transaction worth about $4.8 billion. The deal would give it roughly 51% of DIB, consolidating two of Dubai's largest lenders. It needs regulatory and shareholder approvals.",
-   "pts": [
-    "All-share deal, about 469 million new shares",
-    "Emirates NBD would own about 51.4% of DIB"
-   ],
-   "why": "Gulf bank consolidation is a modest factor for emerging-market holdings in international funds."
-  },
-  {
-   "id": "new-home-sales-nov-562k",
-   "h": "New-home sales sink to 562,000, the slowest pace since September 2022",
-   "s": "Fortune",
-   "u": "https://fortune.com/2026/12/23/new-home-sales-november-lowest-since-2022-price-gap-existing-homes/",
-   "ts": "2026-12-23T15:00:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "XHB",
-    "KBH",
-    "LEN"
-   ],
-   "sum": "Sales of newly built homes dropped 11% in November to a 562,000 annual rate, far below the 650,000 forecast, and October's strong figure was revised sharply lower. The median new-home price was about $411,800, now slightly above the median existing home. Inventory swelled to about 10 months of supply, and many builders are cutting prices.",
-   "pts": [
-    "Down about 26% from a year earlier",
-    "October revised to 632,000 from 701,000",
-    "Supply at 10.1 months"
-   ],
-   "why": "High mortgage rates are squeezing housing, a drag on builders and a sign of rate pain spreading through the economy."
-  },
-  {
-   "id": "durable-goods-nov-minus16",
-   "h": "Durable goods orders fall 1.6% in November",
-   "s": "Kitco",
-   "u": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us",
-   "ts": "2026-12-23T15:00:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "XLI",
-    "SPY"
-   ],
-   "sum": "Orders for long-lasting manufactured goods dropped 1.6% in November, adding to a run of mixed US data released before the holiday. The decline came alongside an 11% plunge in new-home sales and an elevated core PCE reading. Together the figures point to softening business investment even as inflation stays sticky.",
-   "pts": [
-    "Durable goods orders down 1.6%",
-    "Released alongside weak new-home sales",
-    "Points to cooling business investment"
-   ],
-   "why": "Weaker capital spending could weigh on industrial earnings held in broad stock funds."
-  },
-  {
-   "id": "nvidia-huang-rent-compute",
-   "h": "Nvidia steady near $135 as Huang outlines plan to rent out AI compute",
-   "s": "24/7 Wall St.",
-   "u": "https://247wallst.com/investing/2026/12/23/for-our-shareholders-its-gonna-turn-out-fantastic-says-jensen-huang-nvda-has-jumped-13-in-a-week-but-is-still-down-27-this-year/",
-   "ts": "2026-12-23T14:17:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "SOXX"
-   ],
-   "sum": "Nvidia shares were roughly flat around $134.77 Wednesday morning after Tuesday's 4.6% drop on the chip export bill. CEO Jensen Huang said the company will keep some servers and rent out AI computing capacity, earning a share of rental income. The stock is still down about 27% this year after an S&P credit downgrade and ongoing governance questions.",
-   "pts": [
-    "NVDA about $134.77, down 27% YTD",
-    "New compute-rental strategy",
-    "S&P cut rating to AA- on Tuesday"
-   ],
-   "why": "Nvidia is a direct holding and a top index weight, so its direction matters for both NVDA and VTI."
   }
  ]
 }
