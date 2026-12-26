@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:39:27Z",
+ "updated": "2026-12-26T13:38:59Z",
  "items": [
   {
    "id": "trump-xmas-post-crime",
@@ -158,6 +158,26 @@
     "BTC, ETH and SOL each down about 50%"
    ],
    "why": "It shows how broad the 2026 crypto bear market has been, which frames the risk in a BTC position."
+  },
+  {
+   "id": "uk-boxing-day-spend-forecast",
+   "h": "UK Boxing Day spending forecast to slip 2.1% to £3.73 billion",
+   "s": "ShopAppy",
+   "u": "https://shopappy.com/consumer-trends/discount-value/boxing-day-sales-2026-spend-forecast-3-73bn",
+   "ts": "2026-12-25T07:40:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "VXUS",
+    "EWU"
+   ],
+   "sum": "A VoucherCodes forecast sees UK Boxing Day retail spending falling about 2.1% from last year to £3.73 billion, with roughly 23 million shoppers. Spending for the full week after Christmas is expected to dip slightly to about £14 billion. Only the substitute bank holiday on December 28 and New Year's Eve are forecast to grow. Visa data still show festive card spending up about 4% from a year earlier.",
+   "pts": [
+    "Boxing Day spend seen at £3.73B, down 2.1%",
+    "Post-Christmas week forecast down 0.8%",
+    "Festive card spending up about 4% per Visa"
+   ],
+   "why": "Soft UK consumer spending is a small negative for European retailers held in international funds like VXUS."
   },
   {
    "id": "asia-xmas-day-dec25",
@@ -340,6 +360,44 @@
     "Trump frames Cuba as a longer-term pressure campaign"
    ],
    "why": "Lower odds of a new US military operation trims one source of geopolitical risk, though markets impact is small."
+  },
+  {
+   "id": "sp-cuts-nvidia-rating-aa-minus",
+   "h": "S&P Global cuts Nvidia's credit rating a notch to AA- with a negative outlook",
+   "s": "Money Morning",
+   "u": "https://moneymorning.com/2026/12/24/magnificent-7-weekly-report-december-24-2026",
+   "ts": "2026-12-24T19:00:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA"
+   ],
+   "sum": "S&P Global Ratings lowered Nvidia's long-term rating by one step to AA- from AA and assigned a negative outlook, pointing to governance and oversight of export risks. The move lands during a week of headlines on China chip-export legislation and reports about Nvidia chips in Iranian drones. Even so, Nvidia shares rebounded strongly this week to around $141, though they remain about a quarter lower for the year. The cut is modest and leaves Nvidia firmly investment grade.",
+   "pts": [
+    "Rating cut to AA- from AA, outlook negative",
+    "Agency flagged governance and export-risk oversight",
+    "NVDA still down roughly 25% year to date"
+   ],
+   "why": "A credit downgrade tied to export-control risk is a signal that regulatory pressure on NVDA, a large holding for you, is being taken seriously beyond the equity market."
+  },
+  {
+   "id": "tesla-first-cybercab-delivery",
+   "h": "Tesla confirms its first Cybercab delivery to a private owner",
+   "s": "Money Morning",
+   "u": "https://moneymorning.com/2026/12/24/magnificent-7-weekly-report-december-24-2026",
+   "ts": "2026-12-24T18:55:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "TSLA"
+   ],
+   "sum": "Tesla said it handed over its first Cybercab robotaxi to an outside private buyer. The vehicle is listed at about $29,990, plus a monthly autonomy subscription of roughly $299. The milestone gives investors a first look at Tesla's pricing model for driverless cars. Tesla shares ended the shortened holiday week near $394.",
+   "pts": [
+    "List price about $29,990",
+    "Autonomy subscription around $299 a month",
+    "First delivery outside the company"
+   ],
+   "why": "Tesla is a sizable weight in US index funds like VTI, so progress on its robotaxi plans can sway large-cap growth returns."
   },
   {
    "id": "holiday-calendar-fomc-minutes-dec30",
@@ -666,6 +724,50 @@
    "why": "A modest metals outlook means gold is unlikely to be a big portfolio hedge if bond yields keep climbing."
   },
   {
+   "id": "claude-56-vs-gpt63-week-ai",
+   "h": "AI race closes 2026 with Claude 5.6 models and OpenAI's GPT-6.3 Astra",
+   "s": "Micro Center",
+   "u": "https://www.microcenter.com/site/mc-news/article/this-week-in-ai-dec-25-2026.aspx",
+   "ts": "2026-12-24T15:00:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AMZN",
+    "MSFT",
+    "GOOGL"
+   ],
+   "sum": "Anthropic rolled out Claude Opus 5.6 and Sonnet 5.6, pitched at coding and design work, positioning them against OpenAI's GPT-6.3 Astra and a new Google model. Anthropic also introduced an agent service that automates everyday tasks such as sorting email and managing calendars. The company said it is limiting some uses in sensitive areas like biology and cybersecurity, drawing criticism from some industry figures. The flurry of releases caps a year of rapid model launches heading into 2027.",
+   "pts": [
+    "Claude Opus 5.6 and Sonnet 5.6 launched",
+    "New Anthropic agent service for routine tasks",
+    "Access curbs in sensitive fields drew pushback"
+   ],
+   "why": "The pace of frontier model launches underpins demand for NVDA chips and AMZN cloud capacity, both core to your portfolio."
+  },
+  {
+   "id": "santa-rally-ytd-dec24",
+   "h": "Santa rally lifts Nasdaq to an 11% gain for 2026 heading into the final week",
+   "s": "Zacks via Finviz",
+   "u": "https://finviz.com/news/436420/will-santa-claus-bring-markets-double-digit-gains-for-2026",
+   "ts": "2026-12-24T14:19:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "QQQ",
+    "VTI",
+    "IWM"
+   ],
+   "sum": "Going into Christmas Eve, the Nasdaq was up about 11% for the year, the S&P 500 about 8%, the Russell 2000 near 8% and the Dow roughly 4%. Since the mid-December lows, the major indexes have rallied between about 5% and 10%. The question now is whether stocks can push the S&P 500 to a double-digit annual gain in the last few sessions. Supportive news included the extended US-China trade truce.",
+   "pts": [
+    "S&P 500 up about 8% for 2026",
+    "Nasdaq up about 11%, Dow about 4%",
+    "Strong bounce off December 15 lows"
+   ],
+   "why": "Year-end momentum sets the starting point for 2027 returns in your broad US stock funds like VTI."
+  },
+  {
    "id": "stoxx-five-week-high-dec24",
    "h": "European stocks close at five-week high; STOXX 600 posts best week in a month",
    "s": "Reuters via Devdiscourse",
@@ -811,6 +913,26 @@
    "why": "Oil in the $80-$90 range keeps inflation sticky, feeding Fed hike expectations that weigh on bonds and stocks."
   },
   {
+   "id": "hormuz-180-incidents-2026-ends",
+   "h": "Hormuz ends 2026 as a volatile chokepoint with 180 ship incidents logged",
+   "s": "Engine",
+   "u": "https://engine.online/news/middle-east-war-strait-of-hormuz-remains-volatile-chokepoint-as-2026-ends-85fa",
+   "ts": "2026-12-24T12:00:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "sum": "The International Maritime Organization has confirmed about 180 incidents involving ships in the region since the US-Iran war began. Traffic remains thin, with tracking firm Windward counting only 14 Hormuz crossings in a recent 24-hour span, most with transponders off. The US blockade of Iranian ports, in place since July, has turned back 174 vessels and disabled seven, including a ship struck on December 22. A tanker was also hit near Basra this week, with minor damage.",
+   "pts": [
+    "About 180 ship incidents since the war began",
+    "Only around 14 daily Hormuz crossings recently",
+    "US blockade has redirected 174 vessels"
+   ],
+   "why": "Ongoing shipping disruption keeps a risk premium in oil, a key driver of inflation and therefore of Fed policy and bond fund returns."
+  },
+  {
    "id": "india-sensex-falls-dec24",
    "h": "Sensex and Nifty fall nearly 1% as oil near $90 and Fed worries hit Indian stocks",
    "s": "Business Today",
@@ -932,6 +1054,27 @@
     "S&P 500 on track for roughly 8% annual gain"
    ],
    "why": "Hawkish minutes would pressure bond funds and richly valued growth stocks like NVDA and AMZN heading into January."
+  },
+  {
+   "id": "houthis-saudi-energy-strikes-dec24",
+   "h": "Houthis claim strikes on Saudi refineries and a gas plant as Christmas begins",
+   "s": "AP via WRAL",
+   "u": "https://www.wral.com/news/ap/780e3-attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/",
+   "ts": "2026-12-24T09:58:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "BZ=F",
+    "CL=F",
+    "XLE"
+   ],
+   "sum": "Yemen's Iran-backed Houthis said they launched three attacks on Saudi Arabia, including on a refinery in Riyadh, claims AP could not independently confirm. Other reports say the group listed a Riyadh power station, the Yanbu and Riyadh refineries and the Shedgum gas plant as targets. Separately, a tanker off Oman was attacked, leaving two Indian sailors missing. Israeli strikes in Gaza also continued over the holiday.",
+   "pts": [
+    "Claimed targets include Riyadh and Yanbu refineries",
+    "Tanker attack off Oman left two sailors missing",
+    "Claims not independently verified"
+   ],
+   "why": "Attacks on Saudi energy sites widen Gulf supply risk beyond Hormuz, which can lift oil prices and inflation expectations that weigh on bonds and stocks."
   },
   {
    "id": "anglo-los-bronces-dec24",
@@ -1082,6 +1225,27 @@
    "why": "A faster BOJ could strengthen the yen and shift global bond yields, affecting Japanese holdings in VXUS and carry-trade flows."
   },
   {
+   "id": "fidelity-btc-etf-outflows-dec",
+   "h": "Fidelity's bitcoin ETF, not BlackRock's, led December's outflows relative to size",
+   "s": "investingLive",
+   "u": "https://investinglive.com/cryptocurrency/fidelity-not-blackrock-is-the-outlier-in-bitcoin-s-latest-etf-outflows/",
+   "ts": "2026-12-24T01:42:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT",
+    "FBTC"
+   ],
+   "sum": "Fidelity's FBTC saw about $660 million of net redemptions from December 10 to 22, more than BlackRock's IBIT at roughly $560 million. The two funds made up about 85% of the $1.43 billion that left US spot bitcoin ETFs over those sessions. FBTC holds only around 15% of ETF bitcoin but accounted for nearly half the outflows. Bitcoin was trading near $47,000 after briefly topping $49,000.",
+   "pts": [
+    "$1.43B left spot bitcoin ETFs Dec 10-22",
+    "FBTC outflows outsized relative to its holdings",
+    "US spot ETFs on track for first net-outflow year"
+   ],
+   "why": "Persistent ETF redemptions show weak institutional demand, a headwind for any recovery in your BTC position."
+  },
+  {
    "id": "yuan-strongest-2022-dec24",
    "h": "China sets yuan fix at 6.7040, strongest since July 2022",
    "s": "ZeroHedge",
@@ -1123,6 +1287,27 @@
     "House vote was 331-0"
    ],
    "why": "A veto or delay would ease pressure on NVDA and the chip-heavy tech weighting in VTI, while signing it keeps export risk and possible Chinese retaliation in play."
+  },
+  {
+   "id": "trump-fed-bigger-problem-than-china",
+   "h": "Trump calls the Fed's rate hikes a bigger problem for the US than China",
+   "s": "24/7 Wall St.",
+   "u": "https://247wallst.com/investing/2026/12/24/trump-says-the-feds-rate-hikes-are-a-bigger-problem-than-china/",
+   "ts": "2026-12-23T23:35:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "VTI",
+    "TLT",
+    "KRE"
+   ],
+   "sum": "In a Truth Social post after the close on Wednesday, President Trump said the Federal Reserve's recent rate increases are a bigger threat than China and called for the lowest rates in the world. The Fed has hiked twice this year, in September and December, lifting its range to 4.00%-4.25%. November PCE inflation ran at 3.8% with core at 3.4%, and futures price roughly an 85% chance of another quarter-point hike on January 27. The post came the same day the administration extended the US-China trade truce to July 2027.",
+   "pts": [
+    "Fed funds range now 4.00%-4.25% after two 2026 hikes",
+    "Markets see about 85% odds of a January hike",
+    "Regional banks and long Treasuries have slumped since September"
+   ],
+   "why": "Open White House pressure on a hiking Fed adds policy uncertainty that can move bond yields, the dollar and rate-sensitive stocks in your broad funds."
   },
   {
    "id": "btc-47k-anthropic-zcash-dec23",
@@ -1468,128 +1653,6 @@
     "S&P cut rating to AA- on Tuesday"
    ],
    "why": "Nvidia is a direct holding and a top index weight, so its direction matters for both NVDA and VTI."
-  },
-  {
-   "id": "pce-preview-nov",
-   "h": "Core PCE climbs to 3.4%, a three-year high; headline PCE runs at 3.8%",
-   "s": "FXEmpire",
-   "u": "https://www.fxempire.com/forecasts/article/us-pce-inflation-rises-3-8-as-consumer-spending-picks-up-in-november-1654685",
-   "ts": "2026-12-23T13:30:00Z",
-   "imp": "h",
-   "cat": "Economy",
-   "rel": [
-    "VTI",
-    "BND",
-    "TLT"
-   ],
-   "sum": "The Fed's preferred inflation gauge came in a touch hotter than forecast for November. Core prices rose 0.2% on the month and 3.4% from a year earlier, above the 3.3% many economists expected and the highest annual pace since late 2023. Headline PCE rose 0.1% for the month and 3.8% on the year. Consumers kept spending, with outlays up 0.4% and inflation-adjusted spending up 0.3%.",
-   "pts": [
-    "Core PCE 3.4% y/y vs 3.3% expected",
-    "Headline 3.8% y/y; spending +0.4%, income +0.3%",
-    "Saving rate edged up to 4.2%"
-   ],
-   "why": "A firm inflation print keeps a January Fed hike likely, which weighs on bond funds and richly valued growth stocks."
-  },
-  {
-   "id": "q3-gdp-final-43",
-   "h": "Third-quarter GDP growth confirmed at a 4.3% annual pace",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-   "ts": "2026-12-23T13:30:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "VTI",
-    "SPY"
-   ],
-   "sum": "The government's latest estimate left third-quarter economic growth at a 4.3% annualized rate. The reading points to a US economy that was still expanding briskly through the summer. Strong growth alongside sticky inflation strengthens the case that the Fed has more tightening to do.",
-   "pts": [
-    "Q3 GDP 4.3% annualized, unrevised",
-    "Released alongside November PCE data"
-   ],
-   "why": "Solid growth supports corporate earnings but also argues for higher rates, a mixed signal for stock and bond funds."
-  },
-  {
-   "id": "jobless-claims-181k-dec23",
-   "h": "Jobless claims hold at 181,000; four-week average lowest since 1969",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-unexpectedly-151835892.html",
-   "ts": "2026-12-23T13:30:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "VTI"
-   ],
-   "sum": "First-time applications for unemployment benefits were unchanged at 181,000 last week, below the roughly 190,000 economists had expected. The four-week average fell to its lowest level since 1969, and continuing claims dropped to about 1.65 million. The report came a day early because of the Christmas holiday.",
-   "pts": [
-    "Initial claims 181K vs about 190K expected",
-    "Continuing claims about 1.652 million"
-   ],
-   "why": "A very tight labor market gives the Fed room to keep raising rates, which pressures bond prices."
-  },
-  {
-   "id": "mideast-eisenkot-trump-no-iran-strike",
-   "h": "Trump and Israel's Eisenkot see no immediate need to strike Iran as Gulf tanker attacks continue",
-   "s": "CP24 (AP)",
-   "u": "https://www.cp24.com/news/world/2026/12/23/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/",
-   "ts": "2026-12-23T11:30:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "CL",
-    "BZ",
-    "XLE"
-   ],
-   "sum": "Israeli Prime Minister Gadi Eisenkot and President Trump agreed there was no pressing need for a new strike on Iran, and Trump said no immediate military action is planned. The same day two oil tankers were hit by drones off Basra, Iraq, with no injuries and no claim of responsibility. Protests by Hezbollah supporters grew in Beirut, and Israeli strikes killed three people in central Gaza.",
-   "pts": [
-    "No immediate US-Israel plan for new Iran strikes",
-    "Two tankers hit by drones off Basra",
-    "Unrest in Beirut and strikes in Gaza continue"
-   ],
-   "why": "Restraint toward Iran caps the risk of an oil spike, but ongoing tanker attacks keep a geopolitical premium in crude and inflation."
-  },
-  {
-   "id": "china-rare-earth-ban-weighs",
-   "h": "China weighs broader rare earth export curbs in response to US chip bill",
-   "s": "Yahoo Finance (Reuters)",
-   "u": "https://finance.yahoo.com/economy/policy/articles/china-weighs-rare-earth-export-092512309.html",
-   "ts": "2026-12-23T09:25:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "MP",
-    "REMX",
-    "NVDA",
-    "SOXX"
-   ],
-   "sum": "Beijing is reportedly considering sweeping new limits on rare earth exports, possibly a near ban, as retaliation for the US chip export bill awaiting President Trump's signature. China may also target foreign chipmaking equipment that contains Chinese rare earths. Trump has been noncommittal about signing, warning the bill could spark a trade war, and the US-China truce expires January 10. Rare earth miners extended gains, with MP Materials up about 5-6% on Wednesday.",
-   "pts": [
-    "Possible export ban on key minerals",
-    "Trump undecided on signing chip bill",
-    "MP Materials and USA Rare Earth rally again"
-   ],
-   "why": "Escalating US-China tech conflict is a direct risk to Nvidia, chip funds and international holdings."
-  },
-  {
-   "id": "japan-record-budget-fy27",
-   "h": "Japan readies record 151.7 trillion yen budget, with cabinet approval set for Friday",
-   "s": "The Standard (Reuters)",
-   "u": "https://www.thestandard.com.hk/finance/article/352162/Japan-eyes-record-1517-trillion-yen-budget-limits-borrowing-on-strong-tax-revenue",
-   "ts": "2026-12-23T08:20:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "EWJ",
-    "VXUS",
-    "JPY"
-   ],
-   "sum": "Prime Minister Sanae Takaichi's government drafted a record 151.7 trillion yen initial budget for fiscal 2027, about 24% above this year's. Rising debt-service and defense costs, plus folding extra spending into the main budget, drove the jump. New bond issuance is held to 39.5 trillion yen as tax revenue nears a record 100 trillion yen. The cabinet planned to sign off on the draft on Friday.",
-   "pts": [
-    "Spending up about 24% to 151.7 trillion yen",
-    "New debt capped at 39.5 trillion yen",
-    "Tax take seen near 100 trillion yen"
-   ],
-   "why": "Japan's fiscal path affects JGB yields, the yen and Japanese stocks, a large slice of international funds like VXUS."
   }
  ]
 }
