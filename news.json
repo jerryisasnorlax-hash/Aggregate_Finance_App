@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:45:00Z",
+ "updated": "2026-12-26T05:39:27Z",
  "items": [
   {
    "id": "trump-xmas-post-crime",
@@ -82,7 +82,7 @@
   },
   {
    "id": "australia-cyber-service-pause",
-   "h": "Australian agencies including the ATO and ASIC take online services offline over AI-driven cyber threats",
+   "h": "Australia takes ATO, ASIC and other online services offline over holiday cyberattack fears",
    "s": "Crypto Briefing",
    "u": "https://cryptobriefing.com/australia-suspends-online-services-ai-cyber-threats/",
    "ts": "2026-12-25T11:37:00Z",
@@ -203,23 +203,6 @@
    "why": "BTC is near a key $50,000 level, but ETF outflows and thin holiday liquidity make the rally fragile."
   },
   {
-   "id": "trump-cuba-guantanamo-dec25",
-   "h": "Trump calls Cuba a failed nation; Rubio in talks as Pentagon eyes bigger Guantanamo presence",
-   "s": "KTRH / iHeart",
-   "u": "https://woai.iheart.com/featured/houston-texas-news/content/2026-12-25-trump-warns-iran-weighs-in-on-cuba-during-christmas-remarks/",
-   "ts": "2026-12-25T02:00:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [],
-   "sum": "In holiday remarks, Trump described Cuba as a failed state following Nicolas Maduro's removal in Venezuela and said Secretary of State Marco Rubio is in contact with Cuban officials. Reports indicate the Pentagon plans to expand the US military footprint at Guantanamo Bay. Trump did not announce any military action or timeline. He also repeated warnings to Iran in the same appearance.",
-   "pts": [
-    "Rubio talking with Cuban officials",
-    "Pentagon reportedly expanding Guantanamo presence",
-    "No action or timeline announced"
-   ],
-   "why": "A widening list of US geopolitical flashpoints adds to background risk, though Cuba itself has little direct market weight."
-  },
-  {
    "id": "crypto-short-squeeze-dec25",
    "h": "Short squeeze lifts altcoins on Christmas; Zcash up about 15%, XRP and Solana gain 5%",
    "s": "TradingKey",
@@ -282,6 +265,23 @@
    "why": "Firmer Japanese inflation keeps BOJ hikes in play, which can lift the yen and Japanese yields and affect the Japan slice of VXUS."
   },
   {
+   "id": "pope-leo-xmas-eve-unity",
+   "h": "Pope Leo uses Christmas Eve Mass to appeal for unity in a 'complicated' world",
+   "s": "CP24 (Reuters)",
+   "u": "https://www.cp24.com/news/world/2026/12/24/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/",
+   "ts": "2026-12-24T21:57:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [],
+   "sum": "Pope Leo used his Christmas Eve homily at St. Peter's Basilica to call for unity, likening today's tensions to the Cold War of the 1960s. He did not name specific conflicts in the sermon but has previously urged an end to fighting in Ukraine, Iran and Gaza. He leads about 1.4 billion Catholics. His Christmas Day blessing followed on Friday.",
+   "pts": [
+    "Compares current tensions to 1960s Cold War",
+    "Previously urged peace in Ukraine, Iran, Gaza",
+    "Christmas Day Urbi et Orbi followed"
+   ],
+   "why": "Little direct market impact; it reflects the elevated geopolitical backdrop investors face."
+  },
+  {
    "id": "gold-silver-rebound-dec24",
    "h": "Gold ends Christmas Eve near $3,636 but sits 19% below a year ago; silver down 40%",
    "s": "The Company Chronicle",
@@ -300,6 +300,46 @@
     "Fed hike odds near 85% weigh on metals"
    ],
    "why": "Gold's slump this year reflects high real yields; a softer dollar offers some relief for commodity holdings."
+  },
+  {
+   "id": "trump-to-sign-chip-bill-dec24",
+   "h": "Trump says he will 'reluctantly' sign China chip export bills; Beijing vows countermeasures",
+   "s": "South China Morning Post",
+   "u": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+   "ts": "2026-12-24T21:07:00Z",
+   "imp": "h",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AMD",
+    "SMH",
+    "FXI",
+    "VXUS"
+   ],
+   "sum": "President Trump told NBC News he will sign a package of China-focused chip export control bills, saying he would not veto them even though he thinks they could cause problems. He said he would sign once the legislation reaches his desk. The package includes several measures aimed at advanced AI chips and remote access to computing power. Beijing has said it will respond with firm countermeasures, a day after the two sides extended their trade truce by six months.",
+   "pts": [
+    "Trump rules out a veto despite reservations",
+    "Bills target advanced AI chip sales and remote compute access",
+    "China threatens retaliation; rare-earth curbs are a key risk"
+   ],
+   "why": "New export limits could trim Nvidia's China sales and invite rare-earth retaliation that rattles chip stocks and international funds."
+  },
+  {
+   "id": "trump-cuba-guantanamo-dec25",
+   "h": "Trump says Cuba 'has no oil' and its collapse may take longer; force still undecided",
+   "s": "El Heraldo (EFE)",
+   "u": "https://www.elheraldo.hn/mundo/trump-frena-expectativas-sobre-atacar-cuba-tiene-costa-preciosa-pero-no-petroleo-CB33015896",
+   "ts": "2026-12-24T19:07:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [],
+   "sum": "In an interview reported by The Wall Street Journal, Trump contrasted Cuba with Venezuela, noting the island has no oil and suggesting its decline could be a slow process. He has not decided whether to use military force, and some advisers, reportedly including Secretary of State Marco Rubio, urge caution. Trump earlier said something would happen with Cuba within two years. The remarks cool expectations of near-term US military action in the Caribbean.",
+   "pts": [
+    "No decision on military action",
+    "Advisers including Rubio reportedly cautious",
+    "Trump frames Cuba as a longer-term pressure campaign"
+   ],
+   "why": "Lower odds of a new US military operation trims one source of geopolitical risk, though markets impact is small."
   },
   {
    "id": "holiday-calendar-fomc-minutes-dec30",
@@ -392,27 +432,49 @@
    "why": "As a new Nasdaq-100 member, Anthropic's big moves now feed directly into tech-heavy and broad US index funds."
   },
   {
-   "id": "trump-to-sign-chip-bill-dec24",
-   "h": "Trump tells NBC he intends to sign AI chip export curbs, putting China's response in focus",
-   "s": "investingLive",
-   "u": "https://investinglive.com/stocks/us-stocks-close-higher-as-the-santa-claus-rally-gets-off-to-a-positive-start/",
-   "ts": "2026-12-24T17:30:00Z",
-   "imp": "h",
-   "cat": "Tech",
+   "id": "week-ahead-global-data-dec28",
+   "h": "Week ahead: China PMIs, Spain inflation and Japan output data close out the year",
+   "s": "Trading Economics",
+   "u": "https://tradingeconomics.com/articles/12242026175241.htm",
+   "ts": "2026-12-24T17:52:00Z",
+   "imp": "l",
+   "cat": "Economy",
    "rel": [
-    "NVDA",
-    "AMD",
-    "ASML",
-    "SOXX",
+    "FXI",
+    "EWJ",
+    "VGK",
     "VXUS"
    ],
-   "sum": "President Trump said in an NBC interview that he plans to sign the bill tightening exports of AI chips and chipmaking equipment, after earlier saying only that he would see. Congress passed the measure without opposition, and he faces a Jan. 1 decision window. The bigger open question for markets is how Beijing reacts, including possible limits on rare earth exports. The comments came on the same day China confirmed a six-month trade truce extension.",
+   "sum": "Beyond the Fed minutes, the final week of 2026 brings China's official PMIs, expected to stay slightly below the 50 line that separates growth from contraction. Spain releases a preliminary December inflation reading after the rate eased to 4% in November. Japan reports industrial production and retail sales, both expected to rise from a year earlier. Holiday closures will keep volumes thin.",
    "pts": [
-    "Shift from earlier 'we'll see' stance on the bill",
-    "Curbs cover advanced AI chips and chip tools",
-    "Chinese retaliation, such as rare earth limits, is the key risk"
+    "China PMIs seen just under 50",
+    "Spain inflation was 4% in November",
+    "Japan output and retail sales due"
    ],
-   "why": "Signing locks in tighter limits on Nvidia's China sales and raises the risk of a tit-for-tat that could unsettle chip stocks and international funds."
+   "why": "Weak China factory data or sticky European inflation would weigh on international stock and bond funds."
+  },
+  {
+   "id": "sp500-2026-winners-losers",
+   "h": "S&P 500 up 7.8% for 2026 as equal-weight index outpaces; Moderna tops the gainers",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/stock-market-today/2026-12-24",
+   "ts": "2026-12-24T17:30:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "RSP",
+    "MRNA",
+    "FICO",
+    "FIS"
+   ],
+   "sum": "Heading into Christmas, the S&P 500 was up 7.8% for the year, while the equal-weight version had gained 12.8%, a sign of broader participation beyond the megacaps. Roughly 63% of index members were in positive territory. Moderna was the standout, up more than 750% for the year. Fair Isaac and Fidelity National Information Services were the worst performers, each down about 63%.",
+   "pts": [
+    "Equal-weight S&P beat cap-weight in 2026",
+    "About 63% of members up on the year",
+    "Moderna best, FICO and FIS worst"
+   ],
+   "why": "Broader market leadership in 2026 rewarded diversified funds like VTI more than a megacap-only bet."
   },
   {
    "id": "treasury-10y-5pct-dec24",
@@ -540,6 +602,26 @@
     "Energy stocks still higher"
    ],
    "why": "Cheaper gas helps utilities and keeps household energy inflation in check."
+  },
+  {
+   "id": "ukraine-xmas-truce",
+   "h": "Putin says the Christmas truce is broadly holding as both sides report hundreds of violations",
+   "s": "Otago Daily Times (Reuters)",
+   "u": "https://www.odt.co.nz/news/world/putin-says-russia-ukraine-ceasefire-being-broadly-observed-ku4cqoxc",
+   "ts": "2026-12-24T16:00:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VXUS",
+    "VGK"
+   ],
+   "sum": "Vladimir Putin said the US-brokered 48-hour Christmas ceasefire was largely being respected, with only minor breaches. Moscow's defense ministry counted 346 Ukrainian violations while Kyiv logged more than 100 Russian ones. Putin said Russia had received no proposal to stretch the truce beyond the three planned two-day pauses. Russian strikes killed at least 20 people the day before the truce began.",
+   "pts": [
+    "Truce mostly holding, per Putin",
+    "Both sides trade violation counts",
+    "Moscow only recognizes the three scheduled pauses"
+   ],
+   "why": "A durable pause would lower European risk premiums and support energy-sensitive international stocks."
   },
   {
    "id": "altman-federal-oversight",
@@ -729,6 +811,47 @@
    "why": "Oil in the $80-$90 range keeps inflation sticky, feeding Fed hike expectations that weigh on bonds and stocks."
   },
   {
+   "id": "india-sensex-falls-dec24",
+   "h": "Sensex and Nifty fall nearly 1% as oil near $90 and Fed worries hit Indian stocks",
+   "s": "Business Today",
+   "u": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-tumble-nearly-1-as-santa-rally-hopes-fade-whats-weighing-on-d-street-575575-2026-12-24",
+   "ts": "2026-12-24T11:43:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "INDA",
+    "VXUS"
+   ],
+   "sum": "India's BSE Sensex dropped about 786 points, or 0.95%, to 82,179, and the Nifty lost 0.96% to 25,280 on Christmas Eve. IT, consumer staples and real estate shares led the decline. Analysts pointed to Brent crude near $90, US inflation worries and the risk of tighter Fed policy next year. Trading was light ahead of the holiday.",
+   "pts": [
+    "Sensex -0.95%, Nifty -0.96%",
+    "IT and FMCG lead losses",
+    "Oil and Fed hike risk weigh on sentiment"
+   ],
+   "why": "India is a sizable piece of emerging-market exposure inside VXUS, and high oil hurts it most."
+  },
+  {
+   "id": "trump-iran-end-of-line-iaea",
+   "h": "Trump says Iran is 'at the end of the line' as IAEA board refers Tehran to UN Security Council",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/node/64426935",
+   "ts": "2026-12-24T11:17:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "CL=F",
+    "XLE",
+    "GLD"
+   ],
+   "sum": "Speaking at Mar-a-Lago, Trump warned Iran that the US could finish the job if Tehran does not behave, while also saying he is in no rush to strike. The remarks come after the IAEA board referred Iran to the UN Security Council over its program. Iran holds uranium enriched to 60%, and some facilities are buried deep underground. Iran's foreign minister has said a religious ban on nuclear weapons no longer applies after Khamenei's death.",
+   "pts": [
+    "Trump mixes threats with 'no rush' on strikes",
+    "IAEA refers Iran to UN Security Council",
+    "Iran's nuclear stance hardening"
+   ],
+   "why": "Escalation risk around Iran keeps an oil and gold risk premium in place, feeding inflation worries."
+  },
+  {
    "id": "amazon-openai-film-neon",
    "h": "Amazon MGM drops release of $45 million OpenAI film 'Artificial'; Neon takes it on",
    "s": "El Fondo",
@@ -746,6 +869,26 @@
     "Amazon-OpenAI cloud ties keep growing"
    ],
    "why": "Minor for AMZN financially, but it highlights how closely Amazon's AWS growth is now tied to OpenAI."
+  },
+  {
+   "id": "europe-leaders-ceasefire-beyond-holidays",
+   "h": "European leaders urge Russia-Ukraine holiday truces to become a continuous ceasefire",
+   "s": "The Kyiv Independent",
+   "u": "https://kyivindependent.com/unique-opportunity-europe-wants-christmas-ceasefire-in-ukraine-to-last-beyond-holidays/",
+   "ts": "2026-12-24T11:03:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VGK",
+    "VXUS"
+   ],
+   "sum": "Leaders of France, Germany, Italy, Poland and the UK, joined by EU institution heads, called for the holiday pauses to become a full ceasefire on land, air and sea. Three 48-hour truces are scheduled around Christmas, New Year and Orthodox Christmas. Zelensky said Kyiv privately proposed extending the pause past early January. Moscow has so far rejected a full ceasefire and still demands territory in eastern Ukraine.",
+   "pts": [
+    "Joint European call for a lasting ceasefire",
+    "Three short truces scheduled through early January",
+    "Russia still rejects a full halt"
+   ],
+   "why": "Any move toward a lasting ceasefire would ease European energy and defense risk, a tailwind for VXUS."
   },
   {
    "id": "imperial-brands-final-bid",
@@ -767,6 +910,28 @@
     "Firm-offer deadline moved to Jan. 15"
    ],
    "why": "One of the largest tobacco deals in years would reshape the sector and is a notable driver of UK index gains."
+  },
+  {
+   "id": "wall-st-week-ahead-fed-minutes-dec28",
+   "h": "Fed minutes headline the final week of 2026 as traders price at least two more hikes",
+   "s": "Devdiscourse (Reuters)",
+   "u": "https://www.devdiscourse.com/article/international/4025613-wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year",
+   "ts": "2026-12-24T10:00:00Z",
+   "imp": "h",
+   "cat": "Economy",
+   "rel": [
+    "SPY",
+    "VTI",
+    "TLT",
+    "BND"
+   ],
+   "sum": "Investors close out a choppy year watching Wednesday's release of minutes from the Fed's December meeting, where policymakers raised rates. The S&P 500 has bounced about 7% in a week but still sits more than 5% under its October record, on pace for a gain near 8% for 2026. With core PCE inflation at 3.4%, futures pricing points to at least two more quarter-point hikes in 2027, starting as soon as late January. The minutes could show how willing the Fed under Kevin Warsh is to keep tightening.",
+   "pts": [
+    "FOMC minutes due Wednesday",
+    "Markets price a January hike and at least two in 2027",
+    "S&P 500 on track for roughly 8% annual gain"
+   ],
+   "why": "Hawkish minutes would pressure bond funds and richly valued growth stocks like NVDA and AMZN heading into January."
   },
   {
    "id": "anglo-los-bronces-dec24",
@@ -831,6 +996,48 @@
    "why": "A Toyota tie-up would reshape Japan's auto sector, a sizable part of international funds like VXUS."
   },
   {
+   "id": "china-wto-report-us",
+   "h": "China's commerce ministry accuses the US of undermining WTO rules in annual review",
+   "s": "People's Daily (Xinhua)",
+   "u": "https://en.people.cn/n3/2026/1224/c90000-20532604.html",
+   "ts": "2026-12-24T05:39:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "FXI",
+    "VXUS"
+   ],
+   "sum": "Beijing published its yearly assessment of US compliance with World Trade Organization obligations, the fourth since 2023. The report criticizes US reciprocal tariffs and Section 301 and 232 duties as damaging the global trading system. No new WTO cases or concrete actions were announced. The report lands as both sides extend their trade truce while sparring over chip export curbs.",
+   "pts": [
+    "Fourth annual Chinese review of US trade conduct",
+    "Targets reciprocal, 301 and 232 tariffs",
+    "No new enforcement steps announced"
+   ],
+   "why": "Rhetoric stays sharp even under the truce, a reminder that trade risk lingers for international funds."
+  },
+  {
+   "id": "hormuz-flows-prewar-levels-dec24",
+   "h": "Hormuz crude flows hold near pre-war levels despite mine strikes, easing oil supply fears",
+   "s": "Energy Connects (Bloomberg)",
+   "u": "https://energyconnects.com/news/oil/2026/december/oil-steady-with-vessel-attacks-and-pace-of-hormuz-flows-in-focus",
+   "ts": "2026-12-24T05:10:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "CL=F",
+    "BZ=F",
+    "XLE",
+    "USO"
+   ],
+   "sum": "Oil steadied before the Christmas break as tanker-tracking data showed regional crude shipments running about where they were before the conflict. That came even as Iran claimed several more tankers struck mines near the strait. WTI hovered near $81 a barrel and US retail diesel slipped under $5 a gallon for the first time since July. Trump said there are no immediate plans to resume strikes on Iran.",
+   "pts": [
+    "Vortexa data shows shipments near pre-war pace",
+    "More mine strikes claimed by Iran",
+    "WTI near $81; oil futures closed Christmas Day"
+   ],
+   "why": "Steady physical flows cap oil spikes, which helps inflation expectations and bond funds."
+  },
+  {
    "id": "us-china-truce-extended-jul10",
    "h": "China confirms six-month extension of US trade truce to July 10, 2027",
    "s": "AP",
@@ -852,26 +1059,6 @@
     "Chip export bill still unresolved"
    ],
    "why": "Removing a January tariff cliff lowers trade-war risk for VTI, VXUS and import-heavy AMZN, though NVDA still faces chip-bill uncertainty."
-  },
-  {
-   "id": "ukraine-xmas-truce",
-   "h": "US-brokered 48-hour Christmas truce between Russia and Ukraine largely holds",
-   "s": "AP",
-   "u": "https://www.ksat.com/news/world/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
-   "ts": "2026-12-24T04:30:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "VGK",
-    "VXUS"
-   ],
-   "sum": "A two-day Christmas ceasefire brokered by Washington took effect Wednesday night after a heavy Russian missile and drone barrage that killed at least 20 people. Both Moscow and Kyiv said they would observe it, while each reported scattered violations. Zelensky said Ukraine is willing to extend the pause but doubted Russia would agree. Further holiday pauses have been floated for New Year and Orthodox Christmas.",
-   "pts": [
-    "48-hour truce began Dec 23 evening",
-    "Both sides report some violations",
-    "Further pauses floated for Dec 30-Jan 1 and Jan 5-7"
-   ],
-   "why": "Any lasting de-escalation in Ukraine would ease European energy and defense risk, a factor for the Europe-heavy part of VXUS."
   },
   {
    "id": "boj-ueda-ai-inflation",
@@ -921,7 +1108,7 @@
    "s": "Eurasia Business News",
    "u": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/",
    "ts": "2026-12-23T23:36:00Z",
-   "imp": "h",
+   "imp": "m",
    "cat": "Tech",
    "rel": [
     "NVDA",
@@ -986,7 +1173,7 @@
    "s": "investingLive",
    "u": "https://investinglive.com/stocks/us-stocks-close-higher-as-ai-shares-rebound-but-the-rally-lacks-fireworks/",
    "ts": "2026-12-23T21:28:00Z",
-   "imp": "h",
+   "imp": "m",
    "cat": "Markets",
    "rel": [
     "SPY",
@@ -1184,22 +1371,6 @@
    "why": "SpaceX is now a large public company whose spending plans ripple into Nvidia and broad US index funds."
   },
   {
-   "id": "gtcr-applied-systems",
-   "h": "GTCR to buy majority of insurance software firm Applied Systems",
-   "s": "Business Insurance",
-   "u": "https://www.businessinsurance.com/gtcr-to-acquire-majority-stake-in-applied-systems/",
-   "ts": "2026-12-23T17:19:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [],
-   "sum": "Private equity firm GTCR agreed to acquire a controlling stake in Applied Systems from Hellman & Friedman, which keeps a minority holding. Terms were not disclosed, though earlier reports valued the company at up to $10 billion. The deal is expected to close in early 2027.",
-   "pts": [
-    "Reported valuation up to $10B",
-    "Close expected Q1 2027"
-   ],
-   "why": "Large buyouts show private capital is still active despite 5% Treasury yields."
-  },
-  {
    "id": "ukraine-peace-far-despite-truces",
    "h": "Russia and Ukraine remain far apart on a peace deal despite holiday truces",
    "s": "Censor.net (Reuters)",
@@ -1218,110 +1389,6 @@
     "Truce split into short 48-hour windows"
    ],
    "why": "With no settlement in sight, European energy and defense risks persist for the European share of VXUS."
-  },
-  {
-   "id": "europe-5th-session-dec23",
-   "h": "European stocks close higher for a fifth session; DAX jumps 1.4%",
-   "s": "investingLive",
-   "u": "https://investinglive.com/stocks/us-stocks-close-higher-as-ai-shares-rebound-but-the-rally-lacks-fireworks/",
-   "ts": "2026-12-23T16:45:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "VXUS",
-    "VGK",
-    "EWG"
-   ],
-   "sum": "European equities extended their winning streak to five sessions on Wednesday as easing oil prices and a tech bounce supported sentiment. Germany's DAX led with a 1.41% gain, followed by Italy's FTSE MIB up 1.10% and France's CAC 40 up 1.07%. The UK's FTSE 100 rose 0.97% and Spain's IBEX 0.85% ahead of the holiday break.",
-   "pts": [
-    "DAX +1.41%, CAC +1.07%, FTSE 100 +0.97%",
-    "Fifth straight daily gain for Europe",
-    "Lower oil helped the mood"
-   ],
-   "why": "A steady European rally supports international stock funds like VXUS heading into year-end."
-  },
-  {
-   "id": "btc-options-expiry-106b",
-   "h": "About $9 billion of Deribit bitcoin options expire Christmas Day as ETF outflows near $8B",
-   "s": "TipRanks",
-   "u": "https://www.tipranks.com/news/bitcoin-confronts-9-billion-in-expiring-deribit-options-on-christmas-as-btc-etf-outflows-near-8-billion",
-   "ts": "2026-12-23T16:29:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "ETH",
-    "IBIT"
-   ],
-   "sum": "Roughly $9 billion of bitcoin options on Deribit expire early on Christmas Day, about 41% of the exchange's open interest. Large bearish bets sit at the $35,000 and $40,000 strikes. US spot bitcoin ETFs have seen close to $8 billion of net outflows in 2026. Implied volatility has eased to around 72 from near 145 earlier this month.",
-   "pts": [
-    "~$9B options expire Dec. 25",
-    "Puts clustered at $35K and $40K",
-    "2026 ETF outflows near $8B"
-   ],
-   "why": "A large expiry can amplify bitcoin price swings over the holiday when liquidity is thin."
-  },
-  {
-   "id": "kyiv-strikes-before-ceasefire-dec23",
-   "h": "Russia pounds Kyiv with missiles and drones hours before Christmas ceasefire, killing at least seven",
-   "s": "Meduza",
-   "u": "https://meduza.io/en/feature/2026/12/23/russia-pounds-ukraine-with-missiles-and-drones-all-day-long-right-before-christmas-ceasefire-begins-seven-killed-in-kyiv-alone",
-   "ts": "2026-12-23T16:14:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "VXUS",
-    "EZU"
-   ],
-   "sum": "Russian forces launched drone and missile attacks on Kyiv throughout December 23, the day before the first holiday ceasefire took effect. Local officials reported at least seven dead and 14 injured in the capital, with further casualties in the Dnipropetrovsk and Zaporizhzhia regions. Russia and Ukraine have agreed to three separate pauses covering the Christmas and New Year holidays, the first starting just after midnight Moscow time on December 24.",
-   "pts": [
-    "At least 7 killed and 14 hurt in Kyiv",
-    "Strikes also hit Dnipro and Zaporizhzhia",
-    "Three holiday ceasefires agreed, first began Dec 24"
-   ],
-   "why": "The heavy barrage right before the truce shows how fragile peace hopes remain, a risk for European stocks and energy prices in international funds."
-  },
-  {
-   "id": "eia-crude-build-dec23",
-   "h": "EIA reports surprise crude build; Brent slides near $90.66",
-   "s": "BOE Report (Reuters)",
-   "u": "https://boereport.com/2026/12/23/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/",
-   "ts": "2026-12-23T15:56:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "USO",
-    "XLE",
-    "CL=F"
-   ],
-   "sum": "Government data showed US crude stocks rose about 828,000 barrels last week when analysts expected a draw. Distillate inventories also grew more than forecast, and Cushing stocks climbed 1.2 million barrels. Oil extended its decline, with Brent near $90.66 and WTI around $81.12 by mid-morning, both down more than $3.",
-   "pts": [
-    "Crude +828K barrels vs expected draw",
-    "Refinery utilization 98.2%",
-    "Brent and WTI each down about $3.2"
-   ],
-   "why": "Lower oil eases inflation worries slightly, helping bonds and fuel-sensitive stocks."
-  },
-  {
-   "id": "yen-162-pce-dec23",
-   "h": "Yen slides toward 162 per dollar as PCE keeps January Fed hike in play",
-   "s": "FXStreet",
-   "u": "https://www.fxstreet.com/news/japanese-yen-nears-16200-as-us-pce-data-keeps-january-fed-rate-hike-in-play-202612231531",
-   "ts": "2026-12-23T15:31:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "FXY",
-    "EWJ",
-    "UUP"
-   ],
-   "sum": "The dollar climbed to around 161.9 yen after November PCE data showed core inflation rising to 3.4%, keeping roughly 85% odds of a Fed hike in January. The dollar index hovered near 106.4, just under last week's 21-month high. The yen's weakness persists despite the Bank of Japan's recent hike to a 31-year high, raising the prospect of Japanese intervention.",
-   "pts": [
-    "USD/JPY near 161.9",
-    "Dollar index around 106.4, near 21-month high",
-    "Fed January hike odds about 85%"
-   ],
-   "why": "A strong dollar trims the US-dollar value of international holdings like VXUS."
   },
   {
    "id": "emirates-nbd-dib-stake",
@@ -1401,27 +1468,6 @@
     "S&P cut rating to AA- on Tuesday"
    ],
    "why": "Nvidia is a direct holding and a top index weight, so its direction matters for both NVDA and VTI."
-  },
-  {
-   "id": "treasury-10y-pce-dec23",
-   "h": "10-year yield edges up to about 5.02% after PCE; hike odds near 85%",
-   "s": "Quartz",
-   "u": "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326",
-   "ts": "2026-12-23T14:01:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "BND",
-    "IEF"
-   ],
-   "sum": "Treasury yields drifted higher after the inflation data, with the 10-year note holding just above 5%. Futures pricing put the chance of a quarter-point Fed hike in January at roughly 85%, up from about 83% a day earlier. The dollar index also firmed to its strongest level since early 2025.",
-   "pts": [
-    "10-year near 5.02-5.03%",
-    "January hike odds about 85%",
-    "Dollar index above 106"
-   ],
-   "why": "Yields above 5% keep pressure on bond fund prices and raise the bar for stock valuations."
   },
   {
    "id": "pce-preview-nov",
@@ -1525,43 +1571,6 @@
    "why": "Escalating US-China tech conflict is a direct risk to Nvidia, chip funds and international holdings."
   },
   {
-   "id": "ecb-simkus-more-hikes",
-   "h": "ECB's Simkus says rate hikes may not be over as eurozone inflation worries persist",
-   "s": "SquawkNews",
-   "u": "https://squawknews.com/brief/livecast/2026-12-23",
-   "ts": "2026-12-23T08:40:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "ECB policymaker Gediminas Simkus said he remains concerned about eurozone inflation and does not believe the bank is finished raising rates. He said the timing of any further tightening will depend on incoming data. His comments echo other hawkish voices at the ECB this week.",
-   "pts": [
-    "Simkus signals more ECB hikes are possible",
-    "Timing hinges on upcoming inflation data"
-   ],
-   "why": "Rising European rates can pressure European stocks and bonds held in international funds."
-  },
-  {
-   "id": "china-tech-rally-hk-dec23",
-   "h": "Tencent, Alibaba and Meituan rally in Hong Kong; Prosus gains in Europe",
-   "s": "SquawkNews",
-   "u": "https://squawknews.com/brief/livecast/2026-12-23",
-   "ts": "2026-12-23T08:20:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "VXUS",
-    "BABA"
-   ],
-   "sum": "Chinese internet giants led Hong Kong higher on Wednesday, with Tencent up nearly 5%, Meituan about 4% and Alibaba around 3%. Reports that Intel secured Chinese purchase commitments for its AI chips helped sentiment toward Chinese tech. Tencent shareholder Prosus rose about 2.6% in Amsterdam.",
-   "pts": [
-    "Tencent +4.9%, Meituan +4.2%, Alibaba +3.1%",
-    "Prosus +2.6% on Tencent strength"
-   ],
-   "why": "Chinese tech strength supports the emerging-market slice of international funds like VXUS."
-  },
-  {
    "id": "japan-record-budget-fy27",
    "h": "Japan readies record 151.7 trillion yen budget, with cabinet approval set for Friday",
    "s": "The Standard (Reuters)",
@@ -1581,65 +1590,6 @@
     "Tax take seen near 100 trillion yen"
    ],
    "why": "Japan's fiscal path affects JGB yields, the yen and Japanese stocks, a large slice of international funds like VXUS."
-  },
-  {
-   "id": "asia-wed-mixed-chip-bill-dec23",
-   "h": "Nikkei closes down 1.3% while Hang Seng gains as chip curbs split Asian markets",
-   "s": "RTTNews",
-   "u": "https://www.rttnews.com/3725248/futures-suggest-wall-street-to-open-mostly-up.aspx",
-   "ts": "2026-12-23T08:10:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "VXUS",
-    "NVDA"
-   ],
-   "sum": "Asian markets ended Wednesday mixed as investors weighed the US chip export bill, high oil and expectations for another Fed hike. Japan's Nikkei fell about 1.3% to 60,196.63 and Shanghai slipped, while Hong Kong rose as Chinese internet names such as Tencent, Alibaba and Meituan rallied. Australia's ASX 200 also finished higher. The dollar held close to a 21-month peak during the session.",
-   "pts": [
-    "Nikkei -1.34% to 60,196.63; Shanghai down about 0.7%",
-    "Hang Seng higher, led by Chinese tech platforms",
-    "ASX 200 closed up, near 8,968"
-   ],
-   "why": "Asia's split reaction shows how chip-export policy is reshaping winners and losers inside international funds like VXUS."
-  },
-  {
-   "id": "iran-tankers-mines-hormuz",
-   "h": "Iran says two oil tankers hit mines near the Strait of Hormuz",
-   "s": "SquawkNews (Press TV)",
-   "u": "https://squawknews.com/brief/livecast/2026-12-23",
-   "ts": "2026-12-23T07:50:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "XLE"
-   ],
-   "sum": "Iranian state media reported that two oil tankers struck mines near the Strait of Hormuz on Wednesday. The claim adds to a string of attacks on Gulf shipping that pushed crude higher for five straight days. Details on the vessels and damage were not independently confirmed.",
-   "pts": [
-    "Claim reported by Iranian state outlet Press TV",
-    "Follows weeks of tanker and energy-site attacks in the Gulf"
-   ],
-   "why": "Any sustained disruption at Hormuz could reignite oil and inflation, a risk for both stocks and bonds."
-  },
-  {
-   "id": "kospi-chip-stabilize-dec23",
-   "h": "KOSPI gains about 1% to 5,223 as Korean chipmakers steady despite US chip-stock sell-off",
-   "s": "The Korea Times",
-   "u": "https://www.koreatimes.co.kr/economy/20261223/kospi-shrugs-off-wall-street-slump-as-korean-chip-stocks-stabilize",
-   "ts": "2026-12-23T07:28:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "VXUS",
-    "NVDA",
-    "EWY"
-   ],
-   "sum": "South Korea's benchmark KOSPI rose 0.97% to 5,223.44 on Wednesday even after a steep overnight drop in US semiconductor shares. Domestic institutions were heavy buyers while foreign investors were roughly flat. Samsung Electronics edged up about 1% while SK hynix slipped slightly. The won finished near 1,339 per dollar.",
-   "pts": [
-    "KOSPI up 0.97% to 5,223",
-    "Institutions net bought about 960 billion won",
-    "Samsung up 1%, SK hynix down 0.4%"
-   ],
-   "why": "Korea is a large weight in international funds like VXUS, and its chipmakers' resilience suggests the US chip-export fight is not hitting every Asian supplier equally."
   }
  ]
 }
