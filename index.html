@@ -1594,7 +1594,7 @@ $('#addb').onclick=()=>openA();$('#acan').onclick=()=>$('#adlg').close();
 $('#acls').onchange=()=>{clsTouched=true;bondVis();preview()};
 $('#as').oninput=()=>{if(!clsTouched&&!editing)setCls(guess($('#as').value.trim().toUpperCase()));preview()};
 ['#aq','#ab','#ap','#cm'].forEach(id=>$(id).addEventListener('input',preview));
-$('#adel').onclick=()=>{const s=editing.sym;$('#adlg').close();del(s)};
+$('#adel').onclick=()=>{const s=editing.id;$('#adlg').close();del(s)};
 $('#af').onsubmit=e=>{e.preventDefault();const v=formVals();
  if(!v.sym){$('#aprev').textContent='Add a symbol.';$('#as').focus();return}if(!v.q||v.q<=0){$('#aprev').textContent='Quantity must be more than 0.';$('#aq').focus();return}
  if(v.cost==null){$('#aprev').textContent='Add your cost basis (per unit or total).';$('#ab').focus();return}
