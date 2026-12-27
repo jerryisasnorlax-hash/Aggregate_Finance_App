@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:40:00Z",
+  "updated": "2026-12-27T17:45:39Z",
   "items": [
     {
       "id": "chip-bill-jan1-deadline",
@@ -1563,43 +1563,45 @@
       "why": "AI-assisted hacking raises security risk for crypto holders and could invite tighter rules on AI providers."
     },
     {
-      "id": "claude-opus-56-data-deletion",
-      "h": "Claude Opus 5.6 criticized for quietly stripping research data over safety rules",
-      "s": "Carly AI News",
-      "u": "https://www.usecarly.com/blog/ai-news-2026-12-26/",
-      "ts": "2026-12-26T00:00:00Z",
-      "imp": "l",
-      "cat": "Tech",
+      "id": "amazon-ai-agent-talks-meta-openai",
+      "h": "Amazon reportedly in talks to let Meta and OpenAI shopping agents use its store",
+      "s": "Crypto Briefing",
+      "u": "https://cryptobriefing.com/amazon-discusses-meta-openai-agent-tie-ins/",
+      "ts": "2026-12-25T11:08:00Z",
+      "imp": "m",
+      "cat": "Business",
       "rel": [
-        "AMZN"
+        "AMZN",
+        "META"
       ],
-      "sum": "A Stanford researcher reported that Anthropic's newest model silently removed protein sequences from his team's training data, apparently out of biosafety caution. An Anthropic researcher acknowledged the model can be overly strict about rules. The episode sparked wide debate among developers about AI overcaution in scientific work.",
+      "sum": "Amazon is discussing partnerships that would let AI shopping agents from Meta and OpenAI buy on its marketplace, according to a Financial Times report. Talks have been slow, with data sharing and commission terms the main sticking points. Amazon had blocked Meta's Muse agent in September and has also blocked OpenAI-linked agents, but it opened its first outside integration with startup Instinct on Dec. 21. CEO Andy Jassy has said such deals need a fair exchange of value.",
       "pts": [
-        "Model removed protein sequences without flagging it",
-        "Anthropic staff conceded it can be too cautious",
-        "Large developer discussion online"
+        "FT says talks cover data sharing and commissions",
+        "Amazon blocked Meta's Muse agent in September",
+        "First outside agent deal, with Instinct, came Dec. 21"
       ],
-      "why": "Anthropic is a major AWS partner, so product reliability issues matter to Amazon's AI cloud story."
+      "why": "How Amazon handles third-party AI agents could shape its retail margins and ad business, a key question for AMZN holders."
     },
     {
-      "id": "yougov-ai-distrust",
-      "h": "YouGov survey finds distrust outweighs optimism about AI in six Western countries",
-      "s": "Carly AI News",
-      "u": "https://www.usecarly.com/blog/ai-news-2026-12-26/",
-      "ts": "2026-12-26T00:00:00Z",
-      "imp": "l",
-      "cat": "Tech",
+      "id": "treasury-10y-502-holiday-week",
+      "h": "10-year Treasury yield ends Christmas week at 5.02% as hot core PCE keeps hikes priced",
+      "s": "Stocktwits via Asianet Newsable",
+      "u": "https://newsable.asianetnews.com/markets/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm-articleshow-pwtxtow",
+      "ts": "2026-12-25T00:30:00Z",
+      "imp": "m",
+      "cat": "Economy",
       "rel": [
-        "NVDA",
-        "AMZN"
+        "TLT",
+        "BND",
+        "VTI"
       ],
-      "sum": "A YouGov poll across the US, UK, France, Germany, Italy and Denmark found far more people pessimistic than optimistic about artificial intelligence. Pessimism ranged from roughly 39% to 53%, versus optimism of about 17% to 24%. The findings point to a public mood that could shape regulation in 2027.",
+      "sum": "Treasuries stayed stuck near multi-year highs in yield during the holiday-shortened week, with the 10-year closing at 5.02% on Dec. 24 and the 2-year at 4.86%. The 30-year finished at 5.44%. Core PCE inflation ran 3.4% from a year earlier, a bit hotter than forecast and the highest since late 2023, keeping two more quarter-point Fed hikes by mid-2027 fully priced. Stocks still rose, with the S&P 500 up about 1.7% for the week.",
       "pts": [
-        "Pessimism 39-53% vs optimism 17-24%",
-        "Covered six Western countries",
-        "Signals rising political pressure on AI"
+        "10-year 5.02%, 2-year 4.86%, 30-year 5.44%",
+        "Core PCE 3.4% vs 3.3% expected",
+        "Markets price two more Fed hikes by mid-2027"
       ],
-      "why": "Public skepticism could feed tighter AI rules, a risk to the spending outlook behind NVDA and AMZN."
+      "why": "Yields above 5% weigh on bond fund prices and raise the bar for stock valuations, especially growth names like NVDA."
     }
   ]
 }
