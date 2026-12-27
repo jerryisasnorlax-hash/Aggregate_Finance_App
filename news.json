@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-27T02:45:00Z",
+  "updated": "2026-12-27T05:39:10Z",
   "items": [
+    {
+      "id": "big-tech-2026-scoreboard",
+      "h": "Apple leads big tech in 2026 while Nvidia is down about 24% for the year",
+      "s": "NewsBytes",
+      "u": "https://www.newsbytesapp.com/news/business/apple-leads-big-tech-stocks-as-nvidia-falls-236/tldr",
+      "ts": "2026-12-27T05:00:00Z",
+      "imp": "m",
+      "cat": "Markets",
+      "rel": [
+        "AAPL",
+        "NVDA",
+        "AMZN",
+        "META",
+        "MSFT"
+      ],
+      "sum": "A year-end tally shows Apple up roughly 28% in 2026, the best of the megacaps, helped by steady iPhone demand and services growth. Amazon is up about 19% on AI and cloud momentum and Meta about 12%. Nvidia has dropped about 24% amid AI-spending doubts and tighter export rules, while Microsoft, Alphabet and Tesla are slightly negative.",
+      "pts": [
+        "Apple about +28%, Amazon about +19%",
+        "Nvidia about -24% year to date",
+        "Microsoft, Alphabet, Tesla in the red"
+      ],
+      "why": "Shows the split inside your holdings: AMZN has been a 2026 winner while NVDA has been a drag."
+    },
+    {
+      "id": "haveli-commerce-com-buyout",
+      "h": "Haveli Investments to buy BigCommerce parent Commerce.com for $4.15 a share",
+      "s": "AI Stock Wire",
+      "u": "https://aistockwire.com/blog/commerce-com-cmrc-haveli-4-15-cash-buyout-what-shareholders-get-december-2026",
+      "ts": "2026-12-27T03:48:00Z",
+      "imp": "l",
+      "cat": "Business",
+      "rel": [
+        "CMRC"
+      ],
+      "sum": "Private equity firm Haveli agreed to take Commerce.com private in an all-cash deal at $4.15 per share, well above its pre-deal close of $3.25. The deal will close through a tender offer, expected to start in January, so no shareholder vote is needed. The company expects closing in the first quarter of 2027.",
+      "pts": [
+        "About 28% premium to the Dec. 23 close",
+        "Tender offer due to start in January",
+        "Close expected in Q1 2027"
+      ],
+      "why": "Another example of private equity picking off small-cap software names at a premium."
+    },
     {
       "id": "china-ai-hardware-profits-double",
       "h": "China's AI hardware makers roughly double profits even as broader factory earnings slow",
@@ -42,6 +84,46 @@
       "why": "A slowing Chinese industrial engine weighs on emerging-market and international holdings in VXUS, while strength in AI hardware shows global chip demand is still intact."
     },
     {
+      "id": "iraq-kataib-standoff-arrests",
+      "h": "Iraq arrests militia leaders and Kataib Hezbollah orders fighters to stand down for now",
+      "s": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know",
+      "ts": "2026-12-26T23:53:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "USO",
+        "XLE"
+      ],
+      "sum": "Iraqi authorities put security forces on the highest nationwide alert and arrested leaders of Kataib Hezbollah and an allied political bloc after the militia threatened the US embassy area. The group later told its fighters to take no action until further notice, per CGTN. It had also told depositors to pull money from a bank it ties to the prime minister within three days.",
+      "pts": [
+        "Nationwide highest alert and wave of arrests",
+        "Militia orders fighters to hold off",
+        "Bank-run threat against PM-linked lender"
+      ],
+      "why": "A stand-down lowers the immediate risk of a strike on US forces that could jolt oil prices."
+    },
+    {
+      "id": "sk-hynix-hbm4e-mass-production",
+      "h": "SK hynix says it has started mass production of next-gen HBM4E memory",
+      "s": "Stock Titan",
+      "u": "https://www.stocktitan.net/news/SKHY/sk-hynix-completes-development-and-begins-mass-production-of-ludnmlf77oom.html",
+      "ts": "2026-12-26T23:31:00Z",
+      "imp": "m",
+      "cat": "Tech",
+      "rel": [
+        "NVDA",
+        "MU"
+      ],
+      "sum": "SK hynix announced it has finished developing its HBM4E high-bandwidth memory and begun volume production. HBM is the stacked memory used alongside AI accelerators such as Nvidia's, and supply has been a bottleneck for the AI build-out. The announcement comes as foreign investors have been selling Korean chip stocks this month.",
+      "pts": [
+        "HBM4E development complete",
+        "Mass production has begun",
+        "Key supplier to AI accelerator makers"
+      ],
+      "why": "More high-end memory supply helps Nvidia ship its next AI systems and eases a known bottleneck."
+    },
+    {
       "id": "zelensky-massive-strike-warning",
       "h": "Zelensky warns Russia is readying a 'massive' strike before the Dec. 30 New Year truce",
       "s": "The Kyiv Independent",
@@ -79,6 +161,26 @@
         "Amazon 2026 capex near $220B"
       ],
       "why": "Capacity shortages signal strong AI demand for both AMZN and NVDA, but also keep Amazon's spending, and free cash flow pressure, high."
+    },
+    {
+      "id": "china-10y-yield-record-low",
+      "h": "China's 10-year bond yield sinks to a record 1.49% as recession worries grow",
+      "s": "Fortune",
+      "u": "https://fortune.com/2026/12/26/bond-market-record-low-yields-china-economy-freefall-recession-risk-central-bank/",
+      "ts": "2026-12-26T22:13:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "VXUS",
+        "FXI"
+      ],
+      "sum": "China's benchmark government bond yield fell below 1.5% for the first time in records going back to 2000, a sign investors expect weak growth and low inflation ahead. The Shanghai Composite has given back its gains and is down about 10% for the year. A China recession showed up as a tail risk in Bank of America's fund manager survey for the first time in nearly 11 years. The central bank said it would watch for irrational bond trading but keep policy loose.",
+      "pts": [
+        "10-year yield hit 1.49% on Friday",
+        "Shanghai Composite down about 10% in 2026",
+        "Forecasters see 2027 growth near 4.3%-4.6%"
+      ],
+      "why": "A sputtering Chinese economy weighs on emerging-market and commodity-linked holdings inside VXUS."
     },
     {
       "id": "btc-etf-xmas-eve-inflows",
@@ -120,6 +222,27 @@
         "Low odds priced for a drop to $40,000 by Dec. 31"
       ],
       "why": "It frames 2026 as a deep crypto bear year, relevant to the risk sizing of any BTC position."
+    },
+    {
+      "id": "hormuz-irgc-four-tankers-dec26",
+      "h": "Iran's Guards say four tankers have caught fire on Hormuz mines since Friday",
+      "s": "The Nation",
+      "u": "https://www.nation.com.pk/27-Dec-2026/iran-says-four-oil-tankers-hit-mines-near-strait-hormuz",
+      "ts": "2026-12-26T20:32:00Z",
+      "imp": "m",
+      "cat": "Commodities",
+      "rel": [
+        "USO",
+        "XLE",
+        "BZ=F"
+      ],
+      "sum": "Iran's Revolutionary Guard navy said four oil tankers struck naval mines in and around the Strait of Hormuz since early Friday, with two of the incidents reported on Saturday west of the strait. Tehran claimed the latest ships were moving oil on unauthorized routes under US air cover, a claim not independently confirmed. The Guards also warned their enforcement would not stay inside the strait's boundaries.",
+      "pts": [
+        "Two new incidents reported Saturday",
+        "Iran alleges US air cover for the ships",
+        "Claims are unverified"
+      ],
+      "why": "Continued shipping attacks keep a risk premium in oil, which feeds inflation fears and pressures bond prices."
     },
     {
       "id": "poland-russian-drone-hrubieszow",
@@ -201,6 +324,28 @@
       "why": "Strong online holiday sales are a plus for AMZN, but debt-funded spending is a warning sign for 2027 consumer demand."
     },
     {
+      "id": "chip-bill-what-changes",
+      "h": "What the China chip export bill would change for Nvidia, AMD, Broadcom and ASML",
+      "s": "Moneywise (Reuters)",
+      "u": "https://moneywise.com/news/top-stories/ai-chip-bill-china-exports-nvidia-stock",
+      "ts": "2026-12-26T18:00:00Z",
+      "imp": "m",
+      "cat": "Tech",
+      "rel": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "ASML"
+      ],
+      "sum": "The export-control overhaul Trump says he will sign gives Congress more say over advanced chip exports and requires companies to track chips to stop smuggling. It also pushes US allies to tighten sales of chipmaking tools to China and asks the government to weigh penalties on foreign firms that copy US AI models. Beijing has threatened countermeasures, and Reuters notes AMD, Broadcom and ASML could feel it along with Nvidia.",
+      "pts": [
+        "Mandatory chip tracking to curb smuggling",
+        "Tighter allied limits on toolmaker sales to China",
+        "Nvidia already reports near-zero China data-center revenue"
+      ],
+      "why": "NVDA's direct China exposure is small now, but retaliation risk and compliance costs could hit the wider chip supply chain."
+    },
+    {
       "id": "btc-etfs-first-annual-outflow",
       "h": "US spot bitcoin ETFs head for first-ever year of net outflows, about $7.45 billion",
       "s": "Cryptonews",
@@ -221,6 +366,26 @@
         "Ether ETFs also down $1.7 billion"
       ],
       "why": "Fading institutional demand removes a key support for bitcoin's price heading into 2027."
+    },
+    {
+      "id": "week-ahead-light-calendar",
+      "h": "Wall Street's final week of 2026 has a thin calendar and no major earnings",
+      "s": "Seeking Alpha",
+      "u": "https://seekingalpha.com/article/4980258-a-quiet-close-to-the-year-on-wall-street",
+      "ts": "2026-12-26T16:00:00Z",
+      "imp": "l",
+      "cat": "Markets",
+      "rel": [
+        "SPY",
+        "VTI"
+      ],
+      "sum": "Next week brings only light data: the Fed's balance sheet on Tuesday and Chicago PMI plus oil inventories on Wednesday. No big companies report, and markets close Friday for New Year's Day. Options activity is picking up in Sandisk, Lennar and Nebius, while Altria, American Tower and Micron go ex-dividend.",
+      "pts": [
+        "Chicago PMI and oil inventories Wednesday",
+        "Markets shut Jan. 1",
+        "No major earnings"
+      ],
+      "why": "With little scheduled news, thin holiday trading can exaggerate moves in broad index funds."
     },
     {
       "id": "europe-gas-ttf-sixth-weekly-fall",
@@ -421,25 +586,6 @@
         "Kyiv power cut on the east bank"
       ],
       "why": "Fading hopes for a lasting ceasefire weigh on European risk appetite and keep energy risk elevated."
-    },
-    {
-      "id": "btc-weekend-dip-48700",
-      "h": "Bitcoin slips below $48,700 on Saturday after a brief Christmas push past $50,000",
-      "s": "The Crypto Desk",
-      "u": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-26-december",
-      "ts": "2026-12-26T11:25:00Z",
-      "imp": "m",
-      "cat": "Crypto",
-      "rel": [
-        "BTC"
-      ],
-      "sum": "Bitcoin's holiday bounce faded over the weekend, with the price dropping under $48,700 on Saturday morning after peaking near $50,700 on Christmas. The coin had closed Friday just under $50,000. Thin holiday liquidity has made moves in both directions sharper than usual.",
-      "pts": [
-        "Peaked near $50,705 on Christmas morning",
-        "Closed Friday around $49,900",
-        "Fell below $48,700 Saturday"
-      ],
-      "why": "BTC holders face continued choppy, low-liquidity trading into year-end with no clear trend."
     },
     {
       "id": "miners-ai-capacity-coreweave",
@@ -665,6 +811,25 @@
       "why": "Hints of more hikes would pressure bond funds and richly valued growth stocks like Nvidia and Amazon."
     },
     {
+      "id": "btc-weekend-dip-48700",
+      "h": "Bitcoin slips to about $49,200, on track for a roughly 17% drop in December",
+      "s": "Investing.com",
+      "u": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
+      "ts": "2026-12-26T08:31:00Z",
+      "imp": "m",
+      "cat": "Crypto",
+      "rel": [
+        "BTC"
+      ],
+      "sum": "Bitcoin's Christmas bounce stalled on Saturday, with the coin down about 2% near $49,200 in thin holiday trading after briefly topping $50,000. It is heading for a third straight monthly loss, down about 17% in December. Ether, Solana, Cardano and Dogecoin also slipped. Concerns about rising US rates and a tougher 2027 regulatory backdrop continue to weigh.",
+      "pts": [
+        "Down about 2% Saturday near $49,200",
+        "Roughly 17% December decline",
+        "Third straight monthly loss"
+      ],
+      "why": "BTC holders face a weak year-end with rising rates still the main headwind."
+    },
+    {
       "id": "btc-boxing-day-49k",
       "h": "Bitcoin holds near $49,300 on Boxing Day after Christmas options expiry",
       "s": "CryptoTicker",
@@ -687,6 +852,27 @@
       "why": "Bitcoin's holiday rebound remains fragile with sentiment near extreme fear."
     },
     {
+      "id": "kospi-foreign-selling-dec",
+      "h": "Foreign investors dump about 11.5 trillion won of Korean stocks in December",
+      "s": "Seoul Economic Daily",
+      "u": "https://en.sedaily.com/economy/2026/12/26/foreign-investors-dump-11-trillion-won-in-kospi-shares-this",
+      "ts": "2026-12-26T07:32:00Z",
+      "imp": "m",
+      "cat": "Markets",
+      "rel": [
+        "EWY",
+        "VXUS",
+        "NVDA"
+      ],
+      "sum": "Overseas investors were net sellers of roughly 11.5 trillion won of KOSPI shares between Dec. 1 and Dec. 22, most of it in chip and electronics names. Foreign ownership of Samsung Electronics fell to its lowest since 2009. Brokers blame a repricing of semiconductors on doubts over AI investment returns, though selling briefly paused before resuming on Christmas Eve.",
+      "pts": [
+        "About 9.9 trillion won of selling hit tech stocks",
+        "Foreign share of KOSPI at an eight-month low",
+        "Samsung foreign ownership lowest since 2009"
+      ],
+      "why": "Korea's memory makers are a bellwether for AI chip demand that also drives NVDA sentiment."
+    },
+    {
       "id": "gold-worst-year-since-2013",
       "h": "Gold heads for its worst year since 2013, down about 16% with four sessions left",
       "s": "FinanceFeeds",
@@ -705,6 +891,26 @@
         "Fed minutes are the next catalyst"
       ],
       "why": "Gold's slide shows how higher real rates are hurting traditional hedges for diversified portfolios."
+    },
+    {
+      "id": "sp500-rare-comeback",
+      "h": "S&P 500's quick rebound from a 6% drop has happened only four times since 1950",
+      "s": "The Motley Fool",
+      "u": "https://www.fool.com/investing/2026/12/26/the-stock-market-has-staged-a-comeback-seen-only-4-other-times-in-decades-history-says-how-the-next-12-months-tend-to-go/",
+      "ts": "2026-12-26T06:02:00Z",
+      "imp": "l",
+      "cat": "Markets",
+      "rel": [
+        "SPY",
+        "VTI"
+      ],
+      "sum": "After falling about 6% to mid-December, the S&P 500 regained its November close within days. Only four similar recoveries have occurred since 1950, and the index was higher a year later each time, averaging about 24%. In three of those cases, though, it later slid at least 10% first, and the sample is small.",
+      "pts": [
+        "Index closed Dec. 21 above its November close",
+        "Forward P/E near 17, below 2024 levels",
+        "Analysts see 16% earnings growth in 2027"
+      ],
+      "why": "Historical precedent is encouraging for VTI holders, but warns of another pullback along the way."
     },
     {
       "id": "kremlin-rejects-truce-extension",
@@ -726,6 +932,24 @@
       "why": "A stalled peace process keeps European energy and defense risk in play for international stock funds like VXUS."
     },
     {
+      "id": "pboc-csrc-talks-mlf",
+      "h": "PBOC and securities regulator meet; central bank then adds 200 billion yuan of liquidity",
+      "s": "City News Service",
+      "u": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/weekend-buzz-26-27-december-2026-pk8vpodn",
+      "ts": "2026-12-26T05:00:00Z",
+      "imp": "l",
+      "cat": "Economy",
+      "rel": [
+        "FXI"
+      ],
+      "sum": "PBOC Governor Pan Gongsheng held talks with CSRC chairman Wu Qing, after which the central bank added 200 billion yuan through its one-year medium-term lending facility. The move comes as Chinese bond yields hit record lows and stocks slide. Officials have signaled that policy will stay accommodative.",
+      "pts": [
+        "200 billion yuan one-year MLF operation",
+        "Coordination between central bank and market regulator"
+      ],
+      "why": "Signals Beijing is trying to steady its markets, a factor for China-heavy international funds."
+    },
+    {
       "id": "india-carlsberg-ipo-42x",
       "h": "Carlsberg India's IPO closes 42 times subscribed as Indian listings stay hot",
       "s": "Marketcalls",
@@ -743,6 +967,98 @@
         "Foreign funds net sold about Rs 13,800 crore in the week"
       ],
       "why": "Strong local IPO demand shows Indian equity appetite holding up despite foreign outflows, relevant to emerging-market exposure in VXUS."
+    },
+    {
+      "id": "xphor-ipo-triples",
+      "h": "Chinese silicon photonics chipmaker Xphor nearly triples in Shanghai debut",
+      "s": "City News Service",
+      "u": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/weekend-buzz-26-27-december-2026-pk8vpodn",
+      "ts": "2026-12-26T04:30:00Z",
+      "imp": "l",
+      "cat": "Business",
+      "rel": [
+        "FXI"
+      ],
+      "sum": "Xphor, a maker of silicon photonics chips used in data-center optical links, almost tripled from its offer price on its first day on Shanghai's STAR Market. The listing raised about 2.9 billion yuan, or roughly $432 million. The company is ranked second globally in its niche and forecasts sharply higher profit for 2026.",
+      "pts": [
+        "Raised about $432 million",
+        "Shares nearly tripled on debut",
+        "AI data-center optics demand drives interest"
+      ],
+      "why": "Shows investors still pay up for AI infrastructure suppliers in China even as the broader market struggles."
+    },
+    {
+      "id": "icbc-abc-260bn-placements",
+      "h": "ICBC and Agricultural Bank of China raise a combined 260 billion yuan in share placements",
+      "s": "City News Service",
+      "u": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/weekend-buzz-26-27-december-2026-pk8vpodn",
+      "ts": "2026-12-26T04:30:00Z",
+      "imp": "l",
+      "cat": "Business",
+      "rel": [
+        "FXI"
+      ],
+      "sum": "Two of China's biggest state lenders completed private share sales worth about $39 billion combined, with ICBC raising 100 billion yuan and ABC 160 billion yuan. State investors including the finance ministry took part. The capital boosts their buffers as they are asked to support lending in a slowing economy.",
+      "pts": [
+        "ICBC 100 billion yuan, ABC 160 billion yuan",
+        "Finance ministry among the buyers"
+      ],
+      "why": "State recapitalization of China's banks lowers systemic risk for international stock holders."
+    },
+    {
+      "id": "toyota-nov-sales-fall",
+      "h": "Toyota's global sales fall 7.6% in November, fifth straight monthly drop",
+      "s": "City News Service",
+      "u": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/weekend-buzz-26-27-december-2026-pk8vpodn",
+      "ts": "2026-12-26T04:30:00Z",
+      "imp": "l",
+      "cat": "Business",
+      "rel": [
+        "TM"
+      ],
+      "sum": "Toyota sold about 832,000 vehicles worldwide in November, down 7.6% from a year earlier and its fifth consecutive monthly decline. Sales in China fell 22% as local electric-vehicle makers keep gaining share. The slump highlights pressure on legacy automakers in the world's largest car market.",
+      "pts": [
+        "Global sales about 832,000 units",
+        "China sales down 22%"
+      ],
+      "why": "Toyota is a large weight in Japan-heavy international funds such as VXUS."
+    },
+    {
+      "id": "japan-retail-bonds-double",
+      "h": "Japan plans to more than double retail sales of government bonds from April",
+      "s": "City News Service",
+      "u": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/weekend-buzz-26-27-december-2026-pk8vpodn",
+      "ts": "2026-12-26T04:30:00Z",
+      "imp": "l",
+      "cat": "Economy",
+      "rel": [
+        "EWJ"
+      ],
+      "sum": "Japan's finance ministry aims to sell about 15.5 trillion yen of bonds to individual investors in the fiscal year starting April, more than twice the current level, while keeping total issuance flat at 168.5 trillion yen. Leaning on households helps offset the Bank of Japan's shrinking bond purchases as rates rise.",
+      "pts": [
+        "Retail target about 15.5 trillion yen",
+        "Total issuance unchanged"
+      ],
+      "why": "Shifts in who buys Japanese debt affect global yields and the yen, both relevant to international funds."
+    },
+    {
+      "id": "copper-vicuna-bhp-lundin",
+      "h": "BHP and Lundin approve $8.7B Vicuna copper project as copper sits at a one-year low",
+      "s": "City News Service",
+      "u": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/weekend-buzz-26-27-december-2026-pk8vpodn",
+      "ts": "2026-12-26T04:30:00Z",
+      "imp": "l",
+      "cat": "Commodities",
+      "rel": [
+        "BHP",
+        "HG=F"
+      ],
+      "sum": "BHP and Lundin Mining gave the go-ahead to the first phase of the Vicuna copper project in Argentina, valued at about $8.7 billion. The decision comes as copper prices touched a one-year low this month on weak Chinese demand. TD Securities expects copper to rebound roughly 10% by mid-2027.",
+      "pts": [
+        "Vicuna first stage approved",
+        "Copper at a one-year low in December"
+      ],
+      "why": "Copper is a barometer for global growth and matters for mining stocks in international funds."
     },
     {
       "id": "araghchi-no-ceasefire-talks",
@@ -965,6 +1281,26 @@
         "Brent near $88; dollar about 161.9 yen"
       ],
       "why": "Light, mixed Asian trading shows international stocks in VXUS drifting while the chip-bill dispute with China remains unresolved."
+    },
+    {
+      "id": "china-fiscal-2027-spending",
+      "h": "China pledges higher 2027 spending to support growth after fiscal work conference",
+      "s": "Investing.com (Reuters)",
+      "u": "https://www.investing.com/news/economy-news/china-plans-to-boost-spending-next-year-to-prop-up-economy-5104062",
+      "ts": "2026-12-25T04:32:00Z",
+      "imp": "m",
+      "cat": "Economy",
+      "rel": [
+        "FXI",
+        "VXUS"
+      ],
+      "sum": "China's finance ministry said it will lift spending next year and run a more proactive fiscal policy, following a two-day national conference. Priorities include support for consumption and private investment, more transfers to local governments, and work on hidden local debt. Spending will lean toward jobs, childcare subsidies and modest pension increases, though no total figure was given.",
+      "pts": [
+        "More transfers to local governments",
+        "Focus on consumption and social spending",
+        "No headline spending figure disclosed"
+      ],
+      "why": "Stimulus that lifts Chinese demand would help international stocks and commodities, but the lack of size limits the boost."
     },
     {
       "id": "btc-48k-dec24",
@@ -1221,29 +1557,6 @@
         "Moves track bitcoin's 6% rise"
       ],
       "why": "Crypto stocks act as leveraged bitcoin bets, so they magnify gains and losses for anyone holding BTC exposure."
-    },
-    {
-      "id": "us-china-truce-extended-jul10",
-      "h": "China confirms six-month extension of US trade truce to July 10, 2027",
-      "s": "AP",
-      "u": "https://www.click2houston.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
-      "ts": "2026-12-24T05:03:00Z",
-      "imp": "h",
-      "cat": "World",
-      "rel": [
-        "SPY",
-        "VXUS",
-        "FXI",
-        "NVDA",
-        "AMZN"
-      ],
-      "sum": "Beijing's commerce ministry confirmed Thursday that key parts of the US-China trade truce will run to July 10, 2027, rather than expiring Jan. 10, with details to follow. The deal caps tariffs and keeps Chinese critical-mineral supplies flowing. It does not resolve the pending US chip export bill, which Trump has until Jan. 1 to act on and which China has threatened to answer with rare-earth curbs.",
-      "pts": [
-        "Truce now runs to July 10, 2027",
-        "China confirmed Thursday after US announced Wednesday",
-        "Chip export bill still unresolved"
-      ],
-      "why": "Removing a January tariff cliff lowers trade-war risk for VTI, VXUS and import-heavy AMZN, though NVDA still faces chip-bill uncertainty."
     }
   ]
 }
