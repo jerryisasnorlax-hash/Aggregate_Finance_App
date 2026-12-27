@@ -1,6 +1,142 @@
 {
-  "updated": "2026-12-27T17:46:06Z",
+  "updated": "2026-12-27T21:05:00Z",
   "items": [
+    {
+      "id": "houthis-saudi-power-stations",
+      "h": "Houthis claim strikes on Saudi power stations in Jeddah and Riyadh",
+      "s": "The Times of Israel / Reuters",
+      "u": "https://www.timesofisrael.com/liveblog_entry/houthis-say-they-attacked-saudi-power-stations-and-sensitive-target/",
+      "ts": "2026-12-27T19:55:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "CL=F",
+        "BZ=F",
+        "XLE"
+      ],
+      "sum": "Yemen's Iran-aligned Houthis said they hit a power transmission station in Jeddah plus a power station and an unnamed sensitive site in Riyadh. Saudi Arabia did not immediately respond. Separately, reported Houthi attacks killed two people in Riyadh and seven in a Yemeni city held by rival groups. The claims add a second Gulf flashpoint alongside the mine attacks on tankers near Hormuz.",
+      "pts": [
+        "Targets reportedly in Jeddah and Riyadh",
+        "Two reported dead in Riyadh",
+        "Saudi confirmation still pending"
+      ],
+      "why": "Attacks on Saudi infrastructure raise the odds of an oil spike when markets reopen Monday, a headwind for bonds and rate-sensitive stocks."
+    },
+    {
+      "id": "us-letter-iran-direct-talks",
+      "h": "US reportedly sent Iran a secret letter seeking direct talks within days to avoid war",
+      "s": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog_entry/us-sent-secret-letter-to-iran-proposing-direct-talks-within-days-to-avert-war-report/",
+      "ts": "2026-12-27T18:26:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "CL=F",
+        "BZ=F",
+        "SPY"
+      ],
+      "sum": "Israel's Channel 12 reported that Vice President Vance and Treasury Secretary Bessent signed a letter to Tehran proposing direct, unmediated negotiations. The letter, dated Dec. 5, reportedly reached Iran around Dec. 10 via Emirati channels and asked who is empowered to speak for Iran. Washington is said to be frustrated after eight months of indirect contacts that produced mixed messages. It is unclear whether Iran replied, and neither office denied the report.",
+      "pts": [
+        "Letter proposes direct talks within days",
+        "Signed by Vance and Bessent with Trump's authorization, per the report",
+        "No confirmed Iranian response"
+      ],
+      "why": "A real diplomatic channel could ease the Hormuz risk premium in oil, which feeds inflation, Fed hike odds and bond prices."
+    },
+    {
+      "id": "noreaster-i95-dec28",
+      "h": "Nor'easter to hit the I-95 corridor Monday with 65 mph gusts and flooding",
+      "s": "Yahoo News",
+      "u": "https://www.yahoo.com/news/weather-news/article/noreaster-could-explosively-intensify-tonight-bringing-65-mph-gusts-and-flooding-to-i-95-153431529.html",
+      "ts": "2026-12-27T15:34:00Z",
+      "imp": "m",
+      "cat": "Economy",
+      "rel": [
+        "NG=F",
+        "DAL",
+        "UAL"
+      ],
+      "sum": "A coastal storm is expected to strengthen rapidly off North Carolina Sunday night and sweep up the East Coast on Monday. Forecasters warn of gusts up to 65 mph around Boston, a flood watch stretching from Washington to Boston, and up to about 2.5 feet of coastal flooding in parts of New York. Up to 14 inches of snow is possible in the Catskills. It could snarl post-holiday travel on one of the busiest corridors in the country.",
+      "pts": [
+        "High wind warning for eastern Massachusetts",
+        "Flood watch from D.C. to Boston through Tuesday",
+        "Travel disruption likely Monday"
+      ],
+      "why": "Storm-driven flight cancellations and heating demand can move airline stocks and natural gas prices in a thin trading week."
+    },
+    {
+      "id": "eisenkot-iran-strike-plans",
+      "h": "Israel's security cabinet briefed on Trump talks as Iran strike plans reportedly advance",
+      "s": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/eisenkot-briefs-security-cabinet-on-trump-talks-said-to-advance-iran-strike-plans/",
+      "ts": "2026-12-27T15:00:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "CL=F",
+        "GC=F"
+      ],
+      "sum": "Israeli leader Gadi Eisenkot briefed his security cabinet on recent talks with President Trump. Reports said planning for possible strikes on Iran moved forward during those discussions. This comes as Iran's nuclear chief rules out shipping uranium abroad and tankers keep hitting mines near Hormuz. Details of any timeline were not made public.",
+      "pts": [
+        "Cabinet briefed on Trump talks",
+        "Iran strike planning said to be advancing",
+        "Runs alongside reported US push for direct talks"
+      ],
+      "why": "Renewed military action against Iran is the biggest single risk to oil prices and global risk appetite heading into 2027."
+    },
+    {
+      "id": "us-warship-off-cuba",
+      "h": "US aircraft and a support ship gather near Cuba as Trump weighs military options",
+      "s": "The Times of Israel / AFP",
+      "u": "https://www.timesofisrael.com/multiple-us-military-aircraft-support-ship-positioning-near-cuba-analysis-shows/",
+      "ts": "2026-12-27T14:00:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [],
+      "sum": "Analysis of flight and ship tracking shows several US military aircraft and a support vessel positioning near Cuba, after a US warship was spotted heading toward the island. About 22 refueling tankers have reportedly been moved to Florida. Havana says it will not surrender and has raised its military readiness, while China has told Washington to stop threatening Cuba. The White House has not announced any action.",
+      "pts": [
+        "Aircraft and a support ship positioning near Cuba",
+        "About 22 refuelers moved to Florida",
+        "Cuba vows to resist; China warns the US"
+      ],
+      "why": "A new US military front would add to risk-off pressure on stocks heading into the new year."
+    },
+    {
+      "id": "beirut-airport-suspends-flights",
+      "h": "Beirut airport halts flights as Hezbollah supporters block access roads",
+      "s": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/beirut-airport-suspends-flights-as-hezbollah-supporters-blockade-access-roads/",
+      "ts": "2026-12-27T14:00:00Z",
+      "imp": "l",
+      "cat": "World",
+      "rel": [],
+      "sum": "Lebanon's main airport suspended flights after Hezbollah supporters blockaded the roads leading to it. The protests follow Israel's strike near Beirut that killed the group's military chief, the first such strike on the Beirut area since June. Israel also hit targets in the Beqaa Valley on Sunday. The unrest signals the Lebanon front is heating up again.",
+      "pts": [
+        "Flights suspended at Beirut airport",
+        "Follows killing of Hezbollah military chief",
+        "Fresh Israeli strikes in the Beqaa"
+      ],
+      "why": "A wider Lebanon conflict adds to Middle East risk that is already lifting oil and weighing on global stocks."
+    },
+    {
+      "id": "bank-of-israel-yaron-steps-down",
+      "h": "Bank of Israel governor Amir Yaron to leave early, by March 2027",
+      "s": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/bank-of-israel-head-steps-down-early-warns-of-economic-challenges-facing-government/",
+      "ts": "2026-12-27T13:00:00Z",
+      "imp": "l",
+      "cat": "Economy",
+      "rel": [
+        "EIS"
+      ],
+      "sum": "Amir Yaron said he will step down as head of Israel's central bank ahead of schedule, with his exit expected by March 2027. In announcing the move he warned of economic challenges facing the new government. The change comes amid domestic unrest and continued regional conflict. A successor has not yet been named.",
+      "pts": [
+        "Departure expected by March 2027",
+        "Warned of fiscal and economic challenges",
+        "Successor not yet named"
+      ],
+      "why": "Central bank leadership changes can move a country's currency and bonds, a small factor inside international funds like VXUS."
+    },
     {
       "id": "chip-bill-jan1-deadline",
       "h": "China chip export bill becomes law around Jan. 1 unless vetoed",
@@ -43,6 +179,42 @@
         "Next report Thursday"
       ],
       "why": "Tight jobs data supports more Fed hikes, which weighs on bonds and growth stocks."
+    },
+    {
+      "id": "iraq-max-alert-kataib-disband",
+      "h": "Iraq vows an 'iron fist' response after militia threat to US embassy",
+      "s": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-group-threatens-us-embassy/",
+      "ts": "2026-12-27T12:00:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "BZ=F"
+      ],
+      "sum": "Iraqi authorities promised a forceful response after an Iran-backed group warned people to stay away from the US embassy in Baghdad. Iraq has put its forces on top alert and ordered three Kataib Hezbollah brigades to disband, after arresting several militia leaders. Kataib Hezbollah has told fighters to stand down for now. The standoff is a test of Baghdad's control over armed groups.",
+      "pts": [
+        "Baghdad promises a tough response",
+        "Three Kataib Hezbollah brigades ordered disbanded",
+        "Militia has paused for now"
+      ],
+      "why": "Instability in Iraq, a major OPEC producer, adds to oil supply risk alongside the Hormuz attacks."
+    },
+    {
+      "id": "polymarket-iaf-insider-case",
+      "h": "Israeli reservist charged with using secret Iran-war briefings to bet on Polymarket",
+      "s": "The Times of Israel",
+      "u": "https://www.timesofisrael.com/iaf-reservist-indicted-for-using-inside-info-on-iran-war-to-net-52000-on-polymarket/",
+      "ts": "2026-12-27T12:00:00Z",
+      "imp": "l",
+      "cat": "Crypto",
+      "rel": [],
+      "sum": "An Israeli Air Force reservist was indicted for allegedly using classified briefings about the Iran war to trade on Polymarket. Prosecutors say he netted about $52,000. The case highlights how prediction markets can be exposed to insider trading on geopolitical events. It may add to regulatory scrutiny of the sector.",
+      "pts": [
+        "Profits put at about $52,000",
+        "Alleged use of classified military information",
+        "Adds to scrutiny of prediction markets"
+      ],
+      "why": "Tighter rules on prediction markets could weigh on crypto-adjacent platforms, though the direct effect on BTC is small."
     },
     {
       "id": "treasury-183bn-auctions-week",
@@ -311,23 +483,6 @@
       "why": "Forced selling by crypto-treasury companies can add pressure to token prices."
     },
     {
-      "id": "us-warship-off-cuba",
-      "h": "US warship spotted off Cuba as Trump weighs military options",
-      "s": "ABC News",
-      "u": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
-      "ts": "2026-12-27T06:00:00Z",
-      "imp": "m",
-      "cat": "World",
-      "rel": [],
-      "sum": "A US Navy warship was reported a few miles off Cuba, and US military aircraft have been repositioning in the region, according to reports. The moves come as President Trump weighs possible military action against Havana. China has already warned Washington to stop threatening the island. Details remain thin and unconfirmed by officials.",
-      "pts": [
-        "Warship reported about seven miles offshore",
-        "Aircraft repositioning nearby",
-        "Adds another geopolitical flashpoint"
-      ],
-      "why": "A new US military front would add to risk-off pressure on stocks heading into the new year."
-    },
-    {
       "id": "big-tech-2026-scoreboard",
       "h": "Apple leads big tech in 2026 while Nvidia is down about 24% for the year",
       "s": "NewsBytes",
@@ -389,23 +544,21 @@
       "why": "Another example of private equity picking off small-cap software names at a premium."
     },
     {
-      "id": "iraq-max-alert-kataib-disband",
-      "h": "Iraq puts forces on top alert and orders three Kataib Hezbollah brigades to disband",
-      "s": "ABC News",
-      "u": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+      "id": "un-caretaker-secretary-general",
+      "h": "UN picks Catherine Pollard as caretaker secretary-general from Jan. 1",
+      "s": "Dawn",
+      "u": "https://www.dawn.com/news/2053408/un-assembly-appoints-catherine-pollard-as-caretaker-secretary-general",
       "ts": "2026-12-27T03:00:00Z",
-      "imp": "m",
+      "imp": "l",
       "cat": "World",
-      "rel": [
-        "BZ=F"
-      ],
-      "sum": "Iraq's prime minister raised combat readiness to the highest level and deployed security forces across Baghdad after Kataib Hezbollah threatened his government. Baghdad reportedly ordered three brigades tied to the militia to disband and hand over their weapons and bases. The militia had told residents near the US embassy to leave and urged people to pull money from a bank linked to the premier. Iranian lawmakers warned of possible civil conflict in Iraq.",
+      "rel": [],
+      "sum": "The UN General Assembly endorsed Catherine Pollard of Guyana, currently the UN's management chief, as interim secretary-general. She will serve from Jan. 1 to Feb. 28, 2027, as Antonio Guterres's term ends Dec. 31. The interim setup reflects a delay in choosing a permanent successor. It comes amid several active conflicts.",
       "pts": [
-        "Highest combat readiness declared in Baghdad",
-        "Three militia brigades ordered to disband",
-        "Militia threats target US embassy area"
+        "Serves Jan. 1 to Feb. 28, 2027",
+        "Guterres's term ends Dec. 31",
+        "Permanent successor not yet chosen"
       ],
-      "why": "Instability in Iraq, a major OPEC producer, adds to oil supply risk alongside the Hormuz attacks."
+      "why": "Minor for markets, but a leadership gap at the UN comes as mediation is needed in the Gulf, Ukraine and Lebanon."
     },
     {
       "id": "china-ai-hardware-profits-double",
@@ -426,6 +579,28 @@
         "November retail sales grew only about 0.5%"
       ],
       "why": "It shows the AI buildout is lifting suppliers worldwide, supporting the demand story behind NVDA while highlighting weak Chinese consumers."
+    },
+    {
+      "id": "samsung-hbm-2027-comeback",
+      "h": "Samsung forecast to retake the HBM lead from SK hynix in 2027",
+      "s": "The Korea Times",
+      "u": "https://www.koreatimes.co.kr/business/companies/20261225/samsung-aims-to-reclaim-hbm-crown-eyes-foundry-rebound-in-2027",
+      "ts": "2026-12-27T02:09:00Z",
+      "imp": "m",
+      "cat": "Tech",
+      "rel": [
+        "NVDA",
+        "MU",
+        "005930.KS",
+        "000660.KS"
+      ],
+      "sum": "Counterpoint Research expects Samsung to ship about 40% of the world's high-bandwidth memory in 2027, ahead of SK hynix at 37% and Micron at 23%. That would reverse 2026, when SK hynix is estimated to hold the lead. Samsung's HBM4 sales more than tripled in the third quarter, and it plans to mass-produce HBM4E in the first half of 2027. Its foundry arm is still losing money but expects Tesla chip revenue from late 2027.",
+      "pts": [
+        "Counterpoint sees Samsung at 40% HBM share in 2027",
+        "HBM4E mass production planned for 1H 2027",
+        "Long-term supply deals signed with 10 major customers"
+      ],
+      "why": "More HBM competition could ease memory costs and supply limits for Nvidia's AI accelerators, while pressuring memory makers' margins."
     },
     {
       "id": "china-industrial-profits-jan-nov",
@@ -1338,26 +1513,6 @@
       "why": "Gold's slide shows how higher real rates are hurting traditional hedges for diversified portfolios."
     },
     {
-      "id": "sp500-rare-comeback",
-      "h": "S&P 500's quick rebound from a 6% drop has happened only four times since 1950",
-      "s": "The Motley Fool",
-      "u": "https://www.fool.com/investing/2026/12/26/the-stock-market-has-staged-a-comeback-seen-only-4-other-times-in-decades-history-says-how-the-next-12-months-tend-to-go/",
-      "ts": "2026-12-26T06:02:00Z",
-      "imp": "l",
-      "cat": "Markets",
-      "rel": [
-        "SPY",
-        "VTI"
-      ],
-      "sum": "After falling about 6% to mid-December, the S&P 500 regained its November close within days. Only four similar recoveries have occurred since 1950, and the index was higher a year later each time, averaging about 24%. In three of those cases, though, it later slid at least 10% first, and the sample is small.",
-      "pts": [
-        "Index closed Dec. 21 above its November close",
-        "Forward P/E near 17, below 2024 levels",
-        "Analysts see 16% earnings growth in 2027"
-      ],
-      "why": "Historical precedent is encouraging for VTI holders, but warns of another pullback along the way."
-    },
-    {
       "id": "kremlin-rejects-truce-extension",
       "h": "Kremlin rejects extending Christmas truce as explosions return to Kyiv",
       "s": "India TV News (AFP)",
@@ -1375,98 +1530,6 @@
         "Two further brief holiday pauses still scheduled"
       ],
       "why": "A stalled peace process keeps European energy and defense risk in play for international stock funds like VXUS."
-    },
-    {
-      "id": "pboc-csrc-talks-mlf",
-      "h": "PBOC and securities regulator meet; central bank then adds 200 billion yuan of liquidity",
-      "s": "City News Service",
-      "u": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/weekend-buzz-26-27-december-2026-pk8vpodn",
-      "ts": "2026-12-26T05:00:00Z",
-      "imp": "l",
-      "cat": "Economy",
-      "rel": [
-        "FXI"
-      ],
-      "sum": "PBOC Governor Pan Gongsheng held talks with CSRC chairman Wu Qing, after which the central bank added 200 billion yuan through its one-year medium-term lending facility. The move comes as Chinese bond yields hit record lows and stocks slide. Officials have signaled that policy will stay accommodative.",
-      "pts": [
-        "200 billion yuan one-year MLF operation",
-        "Coordination between central bank and market regulator"
-      ],
-      "why": "Signals Beijing is trying to steady its markets, a factor for China-heavy international funds."
-    },
-    {
-      "id": "india-carlsberg-ipo-42x",
-      "h": "Carlsberg India's IPO closes 42 times subscribed as Indian listings stay hot",
-      "s": "Marketcalls",
-      "u": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-26-december-2026.html",
-      "ts": "2026-12-26T04:32:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "VXUS"
-      ],
-      "sum": "Carlsberg's Indian unit drew bids for about 42 times the shares on offer in its roughly Rs 3,670 crore listing. Pernod Ricard India and insurer Acko have also filed papers to go public. The demand came even as foreign investors sold heavily and the Nifty fell about 1.7% on the week.",
-      "pts": [
-        "Carlsberg India IPO 42.11x subscribed",
-        "Pernod Ricard India and Acko filed for IPOs",
-        "Foreign funds net sold about Rs 13,800 crore in the week"
-      ],
-      "why": "Strong local IPO demand shows Indian equity appetite holding up despite foreign outflows, relevant to emerging-market exposure in VXUS."
-    },
-    {
-      "id": "toyota-nov-sales-fall",
-      "h": "Toyota's global sales fall 7.6% in November, fifth straight monthly drop",
-      "s": "City News Service",
-      "u": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/weekend-buzz-26-27-december-2026-pk8vpodn",
-      "ts": "2026-12-26T04:30:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "TM"
-      ],
-      "sum": "Toyota sold about 832,000 vehicles worldwide in November, down 7.6% from a year earlier and its fifth consecutive monthly decline. Sales in China fell 22% as local electric-vehicle makers keep gaining share. The slump highlights pressure on legacy automakers in the world's largest car market.",
-      "pts": [
-        "Global sales about 832,000 units",
-        "China sales down 22%"
-      ],
-      "why": "Toyota is a large weight in Japan-heavy international funds such as VXUS."
-    },
-    {
-      "id": "japan-retail-bonds-double",
-      "h": "Japan plans to more than double retail sales of government bonds from April",
-      "s": "City News Service",
-      "u": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/weekend-buzz-26-27-december-2026-pk8vpodn",
-      "ts": "2026-12-26T04:30:00Z",
-      "imp": "l",
-      "cat": "Economy",
-      "rel": [
-        "EWJ"
-      ],
-      "sum": "Japan's finance ministry aims to sell about 15.5 trillion yen of bonds to individual investors in the fiscal year starting April, more than twice the current level, while keeping total issuance flat at 168.5 trillion yen. Leaning on households helps offset the Bank of Japan's shrinking bond purchases as rates rise.",
-      "pts": [
-        "Retail target about 15.5 trillion yen",
-        "Total issuance unchanged"
-      ],
-      "why": "Shifts in who buys Japanese debt affect global yields and the yen, both relevant to international funds."
-    },
-    {
-      "id": "copper-vicuna-bhp-lundin",
-      "h": "BHP and Lundin approve $8.7B Vicuna copper project as copper sits at a one-year low",
-      "s": "City News Service",
-      "u": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/weekend-buzz-26-27-december-2026-pk8vpodn",
-      "ts": "2026-12-26T04:30:00Z",
-      "imp": "l",
-      "cat": "Commodities",
-      "rel": [
-        "BHP",
-        "HG=F"
-      ],
-      "sum": "BHP and Lundin Mining gave the go-ahead to the first phase of the Vicuna copper project in Argentina, valued at about $8.7 billion. The decision comes as copper prices touched a one-year low this month on weak Chinese demand. TD Securities expects copper to rebound roughly 10% by mid-2027.",
-      "pts": [
-        "Vicuna first stage approved",
-        "Copper at a one-year low in December"
-      ],
-      "why": "Copper is a barometer for global growth and matters for mining stocks in international funds."
     },
     {
       "id": "araghchi-no-ceasefire-talks",
@@ -1505,25 +1568,6 @@
         "Over $400M in crypto reportedly stolen"
       ],
       "why": "AI-assisted hacking raises security risk for crypto holders and could invite tighter rules on AI providers."
-    },
-    {
-      "id": "btc-back-to-back-xmas-declines",
-      "h": "Bitcoin posts its second straight Christmas-to-Christmas drop for the first time since 2013",
-      "s": "Crypto Briefing",
-      "u": "https://cryptobriefing.com/bitcoin-back-to-back-christmas-declines-2013/",
-      "ts": "2026-12-25T15:33:00Z",
-      "imp": "l",
-      "cat": "Crypto",
-      "rel": [
-        "BTC"
-      ],
-      "sum": "Bitcoin traded near $49,300 on Christmas Day, roughly 43% below its level a year earlier, marking a second consecutive year-over-year decline at Christmas. That has not happened since 2013. Price ranged from about $46,800 to $50,500 during the holiday session. The report points to thin holiday liquidity, ETF outflows and tighter macro conditions as the main drags.",
-      "pts": [
-        "About $49,300 on Christmas vs about $87,000 a year ago",
-        "Holiday range roughly $46,800 to $50,500",
-        "Blamed on ETF outflows and macro strain"
-      ],
-      "why": "BTC holders are sitting on a deep annual loss, and the pattern underlines how rate hikes have hit speculative assets."
     },
     {
       "id": "amazon-ai-agent-talks-meta-openai",
@@ -1565,46 +1609,6 @@
         "Markets price two more Fed hikes by mid-2027"
       ],
       "why": "Yields above 5% weigh on bond fund prices and raise the bar for stock valuations, especially growth names like NVDA."
-    },
-    {
-      "id": "kitco-retail-gold-top-2027",
-      "h": "Retail traders pick gold as 2027's top metal while some pros favor a silver rebound",
-      "s": "Kitco News",
-      "u": "https://www.kitco.com/news/article/2026-12-24/retail-traders-see-gold-top-metal-2027-wall-street-experts-see-potential",
-      "ts": "2026-12-24T21:01:00Z",
-      "imp": "l",
-      "cat": "Commodities",
-      "rel": [
-        "GLD",
-        "SLV"
-      ],
-      "sum": "A Kitco survey of 214 retail investors found 44% expect gold to be the best metal of 2027, with 39% choosing silver and far fewer picking platinum or copper. Professional forecasts are wide: Heraeus sees gold anywhere from $3,250 to $5,000 an ounce, while ING expects an average near $4,200. Sprott argues silver looks cheap relative to gold after crashing from about $120 in January. Several banks see platinum and copper under pressure.",
-      "pts": [
-        "44% of retail respondents chose gold, 39% silver",
-        "ING sees 2027 averages near $4,200 gold and $49 silver",
-        "Heraeus gold range $3,250 to $5,000"
-      ],
-      "why": "After a brutal 2026 for precious metals, forecasts for a 2027 recovery matter for anyone using gold as a hedge against stocks and bonds."
-    },
-    {
-      "id": "xerox-kodak-analog-rally",
-      "h": "Xerox more than doubles and Kodak jumps as retail traders bet AI hacks revive paper",
-      "s": "Fox Business",
-      "u": "https://www.foxbusiness.com/technology/why-investors-suddenly-obsessed-2-century-old-analog-brands",
-      "ts": "2026-12-24T20:31:00Z",
-      "imp": "l",
-      "cat": "Markets",
-      "rel": [
-        "XRX",
-        "KODK"
-      ],
-      "sum": "Retail investors piled into Xerox and Eastman Kodak on a theory that AI-driven cyberattacks will push companies back toward paper records and microfilm. Xerox shares began surging Dec. 17 and climbed further after reports that some firms told staff to print vital information. Kodak is up roughly 43% in two weeks after saying it will bring back microfilm after a 15-year pause. Analysts call the moves hype running ahead of weak fundamentals, and nearly half of Xerox's float was sold short.",
-      "pts": [
-        "Retail bought a net $1M of Xerox on Dec. 22, per Vanda",
-        "Kodak up about 43% in two weeks on microfilm return",
-        "Xerox remains loss-making with a tiny market value"
-      ],
-      "why": "A meme-style squeeze in tiny stocks shows speculative froth and AI-security anxiety, but has little direct effect on broad index funds."
     }
   ]
 }
