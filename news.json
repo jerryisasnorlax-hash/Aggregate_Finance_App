@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T17:45:39Z",
+  "updated": "2026-12-27T17:46:06Z",
   "items": [
     {
       "id": "chip-bill-jan1-deadline",
@@ -1414,43 +1414,6 @@
       "why": "Strong local IPO demand shows Indian equity appetite holding up despite foreign outflows, relevant to emerging-market exposure in VXUS."
     },
     {
-      "id": "xphor-ipo-triples",
-      "h": "Chinese silicon photonics chipmaker Xphor nearly triples in Shanghai debut",
-      "s": "City News Service",
-      "u": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/weekend-buzz-26-27-december-2026-pk8vpodn",
-      "ts": "2026-12-26T04:30:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "FXI"
-      ],
-      "sum": "Xphor, a maker of silicon photonics chips used in data-center optical links, almost tripled from its offer price on its first day on Shanghai's STAR Market. The listing raised about 2.9 billion yuan, or roughly $432 million. The company is ranked second globally in its niche and forecasts sharply higher profit for 2026.",
-      "pts": [
-        "Raised about $432 million",
-        "Shares nearly tripled on debut",
-        "AI data-center optics demand drives interest"
-      ],
-      "why": "Shows investors still pay up for AI infrastructure suppliers in China even as the broader market struggles."
-    },
-    {
-      "id": "icbc-abc-260bn-placements",
-      "h": "ICBC and Agricultural Bank of China raise a combined 260 billion yuan in share placements",
-      "s": "City News Service",
-      "u": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/weekend-buzz-26-27-december-2026-pk8vpodn",
-      "ts": "2026-12-26T04:30:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "FXI"
-      ],
-      "sum": "Two of China's biggest state lenders completed private share sales worth about $39 billion combined, with ICBC raising 100 billion yuan and ABC 160 billion yuan. State investors including the finance ministry took part. The capital boosts their buffers as they are asked to support lending in a slowing economy.",
-      "pts": [
-        "ICBC 100 billion yuan, ABC 160 billion yuan",
-        "Finance ministry among the buyers"
-      ],
-      "why": "State recapitalization of China's banks lowers systemic risk for international stock holders."
-    },
-    {
       "id": "toyota-nov-sales-fall",
       "h": "Toyota's global sales fall 7.6% in November, fifth straight monthly drop",
       "s": "City News Service",
@@ -1525,25 +1488,6 @@
       "why": "With no talks in sight, oil-supply risk around Hormuz stays elevated, which feeds inflation worries that keep yields and rate-hike odds high."
     },
     {
-      "id": "japan-housing-starts-nov",
-      "h": "Japan's November housing starts jump 4.9%, well above forecasts",
-      "s": "The Rio Times",
-      "u": "https://www.riotimesonline.com/global-economy-briefing-december-26-2026",
-      "ts": "2026-12-26T04:16:00Z",
-      "imp": "l",
-      "cat": "Economy",
-      "rel": [
-        "VXUS"
-      ],
-      "sum": "Japan reported housing starts rose about 4.9% from a year earlier in November, far stronger than the small gain economists expected. The data adds to signs of firmer domestic activity alongside rising Japanese inflation. China's industrial profit figures were due the following day.",
-      "pts": [
-        "Housing starts +4.9% y/y vs about +0.4% expected",
-        "Points to firmer Japanese domestic demand",
-        "Adds to the case for further BOJ tightening"
-      ],
-      "why": "Stronger Japanese data supports BOJ tightening, which can move the yen and Japanese stocks in VXUS."
-    },
-    {
       "id": "nk-hackers-ai-chatbots-crypto",
       "h": "North Korean hackers reportedly used Gemini and Claude in crypto thefts topping $400M",
       "s": "Carly AI News",
@@ -1561,6 +1505,25 @@
         "Over $400M in crypto reportedly stolen"
       ],
       "why": "AI-assisted hacking raises security risk for crypto holders and could invite tighter rules on AI providers."
+    },
+    {
+      "id": "btc-back-to-back-xmas-declines",
+      "h": "Bitcoin posts its second straight Christmas-to-Christmas drop for the first time since 2013",
+      "s": "Crypto Briefing",
+      "u": "https://cryptobriefing.com/bitcoin-back-to-back-christmas-declines-2013/",
+      "ts": "2026-12-25T15:33:00Z",
+      "imp": "l",
+      "cat": "Crypto",
+      "rel": [
+        "BTC"
+      ],
+      "sum": "Bitcoin traded near $49,300 on Christmas Day, roughly 43% below its level a year earlier, marking a second consecutive year-over-year decline at Christmas. That has not happened since 2013. Price ranged from about $46,800 to $50,500 during the holiday session. The report points to thin holiday liquidity, ETF outflows and tighter macro conditions as the main drags.",
+      "pts": [
+        "About $49,300 on Christmas vs about $87,000 a year ago",
+        "Holiday range roughly $46,800 to $50,500",
+        "Blamed on ETF outflows and macro strain"
+      ],
+      "why": "BTC holders are sitting on a deep annual loss, and the pattern underlines how rate hikes have hit speculative assets."
     },
     {
       "id": "amazon-ai-agent-talks-meta-openai",
@@ -1602,6 +1565,46 @@
         "Markets price two more Fed hikes by mid-2027"
       ],
       "why": "Yields above 5% weigh on bond fund prices and raise the bar for stock valuations, especially growth names like NVDA."
+    },
+    {
+      "id": "kitco-retail-gold-top-2027",
+      "h": "Retail traders pick gold as 2027's top metal while some pros favor a silver rebound",
+      "s": "Kitco News",
+      "u": "https://www.kitco.com/news/article/2026-12-24/retail-traders-see-gold-top-metal-2027-wall-street-experts-see-potential",
+      "ts": "2026-12-24T21:01:00Z",
+      "imp": "l",
+      "cat": "Commodities",
+      "rel": [
+        "GLD",
+        "SLV"
+      ],
+      "sum": "A Kitco survey of 214 retail investors found 44% expect gold to be the best metal of 2027, with 39% choosing silver and far fewer picking platinum or copper. Professional forecasts are wide: Heraeus sees gold anywhere from $3,250 to $5,000 an ounce, while ING expects an average near $4,200. Sprott argues silver looks cheap relative to gold after crashing from about $120 in January. Several banks see platinum and copper under pressure.",
+      "pts": [
+        "44% of retail respondents chose gold, 39% silver",
+        "ING sees 2027 averages near $4,200 gold and $49 silver",
+        "Heraeus gold range $3,250 to $5,000"
+      ],
+      "why": "After a brutal 2026 for precious metals, forecasts for a 2027 recovery matter for anyone using gold as a hedge against stocks and bonds."
+    },
+    {
+      "id": "xerox-kodak-analog-rally",
+      "h": "Xerox more than doubles and Kodak jumps as retail traders bet AI hacks revive paper",
+      "s": "Fox Business",
+      "u": "https://www.foxbusiness.com/technology/why-investors-suddenly-obsessed-2-century-old-analog-brands",
+      "ts": "2026-12-24T20:31:00Z",
+      "imp": "l",
+      "cat": "Markets",
+      "rel": [
+        "XRX",
+        "KODK"
+      ],
+      "sum": "Retail investors piled into Xerox and Eastman Kodak on a theory that AI-driven cyberattacks will push companies back toward paper records and microfilm. Xerox shares began surging Dec. 17 and climbed further after reports that some firms told staff to print vital information. Kodak is up roughly 43% in two weeks after saying it will bring back microfilm after a 15-year pause. Analysts call the moves hype running ahead of weak fundamentals, and nearly half of Xerox's float was sold short.",
+      "pts": [
+        "Retail bought a net $1M of Xerox on Dec. 22, per Vanda",
+        "Kodak up about 43% in two weeks on microfilm return",
+        "Xerox remains loss-making with a tiny market value"
+      ],
+      "why": "A meme-style squeeze in tiny stocks shows speculative froth and AI-security anxiety, but has little direct effect on broad index funds."
     }
   ]
 }
