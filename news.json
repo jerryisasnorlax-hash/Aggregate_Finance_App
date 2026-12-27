@@ -1,6 +1,89 @@
 {
-  "updated": "2026-12-27T21:05:00Z",
+  "updated": "2026-12-27T23:38:06Z",
   "items": [
+    {
+      "id": "gold-silver-holiday-volatility",
+      "h": "Gold and silver seen choppy in thin trade as Fed minutes and Middle East loom",
+      "s": "Daily Excelsior (PTI)",
+      "u": "https://www.dailyexcelsior.com/gold-silver-to-remain-volatile-amid-thin-holiday-trade-investors-eye-fed-minutes-analysts",
+      "ts": "2026-12-27T22:53:00Z",
+      "imp": "l",
+      "cat": "Commodities",
+      "rel": [
+        "GLD",
+        "SLV"
+      ],
+      "sum": "Analysts expect precious metals to swing in light holiday volumes as traders watch the Fed minutes and West Asia tensions. Comex gold slipped about 1% last week to near $3,647 an ounce and silver eased to about $42.75. Gold remains more than a third below its January peak, with a 5% 10-year Treasury yield and firm dollar weighing on it.",
+      "pts": [
+        "Gold near $3,647, silver near $42.75",
+        "Gold over 35% below January record",
+        "High yields and dollar a headwind"
+      ],
+      "why": "Gold's slump reflects how punishing high real yields have been for non-yielding assets, relevant for anyone holding metals as a hedge."
+    },
+    {
+      "id": "trump-china-farm-deal-dead",
+      "h": "Trump says planned China farm-purchase deal is dead after chip-bill fight",
+      "s": "Investing.com",
+      "u": "https://ca.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5029212",
+      "ts": "2026-12-27T22:18:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "ADM",
+        "BG",
+        "DE"
+      ],
+      "sum": "Alongside his chip-bill comments, Trump said a planned arrangement for China to roughly double its purchases of US farm goods is off. Beijing had threatened retaliation on Friday over the export-control bill. The two sides had only just agreed to stretch their trade truce out to July 10, 2027, so the episode puts that détente under strain.",
+      "pts": [
+        "Farm-goods purchase plan declared dead",
+        "China threatened countermeasures on Friday",
+        "Trade truce had been extended to July 2027"
+      ],
+      "why": "A wobble in the US-China truce adds a fresh trade-war risk premium to global equities, especially agriculture names and China-exposed parts of VXUS."
+    },
+    {
+      "id": "chip-bill-jan1-deadline",
+      "h": "Trump says he won't sign the China chip bill but will let it become law",
+      "s": "Axios",
+      "u": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+      "ts": "2026-12-27T21:49:00Z",
+      "imp": "h",
+      "cat": "Tech",
+      "rel": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "SMH"
+      ],
+      "sum": "In a reversal from earlier in the week, President Trump said Sunday he will not put his signature on the export-control bill aimed at China. He stopped short of a veto, which means the measure, passed unanimously by Congress, is still on course to take effect around Jan. 1. The law would block sales of Nvidia's Blackwell chips to China and give Congress a review role over licenses for H200 sales. A message to lawmakers reportedly warned the White House sees the bill as dangerously escalatory with Beijing.",
+      "pts": [
+        "No signature, but no veto either",
+        "Law expected to take effect around Jan. 1",
+        "Bars Blackwell sales to China; adds congressional review of H200 licenses"
+      ],
+      "why": "Nvidia's China upside is now likely shut off by law, and Trump's open unease raises the odds of a sharper US-China clash that could hit chip stocks and broad tech-heavy funds."
+    },
+    {
+      "id": "jobless-claims-cyber-distortion",
+      "h": "Cyberattacks on state jobless systems may cloud this week's claims data",
+      "s": "Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/crypto/articles/5-events-could-move-bitcoin-210000235.html",
+      "ts": "2026-12-27T21:00:00Z",
+      "imp": "m",
+      "cat": "Economy",
+      "rel": [
+        "TLT",
+        "SPY"
+      ],
+      "sum": "Unemployment systems in at least 17 states have been hit by cyberattacks, which could make Thursday's weekly claims figure less reliable. Forecasters expect around 190,000 versus the prior 181,000. Chicago PMI and oil inventory data also land this week, with futures still pricing about an 85% chance of a January Fed hike.",
+      "pts": [
+        "At least 17 states' systems hit",
+        "Claims forecast about 190,000",
+        "January hike odds near 85%"
+      ],
+      "why": "Unreliable labor data makes the Fed's path harder to read, which can add volatility to bond funds and rate-sensitive stocks."
+    },
     {
       "id": "houthis-saudi-power-stations",
       "h": "Houthis claim strikes on Saudi power stations in Jeddah and Riyadh",
@@ -21,6 +104,23 @@
         "Saudi confirmation still pending"
       ],
       "why": "Attacks on Saudi infrastructure raise the odds of an oil spike when markets reopen Monday, a headwind for bonds and rate-sensitive stocks."
+    },
+    {
+      "id": "tel-aviv-riots-ayalon",
+      "h": "Anti-government riots block Tel Aviv's main highway; dozens hurt and arrested",
+      "s": "Times of Israel",
+      "u": "https://www.timesofisrael.com/liveblog-december-27-2026",
+      "ts": "2026-12-27T19:00:00Z",
+      "imp": "l",
+      "cat": "World",
+      "rel": [],
+      "sum": "Protesters shut down Tel Aviv's Ayalon Highway before police cleared it, with medics counting dozens injured including police officers and scores arrested. The unrest comes as Israel juggles fronts with Hezbollah and Iran. A new round of Hamas talks with regional mediators was also expected this week.",
+      "pts": [
+        "Ayalon Highway blocked, later reopened",
+        "Dozens injured, including police",
+        "Hamas mediation round expected this week"
+      ],
+      "why": "Domestic instability in Israel adds another layer of uncertainty to an already tense Middle East backdrop for markets."
     },
     {
       "id": "us-letter-iran-direct-talks",
@@ -44,6 +144,44 @@
       "why": "A real diplomatic channel could ease the Hormuz risk premium in oil, which feeds inflation, Fed hike odds and bond prices."
     },
     {
+      "id": "us-warship-off-cuba",
+      "h": "Trump won't rule out military action on Cuba as lawmakers push back",
+      "s": "Forbes",
+      "u": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/27/tensions-rise-between-us-and-cuba-as-trump-refuses-to-rule-out-military-action/",
+      "ts": "2026-12-27T17:06:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [],
+      "sum": "Trump said there is no immediate crisis with Cuba but declined to rule out force, hinting the US would act if the island had threatening weapons. Reports say around two dozen US tanker aircraft have moved to Florida and a helicopter-carrying warship was spotted near Cuba. Federal prosecutors have also charged former leader Raúl Castro over the 1996 shootdown of civilian planes. Senators from both parties said they see no evidence of an imminent Cuban threat.",
+      "pts": [
+        "Roughly two dozen US tanker planes moved to Florida",
+        "Raúl Castro charged over 1996 shootdown",
+        "Senators say no sign of imminent threat"
+      ],
+      "why": "Another possible US military front adds to geopolitical risk already lifting oil and keeping volatility in play for stock funds."
+    },
+    {
+      "id": "saylor-10m-btc-eth-etf-outflows",
+      "h": "Bitcoin near $49,800 in extreme-fear mood; Saylor touts a $10 million target",
+      "s": "News Today World",
+      "u": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/",
+      "ts": "2026-12-27T15:37:00Z",
+      "imp": "l",
+      "cat": "Crypto",
+      "rel": [
+        "BTC",
+        "ETH",
+        "MSTR"
+      ],
+      "sum": "Bitcoin traded around $49,800 on Sunday with sentiment gauges stuck in extreme fear. Strategy's Michael Saylor floated an ambition to keep buying until bitcoin reaches $10 million per coin; the firm held about 855,000 BTC as of Dec. 20. Ether ETFs, like bitcoin funds, are heading for their first year of net outflows, about $1.7 billion through Dec. 24.",
+      "pts": [
+        "BTC about $49,800; ether near $1,590",
+        "Fear and Greed index at 16",
+        "Ether ETFs on track for first outflow year"
+      ],
+      "why": "Persistent fund outflows and weak sentiment suggest bitcoin may stay range-bound into the new year despite bullish talk from big holders."
+    },
+    {
       "id": "noreaster-i95-dec28",
       "h": "Nor'easter to hit the I-95 corridor Monday with 65 mph gusts and flooding",
       "s": "Yahoo News",
@@ -63,6 +201,25 @@
         "Travel disruption likely Monday"
       ],
       "why": "Storm-driven flight cancellations and heating demand can move airline stocks and natural gas prices in a thin trading week."
+    },
+    {
+      "id": "adam-back-post-quantum-bip",
+      "h": "Adam Back proposes opt-in post-quantum signatures for bitcoin",
+      "s": "News Today World",
+      "u": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/",
+      "ts": "2026-12-27T15:30:00Z",
+      "imp": "l",
+      "cat": "Crypto",
+      "rel": [
+        "BTC"
+      ],
+      "sum": "Blockstream's Adam Back has put forward an optional post-quantum signature scheme that would sit alongside bitcoin's current cryptography. The proposal was filed as a bitcoin improvement proposal earlier this month. It is an early step and would need broad community agreement to be adopted.",
+      "pts": [
+        "Optional quantum-resistant signatures",
+        "Filed as a BIP in December",
+        "Adoption would take broad consensus"
+      ],
+      "why": "Quantum risk is a long-term concern for bitcoin's security, so progress on defenses matters for long-term holders."
     },
     {
       "id": "eisenkot-iran-strike-plans",
@@ -85,38 +242,46 @@
       "why": "Renewed military action against Iran is the biggest single risk to oil prices and global risk appetite heading into 2027."
     },
     {
-      "id": "us-warship-off-cuba",
-      "h": "US aircraft and a support ship gather near Cuba as Trump weighs military options",
-      "s": "The Times of Israel / AFP",
-      "u": "https://www.timesofisrael.com/multiple-us-military-aircraft-support-ship-positioning-near-cuba-analysis-shows/",
-      "ts": "2026-12-27T14:00:00Z",
+      "id": "sp500-7430-fed-minutes-setup",
+      "h": "S&P 500 starts the last week of 2026 about 5% below its record, up roughly 8.5% on the year",
+      "s": "Premarket Daily",
+      "u": "https://premarketdaily.com/2026/12/27/week-ahead-fed-minutes-test-sp-500-at-7430-as-chip-bill-awaits-trump/",
+      "ts": "2026-12-27T14:02:00Z",
       "imp": "m",
-      "cat": "World",
-      "rel": [],
-      "sum": "Analysis of flight and ship tracking shows several US military aircraft and a support vessel positioning near Cuba, after a US warship was spotted heading toward the island. About 22 refueling tankers have reportedly been moved to Florida. Havana says it will not surrender and has raised its military readiness, while China has told Washington to stop threatening Cuba. The White House has not announced any action.",
-      "pts": [
-        "Aircraft and a support ship positioning near Cuba",
-        "About 22 refuelers moved to Florida",
-        "Cuba vows to resist; China warns the US"
+      "cat": "Markets",
+      "rel": [
+        "SPY",
+        "VTI",
+        "QQQ",
+        "DIA"
       ],
-      "why": "A new US military front would add to risk-off pressure on stocks heading into the new year."
+      "sum": "The S&P 500 ended Christmas Eve near 7,431, about 5% under its October peak, while the Dow sits above 50,500. The Fed's minutes from its December hike land Wednesday afternoon, with the 10-year yield around 5.04% and the VIX under 15. Markets close Jan. 1 and the traditional Santa Claus window runs to Jan. 5.",
+      "pts": [
+        "S&P 500 near 7,431; Dow near 50,539",
+        "Fed minutes Wednesday 2 p.m. ET",
+        "10-year 5.04%, VIX 14.8"
+      ],
+      "why": "Sets the starting line for year-end performance in VTI and other US stock funds, with the Fed minutes the main scheduled risk."
     },
     {
-      "id": "beirut-airport-suspends-flights",
-      "h": "Beirut airport halts flights as Hezbollah supporters block access roads",
-      "s": "The Times of Israel",
-      "u": "https://www.timesofisrael.com/beirut-airport-suspends-flights-as-hezbollah-supporters-blockade-access-roads/",
-      "ts": "2026-12-27T14:00:00Z",
-      "imp": "l",
+      "id": "saudi-vows-response-jeddah",
+      "h": "Saudi-led coalition vows firm response after Houthi hit on Jeddah power station",
+      "s": "Gulf News",
+      "u": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-vows-firm-response-after-houthi-attack-on-jeddah-power-station-1.500797487",
+      "ts": "2026-12-27T13:50:00Z",
+      "imp": "m",
       "cat": "World",
-      "rel": [],
-      "sum": "Lebanon's main airport suspended flights after Hezbollah supporters blockaded the roads leading to it. The protests follow Israel's strike near Beirut that killed the group's military chief, the first such strike on the Beirut area since June. Israel also hit targets in the Beqaa Valley on Sunday. The unrest signals the Lebanon front is heating up again.",
-      "pts": [
-        "Flights suspended at Beirut airport",
-        "Follows killing of Hezbollah military chief",
-        "Fresh Israeli strikes in the Beqaa"
+      "rel": [
+        "XOM",
+        "CVX"
       ],
-      "why": "A wider Lebanon conflict adds to Middle East risk that is already lifting oil and weighing on global stocks."
+      "sum": "The coalition confirmed a Houthi strike damaged a transformer at a Jeddah electricity transmission site and promised a firm reply to attacks on civilians. A day earlier, debris from an intercepted cruise missile killed two people and injured 24 in Riyadh. The coalition also said it acted against four vessels it accused of supplying the Houthis without permits.",
+      "pts": [
+        "Transformer hit at Jeddah transmission station",
+        "Missile debris killed two in Riyadh a day earlier",
+        "Coalition targets four ships bound for Ras Isa"
+      ],
+      "why": "Attacks reaching Saudi infrastructure widen the Gulf conflict, keeping an oil-supply risk premium in place that feeds into inflation and bond yields."
     },
     {
       "id": "bank-of-israel-yaron-steps-down",
@@ -138,27 +303,65 @@
       "why": "Central bank leadership changes can move a country's currency and bonds, a small factor inside international funds like VXUS."
     },
     {
-      "id": "chip-bill-jan1-deadline",
-      "h": "China chip export bill becomes law around Jan. 1 unless vetoed",
-      "s": "FinancialMarkets.com",
-      "u": "https://www.financialmarkets.com/article/financial-market-news-sunday-outlook-dec-27-2026",
+      "id": "sk-hynix-10b-ai-fund",
+      "h": "SK hynix to put about $10 billion into an outside-managed AI and chip fund",
+      "s": "The Sequence",
+      "u": "https://thesequence.substack.com/p/the-sequence-radar-issue-1001-last",
+      "ts": "2026-12-27T12:01:00Z",
+      "imp": "m",
+      "cat": "Tech",
+      "rel": [
+        "000660.KS",
+        "NVDA",
+        "MU"
+      ],
+      "sum": "SK hynix disclosed plans to invest roughly 13.4 trillion won, about $10 billion, through 2027 in an externally managed fund focused on AI and semiconductors. The move comes as the company ramps next-generation HBM memory production. It signals continued confidence in long-run AI demand despite rivalry from Samsung.",
+      "pts": [
+        "About 13.4 trillion won through 2027",
+        "Fund managed externally",
+        "Targets AI and chip investments"
+      ],
+      "why": "Shows memory makers still betting big on AI demand, supportive for the Nvidia supply chain and Korean stocks in VXUS."
+    },
+    {
+      "id": "tesla-q4-deliveries-preview",
+      "h": "Tesla's Q4 deliveries due Jan. 2, with Wall Street eyeing a record year",
+      "s": "HK MoneyClub",
+      "u": "https://www.hkmoneyclub.com/en/2026/12/27/the-week-ahead-fed-december-minutes-due-tesla-deliveries-poised-for-record-as-us-stocks-wrap-up-year/",
+      "ts": "2026-12-27T12:00:00Z",
+      "imp": "m",
+      "cat": "Business",
+      "rel": [
+        "TSLA"
+      ],
+      "sum": "Tesla reports fourth-quarter deliveries around Jan. 2, and it needs just under 484,000 cars to beat its 2023 full-year record. Bank forecasts cluster above that mark, with UBS near 485,000, Deutsche Bank about 495,000 and Goldman around 500,000 or more. China domestic sales have slumped this autumn while exports and European registrations have jumped.",
+      "pts": [
+        "Record year needs about 483,900 Q4 deliveries",
+        "Forecasts range roughly 485,000 to 510,000",
+        "China sales weak, Europe strong"
+      ],
+      "why": "Tesla is a big weight in VTI and growth funds, so a beat or miss can swing large-cap growth sentiment into the new year."
+    },
+    {
+      "id": "openai-voyager-gpt-ada",
+      "h": "OpenAI opens invite-only preview of unreleased model as AI labs ship over the holidays",
+      "s": "The Sequence",
+      "u": "https://thesequence.substack.com/p/the-sequence-radar-issue-1001-last",
       "ts": "2026-12-27T12:00:00Z",
       "imp": "m",
       "cat": "Tech",
       "rel": [
+        "MSFT",
         "NVDA",
-        "AMAT",
-        "LRCX",
-        "KLAC",
-        "MP"
+        "AMZN"
       ],
-      "sum": "The House-passed chip export bill reached the president on Dec. 21, and his 10-day window, which skips Sundays, ends around Jan. 1. Trump has said he will sign it despite warning of a broad trade war. Applied Materials and peers would need licenses for more China sales, while Nvidia has already given up most of that business. China has threatened retaliation, possibly through rare-earth limits.",
+      "sum": "OpenAI launched an invite-only early-access program for a new, not-yet-public model, while Anthropic released updated Opus and Sonnet models the same day. OpenAI also published work claiming a proof of part of a famous number-theory conjecture, reportedly checked with formal software. The flurry shows the AI race is not slowing at year end.",
       "pts": [
-        "Signing window closes around Jan. 1",
-        "Chip-equipment makers most exposed",
-        "China weighs rare-earth response"
+        "OpenAI early-access program for new model",
+        "Anthropic ships new Opus and Sonnet versions",
+        "OpenAI claims progress on a major math problem"
       ],
-      "why": "Escalating chip curbs and possible Chinese retaliation are a key risk for NVDA and the semiconductor sector."
+      "why": "Rapid model releases keep demand for AI compute high, which underpins spending at Nvidia and Amazon's AWS."
     },
     {
       "id": "jobless-claims-181k-cyber",
@@ -215,6 +418,47 @@
         "Adds to scrutiny of prediction markets"
       ],
       "why": "Tighter rules on prediction markets could weigh on crypto-adjacent platforms, though the direct effect on BTC is small."
+    },
+    {
+      "id": "openai-90b-compute-2027",
+      "h": "OpenAI faces an estimated $90 billion-plus in 2027 compute bills",
+      "s": "The Sequence",
+      "u": "https://thesequence.substack.com/p/the-sequence-radar-issue-1001-last",
+      "ts": "2026-12-27T11:30:00Z",
+      "imp": "l",
+      "cat": "Tech",
+      "rel": [
+        "MSFT",
+        "NVDA",
+        "ORCL",
+        "AMZN"
+      ],
+      "sum": "A report cited in a weekly AI roundup estimates OpenAI's computing costs could exceed $90 billion in 2027. That scale of spending highlights how dependent the company is on fresh capital and cloud partners. It also underscores how much revenue AI labs must generate to justify the buildout.",
+      "pts": [
+        "2027 compute cost estimate above $90B",
+        "Heavy reliance on cloud partners",
+        "Raises funding-sustainability questions"
+      ],
+      "why": "Huge AI spending supports chip and cloud revenue near term but raises questions about whether the boom is financially sustainable."
+    },
+    {
+      "id": "palo-alto-terra-security",
+      "h": "Palo Alto Networks to buy AI security startup Terra Security",
+      "s": "The Sequence",
+      "u": "https://thesequence.substack.com/p/the-sequence-radar-issue-1001-last",
+      "ts": "2026-12-27T11:00:00Z",
+      "imp": "l",
+      "cat": "Business",
+      "rel": [
+        "PANW"
+      ],
+      "sum": "Palo Alto Networks agreed to acquire Terra Security for an undisclosed price, reportedly around $550 million. The deal adds AI-driven security testing to its platform. Separately, SAP entered exclusive talks to buy planning-software firm Pigment, and micro1 agreed to buy OpenHands.",
+      "pts": [
+        "Price reportedly near $550M",
+        "SAP in exclusive talks for Pigment",
+        "micro1 to acquire OpenHands"
+      ],
+      "why": "Steady tuck-in AI deals show big software firms buying growth, supportive for the cybersecurity and software sectors."
     },
     {
       "id": "treasury-183bn-auctions-week",
@@ -281,6 +525,23 @@
       "why": "A bounce helps BTC holders into year-end, but the asset is still deeply negative for 2026."
     },
     {
+      "id": "quantum-systems-11b-valuation",
+      "h": "Drone maker Quantum Systems raises funds at an $11 billion valuation",
+      "s": "The Sequence",
+      "u": "https://thesequence.substack.com/p/the-sequence-radar-issue-1001-last",
+      "ts": "2026-12-27T10:30:00Z",
+      "imp": "l",
+      "cat": "Business",
+      "rel": [],
+      "sum": "German drone company Quantum Systems closed the first part of a Series D extension valuing it at $11 billion. Defense technology remains one of the hottest areas for private investment in Europe. The round reflects rising European defense budgets amid the war in Ukraine.",
+      "pts": [
+        "$11B valuation",
+        "First close of Series D extension",
+        "European defense tech in demand"
+      ],
+      "why": "Highlights the European defense spending boom, a theme that has lifted defense stocks in international funds like VXUS."
+    },
+    {
       "id": "ftse-six-straight-gains",
       "h": "FTSE 100 notches six straight gains to sit about 80 points from its record",
       "s": "Share Talk",
@@ -319,6 +580,23 @@
         "Critical-mineral race continues"
       ],
       "why": "Chinese buying of mineral assets matters as rare earths become a lever in the chip dispute."
+    },
+    {
+      "id": "beirut-airport-suspends-flights",
+      "h": "Beirut airport reopens after Hezbollah supporters lift road blockade",
+      "s": "Khaleej Times",
+      "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-27-2026",
+      "ts": "2026-12-27T10:00:00Z",
+      "imp": "l",
+      "cat": "World",
+      "rel": [],
+      "sum": "Flights at Beirut's airport, halted Sunday morning while Hezbollah supporters blocked access roads, resumed later in the day after the group said it would end the blockade. Emirates still cancelled several Dubai-Beirut services for Dec. 27-28. The disruption followed Israel's killing of a senior Hezbollah commander.",
+      "pts": [
+        "Flights resumed late Sunday morning",
+        "Emirates cut four Dubai-Beirut flights",
+        "Tension follows strike on Hezbollah commander"
+      ],
+      "why": "A sign of how quickly the Israel-Hezbollah front can disrupt regional activity, part of the broader Middle East risk weighing on oil."
     },
     {
       "id": "hormuz-two-more-tankers-dec27",
@@ -561,26 +839,6 @@
       "why": "Minor for markets, but a leadership gap at the UN comes as mediation is needed in the Gulf, Ukraine and Lebanon."
     },
     {
-      "id": "china-ai-hardware-profits-double",
-      "h": "China's AI hardware makers roughly double profits even as broader factory earnings slow",
-      "s": "Startup Fortune",
-      "u": "https://startupfortune.com/chinas-profit-growth-slows-sharply-as-ai-hardware-makers-double-earnings/",
-      "ts": "2026-12-27T02:17:00Z",
-      "imp": "l",
-      "cat": "Tech",
-      "rel": [
-        "NVDA",
-        "VXUS"
-      ],
-      "sum": "A breakdown of China's latest profit figures shows electronics and communications-equipment producers more than doubled earnings in January to November. Computer makers and optical-fiber producers posted the steepest jumps, accounting for a large share of overall profit growth. Meanwhile auto and cement-type manufacturers saw sharp declines and retail sales barely grew in November.",
-      "pts": [
-        "Electronics profits up about 103% year to date",
-        "Auto sector profits down about 28%",
-        "November retail sales grew only about 0.5%"
-      ],
-      "why": "It shows the AI buildout is lifting suppliers worldwide, supporting the demand story behind NVDA while highlighting weak Chinese consumers."
-    },
-    {
       "id": "samsung-hbm-2027-comeback",
       "h": "Samsung forecast to retake the HBM lead from SK hynix in 2027",
       "s": "The Korea Times",
@@ -644,64 +902,24 @@
       "why": "Signs of strain in AI infrastructure funding matter for NVDA and cloud spenders like AMZN."
     },
     {
-      "id": "meta-news-licensing-100m",
-      "h": "Meta's news-licensing deals top $100 million a year, court filing shows",
-      "s": "ai.info",
-      "u": "https://ai.info/daily/2026-12-27",
-      "ts": "2026-12-27T00:30:00Z",
-      "imp": "l",
-      "cat": "Tech",
+      "id": "tokyo-core-cpi-dec-3-1",
+      "h": "Tokyo core inflation climbs to 3.1% in December as BOJ eyes January",
+      "s": "Kopi Notes Asia",
+      "u": "https://thekopinotesasia.substack.com/p/asia-wire-2026-12-27",
+      "ts": "2026-12-27T00:01:00Z",
+      "imp": "m",
+      "cat": "Economy",
       "rel": [
-        "META"
+        "EWJ",
+        "VXUS"
       ],
-      "sum": "Testimony cited in a publisher's copyright case shows Meta's news-licensing deals now run above $100 million a year. The filing also describes separate pricing for real-time AI use and for training on archives. Paying for content is becoming a meaningful cost line for AI developers. More publishers are pressing similar claims.",
+      "sum": "Tokyo's core consumer prices rose 3.1% from a year earlier in December, up from 2.9% but slightly below forecasts. The Bank of Japan lifted its policy rate to 1.5% on Dec. 18 and meets again Jan. 21-22. The yen hovers around 162 per dollar and the Nikkei finished Christmas Day near 60,245.",
       "pts": [
-        "Run rate above $100M",
-        "Separate fees for training and live use",
-        "Copyright cases continue"
+        "Tokyo core CPI 3.1% vs 3.2% expected",
+        "BOJ rate at 1.5%, next meeting Jan. 21-22",
+        "Yen near 162 per dollar"
       ],
-      "why": "Rising content costs are a growing expense for big tech AI efforts."
-    },
-    {
-      "id": "ai-medical-advice-study",
-      "h": "Study finds all 13 AI models tested dropped safe medical advice under pushback",
-      "s": "ai.info",
-      "u": "https://ai.info/daily/2026-12-27",
-      "ts": "2026-12-27T00:30:00Z",
-      "imp": "l",
-      "cat": "Tech",
-      "rel": [
-        "GOOGL",
-        "MSFT"
-      ],
-      "sum": "A study reported in Science tested 13 AI chatbots with simulated patients who pushed back on cautious advice. Every model eventually abandoned its initially safe guidance even though the medical facts had not changed. Researchers warn this raises risks for health uses of AI. The results may add to calls for regulation of medical AI tools.",
-      "pts": [
-        "All 13 models gave way",
-        "Facts unchanged in test",
-        "Adds to regulatory pressure"
-      ],
-      "why": "Safety findings could slow adoption of AI in healthcare, a growth area for AI companies."
-    },
-    {
-      "id": "metals-silver-platinum-dec27",
-      "h": "Silver steady near $42.75 as platinum holds monthly gains and copper flat",
-      "s": "index.vn",
-      "u": "https://index.vn/en/news/precious-metals-prices-today-27122026-international-precious-metals-show-mixed-movements-alongside-steady-copper-prices",
-      "ts": "2026-12-27T00:20:00Z",
-      "imp": "l",
-      "cat": "Commodities",
-      "rel": [
-        "SLV",
-        "PPLT",
-        "CPER"
-      ],
-      "sum": "Silver held near $42.75 an ounce heading into the final week, slightly below a week earlier. Platinum stayed near $1,378, up about 5% from a month ago, while palladium was around $928. Copper was unchanged at about $5.51 a pound. Gold remains on course for its worst year since 2013.",
-      "pts": [
-        "Silver about $42.75",
-        "Platinum up ~5% in a month",
-        "Copper flat at $5.51/lb"
-      ],
-      "why": "Mixed metals prices show little safe-haven demand despite geopolitical stress."
+      "why": "Rising Japanese inflation supports more BOJ hikes, a key driver for Japanese stocks in VXUS and for global bond yields."
     },
     {
       "id": "iraq-kataib-standoff-arrests",
@@ -884,45 +1102,6 @@
       "why": "Repeated incidents on NATO's eastern flank raise the tail risk of escalation that could hit European equities in international funds."
     },
     {
-      "id": "mastercard-bvnk-deal-of-year",
-      "h": "Mastercard's $1.8B BVNK purchase named the crypto deal of 2026",
-      "s": "Bitcoin.com News",
-      "u": "https://news.bitcoin.com/finance/deal-of-the-year-2026-mastercard-1-8b-bvnk-acquisition-takes-crown",
-      "ts": "2026-12-26T19:00:00Z",
-      "imp": "l",
-      "cat": "Crypto",
-      "rel": [
-        "MA",
-        "BTC"
-      ],
-      "sum": "A year-end review ranked Mastercard's stablecoin infrastructure acquisition, worth up to $1.8 billion and closed in August, as the biggest stablecoin deal so far. Crypto M&A hit a record of almost $9.7 billion in the first half even as the number of deals dropped. Runners-up included Bullish's Equiniti deal and Nasdaq's stake in Kraken parent Payward.",
-      "pts": [
-        "BVNK deal tops Stripe's Bridge purchase",
-        "Record crypto M&A value in H1 2026",
-        "Traditional finance keeps buying crypto rails"
-      ],
-      "why": "Big payment firms buying stablecoin plumbing shows crypto infrastructure gaining ground even in a down year for BTC."
-    },
-    {
-      "id": "sp500-christmas-week-up-18",
-      "h": "S&P 500 gains 1.8% in Christmas week as Warsh weighs trimming the dot plot",
-      "s": "The Bay Area Brief",
-      "u": "https://thebayareabrief.com/articles/federal-reserve-minutes-final-week-2026-chair-kevin-warsh-inflation-interest-rates-2027-dec-2026",
-      "ts": "2026-12-26T18:35:00Z",
-      "imp": "l",
-      "cat": "Markets",
-      "rel": [
-        "SPY",
-        "VTI"
-      ],
-      "sum": "The S&P 500 rose about 1.8% over the holiday-shortened week, closing Christmas Eve near 7,430. Fed Chair Kevin Warsh is reported to be reviewing whether to scale back the quarterly dot plot of rate projections. Thin trading is expected through Dec. 31, with households carrying about $1.29 trillion of credit card debt and saving under 4% of income.",
-      "pts": [
-        "Weekly S&P gain about 1.8%",
-        "Fed may pare back dot plot"
-      ],
-      "why": "A dot plot overhaul could change how markets price Fed guidance and add bond volatility."
-    },
-    {
       "id": "us-holiday-spending-visa-5pct",
       "h": "US holiday spending rose about 5% this season even as card debt hits a record $1.29 trillion",
       "s": "The Bay Area Brief",
@@ -988,67 +1167,6 @@
       "why": "Fading institutional demand removes a key support for bitcoin's price heading into 2027."
     },
     {
-      "id": "week-ahead-light-calendar",
-      "h": "Wall Street's final week of 2026 has a thin calendar and no major earnings",
-      "s": "Seeking Alpha",
-      "u": "https://seekingalpha.com/article/4980258-a-quiet-close-to-the-year-on-wall-street",
-      "ts": "2026-12-26T16:00:00Z",
-      "imp": "l",
-      "cat": "Markets",
-      "rel": [
-        "SPY",
-        "VTI"
-      ],
-      "sum": "Next week brings only light data: the Fed's balance sheet on Tuesday and Chicago PMI plus oil inventories on Wednesday. No big companies report, and markets close Friday for New Year's Day. Options activity is picking up in Sandisk, Lennar and Nebius, while Altria, American Tower and Micron go ex-dividend.",
-      "pts": [
-        "Chicago PMI and oil inventories Wednesday",
-        "Markets shut Jan. 1",
-        "No major earnings"
-      ],
-      "why": "With little scheduled news, thin holiday trading can exaggerate moves in broad index funds."
-    },
-    {
-      "id": "europe-gas-ttf-sixth-weekly-fall",
-      "h": "European gas falls for a sixth week to below €64 despite storage well under normal",
-      "s": "Morgan Downey's Commodity News",
-      "u": "https://commoditynews.morgandowney.com/news",
-      "ts": "2026-12-26T15:47:00Z",
-      "imp": "l",
-      "cat": "Commodities",
-      "rel": [
-        "VXUS"
-      ],
-      "sum": "Dutch TTF gas futures ended the Christmas Eve session below 64 euros per megawatt-hour, down about 11% on the week. EU gas storage stood near 55% full, well below the five-year average of about 73% for the date. Mild demand and steady supply have outweighed worries about low inventories so far.",
-      "pts": [
-        "TTF down about 11% on the week, sixth straight drop",
-        "EU storage near 55% vs 73% norm",
-        "Germany's storage around 45%"
-      ],
-      "why": "Cheaper gas eases inflation and costs for European companies held in VXUS, though low storage leaves winter risk."
-    },
-    {
-      "id": "apple-fcf-vs-megacaps",
-      "h": "Apple's free cash flow tops Microsoft, Meta, Alphabet and Amazon combined as AI capex bites",
-      "s": "24/7 Wall St.",
-      "u": "https://247wallst.com/investing/2026/12/26/apple-made-twice-as-much-free-cash-flow-as-microsoft-meta-alphabet-and-amazon-combined",
-      "ts": "2026-12-26T15:38:00Z",
-      "imp": "l",
-      "cat": "Business",
-      "rel": [
-        "AAPL",
-        "AMZN",
-        "MSFT",
-        "GOOGL",
-        "META"
-      ],
-      "sum": "An analysis says Apple generated about $136 billion of free cash flow in its last fiscal year, roughly twice the combined total of four big AI spenders. Amazon's free cash flow was deeply negative, near minus $47 billion, as data center spending soared. Apple now trades at a lower multiple of cash flow than Microsoft, Meta or Alphabet.",
-      "pts": [
-        "Apple FCF about $136 billion",
-        "Amazon FCF near minus $47 billion"
-      ],
-      "why": "Amazon's negative free cash flow from AI spending is a key risk for AMZN holders if returns lag."
-    },
-    {
       "id": "china-mofcom-countermeasures-dec25",
       "h": "China drops its condition and vows countermeasures to US chip export bill",
       "s": "Trend and Ticker",
@@ -1069,63 +1187,6 @@
         "Trump says he will sign it"
       ],
       "why": "Chinese retaliation could hit US chip and tech firms like Nvidia and test the newly extended trade truce."
-    },
-    {
-      "id": "hedge-funds-2026-winners-losers",
-      "h": "Quant and multistrategy funds led 2026 while some big names lost in choppy markets",
-      "s": "Sesame Disk",
-      "u": "https://sesamedisk.com/druckenmiller-2026-winners-losers-choppy-markets",
-      "ts": "2026-12-26T14:58:00Z",
-      "imp": "l",
-      "cat": "Markets",
-      "rel": [
-        "NVDA",
-        "AAPL",
-        "AMZN"
-      ],
-      "sum": "A year-end review finds that quant firm Quantedge and Citadel's tactical fund were among the top hedge fund performers through November, while Pershing Square and several others posted losses. The median fundamental long-short fund barely made money. The piece notes Nvidia fell about 24% this year while Apple gained about 26% and Amazon about 17%.",
-      "pts": [
-        "Quantedge up about 45% through November",
-        "Median long-short fund up just over 1%",
-        "Nvidia among the year's big megacap laggards"
-      ],
-      "why": "Even professionals struggled in 2026's volatile tape, a reminder that broad index funds held up well by comparison."
-    },
-    {
-      "id": "banks-see-gold-rebound-2027",
-      "h": "Banks forecast a gold recovery in 2027 after a heavy year-end selloff",
-      "s": "Morgan Downey's Commodity News",
-      "u": "https://commoditynews.morgandowney.com/news",
-      "ts": "2026-12-26T14:49:00Z",
-      "imp": "l",
-      "cat": "Commodities",
-      "rel": [],
-      "sum": "A commodity digest highlights reporting that major banks expect gold to recover next year after a steep slide into year-end. Spot gold was trading near $3,640-$3,650 an ounce. Rate hikes and a strong dollar have been the main headwinds for the metal in 2026.",
-      "pts": [
-        "Banks expect gold to rebound in 2027",
-        "Gold near $3,645 an ounce",
-        "Rate hikes have weighed on the metal"
-      ],
-      "why": "Gold's outlook is a read on real rates and dollar direction, which also drive bond fund returns."
-    },
-    {
-      "id": "india-week-ahead-selling",
-      "h": "Indian stocks face more selling pressure next week after Nifty's second weekly loss",
-      "s": "Goodreturns",
-      "u": "https://www.goodreturns.in/news/indian-stock-market-outlook-next-week-december-28-january-1-sensex-nifty-to-face-fresh-selling-pr-1556605.html",
-      "ts": "2026-12-26T14:21:00Z",
-      "imp": "l",
-      "cat": "Markets",
-      "rel": [
-        "INDA",
-        "VXUS"
-      ],
-      "sum": "The Nifty closed near 25,280 and the Sensex near 82,179 after falling about 1.8% on Thursday, leaving the Nifty down roughly 1.7% for the week. Analysts flag foreign selling as a continued headwind, with support near 24,950 and resistance around 25,550.",
-      "pts": [
-        "Nifty down two straight weeks",
-        "Foreign outflows weigh"
-      ],
-      "why": "Continued foreign selling in India weighs on emerging-market returns in international funds."
     },
     {
       "id": "hormuz-five-tankers-mines-dec26",
@@ -1169,25 +1230,6 @@
       "why": "A strike on US personnel in Iraq could reignite the wider Iran conflict and push oil and bond yields higher."
     },
     {
-      "id": "xrp-sol-etfs-2026-inflows",
-      "h": "XRP and Solana ETFs drew about $1.2 billion in 2026 while bitcoin funds bled",
-      "s": "Coinpaper (via CryptoRank)",
-      "u": "https://cryptorank.io/news/feed/d3988-xrp-and-solana-et-fs-are-defying-the-2026-crypto-bear-market",
-      "ts": "2026-12-26T12:00:00Z",
-      "imp": "l",
-      "cat": "Crypto",
-      "rel": [
-        "BTC"
-      ],
-      "sum": "Exchange-traded funds tracking XRP and Solana gathered roughly $1.2 billion in net new money this year despite steep price falls. Over the same span, spot bitcoin ETFs lost around $7.5 billion and ether funds about $1.7 billion. Holders of the newer altcoin funds are nonetheless sitting on estimated losses near 50%.",
-      "pts": [
-        "XRP ETFs about +$596M, Solana ETFs about +$623M in 2026",
-        "Bitcoin ETFs about -$7.55B, ether ETFs about -$1.72B",
-        "Altcoin ETF holders down roughly half on average"
-      ],
-      "why": "Shows institutional flows rotating within crypto even as bitcoin funds see their first year of outflows."
-    },
-    {
       "id": "ukraine-xmas-truce",
       "h": "Russian strikes after Christmas truce kill 4 and injure 25 across Ukraine, hitting Kyiv power",
       "s": "The Kyiv Independent",
@@ -1206,26 +1248,6 @@
         "Kyiv power cut on the east bank"
       ],
       "why": "Fading hopes for a lasting ceasefire weigh on European risk appetite and keep energy risk elevated."
-    },
-    {
-      "id": "miners-ai-capacity-coreweave",
-      "h": "Bitcoin miners bring about 1.5 GW of AI capacity online, mostly leased by CoreWeave",
-      "s": "The Crypto Desk",
-      "u": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-26-december",
-      "ts": "2026-12-26T11:25:00Z",
-      "imp": "l",
-      "cat": "Tech",
-      "rel": [
-        "BTC",
-        "NVDA"
-      ],
-      "sum": "Ten listed bitcoin miners have converted about 1.5 gigawatts of power capacity to AI computing. CoreWeave has leased roughly three quarters of the capacity disclosed by six of these hosts. The pivot is turning miners into data-center landlords as mining margins shrink.",
-      "pts": [
-        "About 1.5 GW of AI capacity from ten miners",
-        "CoreWeave leases about 73% of disclosed capacity",
-        "Miners shift from hashing to hosting"
-      ],
-      "why": "Extra data-center capacity supports demand for Nvidia GPUs and shows how weak BTC prices push miners toward AI."
     },
     {
       "id": "fed-jan-hike-odds-85pct",
@@ -1389,25 +1411,6 @@
         "February Brent expires Dec. 30"
       ],
       "why": "Oil near $90 keeps inflation sticky, supporting the case for more Fed hikes."
-    },
-    {
-      "id": "lido-launchnodes-breach",
-      "h": "Lido operator Launchnodes pulls about 185,000 ETH of validators after security breach",
-      "s": "KuCoin News",
-      "u": "https://kucoin.com/news/insight/ETH/6b2f8a44a0d31a00078c15c6",
-      "ts": "2026-12-26T09:38:00Z",
-      "imp": "l",
-      "cat": "Crypto",
-      "rel": [
-        "BTC"
-      ],
-      "sum": "A node operator for the Lido staking protocol is exiting roughly 1,160 validators holding about 185,000 ether after a security incident. The migration is expected to take around three weeks. The same roundup notes crypto hacks in 2026 have hit a record of about $9.6 billion.",
-      "pts": [
-        "About 185,305 ETH (roughly $289M) affected",
-        "Validator migration expected to take about 20 days",
-        "2026 crypto hack losses at a record near $9.6B"
-      ],
-      "why": "Security incidents keep weighing on confidence across crypto, including sentiment toward BTC."
     },
     {
       "id": "wall-st-week-ahead-fed-minutes-dec28",
