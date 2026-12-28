@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:54:14Z",
+ "updated": "2026-12-28T21:59:21Z",
  "policy": {
   "budgetBytes": 5242880,
   "keepDailyDays": 7,
@@ -28,6 +28,16 @@
   ]
  },
  "reports": [
+  {
+   "id": "2026-12-28",
+   "type": "daily",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "title": "Monday, Dec 28, 2026",
+   "headline": "Cuba strike and chip law jolt open, but S&P 500 ends just 0.1% lower; bitcoin slips 3%",
+   "path": "news-archive/2026/12/2026-12-28.md",
+   "bytes": 4625
+  },
   {
    "id": "2026-12-25",
    "type": "daily",
@@ -191,16 +201,16 @@
  ],
  "log": [],
  "storage": {
-  "bytes": 76462,
+  "bytes": 81087,
   "budgetBytes": 5242880,
-  "ratio": 0.01458,
+  "ratio": 0.01547,
   "tier": "Relaxed",
   "byType": {
    "daily": {
-    "count": 16,
-    "bytes": 76462
+    "count": 17,
+    "bytes": 81087
    }
   },
-  "measured": "2026-12-25T21:53:25Z"
+  "measured": "2026-12-28T21:59:27Z"
  }
 }
