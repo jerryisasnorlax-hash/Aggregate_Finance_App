@@ -1,6 +1,70 @@
 {
-  "updated": "2026-12-27T23:38:06Z",
+  "updated": "2026-12-28T02:39:26Z",
   "items": [
+    {
+      "id": "yuan-strongest-fix-since-2022",
+      "h": "China sets strongest yuan fix since mid-2022 as currency jumps to two-week high",
+      "s": "Business Recorder (Reuters)",
+      "u": "https://www.brecorder.com/news/40455586/yuan-higher-against-dollar",
+      "ts": "2026-12-28T03:01:00Z",
+      "imp": "m",
+      "cat": "World",
+      "rel": [
+        "CNY",
+        "VXUS",
+        "FXI",
+        "DXY"
+      ],
+      "sum": "China's central bank set its daily yuan reference rate at 6.7040 per dollar on Monday, the strongest level since July 2022. The onshore yuan rose about 0.25% to near 6.688, its firmest in two weeks and on track for its biggest one-day gain in a month. Traders pointed to the six-month extension of the US-China trade truce, even as Beijing weighs retaliation, including wider rare earth export limits, over the US chip bill. The yuan is up roughly 4.5% against the dollar this year while the dollar index sits near a 21-month high.",
+      "pts": [
+        "PBOC midpoint 6.7040, strongest since July 2022",
+        "Onshore yuan up ~0.25% to ~6.688",
+        "Rare earth curbs still on the table over the chip bill"
+      ],
+      "why": "A firmer, state-guided yuan signals Beijing wants calm in markets while the chip dispute plays out, which matters for China-exposed holdings in VXUS and for Nvidia's China risk."
+    },
+    {
+      "id": "rupee-sharpest-weekly-fall-oil",
+      "h": "Indian rupee posts its sharpest weekly drop since September on oil and dollar demand",
+      "s": "Business Recorder (Reuters)",
+      "u": "https://www.brecorder.com/news/40455584/oil-prices-push-indian-rupee-to-sharpest-weekly-fall",
+      "ts": "2026-12-28T00:03:00Z",
+      "imp": "l",
+      "cat": "World",
+      "rel": [
+        "INR",
+        "INDA",
+        "VXUS"
+      ],
+      "sum": "The Indian rupee ended the holiday-thinned week near 92.93 per dollar, down about 0.7%, its steepest weekly slide since mid-September. Higher oil prices, a strong dollar and heavy corporate dollar buying tied to royalty and dividend payments weighed on the currency. The dollar is heading for its biggest annual gain in four years on sticky US inflation and Fed hike bets. Some strategists see any dollar dips as buying opportunities.",
+      "pts": [
+        "Rupee ~92.93 per dollar, down 0.7% on the week",
+        "Oil and dividend-related dollar demand drove the move",
+        "Dollar on track for its best year in four years"
+      ],
+      "why": "Pressure on oil-importing emerging-market currencies like the rupee trims dollar returns on international funds such as VXUS."
+    },
+    {
+      "id": "barrick-reko-diq-psx-week",
+      "h": "Pakistan stocks fall 1.1% on the week as Barrick's Reko Diq force majeure weighs",
+      "s": "Business Recorder",
+      "u": "https://www.brecorder.com/news/40455576/psx-faces-selling-pressure",
+      "ts": "2026-12-28T00:03:00Z",
+      "imp": "l",
+      "cat": "Commodities",
+      "rel": [
+        "B",
+        "GOLD",
+        "VXUS"
+      ],
+      "sum": "Pakistan's KSE-100 index lost about 1.1% over the week to near 167,227, its second straight weekly decline, with turnover sliding to a 22-month low mid-week. A key worry was Barrick's force majeure notice on the Reko Diq copper-gold project after a militant attack, which puts large state-linked investment commitments under review. Brent settled near $90.65 a barrel and local fuel prices edged higher. Unconfirmed reports point to Chinese interest in Barrick's stake in the project.",
+      "pts": [
+        "KSE-100 down ~1.1% on the week",
+        "Reko Diq force majeure clouds a major copper-gold project",
+        "Turnover hit a 22-month low"
+      ],
+      "why": "Reko Diq is one of Barrick's key growth projects, so prolonged disruption matters for gold-miner holdings and mining weights in international funds."
+    },
     {
       "id": "gold-silver-holiday-volatility",
       "h": "Gold and silver seen choppy in thin trade as Fed minutes and Middle East loom",
@@ -1434,47 +1498,6 @@
       "why": "Hints of more hikes would pressure bond funds and richly valued growth stocks like Nvidia and Amazon."
     },
     {
-      "id": "btc-weekend-dip-48700",
-      "h": "Bitcoin slips to about $49,200, on track for a roughly 17% drop in December",
-      "s": "Investing.com",
-      "u": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
-      "ts": "2026-12-26T08:31:00Z",
-      "imp": "m",
-      "cat": "Crypto",
-      "rel": [
-        "BTC"
-      ],
-      "sum": "Bitcoin's Christmas bounce stalled on Saturday, with the coin down about 2% near $49,200 in thin holiday trading after briefly topping $50,000. It is heading for a third straight monthly loss, down about 17% in December. Ether, Solana, Cardano and Dogecoin also slipped. Concerns about rising US rates and a tougher 2027 regulatory backdrop continue to weigh.",
-      "pts": [
-        "Down about 2% Saturday near $49,200",
-        "Roughly 17% December decline",
-        "Third straight monthly loss"
-      ],
-      "why": "BTC holders face a weak year-end with rising rates still the main headwind."
-    },
-    {
-      "id": "btc-boxing-day-49k",
-      "h": "Bitcoin holds near $49,300 on Boxing Day after Christmas options expiry",
-      "s": "CryptoTicker",
-      "u": "https://cryptoticker.io/en/crypto-market-december-26-2026/",
-      "ts": "2026-12-26T08:14:00Z",
-      "imp": "m",
-      "cat": "Crypto",
-      "rel": [
-        "BTC",
-        "ETH",
-        "XRP",
-        "COIN"
-      ],
-      "sum": "Bitcoin traded around $49,300 early Saturday, roughly flat on the day after briefly topping $50,000 on Christmas. Ether sat near $1,570 and sentiment remained in extreme fear. Coinbase said a deposit bug let outsiders drain company funds but customer money was safe. Ripple's monthly 1 billion XRP escrow release on Jan. 1 is the next token event.",
-      "pts": [
-        "BTC near $49,300 after brief $50,000 move",
-        "Fear and Greed at 15",
-        "Coinbase says customer funds unaffected"
-      ],
-      "why": "Bitcoin's holiday rebound remains fragile with sentiment near extreme fear."
-    },
-    {
       "id": "kospi-foreign-selling-dec",
       "h": "Foreign investors dump about 11.5 trillion won of Korean stocks in December",
       "s": "Seoul Economic Daily",
@@ -1591,27 +1614,6 @@
         "First outside agent deal, with Instinct, came Dec. 21"
       ],
       "why": "How Amazon handles third-party AI agents could shape its retail margins and ad business, a key question for AMZN holders."
-    },
-    {
-      "id": "treasury-10y-502-holiday-week",
-      "h": "10-year Treasury yield ends Christmas week at 5.02% as hot core PCE keeps hikes priced",
-      "s": "Stocktwits via Asianet Newsable",
-      "u": "https://newsable.asianetnews.com/markets/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm-articleshow-pwtxtow",
-      "ts": "2026-12-25T00:30:00Z",
-      "imp": "m",
-      "cat": "Economy",
-      "rel": [
-        "TLT",
-        "BND",
-        "VTI"
-      ],
-      "sum": "Treasuries stayed stuck near multi-year highs in yield during the holiday-shortened week, with the 10-year closing at 5.02% on Dec. 24 and the 2-year at 4.86%. The 30-year finished at 5.44%. Core PCE inflation ran 3.4% from a year earlier, a bit hotter than forecast and the highest since late 2023, keeping two more quarter-point Fed hikes by mid-2027 fully priced. Stocks still rose, with the S&P 500 up about 1.7% for the week.",
-      "pts": [
-        "10-year 5.02%, 2-year 4.86%, 30-year 5.44%",
-        "Core PCE 3.4% vs 3.3% expected",
-        "Markets price two more Fed hikes by mid-2027"
-      ],
-      "why": "Yields above 5% weigh on bond fund prices and raise the bar for stock valuations, especially growth names like NVDA."
     }
   ]
 }
