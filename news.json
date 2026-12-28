@@ -1,6 +1,208 @@
 {
- "updated": "2026-12-28T13:39:38Z",
+ "updated": "2026-12-28T17:43:30Z",
  "items": [
+  {
+   "id": "two-year-auction-4864",
+   "h": "Treasury's $69 billion 2-year note sale draws a 4.864% yield, in line with demand",
+   "s": "Helious",
+   "u": "https://helious.io/news/auc-91282CSC6-2026-12-28/2-year-note-auction-in-line",
+   "ts": "2026-12-28T16:33:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "BND",
+    "TLT"
+   ],
+   "sum": "The Treasury sold $69 billion of two-year notes at a high yield of 4.864%, a slight tail of about 0.4 basis point versus pre-auction trading. Bid-to-cover came in at 2.47, below the recent average of 2.63, but foreign and direct buyers took slightly more than usual. The sale kicks off $183 billion of short- and medium-term supply this holiday-shortened week.",
+   "pts": [
+    "High yield 4.864%, tiny 0.4 bp tail",
+    "Bid-to-cover 2.47 vs 2.63 average",
+    "5- and 7-year sales follow this week"
+   ],
+   "why": "Two-year yields near 4.9% reflect expectations of a January Fed hike, which keeps pressure on bond fund prices."
+  },
+  {
+   "id": "moderna-falls-8pct-pa-data",
+   "h": "Moderna drops about 8% after rare-disease trial update, trimming a huge 2026 rally",
+   "s": "GuruFocus",
+   "u": "https://www.gurufocus.com/news/9273310/moderna-mrna-shares-fall-8-on-propionic-acidemia-data",
+   "ts": "2026-12-28T15:57:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "MRNA",
+    "PRHCX"
+   ],
+   "sum": "Moderna shares slid roughly 8% to around $231 after the company released topline results from its propionic acidemia study, which showed about a 54% cut in metabolic crisis events. Investors appeared to lock in profits after the stock's more than sevenfold run this year. The company also has a melanoma combination therapy under FDA priority review with a decision due in late June.",
+   "pts": [
+    "Shares near $231, down about 8%",
+    "Trial showed ~54% fewer metabolic events",
+    "Stock still up several-fold in 2026"
+   ],
+   "why": "Moderna is a big 2026 health-care winner, so sharp swings can move health-care funds like PRHCX."
+  },
+  {
+   "id": "dell-tesla-cerebras-slide-dec28",
+   "h": "Dell and Tesla fall over 3% as Cerebras and Circle lead Monday's large-cap losers",
+   "s": "Investing.com",
+   "u": "https://www.investing.com/news/stock-market-news/dell-tesla-among-market-cap-stock-movers-on-monday-93CH-5104823",
+   "ts": "2026-12-28T15:31:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "DELL",
+    "TSLA",
+    "CRCL",
+    "VTI"
+   ],
+   "sum": "Several high-profile names slid in early trading as tech and growth stocks lost ground. Dell and Tesla each dropped a bit more than 3%, while AI chipmaker Cerebras fell over 7% and stablecoin issuer Circle lost about 3%. Kohl's and USA Rare Earth were among the few notable gainers.",
+   "pts": [
+    "Dell and Tesla down about 3%",
+    "Cerebras off more than 7%",
+    "Kohl's and USA Rare Earth rise"
+   ],
+   "why": "Broad weakness in AI hardware and growth names drags on US index funds and tech-heavy holdings."
+  },
+  {
+   "id": "dallas-fed-mfg-dec-negative",
+   "h": "Dallas Fed factory index slips into negative territory at -1.9 in December",
+   "s": "Seeking Alpha",
+   "u": "https://seekingalpha.com/news/4686942-dallas-fed-manufacturing-index-slips-in-december-after-autumn-gains",
+   "ts": "2026-12-28T15:30:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "VTI"
+   ],
+   "sum": "The Dallas Fed's Texas manufacturing activity gauge fell to about -1.9 in December from 6.8 the month before, missing forecasts for a modest positive reading. The drop ends a run of autumn gains in the regional survey. It adds a soft data point in a week otherwise focused on Fed minutes and inflation worries.",
+   "pts": [
+    "Index about -1.9 vs 6.8 in November",
+    "Forecasts expected a positive reading",
+    "Ends a streak of autumn gains"
+   ],
+   "why": "A softer factory reading slightly eases growth expectations but does little to change hike odds driven by inflation."
+  },
+  {
+   "id": "kohls-jumps-short-squeeze",
+   "h": "Kohl's climbs about 7% on an upgrade and heavy short interest",
+   "s": "Investing.com",
+   "u": "https://www.investing.com/news/stock-market-news/why-is-kohls-stock-rallying-today-93CH-5104793",
+   "ts": "2026-12-28T15:12:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "KSS"
+   ],
+   "sum": "Kohl's shares rose roughly 7% in morning trade, rebounding from multi-week lows. A weekend upgrade pointed to the retailer's first positive comparable sales in 18 quarters, and short interest above a quarter of the float amplified the move. Thin holiday volume also made the shares more volatile; gains later narrowed.",
+   "pts": [
+    "Up about 7% early, later pared",
+    "Short interest above 27% of float",
+    "Upgrade cites return to sales growth"
+   ],
+   "why": "A minor retail story, but it shows how heavily shorted stocks can swing in thin year-end trading."
+  },
+  {
+   "id": "us-futures-slip-chip-law",
+   "h": "Wall Street opens lower after Cuba strike and chip-law news; Nasdaq off about 0.8%",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+   "ts": "2026-12-28T14:45:00Z",
+   "imp": "h",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "QQQ",
+    "NVDA",
+    "VTI"
+   ],
+   "sum": "US stocks started the final week of 2026 in the red after the US struck military targets in Havana and Trump said he would let the China chip-curb bill become law without signing it. The S&P 500 traded near 7,394, down about 0.5%, while the Dow slipped roughly 0.3% and the Nasdaq lost around 0.75%. Chipmakers led the decline, with Nvidia and Micron lower, and the VIX jumped about 14% to near 17.",
+   "pts": [
+    "S&P 500 about -0.5%, Nasdaq about -0.75%",
+    "Chip stocks lead losses; VIX up ~14%",
+    "Rare-earth names like USA Rare Earth rally"
+   ],
+   "why": "A risk-off start to the year's last week weighs on broad funds like VTI and hits NVDA directly through the chip-law overhang."
+  },
+  {
+   "id": "microsoft-adds-gpt63-claude56",
+   "h": "Microsoft adds OpenAI's GPT-6.3 Astra and Anthropic's new Claude models to Copilot",
+   "s": "Dataconomy",
+   "u": "https://dataconomy.com/2026/12/28/microsoft-adds-latest-openai-and-anthropic-models-to-its/",
+   "ts": "2026-12-28T14:43:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "MSFT",
+    "AMZN"
+   ],
+   "sum": "Microsoft is rolling out OpenAI's GPT-6.3 Astra and Anthropic's Claude Opus 5.6 and Sonnet 5.6 across Foundry, GitHub Copilot and Microsoft Copilot for eligible customers. Access will expand into Microsoft 365 apps over time, and selected organizations can get early access to OpenAI's GPT-Ada. The move deepens Microsoft's multi-vendor approach to AI models.",
+   "pts": [
+    "New OpenAI and Anthropic models in Copilot",
+    "Gradual rollout to Microsoft 365 apps",
+    "Early GPT-Ada access for select firms"
+   ],
+   "why": "Wider enterprise use of Anthropic models supports the value of Amazon's large Anthropic stake and AI cloud demand broadly."
+  },
+  {
+   "id": "russia-massive-strike-warning",
+   "h": "Ukraine warns Russia is readying another huge missile strike before New Year truce",
+   "s": "The Kyiv Independent",
+   "u": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/",
+   "ts": "2026-12-28T14:17:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VXUS"
+   ],
+   "sum": "Ukraine's military intelligence chief said Russia is preparing another large attack, possibly involving around 70 missiles plus hundreds of drones, likely aimed at energy, water and transport infrastructure. The warning comes ahead of a 48-hour New Year ceasefire set to start late on Dec. 30. Earlier strikes on Kyiv's power grid followed the end of the Christmas truce.",
+   "pts": [
+    "Up to ~70 missiles reportedly being prepared",
+    "New Year truce runs Dec. 30 to Jan. 1",
+    "Energy infrastructure seen as main target"
+   ],
+   "why": "Renewed escalation would add to European risk and energy-price worries that affect international funds like VXUS."
+  },
+  {
+   "id": "google-gemini-crypto-safeguards",
+   "h": "Google follows Anthropic and OpenAI in barring AI use to break widely used encryption",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html",
+   "ts": "2026-12-28T14:12:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "GOOGL",
+    "BTC",
+    "AMZN"
+   ],
+   "sum": "Google DeepMind said it has begun adding safeguards to some Gemini models that block attempts to break common encryption, after discussions with the US government. Anthropic introduced similar limits on Dec. 8 and OpenAI followed on Dec. 17, with defensive security work still allowed. The labs have said they found cryptographic weaknesses while testing unreleased models, a worry that has unsettled crypto markets this month.",
+   "pts": [
+    "Gemini gets anti-cryptanalysis guardrails",
+    "Follows Anthropic and OpenAI moves",
+    "Crypto-security fears have hit digital assets"
+   ],
+   "why": "Concerns about AI cracking encryption have been one weight on bitcoin, so coordinated guardrails may ease some of that pressure."
+  },
+  {
+   "id": "faa-closes-cuba-airspace",
+   "h": "FAA bars US airlines from Cuban airspace after Havana strike",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+   "ts": "2026-12-28T13:45:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "JETS",
+    "CCL"
+   ],
+   "sum": "Federal aviation authorities temporarily barred US carriers from flying through Cuban airspace following the military strike on Havana, with the restriction set to run until at least mid-afternoon Eastern time. The closure can force reroutes on Caribbean and Latin America flights. Airline and cruise stocks were already under pressure in premarket trading.",
+   "pts": [
+    "Ban in place until at least 2 p.m. ET",
+    "Could disrupt Caribbean routes",
+    "Travel stocks under pressure"
+   ],
+   "why": "A short-lived disruption, but a longer closure would add costs for airlines and cruise operators."
+  },
   {
    "id": "openai-q4-miss-suppliers-slide",
    "h": "OpenAI suppliers CoreWeave, Oracle and Nebius slide on report of missed Q4 target",
@@ -25,31 +227,6 @@
    "why": "If OpenAI's growth stalls, the AI capex boom that has driven NVDA, cloud providers and index gains could slow."
   },
   {
-   "id": "us-futures-slip-chip-law",
-   "h": "Nasdaq futures drop about 1% as Cuba strike and new chip curbs sour mood",
-   "s": "Reuters via Investing.com",
-   "u": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
-   "ts": "2026-12-28T13:05:00Z",
-   "imp": "h",
-   "cat": "Markets",
-   "rel": [
-    "VTI",
-    "QQQ",
-    "NVDA",
-    "MU",
-    "INTC",
-    "GOOGL",
-    "META"
-   ],
-   "sum": "US stock index futures fell ahead of Monday's open, with Nasdaq 100 contracts down roughly 1% and S&P 500 contracts about 0.6% lower. Chipmakers led losses after Trump said he would let the China chip-export bill become law, while the overnight US strike on Cuba added to caution. Big tech names such as Alphabet and Meta also slipped, and the VIX volatility gauge jumped around 15%. Rare-earth miners rallied on expectations of tighter Chinese supply.",
-   "pts": [
-    "Dow futures off about 0.4%",
-    "Micron, Intel and Nvidia down 2-3% premarket",
-    "VIX up roughly 15% to about 17"
-   ],
-   "why": "A tech-led selloff hits VTI and growth-heavy funds hardest and sets a cautious tone for the final trading week of 2026."
-  },
-  {
    "id": "anthropic-shares-dip-premarket",
    "h": "Anthropic shares slip 2% premarket after hitting post-IPO high last week",
    "s": "Benzinga",
@@ -68,6 +245,25 @@
     "Part of a broad AI-stock pullback"
    ],
    "why": "Amazon is a major Anthropic backer, so swings in Anthropic's value can affect sentiment around AMZN's AI bets."
+  },
+  {
+   "id": "nvda-down-24pct-2026-revenue",
+   "h": "Nvidia heads into 2027 down nearly 24% for the year even as revenue almost doubled",
+   "s": "24/7 Wall St.",
+   "u": "https://247wallst.com/investing/2026/12/28/nvidia-fell-nearly-24-in-2026-while-its-revenue-nearly-doubled-is-it-the-bargain-of-2027/",
+   "ts": "2026-12-28T13:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "NVDA"
+   ],
+   "sum": "Nvidia shares have lost close to a quarter of their value in 2026 despite revenue that roughly doubled, leaving the stock's valuation far lower than a year ago. Export restrictions on China, customer chip efforts and AI spending doubts have weighed on sentiment. Some analysts see the gap between price and earnings growth as a potential opportunity for 2027.",
+   "pts": [
+    "Stock down nearly 24% in 2026",
+    "Revenue nearly doubled over the year",
+    "Valuation multiple has compressed sharply"
+   ],
+   "why": "For NVDA holders, the year shows sentiment and policy risk overpowering strong fundamentals."
   },
   {
    "id": "treasury-10y-5pct-dec28",
@@ -89,6 +285,67 @@
     "Fed minutes on Dec. 30"
    ],
    "why": "Yields around 5% set the tone for bond fund returns and stock valuations heading into 2027."
+  },
+  {
+   "id": "dollar-gains-cuba-risk-off",
+   "h": "Dollar climbs toward 106.4 while bitcoin and gold fall as investors pull back after Cuba strike",
+   "s": "The National",
+   "u": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/",
+   "ts": "2026-12-28T11:52:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "UUP",
+    "BTC",
+    "GLD",
+    "VXUS"
+   ],
+   "sum": "The dollar index rose about 0.2% to near 106.4, close to a 21-month high, as investors reacted to the US strike on Cuba. Bitcoin dropped nearly 4% to under $48,000 and spot gold fell about 1% to around $3,600, unusual for a geopolitical shock. US stock futures were pointing lower, with Nasdaq contracts down about 1%.",
+   "pts": [
+    "Dollar index near 106.4",
+    "Bitcoin down ~3.7%, gold down ~1%",
+    "Analysts see bitcoin most exposed to more de-risking"
+   ],
+   "why": "A stronger dollar trims returns on international funds like VXUS, while weak bitcoin and gold show investors are cutting risk rather than hedging."
+  },
+  {
+   "id": "oil-cuba-spike-fades",
+   "h": "Oil's brief jump on the Cuba strike fades as traders see no supply hit",
+   "s": "Business Recorder (Reuters)",
+   "u": "https://www.brecorder.com/news/40455589/oil-futures-stabilise-after-spike-from-us-strike-on-cuba",
+   "ts": "2026-12-28T11:49:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "USO",
+    "XLE"
+   ],
+   "sum": "Brent and WTI briefly rose about $1 after news of the US strike on Cuba, then slipped back to roughly flat, with Brent near $90.60 and WTI near $81. Analysts noted that Cuba produces no oil and imports fuel, so the attack poses little supply risk. Middle East tanker attacks and the stalled US-Iran talks remain the bigger drivers.",
+   "pts": [
+    "Brent near $90.60, WTI near $81",
+    "Cuba is a net importer with no output",
+    "Iran talks and Hormuz still dominate"
+   ],
+   "why": "Oil near $90 keeps inflation pressure on the Fed, which matters for both stock and bond funds."
+  },
+  {
+   "id": "world-reacts-cuba-strike",
+   "h": "China, Russia, Brazil and Mexico condemn US strike on Cuba; allies urge restraint",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
+   "ts": "2026-12-28T11:43:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VXUS"
+   ],
+   "sum": "Governments including Brazil, China, Russia, Iran, Mexico and South Africa condemned the US attack on a military facility and shipyard in Havana. The UK said it played no part, while Germany and Belgium called for restraint, and Colombia's president backed the action. The strike came a day after Caribbean leaders offered to mediate between Washington and Havana.",
+   "pts": [
+    "Broad condemnation from major emerging economies",
+    "European allies urge restraint",
+    "Colombia supports the strikes"
+   ],
+   "why": "Diplomatic fallout with China and Latin America adds geopolitical risk that could weigh on trade and emerging-market holdings."
   },
   {
    "id": "megaspeed-singapore-nvidia-servers",
@@ -339,6 +596,45 @@
    "why": "A new geopolitical flashpoint near the US adds to risk-off pressure at year-end, weighing on travel stocks and lifting defense names and volatility."
   },
   {
+   "id": "china-stocks-edge-lower-dec28",
+   "h": "Shanghai and Shenzhen indexes slip modestly in quiet year-end trade",
+   "s": "Business Upturn",
+   "u": "https://businessupturn.com/asia/east-asia/china/china-stocks-inch-lower-at-monday-close-as-indices-retreat-modestly/",
+   "ts": "2026-12-28T06:55:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "VXUS",
+    "FXI"
+   ],
+   "sum": "Mainland Chinese stocks ended slightly lower on Monday, with the Shanghai Composite down about 0.2% near 3,550 and the Shenzhen index off roughly 0.3%. Trading was subdued heading into year-end, in contrast with sharper falls in Hong Kong and Seoul tech shares tied to new US chip curbs.",
+   "pts": [
+    "Shanghai Composite about -0.2%",
+    "Shenzhen index about -0.3%",
+    "Milder than Hong Kong and Korea losses"
+   ],
+   "why": "Mainland China held up better than other Asian markets, limiting damage to emerging-market parts of VXUS."
+  },
+  {
+   "id": "hk-ipo-ai-supply-chain-rush",
+   "h": "AI supply-chain firms crowd Hong Kong's year-end IPO rush",
+   "s": "Bloomberg",
+   "u": "https://bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+   "ts": "2026-12-28T06:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "VXUS"
+   ],
+   "sum": "A wave of companies tied to the AI hardware supply chain is lining up Hong Kong listings in the final days of 2026. The rush reflects strong investor appetite for Chinese AI exposure even as US chip curbs tighten. Hong Kong has been one of the busiest IPO venues globally this year.",
+   "pts": [
+    "AI hardware names dominate late listings",
+    "Comes as US chip curbs tighten",
+    "Hong Kong a top IPO venue in 2026"
+   ],
+   "why": "A healthy Hong Kong IPO pipeline signals continued capital flows into Asian tech, relevant to international funds."
+  },
+  {
    "id": "coinbase-xmas-hack-86m",
    "h": "Coinbase's Christmas Day deposit exploit estimated at $86 million; stock falls",
    "s": "CoinDesk",
@@ -374,6 +670,27 @@
     "Yemen front escalating"
    ],
    "why": "Further escalation could threaten Saudi energy infrastructure and shipping lanes."
+  },
+  {
+   "id": "trump-fed-most-dangerous-enemy",
+   "h": "Trump calls the Fed America's 'most dangerous enemy' and demands lower rates",
+   "s": "StockAnalysis",
+   "u": "https://stockanalysis.com/news/trump-calls-fed-most-dangerous-enemy/",
+   "ts": "2026-12-28T05:22:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "BND",
+    "VTI"
+   ],
+   "sum": "President Trump attacked the Federal Reserve on social media, calling it the country's biggest threat and again demanding the world's lowest interest rates. The Fed raised rates by a quarter point to 4.00-4.25% earlier this month, and futures put roughly 85% odds on another hike in late January. The 10-year Treasury yield hovered around 5%.",
+   "pts": [
+    "Trump escalates criticism of Fed hikes",
+    "Markets price ~85% odds of Jan. 27 hike",
+    "10-year yield near 5%"
+   ],
+   "why": "Pressure on Fed independence can push long-term yields higher, hurting bond funds and stock valuations."
   },
   {
    "id": "murban-natgas-slide-dec28",
