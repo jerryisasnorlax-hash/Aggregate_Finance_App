@@ -1,6 +1,189 @@
 {
- "updated": "2026-12-29T05:39:05Z",
+ "updated": "2026-12-29T13:55:00Z",
  "items": [
+  {
+   "id": "yields-5-1pct-futures-dip-dec29",
+   "h": "10-year yield climbs toward 5.1% and US futures slip ahead of 7-year auction",
+   "s": "FinancialJuice",
+   "u": "https://features.financialjuice.com/2026/12/29/treasuries-fall-stocks-waver-europe-market-wrap/",
+   "ts": "2026-12-29T12:34:00Z",
+   "imp": "h",
+   "cat": "Markets",
+   "rel": [
+    "VTI",
+    "SPY",
+    "QQQ",
+    "TLT"
+   ],
+   "sum": "Treasuries sold off on Tuesday, pushing the 10-year yield up about 7 basis points to roughly 5.1% and the German 10-year to 3.32%. S&P 500 futures slipped about 0.2% and Nasdaq 100 futures about 0.3% as megacap tech gave back early gains. Haven demand from Monday's Cuba strike faded, while firmer crude added to inflation worries. Traders price a January quarter-point Fed hike and at least two more after that, with a $44 billion 7-year note sale due today.",
+   "pts": [
+    "10-year near 5.1%, 30-year about 5.5%",
+    "Futures pricing about 83% odds of a January hike",
+    "Fed December minutes due Wednesday"
+   ],
+   "why": "Rising long-term yields hit bond funds directly and pressure stock valuations, especially growth names like NVDA and AMZN."
+  },
+  {
+   "id": "nvda-118b-lease-guarantees",
+   "h": "Nvidia has backed up to $118 billion of customer leases and financing",
+   "s": "The Motley Fool",
+   "u": "https://www.fool.com/investing/breakfast-news/2026/12/29/breakfast-news/",
+   "ts": "2026-12-29T12:15:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA"
+   ],
+   "sum": "Nvidia has guaranteed as much as $118 billion of customer leases and financing, including about $105 billion tied to an Ohio campus OpenAI will lease. The company expects revenue to grow about 75% next fiscal year but sees gross margins slipping to 72-73%. Its stock is down more than 35% in 2026 amid several government probes and a late quarterly filing. China H200 shipments stopped after Beijing restricted imports.",
+   "pts": [
+    "$105B tied to an OpenAI data center",
+    "Gross margin guided to 72-73%",
+    "Multiple federal and state probes"
+   ],
+   "why": "Large financing guarantees raise NVDA's exposure if AI customers like OpenAI stumble."
+  },
+  {
+   "id": "gold-steadies-3605-dec29",
+   "h": "Gold slips to about $3,595 on Tuesday, down roughly 17% from a year ago",
+   "s": "USA Today",
+   "u": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-29-110912368.html",
+   "ts": "2026-12-29T11:09:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "GLD",
+    "GC=F"
+   ],
+   "sum": "Spot gold traded near $3,595 an ounce early Tuesday, down about 0.2% from the prior close. The metal is roughly 17% lower than a year ago and well below its 52-week high above $5,500. A strong dollar and rising Treasury yields continue to weigh on non-yielding assets. Gold is heading for its worst calendar year in more than a decade.",
+   "pts": [
+    "Spot near $3,595",
+    "Down about 17% year over year",
+    "52-week range about $3,533 to $5,518"
+   ],
+   "why": "Gold's slide shows how rising real yields are hurting traditional hedges, a backdrop that also pressures bond funds."
+  },
+  {
+   "id": "russia-ukraine-700-pow-swap",
+   "h": "Russia and Ukraine to swap 700 prisoners as Kyiv braces for big strike",
+   "s": "ABC News",
+   "u": "https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104",
+   "ts": "2026-12-29T09:57:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VXUS",
+    "EWG"
+   ],
+   "sum": "Ukraine says 700 prisoners of war will be exchanged with Russia on Wednesday. Planned pauses in fighting run Dec. 31 to Jan. 2 and again around Orthodox Christmas. President Zelenskyy warned Russia is preparing another massive missile strike this week, while deliveries of some air-defense missiles have stalled. US-led talks have yet to produce a breakthrough.",
+   "pts": [
+    "700 POWs to be swapped Wednesday",
+    "New Year pause Dec. 31 to Jan. 2",
+    "Air-defense shortages persist"
+   ],
+   "why": "Signs of de-escalation or escalation in Ukraine shift European energy prices and stocks."
+  },
+  {
+   "id": "broadcom-xpu-share-nvda",
+   "h": "Broadcom says custom AI chips are taking share from GPUs at top AI labs",
+   "s": "The Motley Fool",
+   "u": "https://www.fool.com/investing/2026/12/29/broadcom-hock-tan-bad-news-nvidia-stock-time-to-sell/",
+   "ts": "2026-12-29T09:53:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AVGO",
+    "GOOGL"
+   ],
+   "sum": "Broadcom CEO Hock Tan has said custom accelerators are winning share from merchant GPUs among its five frontier-model customers, which drive most AI workloads. Broadcom's AI chip sales jumped about 245% to $22.3 billion last quarter. One industry tally puts Nvidia at 28% of announced frontier-lab compute deals versus 23% for Broadcom chips and 16% for Google TPUs. Nvidia now trades near 15 times earnings after a steep 2026 slide.",
+   "pts": [
+    "Broadcom AI revenue $22.3B, up 245%",
+    "Nvidia about 28% of frontier compute deals",
+    "NVDA near 15x earnings"
+   ],
+   "why": "Custom-chip competition is a key long-term risk to NVDA's dominant share and margins."
+  },
+  {
+   "id": "ionq-sp400-xerox-premarket",
+   "h": "IonQ rises on S&P MidCap 400 entry; Xerox jumps in premarket",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/trading-ideas/movers/26/12/64470807/why-ionq-shares-are-trading-higher-by-over-5-here-are-20-stocks-moving-premarket",
+   "ts": "2026-12-29T09:51:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "IONQ",
+    "XRX",
+    "EQH",
+    "CRBG"
+   ],
+   "sum": "IonQ shares rose about 5.6% before the bell after S&P said it will join the MidCap 400 on Jan. 4, replacing Equitable Holdings, which Corebridge is buying. Xerox jumped about 17% on speculation that AI-driven cyber worries could revive demand for paper records. Southland Holdings rose after regaining a path to listing compliance. CID HoldCo kept falling after a Chapter 7 filing.",
+   "pts": [
+    "IonQ joins S&P 400 on Jan. 4",
+    "Xerox up about 17% premarket",
+    "Mostly small-cap moves"
+   ],
+   "why": "Index changes create forced buying in added names but have little effect on broad funds."
+  },
+  {
+   "id": "easa-cuba-airspace-airlines",
+   "h": "EU regulator tells airlines to avoid Cuban airspace; travel stocks slip",
+   "s": "Business Recorder",
+   "u": "https://www.brecorder.com/news/40455820/european-shares-climb-as-cuba-does-not-retaliate-to-us-strikes",
+   "ts": "2026-12-29T09:25:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "JETS"
+   ],
+   "sum": "Europe's aviation safety agency advised airlines to stay out of Cuban airspace until at least Jan. 4. Several carriers suspended Havana flights, and European travel and leisure shares were among the weakest groups. France's Macron criticized the US strike as a breach of international law. Markets were otherwise calm because Cuba did not retaliate.",
+   "pts": [
+    "Advisory runs to Jan. 4",
+    "IAG down about 1%",
+    "Macron criticizes US strike"
+   ],
+   "why": "Travel disruption is a small drag on airline and cruise names but not a broad market driver."
+  },
+  {
+   "id": "stoxx600-near-record-dec29",
+   "h": "European stocks edge toward a record high as energy and tech lead",
+   "s": "Invezz",
+   "u": "https://invezz.com/news/2026/12/29/stoxx-600-nears-record-high-as-energy-and-tech-stocks-lead-europes-rally/",
+   "ts": "2026-12-29T08:30:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "ASML"
+   ],
+   "sum": "The STOXX 600 rose about 0.2% to 663 in early Tuesday trade after seven straight gains, leaving it just shy of its November record. Energy shares gained with oil on more tanker attacks near Hormuz, and European tech rose about 0.9%. Travel stocks lagged after the EU aviation regulator advised airlines to avoid Cuban airspace, with IAG down about 1%. European equities are up more than 11% this year.",
+   "pts": [
+    "STOXX 600 about 0.4% below its record",
+    "DAX, FTSE and CAC all modestly higher",
+    "Cuba did not retaliate, easing nerves"
+   ],
+   "why": "Europe's resilience supports international funds like VXUS while US tech struggles."
+  },
+  {
+   "id": "qatar-lng-carrier-hit-hormuz",
+   "h": "Qatari LNG tanker hit by unidentified objects in Strait of Hormuz",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
+   "ts": "2026-12-29T06:38:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "XLE",
+    "UNG"
+   ],
+   "sum": "Qatar's state shipping firm Nakilat said its LNG carrier Bu Samra was struck by several unidentified objects while crossing the Strait of Hormuz on Monday. No crew were hurt, and the company is checking for any pollution. It is the fourth incident involving a Qatari gas carrier in Gulf waters this month. Qatar has already complained to the UN about Iran's targeting of its ships.",
+   "pts": [
+    "Fourth Qatari carrier incident in December",
+    "No injuries reported",
+    "Adds to Hormuz shipping risk"
+   ],
+   "why": "Repeated attacks on energy shipping keep oil and gas prices elevated, feeding inflation and rate-hike risk."
+  },
   {
    "id": "irgc-three-tankers-mines",
    "h": "Iran says three tankers hit mines in Hormuz after US destroys a mine-laying drone",
@@ -20,6 +203,27 @@
     "Two more UKMTO projectile incidents near Oman"
    ],
    "why": "Escalating mine and projectile attacks in Hormuz keep an oil-supply risk premium alive, which can feed inflation and keep yields high."
+  },
+  {
+   "id": "zcash-jumps-btc-49k-asia-chips",
+   "h": "Zcash jumps 5% as bitcoin and ether rise with Asian chip stocks",
+   "s": "CoinDesk",
+   "u": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+   "ts": "2026-12-29T05:10:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "ETH",
+    "ZEC"
+   ],
+   "sum": "Privacy coin Zcash climbed about 5% to around $828 while bitcoin rose about 1% to just under $49,200. Ether, Solana and BNB gained up to 2%, tracking a rebound in Asian semiconductor shares. XRP was the only major token lower. An analyst noted demand remains thin, with the Coinbase premium slightly negative and bitcoin sitting near its average on-chain cost of about $49,400.",
+   "pts": [
+    "ZEC near $828",
+    "BTC just under $49,200",
+    "Coinbase premium slightly negative"
+   ],
+   "why": "Bitcoin trading near holders' average cost basis means sentiment is fragile either way."
   },
   {
    "id": "btc-rebounds-49k-dec29",
@@ -44,24 +248,24 @@
    "why": "A modest rebound, but bitcoin remains deep in a downtrend with sentiment at extreme fear, so BTC holders should expect continued volatility."
   },
   {
-   "id": "gold-steadies-3605-dec29",
-   "h": "Gold steadies near $3,605 after Monday's 1% drop, still down over 16% this year",
-   "s": "FX Leaders",
-   "u": "https://www.fxleaders.com/news/2026/12/29/gold-price-forecast-xau-usd-holds-3597-as-dollar-wins-the-cuba-haven-trade/",
-   "ts": "2026-12-29T05:05:00Z",
-   "imp": "m",
-   "cat": "Commodities",
+   "id": "india-sensex-flat-fo-expiry",
+   "h": "Indian stocks drift near flat ahead of December derivatives expiry",
+   "s": "Business Standard",
+   "u": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html",
+   "ts": "2026-12-29T04:30:00Z",
+   "imp": "l",
+   "cat": "Markets",
    "rel": [
-    "GLD",
-    "GC=F"
+    "INDA",
+    "VXUS"
    ],
-   "sum": "Spot gold edged up about 0.3% to roughly $3,605 an ounce in Asian trading after falling more than 1% on Monday. The dollar, not gold, has been the main beneficiary of safe-haven buying after the US strike on Cuba. Gold is down more than 16% for 2026 and on course for its worst year since 2013, as high yields and expected Fed hikes reduce the appeal of a non-yielding asset. Traders put January hike odds near 83%.",
+   "sum": "India's Sensex edged up about 0.2% to near 82,700 and the Nifty hovered around 25,400 in morning trade ahead of monthly derivatives expiry. State-run banks, realty and IT lagged while autos gained. India's volatility index rose about 2%. Several small IPOs were in their second day of subscription.",
    "pts": [
-    "Small bounce after a 1%-plus drop",
-    "Worst year for gold since 2013",
-    "Fed minutes due Wednesday"
+    "Sensex near 82,700",
+    "Nifty near 25,400",
+    "PSU banks lag"
    ],
-   "why": "Gold's slide shows how rising real yields are hurting traditional hedges, a backdrop that also pressures bond funds."
+   "why": "India is a growing slice of emerging-market exposure in VXUS."
   },
   {
    "id": "cruise-stocks-fall-cuba",
@@ -168,6 +372,47 @@
    "why": "A depleted emergency reserve leaves less cushion against a supply shock, keeping energy-driven inflation risk alive for bond funds and the broad market."
   },
   {
+   "id": "btc-etfs-first-annual-outflow",
+   "h": "US spot bitcoin ETFs head for first full year of net outflows",
+   "s": "FXStreet",
+   "u": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-bitcoin-ethereum-pi-network-asian-wrap-29-december-202612290143",
+   "ts": "2026-12-29T01:43:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT",
+    "ETH"
+   ],
+   "sum": "US spot bitcoin ETFs saw small net inflows last week but are on course for their first calendar year of net outflows since they launched in January 2024. Bitcoin traded near $48,800 after briefly topping $50,000 over the weekend before the Cuba strike reversed gains. Ether hovered around $1,550, and BitMine reported no new ether purchases. Total crypto market value is about $1.74 trillion.",
+   "pts": [
+    "First annual ETF outflow since launch",
+    "BTC briefly above $50,000 over weekend",
+    "Crypto market cap about $1.74 trillion"
+   ],
+   "why": "Weak ETF demand removes a key support for BTC prices heading into 2027."
+  },
+  {
+   "id": "nikkei-20pct-year-chip-rebound",
+   "h": "Nikkei gains as Advantest and Tokyo Electron lead; index up about 20% in 2026",
+   "s": "Business Recorder",
+   "u": "https://www.brecorder.com/news/40455808/japans-nikkei-rises-as-tech-shares-follow-us-chip-stocks-higher",
+   "ts": "2026-12-29T01:30:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "EWJ",
+    "VXUS"
+   ],
+   "sum": "Japan's Nikkei rose about 0.7% to around 60,370 early Tuesday as chip-equipment makers followed US semiconductor shares higher. Advantest and Tokyo Electron supplied about half the index's gain, while data-center suppliers Minebea Mitsumi and Furukawa Electric rose over 4%. With one session left in 2026, the Nikkei is up about 20% for the year and the Topix about 15.5%. Traders are watching the weak yen for signs of intervention.",
+   "pts": [
+    "Nikkei up about 20% year to date",
+    "Chip-equipment stocks lead",
+    "Yen weakness raises intervention risk"
+   ],
+   "why": "Japan is a large weight in VXUS, and its strong year has cushioned international portfolios."
+  },
+  {
    "id": "yen-weakest-since-july",
    "h": "Dollar holds near 21-month high; yen near 162.6 as analysts see 164 as intervention line",
    "s": "Reuters via Yahoo Finance",
@@ -187,6 +432,26 @@
     "Euro near $1.067"
    ],
    "why": "A strong dollar shrinks the US-dollar value of foreign holdings like VXUS and weighs on multinational earnings."
+  },
+  {
+   "id": "china-cuts-tariffs-936-goods",
+   "h": "China to cut import tariffs on 936 goods starting Jan. 1",
+   "s": "Saxo",
+   "u": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-29-december-2026-29122026",
+   "ts": "2026-12-29T00:30:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "FXI",
+    "VXUS"
+   ],
+   "sum": "China said it will lower interim import tariffs on 936 commodities from Jan. 1, 2027, including parts for fuel-cell vehicles. It will keep preferential free-trade rates for 35 countries and zero tariffs for dozens of least-developed and African nations. The move comes as Beijing weighs countermeasures to the new US chip-export law. It signals China wants to keep imports flowing even as trade tensions with Washington rise.",
+   "pts": [
+    "Applies to 936 product lines",
+    "Takes effect Jan. 1, 2027",
+    "Comes amid US chip-law dispute"
+   ],
+   "why": "Chinese trade policy shifts affect global supply chains and emerging-market holdings in VXUS."
   },
   {
    "id": "ai-labs-safety-declarations",
@@ -317,6 +582,29 @@
     "UN Secretary-General calls the attack a breach of international law"
    ],
    "why": "Signs that the Cuba operation may widen keep a geopolitical risk premium in markets and weigh on cruise lines and airlines with Caribbean exposure."
+  },
+  {
+   "id": "asml-sox-gain-crml-19pct",
+   "h": "Chip index ends higher as ASML rises 4%; rare-earth stock Critical Metals jumps 19%",
+   "s": "TechFlow",
+   "u": "https://www.techflowpost.com/en-US/article/36444/us-stocks-dec-29-cuba-strike-stocks-dip-sox-turns-higher-asml-up-4-crml-surges-19",
+   "ts": "2026-12-28T21:15:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "ASML",
+    "SOXX",
+    "CRML",
+    "TSLA",
+    "NVDA"
+   ],
+   "sum": "The Philadelphia semiconductor index finished Monday up about 0.8% even as the main US indexes slipped. ASML gained about 4.3% to roughly $1,402, and rare-earth miner Critical Metals rose about 19%. Tesla fell nearly 2% and Meta about 1%, while Nvidia ended flat near $142. The VIX rose about 4% to 15.4.",
+   "pts": [
+    "SOX up 0.84% to 9,825",
+    "ASML up 4.3%",
+    "VIX at 15.43"
+   ],
+   "why": "Chip stocks holding up despite the China export law is a modest positive for NVDA holders."
   },
   {
    "id": "us-futures-slip-chip-law",
@@ -1306,280 +1594,6 @@
    "why": "Security lapses at the largest US exchange hurt confidence in crypto at a time when bitcoin is already in extreme-fear territory."
   },
   {
-   "id": "gold-slips-3600-dec28",
-   "h": "Gold drops about 1% below $3,600, on track for its worst year since 2013",
-   "s": "ANC Stock Investments",
-   "u": "https://ancstockinvestments.com/blog/2026/12/28/gold-price-falls-1-3-percent-fed-hike-bets/",
-   "ts": "2026-12-28T04:13:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "GLD",
-    "XAUUSD"
-   ],
-   "sum": "Spot gold fell as much as 1.3% to roughly $3,590 an ounce on Monday, pressured by a strong dollar and futures pricing an 85% chance of a January Fed rate hike. Silver lost about 1.6% to near $42. Gold is down more than 16% for the year and heading for its biggest annual decline since 2013, after peaking above $5,500 earlier in 2026.",
-   "pts": [
-    "Down more than 16% year to date",
-    "Dollar near 21-month high",
-    "Fed minutes due Wednesday"
-   ],
-   "why": "Gold's slide shows how higher real rates and a strong dollar are squeezing traditional hedges in 2026."
-  },
-  {
-   "id": "hk-tech-smic-slide",
-   "h": "Hang Seng Tech falls nearly 3% as SMIC sinks over 5% on chip law",
-   "s": "Chip Dispatch",
-   "u": "https://chipdispatch.com/articles/chip-export-bill-heads-to-law-without-trump-signature-asia-chip-stocks-slide",
-   "ts": "2026-12-28T03:45:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "0981.HK",
-    "^HSI",
-    "NVDA",
-    "VXUS"
-   ],
-   "sum": "Chinese chipmaker SMIC dropped more than 5% in Hong Kong as the US export-control law moved toward taking effect. The Hang Seng Tech index lost nearly 3%, a sharper drop than the broader market. Mainland indexes held roughly flat. Investors are watching for Beijing's promised countermeasures.",
-   "pts": [
-    "SMIC down over 5%",
-    "Hang Seng Tech nearly -3%",
-    "Mainland shares roughly flat"
-   ],
-   "why": "Escalating US-China tech restrictions raise risk for chip stocks in both US and international funds."
-  },
-  {
-   "id": "dollar-index-2026-best-year",
-   "h": "Dollar holds near 21-month high, on track for best year since 2022",
-   "s": "Business Recorder (Reuters)",
-   "u": "https://brecorder.com/news/40455592/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow",
-   "ts": "2026-12-28T03:44:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "DX-Y.NYB",
-    "VXUS",
-    "TLT"
-   ],
-   "sum": "The dollar index sat steady around 106 on Monday, close to the 21-month high it reached in mid-December. It is up about 8% this year, which would be its strongest annual gain since 2022. Traders expect at least two more Fed hikes in 2027 and are focused on Wednesday's Fed minutes. A six-month extension of the US-China tariff truce reached in Busan was also noted.",
-   "pts": [
-    "Dollar index near 106, up about 8% in 2026",
-    "Markets price two or more Fed hikes in 2027",
-    "Fed minutes due Wednesday"
-   ],
-   "why": "A strong dollar cuts the US-dollar value of foreign stock returns in VXUS and international funds."
-  },
-  {
-   "id": "saudi-strike-yemen-taiz-market",
-   "h": "Saudi strike on Yemen market reportedly kills 11 as Houthi conflict widens",
-   "s": "The National",
-   "u": "https://www.thenationalnews.com/news/mena/2026/12/28/live-yemen-strike-saudi-arabia-houthis/",
-   "ts": "2026-12-28T03:38:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "BZ=F",
-    "CL=F"
-   ],
-   "sum": "Houthi-run television said a Saudi-led strike on a market in Yemen's Taiz province killed at least 11 people and wounded about 21. The Houthis earlier claimed four strikes on facilities in Saudi Arabia, and the coalition said a Houthi attack hit a power transformer in Jeddah. The coalition also reported striking four vessels off Yemen.",
-   "pts": [
-    "At least 11 reported killed in Taiz",
-    "Houthis claim strikes on Saudi sites",
-    "Coalition hits four ships off Yemen"
-   ],
-   "why": "Saudi-Houthi escalation adds Red Sea and Gulf supply risk to an already tense oil market."
-  },
-  {
-   "id": "yuan-strongest-fix-since-2022",
-   "h": "China sets strongest yuan fix since mid-2022 as currency jumps to two-week high",
-   "s": "Business Recorder (Reuters)",
-   "u": "https://www.brecorder.com/news/40455586/yuan-higher-against-dollar",
-   "ts": "2026-12-28T03:01:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "CNY",
-    "VXUS",
-    "FXI",
-    "DXY"
-   ],
-   "sum": "China's central bank set its daily yuan reference rate at 6.7040 per dollar on Monday, the strongest level since July 2022. The onshore yuan rose about 0.25% to near 6.688, its firmest in two weeks and on track for its biggest one-day gain in a month. Traders pointed to the six-month extension of the US-China trade truce, even as Beijing weighs retaliation, including wider rare earth export limits, over the US chip bill. The yuan is up roughly 4.5% against the dollar this year while the dollar index sits near a 21-month high.",
-   "pts": [
-    "PBOC midpoint 6.7040, strongest since July 2022",
-    "Onshore yuan up ~0.25% to ~6.688",
-    "Rare earth curbs still on the table over the chip bill"
-   ],
-   "why": "A firmer, state-guided yuan signals Beijing wants calm in markets while the chip dispute plays out, which matters for China-exposed holdings in VXUS and for Nvidia's China risk."
-  },
-  {
-   "id": "usar-rare-earth-overnight",
-   "h": "USA Rare Earth jumps over 10% overnight as China tightens rare-earth rules",
-   "s": "Stocktwits via Asianet Newsable",
-   "u": "https://newsable.asianetnews.com/markets/dow-s-p-500-nasdaq-futures-slip-overnight-after-trump-lets-tighter-chip-export-controls-move-forward-without-his-signature-intc-usar-ant-iren-stocks-in-focus-articleshow-oo247g3",
-   "ts": "2026-12-28T02:45:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "USAR",
-    "MP",
-    "CRML"
-   ],
-   "sum": "Shares of USA Rare Earth rose more than 10% in overnight trading after China tightened rules on rare-earth supply. Beijing has threatened firm countermeasures to the US chip export law, and rare earths are seen as a likely lever. Domestic rare-earth producers have rallied on the prospect of tighter Chinese supply.",
-   "pts": [
-    "USAR up more than 10% overnight",
-    "Rare earths seen as China's retaliation lever",
-    "Domestic producers rally"
-   ],
-   "why": "Rare-earth curbs could raise costs for chip, auto and defense supply chains across broad US funds."
-  },
-  {
-   "id": "kospi-dividend-cutoff-hynix",
-   "h": "SK hynix and Samsung drop as Kospi faces chip law and year-end tax selling",
-   "s": "Korea Times (Yonhap)",
-   "u": "https://koreatimes.co.kr/economy/20261228/seoul-shares-down-late-monday-morning-on-year-end-dividend-cutoff",
-   "ts": "2026-12-28T02:37:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "005930.KS",
-    "000660.KS",
-    "VXUS"
-   ],
-   "sum": "Seoul shares fell about 1.2% by late morning Monday as individual investors trimmed large holdings to avoid major-shareholder tax status before the dividend cutoff. SK hynix lost about 3% and Samsung Electronics about 2%, also hit by the US chip law news. Hyundai Motor fell more than 4% while LG Energy Solution gained. Korea's market closes Thursday and Friday for New Year.",
-   "pts": [
-    "SK hynix -3%, Samsung -2%",
-    "Year-end tax-avoidance selling adds pressure",
-    "Market shut Dec 31-Jan 1"
-   ],
-   "why": "Korean memory makers are key Nvidia suppliers and a meaningful slice of international stock funds."
-  },
-  {
-   "id": "btc-extreme-fear-liquidations",
-   "h": "Bitcoin swings between $48,500 and $50,500; $180M liquidated in a day",
-   "s": "Benzinga",
-   "u": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64443194/bitcoin-ethereum-xrp-dogecoin-crypto-market-14",
-   "ts": "2026-12-28T02:17:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC-USD",
-    "ETH-USD",
-    "IBIT"
-   ],
-   "sum": "Bitcoin traded in a roughly $48,500 to $50,500 range late Sunday while ether slipped back below $1,600. About $180 million of leveraged crypto positions were liquidated over 24 hours, most of them longs. Sentiment gauges remain in extreme fear. Some analysts expect a long consolidation in the mid-$40,000s to around $50,000 before any new uptrend.",
-   "pts": [
-    "BTC range about $48.5K-$50.5K",
-    "About $180M liquidated, mostly longs",
-    "Sentiment stuck at extreme fear"
-   ],
-   "why": "Bitcoin is failing to hold $50,000, keeping a down-about-43% year for BTC holders."
-  },
-  {
-   "id": "boj-summary-split-yen-162",
-   "h": "BOJ summary shows split views on next steps as yen weakens past 162",
-   "s": "FXStreet",
-   "u": "https://www.fxstreet.com/news/japanese-yen-steadies-as-boj-summary-signals-split-risks-202612280146",
-   "ts": "2026-12-28T01:46:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "JPY=X",
-    "EWJ",
-    "VXUS"
-   ],
-   "sum": "The Bank of Japan's summary of its December meeting, where it raised rates to 1.5% on a 7-2 vote, showed members divided. One warned against waiting while the yen weakens, while another suggested slowing momentum could eventually justify cuts. The dollar held around 162 yen after three days of gains. Officials have warned they could intervene if the yen slides further.",
-   "pts": [
-    "December hike to 1.5% was a 7-2 vote",
-    "Members split between more hikes and caution",
-    "Yen near 162 keeps intervention risk alive"
-   ],
-   "why": "Yen weakness and possible intervention can jolt global bond yields and the dollar value of Japanese holdings in VXUS."
-  },
-  {
-   "id": "sk-hynix-hbm4e-mass-production",
-   "h": "SK hynix begins mass production of HBM4E memory ahead of schedule",
-   "s": "AI.info",
-   "u": "https://ai.info/daily/2026-12-28",
-   "ts": "2026-12-27T23:30:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "MU",
-    "SMH"
-   ],
-   "sum": "SK hynix has started volume production of a 32GB, eight-layer HBM4E high-bandwidth memory chip earlier than planned. The company says the part runs above 16Gbps per pin and is more than 20% more power-efficient than HBM4. HBM is a key component in Nvidia's AI accelerators.",
-   "pts": [
-    "32GB 8-layer HBM4E now in mass production",
-    "Faster and over 20% more efficient than HBM4",
-    "Arrived ahead of the original timeline"
-   ],
-   "why": "Earlier supply of next-generation memory supports Nvidia's product roadmap and pressures rival Micron."
-  },
-  {
-   "id": "intel-china-crescent-island",
-   "h": "Intel reportedly lines up over $20 billion of Chinese AI chip commitments",
-   "s": "The CODEW",
-   "u": "https://www.thecodew.com/2026/12/the-newsroom-december-28-2026.html",
-   "ts": "2026-12-27T23:22:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "INTC",
-    "NVDA",
-    "AMD",
-    "BABA"
-   ],
-   "sum": "Intel has reportedly secured preliminary commitments from ByteDance, Alibaba and Tencent for more than two million of its Crescent Island AI chips, a package said to be worth over $20 billion. The chips are reportedly priced between about $8,000 and $11,000 each, with mass production expected in the second quarter of 2027. No formal orders have been confirmed, and the reports come as new US chip export curbs are set to become law.",
-   "pts": [
-    "ByteDance, Alibaba and Tencent named as buyers",
-    "More than 2 million chips, priced $8,000-$11,000",
-    "Volume production targeted for Q2 2027"
-   ],
-   "why": "If confirmed, Intel could win China AI demand that Nvidia is increasingly shut out of, though the new export law may limit or block such sales."
-  },
-  {
-   "id": "trump-china-farm-deal-dead",
-   "h": "Trump says planned China farm-purchase deal is dead after chip-bill fight",
-   "s": "Investing.com",
-   "u": "https://ca.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5029212",
-   "ts": "2026-12-27T22:18:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "ADM",
-    "BG",
-    "DE"
-   ],
-   "sum": "Alongside his chip-bill comments, Trump said a planned arrangement for China to roughly double its purchases of US farm goods is off. Beijing had threatened retaliation on Friday over the export-control bill. The two sides had only just agreed to stretch their trade truce out to July 10, 2027, so the episode puts that détente under strain.",
-   "pts": [
-    "Farm-goods purchase plan declared dead",
-    "China threatened countermeasures on Friday",
-    "Trade truce had been extended to July 2027"
-   ],
-   "why": "A wobble in the US-China truce adds a fresh trade-war risk premium to global equities, especially agriculture names and China-exposed parts of VXUS."
-  },
-  {
-   "id": "irgc-warns-us-ai-sites",
-   "h": "Iran's Revolutionary Guards warn US AI data sites in the Middle East could be targets",
-   "s": "AI.info",
-   "u": "https://ai.info/daily/2026-12-28",
-   "ts": "2026-12-27T22:00:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "NVDA",
-    "MSFT",
-    "AMZN"
-   ],
-   "sum": "Iran's Revolutionary Guards warned that American AI facilities in the Middle East could become targets if attacks on Iran resume. US tech firms have been building large data center projects in Gulf states. The threat adds a new physical risk to AI infrastructure investments in the region.",
-   "pts": [
-    "IRGC names US AI sites in the region as potential targets",
-    "Gulf data center buildout tied to US tech firms",
-    "Threat hinges on renewed attacks on Iran"
-   ],
-   "why": "Gulf AI projects are a growing source of demand for Nvidia and cloud providers, so security risks there matter to those holdings."
-  },
-  {
    "id": "chip-bill-jan1-deadline",
    "h": "Trump says he won't sign the China chip bill but will let it become law",
    "s": "Axios",
@@ -1600,66 +1614,6 @@
     "Bars Blackwell sales to China; adds congressional review of H200 licenses"
    ],
    "why": "Nvidia's China upside is now likely shut off by law, and Trump's open unease raises the odds of a sharper US-China clash that could hit chip stocks and broad tech-heavy funds."
-  },
-  {
-   "id": "amzn-aws-backlog-capex",
-   "h": "Amazon tests $274 resistance as AWS targets 40% growth on a $578B backlog",
-   "s": "TradingKey",
-   "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262361365-amazon-stock-tests-274-71-fourth-time-aws-40-percent-growth-2027-578-billion-backlog-capex-ascending-triangle-287-06-december-27-2026-tradingkey",
-   "ts": "2026-12-27T17:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "AMZN"
-   ],
-   "sum": "Amazon shares near $274 are testing the same resistance level for the fourth time, with the stock up about 19% this year. The bull case rests on AWS, whose backlog reached about $578 billion and which management expects to grow faster than 40% in 2027 and 2028. The concern is cash: 2026 capital spending is about $220 billion, trailing free cash flow is deeply negative and long-term debt has risen sharply. The average analyst target is about $327.",
-   "pts": [
-    "AWS backlog about $578B",
-    "2026 capex about $220B; FCF negative",
-    "Key support near $256"
-   ],
-   "why": "For AMZN holders, AWS growth must keep justifying record spending and rising debt."
-  },
-  {
-   "id": "india-ipo-pipeline-quest-global",
-   "h": "Quest Global leads eight India IPO filings with a plan to raise about $1.2 billion",
-   "s": "IPO Guru",
-   "u": "https://www.ipoguru.in/news/ipo-filings-week-26-december-2026-quest-global",
-   "ts": "2026-12-26T16:30:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "INDA",
-    "VXUS"
-   ],
-   "sum": "Eight companies filed draft IPO papers in India in the week to December 25, led by engineering services firm Quest Global seeking up to about 10,766 crore rupees. Other filers include Straive, Battery Smart and insurer Acko, while Pernod Ricard India filed confidentially. India's regulator had 42 drafts under review, pointing to a busy listings pipeline into 2027.",
-   "pts": [
-    "Quest Global seeks up to ₹10,766 crore",
-    "Eight mainboard drafts in one week",
-    "42 drafts under SEBI review"
-   ],
-   "why": "A strong Indian IPO pipeline signals healthy emerging-market capital flows relevant to VXUS."
-  },
-  {
-   "id": "fed-jan-hike-odds-85pct",
-   "h": "Futures price about 85% odds of a January Fed hike after core PCE hits 3.4%",
-   "s": "FinancialMarkets.com",
-   "u": "https://www.financialmarkets.com/article/traders-quants-saturday-recap-8fc6",
-   "ts": "2026-12-26T11:00:00Z",
-   "imp": "h",
-   "cat": "Economy",
-   "rel": [
-    "VTI",
-    "FACGX",
-    "PRHCX"
-   ],
-   "sum": "A weekend recap of the holiday week notes rate futures now imply a high chance the Fed lifts rates again at its January meeting. November core PCE inflation ran at 3.4% from a year earlier, the hottest reading since 2023, and jobless claims stayed very low near 181,000. The 10-year Treasury yield held above 5% for the whole week even as the S&P 500 gained about 1.8%.",
-   "pts": [
-    "January hike priced near 85% in futures",
-    "Core PCE at 3.4% y/y, highest since 2023",
-    "10-year yield closed the week above 5%"
-   ],
-   "why": "Another hike would pressure bond fund prices and stretched stock valuations, so the Fed minutes on Dec. 30 are a key event for every holding."
   }
  ]
 }
