@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:59:21Z",
+ "updated": "2026-12-29T21:55:19Z",
  "policy": {
   "budgetBytes": 5242880,
   "keepDailyDays": 7,
@@ -36,7 +36,7 @@
    "title": "Tuesday, Dec 29, 2026",
    "headline": "Weak 7-year auction lifts 10-year near 5.1%; S&P 500 -0.3%, Nasdaq -0.6% as big tech slips",
    "path": "news-archive/2026/12/2026-12-29.md",
-   "bytes": 4889
+   "bytes": 4964
   },
   {
    "id": "2026-12-28",
@@ -211,16 +211,16 @@
  ],
  "log": [],
  "storage": {
-  "bytes": 85976,
+  "bytes": 86051,
   "budgetBytes": 5242880,
-  "ratio": 0.0164,
+  "ratio": 0.01641,
   "tier": "Relaxed",
   "byType": {
    "daily": {
     "count": 18,
-    "bytes": 85976
+    "bytes": 86051
    }
   },
-  "measured": "2026-12-29T21:55:02Z"
+  "measured": "2026-12-29T21:55:19Z"
  }
 }
