@@ -1,6 +1,258 @@
 {
- "updated": "2026-12-29T17:50:00Z",
+ "updated": "2026-12-29T23:45:00Z",
  "items": [
+  {
+   "id": "meta-wang-apology",
+   "h": "Meta AI chief Alexandr Wang apologizes for remarks at a private retreat",
+   "s": "The National",
+   "u": "https://thenationalnews.com/future/technology/2026/12/29/alexandr-wang-comments-ai-meta-controversy",
+   "ts": "2026-12-29T23:18:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "META"
+   ],
+   "sum": "Meta's chief AI officer Alexandr Wang apologized after a newspaper report described disparaging comments about people he made at a private summer event. He said on social media that he regretted the language, while also saying the remarks were taken out of context. The episode comes as Meta's leadership prepares for congressional AI testimony in February.",
+   "pts": [
+    "Wang apologized on X",
+    "Says comments lacked context",
+    "Adds scrutiny ahead of Feb. hearing"
+   ],
+   "why": "A reputational issue for Meta, a large holding in broad US index funds, rather than a financial one."
+  },
+  {
+   "id": "us-stocks-midday-dec29",
+   "h": "Stocks close lower as Micron and Alphabet drag; Nasdaq falls 0.6% in thin trade",
+   "s": "Reuters via Investing.com",
+   "u": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
+   "ts": "2026-12-29T21:05:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "QQQ",
+    "DIA",
+    "VTI",
+    "MU",
+    "GOOGL"
+   ],
+   "sum": "US stocks finished Tuesday modestly lower, with the S&P 500 down 0.34% to about 7,393 and the Nasdaq off 0.61% to roughly 24,936. The Dow was nearly flat near 50,456. Chipmakers and Alphabet weighed on the tape, while energy shares gained more than 1%. Volume ran well below the recent average as the holiday week thinned trading.",
+   "pts": [
+    "S&P 500 -0.34%, Nasdaq -0.61%, Dow -0.05%",
+    "Micron -4.5%, Alphabet -1.6%, Nvidia -1.2%",
+    "Energy sector up over 1%; IonQ up about 8%"
+   ],
+   "why": "Tech-heavy weakness pulls on VTI and growth funds like FACGX, with NVDA among the decliners."
+  },
+  {
+   "id": "alphabet-gemini-code-theft",
+   "h": "Alphabet falls 1.6% and leads Dow lower after Google says Gemini code was stolen",
+   "s": "Reuters via Investing.com",
+   "u": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
+   "ts": "2026-12-29T21:05:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "GOOGL",
+    "GOOG"
+   ],
+   "sum": "Alphabet shares fell about 1.6% on Tuesday after Google disclosed that an attacker took code for two Gemini models from a testing environment. The breach reportedly used an employee credential around Christmas, and Google said there was no sign user data was accessed. The drop made Alphabet the biggest weight on the Dow. The incident adds to security concerns across the AI industry.",
+   "pts": [
+    "Alphabet down about 1.6%",
+    "Code for two Gemini models taken from test environment",
+    "No sign of user data exposure, per reports"
+   ],
+   "why": "Alphabet is a top holding in VTI and many growth funds, so security setbacks can ripple into broad portfolios."
+  },
+  {
+   "id": "micron-chips-slide-dec29",
+   "h": "Micron drops about 4.5% as chip stocks lead Tuesday's tech decline",
+   "s": "Reuters via Investing.com",
+   "u": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
+   "ts": "2026-12-29T21:05:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "MU",
+    "AVGO",
+    "NVDA",
+    "SMH"
+   ],
+   "sum": "Memory maker Micron fell roughly 4.5% on Tuesday, among the biggest drags on chip stocks. Broadcom lost about 1.5% and Nvidia slipped around 1.2%. Investors remain wary of AI spending and the new US chip export law. Despite the pullback, the Philadelphia chip index is still up sharply for 2026.",
+   "pts": [
+    "Micron down about 4.5%",
+    "Broadcom -1.5%, Nvidia -1.2%",
+    "Chip law and AI spending doubts weigh"
+   ],
+   "why": "Direct hit to NVDA and to growth funds with heavy semiconductor exposure."
+  },
+  {
+   "id": "yields-5-1pct-futures-dip-dec29",
+   "h": "10-year Treasury yield climbs to 5.1%, its highest level since early December",
+   "s": "Reuters via MarketScreener",
+   "u": "https://www.marketscreener.com/news/s-p-500-nasdaq-end-lower-as-ai-worries-rising-yields-stir-caution-ce7959d8dd8cf120",
+   "ts": "2026-12-29T21:01:00Z",
+   "imp": "h",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "IEF",
+    "BND",
+    "SPY"
+   ],
+   "sum": "The benchmark 10-year Treasury yield rose to about 5.105% on Tuesday, its highest close since Dec. 4. The move follows soft demand at this week's 2-year and 5-year note sales, with a $44 billion 7-year sale also on the calendar. Rising yields are adding pressure on richly valued stocks heading into the year's final sessions. Traders are also bracing for Fed minutes due Wednesday.",
+   "pts": [
+    "10-year yield near 5.105%",
+    "Highest since Dec. 4",
+    "Treasury sold soft 2- and 5-year notes this week"
+   ],
+   "why": "Higher yields lower bond fund prices and raise the hurdle for stock valuations across VTI, VXUS and growth funds."
+  },
+  {
+   "id": "sp500-death-cross-dec29",
+   "h": "S&P 500 flashes first 'death cross' since April 2025",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+   "ts": "2026-12-29T20:30:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "VOO",
+    "VTI"
+   ],
+   "sum": "The S&P 500's 50-day moving average slipped below its 200-day average on Tuesday, a chart pattern traders call a death cross. It is the first such signal for the index since April 2025. The Nasdaq indexes flashed similar signals earlier this month. Analysts note the pattern is a lagging indicator with a mixed track record.",
+   "pts": [
+    "50-day average fell below 200-day",
+    "First S&P death cross since April 2025",
+    "Signal often follows, rather than predicts, weakness"
+   ],
+   "why": "A technical warning for VTI holders, though history shows it is not a reliable sell signal on its own."
+  },
+  {
+   "id": "oil-near-90-yearly-gain",
+   "h": "Brent settles below $90 as a firmer dollar erases early Hormuz-driven gains",
+   "s": "Forbes Middle East",
+   "u": "https://forbesmiddleeast.com/industry/energy/brent-falls-below-90-as-dollar-firms-despite-hormuz-tanker-attacks",
+   "ts": "2026-12-29T19:45:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "USO",
+    "XLE",
+    "BNO"
+   ],
+   "sum": "Brent crude ended Tuesday below $90 a barrel after rising as much as 1.3% earlier in the session. A stronger US dollar outweighed fresh reports of tanker attacks in the Strait of Hormuz. WTI hovered near $80. Brent is still on course for a gain of nearly 50% in 2026.",
+   "pts": [
+    "Brent settles under $90",
+    "Early gain of up to 1.3% faded",
+    "Up roughly 48% year to date"
+   ],
+   "why": "Oil near $90 keeps inflation pressure alive, which feeds into Fed hike odds and bond yields."
+  },
+  {
+   "id": "vix-15-cuba-yields",
+   "h": "VIX holds near 15.5 as investors stay calm despite Cuba strike and 5% yields",
+   "s": "Kalkine",
+   "u": "https://kalkine.com.au/news/general-news/is-wall-street-getting-nervous-with-the-vix-up-to-about-159-after-the-us-hit-cuba-and-treasury-yields-reached-5",
+   "ts": "2026-12-29T18:23:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "VIX",
+    "SPY"
+   ],
+   "sum": "Wall Street's fear gauge stayed near 15.5 on Tuesday after briefly spiking above 17 on Monday following the US strike on Cuba. That is far below the 26-plus reading seen in early December. Bond-market volatility rose more sharply, with the MOVE index up about 7%. Investors appear more worried about rates than geopolitics.",
+   "pts": [
+    "VIX near 15.5",
+    "Briefly above 17 on Monday",
+    "Bond volatility index up about 7%"
+   ],
+   "why": "Low stock volatility alongside rising bond volatility suggests rates are the bigger risk for diversified funds."
+  },
+  {
+   "id": "btc-rebounds-49k-dec29",
+   "h": "Bitcoin slips toward $48,000 as crypto liquidations top $200 million",
+   "s": "The Crypto Basic",
+   "u": "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/",
+   "ts": "2026-12-29T18:20:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "IBIT"
+   ],
+   "sum": "Bitcoin briefly dipped under $48,000 on Tuesday before steadying near $48,150, down about 1.7% on the day. Ether fell about 2% to around $1,540 and XRP slid near $0.75. Roughly $209 million in leveraged positions were liquidated over 24 hours. US spot bitcoin ETFs have still drawn about $450 million over three sessions, though they remain deep in net outflows for 2026.",
+   "pts": [
+    "BTC near $48,150, down about 1.7%",
+    "$209M liquidated in 24 hours",
+    "Spot ETFs took in about $148M on Monday"
+   ],
+   "why": "Direct read on BTC holdings; ETF inflows offer some support but sentiment remains weak."
+  },
+  {
+   "id": "brasil-bitcoin-hack",
+   "h": "Brasil Bitcoin exchange halts operations after suspected $6.7 million hack",
+   "s": "The Crypto Basic",
+   "u": "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/",
+   "ts": "2026-12-29T18:20:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC"
+   ],
+   "sum": "Brazilian exchange Brasil Bitcoin suspended operations after a suspected hack of about $6.7 million. Separately, the Initia blockchain project said it will shut down its main network after losses from several exploits. The incidents follow the Coinbase holiday exploit and add to security worries in crypto.",
+   "pts": [
+    "About $6.7M suspected loss",
+    "Initia shutting its L1 network",
+    "Third notable crypto security event this week"
+   ],
+   "why": "Repeated hacks dent confidence in crypto platforms and can weigh on BTC prices."
+  },
+  {
+   "id": "kazakhstan-btc-reserve",
+   "h": "Kazakhstan begins adding locally mined bitcoin to a national reserve",
+   "s": "The Crypto Basic",
+   "u": "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/",
+   "ts": "2026-12-29T18:20:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC"
+   ],
+   "sum": "Kazakhstan has started placing bitcoin mined within its borders into a state reserve. The move follows similar experiments by other governments with crypto holdings. Separately, Binance said it will restrict transfers of 13 tokenized ETF products starting this week.",
+   "pts": [
+    "Reserve built from locally mined BTC",
+    "Binance limits 13 tokenized ETFs",
+    "Sovereign BTC buying remains small"
+   ],
+   "why": "State accumulation is a modest long-term positive for BTC demand."
+  },
+  {
+   "id": "ai-ceos-testify-feb9",
+   "h": "Five top AI CEOs to testify before House committee on Feb. 9",
+   "s": "AP via KSAT",
+   "u": "https://www.ksat.com/news/politics/2026/12/29/leaders-of-top-ai-companies-are-set-to-testify-before-congress-in-february-as-security-fears-grow",
+   "ts": "2026-12-29T17:49:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "GOOGL",
+    "META",
+    "NVDA",
+    "AMZN",
+    "MSFT"
+   ],
+   "sum": "The heads of Anthropic, Google, Meta, OpenAI and SpaceX are slated to appear before the House Energy and Commerce Committee on Feb. 9. The hearing was announced by incoming chair Frank Pallone as Democrats prepare to take control of Congress. Lawmakers are focused on AI-driven security threats, including cyberattacks on state systems. The session could shape future federal AI oversight.",
+   "pts": [
+    "Hearing set for Feb. 9",
+    "Amodei, Pichai, Zuckerberg, Altman and Musk to appear",
+    "Democrats take control of Congress this weekend"
+   ],
+   "why": "Tighter AI rules could affect the megacap tech names that dominate VTI and growth funds."
+  },
   {
    "id": "cuba-rubio-no-imminent-threat",
    "h": "Lawmakers voice anger after Rubio says Cuba posed no imminent threat",
@@ -102,49 +354,106 @@
    "why": "A minor energy-sector story with little impact on diversified funds."
   },
   {
-   "id": "us-stocks-midday-dec29",
-   "h": "Wall Street edges lower as travel and chip stocks slip with yields above 5%",
-   "s": "AP via CP24",
-   "u": "https://www.cp24.com/news/money/2026/12/29/wall-street-opens-mostly-lower-as-declines-in-travel-and-tech-stocks-weigh-on-market/",
-   "ts": "2026-12-29T15:25:00Z",
+   "id": "gdpnow-q4-0-8pct",
+   "h": "Atlanta Fed tracker cuts fourth-quarter growth estimate to 0.8%",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/dougs-daily-diary/2026-12-29",
+   "ts": "2026-12-29T16:00:00Z",
    "imp": "m",
-   "cat": "Markets",
+   "cat": "Economy",
    "rel": [
     "SPY",
-    "QQQ",
-    "NCLH",
-    "CCL",
-    "MU",
-    "AMD"
+    "VTI",
+    "TLT"
    ],
-   "sum": "US stocks opened mostly lower on Tuesday, with the S&P 500 and Nasdaq each down about 0.1% early and slipping to roughly 0.3% and 0.2% losses by late morning. Cruise and airline stocks weakened again on Cuba tensions, and chip names such as Micron, Astera Labs and AMD gave ground. The 10-year yield climbed to about 5.07%, adding pressure in thin holiday trading.",
+   "sum": "The Atlanta Fed's GDPNow model now points to about 0.8% annualized growth for the fourth quarter, down from roughly 3.1% at the start of December. The drop follows a record November goods trade deficit. The Dallas Fed manufacturing gauge also slipped into negative territory. A gauge of US economic surprises has fallen sharply over three weeks.",
    "pts": [
-    "S&P 500 down about 0.3% by late morning",
-    "Norwegian Cruise fell 2%, Micron 2.1%",
-    "10-year yield rose to roughly 5.07%"
+    "Q4 GDPNow about 0.8%, from 3.1%",
+    "Record $162.7B goods trade gap",
+    "Dallas Fed factory index at -1.9"
    ],
-   "why": "A quiet but negative tape near year-end affects broad funds like VTI, with chip weakness touching NVDA holders."
+   "why": "Slowing growth while the Fed is still hiking raises stagflation risk for stock and bond funds alike."
   },
   {
-   "id": "yields-5-1pct-futures-dip-dec29",
-   "h": "10-year yield tops 5.1% intraday as traders brace for $44 billion 7-year sale",
+   "id": "maas-plunges-36pct",
+   "h": "Maase shares plunge 36%, wiping out a month-long rally",
+   "s": "GuruFocus",
+   "u": "https://www.gurufocus.com/news/9274429/maas-shares-plunge-36-after-sharp-monthly-rally",
+   "ts": "2026-12-29T15:56:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "MAAS"
+   ],
+   "sum": "Nasdaq-listed Maase fell about 36% to $13.10 on Tuesday, erasing most of an 83% gain over the prior month. The stock had traded at an extreme price-to-sales multiple. The company's chairman resigned in mid-December. The move shows how fragile speculative small-cap rallies can be.",
+   "pts": [
+    "Down 36% to $13.10",
+    "Erases a roughly 83% monthly run",
+    "Chairman resigned Dec. 14"
+   ],
+   "why": "Minor for diversified funds; a reminder of speculative froth at the market's edges."
+  },
+  {
+   "id": "coinbase-btig-target-cut",
+   "h": "BTIG cuts Coinbase price target 29% on security worries and weak crypto prices",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html",
+   "ts": "2026-12-29T15:00:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "COIN",
+    "HOOD",
+    "BTC"
+   ],
+   "sum": "Brokerage BTIG lowered its Coinbase price target by about 29%, pointing to security concerns after the Christmas Day exploit and soft crypto prices. Coinbase and Robinhood both fell more than 2% on Tuesday. The cut adds to a tough year for crypto-linked stocks. Bitcoin is down sharply in 2026.",
+   "pts": [
+    "Target cut about 29%",
+    "Security concerns after holiday exploit",
+    "Coinbase and Robinhood down over 2%"
+   ],
+   "why": "Signals continued pressure on the crypto ecosystem that also drives BTC sentiment."
+  },
+  {
+   "id": "jan-hike-odds-mortgage-721",
+   "h": "Futures price about 83% odds of a January Fed hike; mortgage rates hit 7.21%",
    "s": "StocksToday",
    "u": "https://stockstoday.com/treasuries-fail-the-safe-haven-test-after-the-cuba-strike/",
    "ts": "2026-12-29T14:55:00Z",
-   "imp": "h",
+   "imp": "m",
    "cat": "Economy",
    "rel": [
     "TLT",
-    "VTI",
-    "BND"
+    "XHB",
+    "ITB"
    ],
-   "sum": "The 10-year Treasury yield pushed above 5.1% on Tuesday, its highest level since mid-November, after Monday's 2-year and 5-year auctions both cleared at higher-than-expected yields. Treasuries are failing to act as a haven after the US strike on Cuba, with buyers instead demanding more yield. Futures pricing shows roughly 83% odds of another Fed hike in January, and the Treasury sells $44 billion of 7-year notes at 1 p.m. ET.",
+   "sum": "Treasuries failed to rally as a haven after the US strike on Cuba, with yields instead climbing. Futures now imply roughly 83% odds of a quarter-point Fed hike in January. The average 30-year mortgage rate stands at 7.21%, up from about 6.18% a year ago. Higher borrowing costs are a growing drag on housing.",
    "pts": [
-    "10-year hit about 5.1%, highest since mid-November",
-    "Soft demand at Monday's 2- and 5-year auctions",
-    "Markets price ~83% chance of a January hike"
+    "About 83% odds of a January hike",
+    "30-year mortgage rate 7.21%",
+    "Bonds did not act as a safe haven"
    ],
-   "why": "Rising long-term yields pressure both bond fund prices and stock valuations, especially growth names like NVDA and AMZN."
+   "why": "When bonds and stocks fall together, diversified portfolios lose some of their usual cushion."
+  },
+  {
+   "id": "gold-steadies-3605-dec29",
+   "h": "Gold holds near $3,600 while silver climbs about 1.3%",
+   "s": "USAGOLD",
+   "u": "https://www.usagold.com/daily-precious-metals-market-report-december-29-2026/",
+   "ts": "2026-12-29T14:37:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD",
+    "SLV"
+   ],
+   "sum": "Gold traded flat around $3,601 an ounce on Tuesday, after touching about $3,624 earlier. Silver outperformed, rising roughly 1.3% to near $42.90. A firm dollar near 106 and 10-year yields above 5% are limiting any year-end bounce. Traders are waiting for Fed minutes on Wednesday.",
+   "pts": [
+    "Gold about $3,601, flat",
+    "Silver up about 1.3% to near $42.90",
+    "Strong dollar and 5% yields cap gains"
+   ],
+   "why": "Gold's stall reflects the pull of high real yields, the same force pressuring bond funds."
   },
   {
    "id": "case-shiller-oct-due",
@@ -165,26 +474,6 @@
     "FHFA prices -0.6% m/m in October"
    ],
    "why": "Cooling housing gains with 7% mortgages show tight financial conditions that matter for rate-sensitive stocks and bond funds."
-  },
-  {
-   "id": "alphabet-gemini-code-theft",
-   "h": "Google says hacker stole Gemini 4 code from a test environment; Alphabet slips",
-   "s": "AI Briefs",
-   "u": "https://aibriefs.news/card/f0d833d3-794b-4c5b-ae49-b7316c0c4ac7",
-   "ts": "2026-12-29T13:00:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "GOOGL",
-    "GOOG"
-   ],
-   "sum": "Google disclosed that an intruder used a stolen employee credential on Dec. 24-25 to copy code for two upcoming Gemini 4 models from a standalone cloud test environment. The company says it found no tampering with models and no access to customer, user or training data. Alphabet also flagged the incident in a regulatory filing, and its shares fell about 1.7% on Tuesday.",
-   "pts": [
-    "Code for Gemini 4 Hydrogen and Carbon copied",
-    "No customer or training data accessed, per Google",
-    "Alphabet down ~1.7% midday"
-   ],
-   "why": "Alphabet is a top holding in VTI and growth funds like FACGX, so security lapses around its AI models matter."
   },
   {
    "id": "musk-spacex-nvidia-price",
@@ -225,68 +514,62 @@
    "why": "Large financing guarantees raise NVDA's exposure if AI customers like OpenAI stumble."
   },
   {
-   "id": "oil-near-90-yearly-gain",
-   "h": "Oil steadies with Brent near $90, on track for about a 50% gain in 2026",
-   "s": "Business Recorder (Reuters)",
-   "u": "https://www.brecorder.com/news/40455779/oil-prices-steady-though-hormuz-tanker-attacks-revive-some-supply-concerns",
-   "ts": "2026-12-29T12:03:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "USO",
-    "XLE",
-    "CVX",
-    "XOM"
-   ],
-   "sum": "Crude prices held steady on Tuesday, with Brent around $90 a barrel and WTI near $80, after another round of tanker strikes near the Strait of Hormuz. Brent is up nearly 50% this year and WTI about 40%, making 2026 one of the strongest years for oil in a long time. Traders are watching Wednesday's weekly government inventory data after the emergency reserve fell to a record low.",
+   "id": "anthropic-removes-fingerprinting",
+   "h": "Anthropic pulls device-fingerprinting module from Claude desktop app",
+   "s": "AI eNews",
+   "u": "https://aienews.org/digest/2026-12-29/",
+   "ts": "2026-12-29T12:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [],
+   "sum": "Anthropic removed a device-fingerprinting component from its Claude desktop app after scrutiny. The change affected under 10% of personal-plan users, and the company says it is deleting the data collected. Similar removals are planned for its mobile apps. Privacy questions are rising as AI firms face more oversight.",
    "pts": [
-    "Brent ~$90, WTI ~$80",
-    "Brent up nearly 50% year to date",
-    "US emergency reserve at lowest since 1982"
+    "Module affected under 10% of personal users",
+    "Collected data being deleted",
+    "Mobile apps to follow"
    ],
-   "why": "High oil prices feed inflation and support higher rates, which weighs on both bond funds and many stocks."
+   "why": "Signals growing privacy scrutiny for AI providers, relevant to big tech partners like AMZN."
   },
   {
-   "id": "gold-steadies-3605-dec29",
-   "h": "Gold slips to about $3,595 on Tuesday, down roughly 17% from a year ago",
-   "s": "USA Today",
-   "u": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-29-110912368.html",
-   "ts": "2026-12-29T11:09:00Z",
+   "id": "fed-minutes-wed-preview",
+   "h": "Fed minutes due Wednesday as traders bet on a January rate hike",
+   "s": "Kalkine",
+   "u": "https://kalkine.com/news/general-news/why-fed-minutes-on-wednesday-could-steer-the-final-days-of-2026",
+   "ts": "2026-12-29T11:00:00Z",
    "imp": "m",
-   "cat": "Commodities",
+   "cat": "Economy",
    "rel": [
-    "GLD",
-    "GC=F"
+    "TLT",
+    "SPY",
+    "BND"
    ],
-   "sum": "Spot gold traded near $3,595 an ounce early Tuesday, down about 0.2% from the prior close. The metal is roughly 17% lower than a year ago and well below its 52-week high above $5,500. A strong dollar and rising Treasury yields continue to weigh on non-yielding assets. Gold is heading for its worst calendar year in more than a decade.",
+   "sum": "Minutes from the Fed's Dec. 8-9 meeting arrive Wednesday afternoon. At that meeting the Fed raised rates a quarter point by a unanimous vote, its second hike of 2026. Officials' median forecast points to two more hikes in 2027, and markets see a January move as the most likely outcome. Thursday is the final trading day of the year, with markets closed Friday.",
    "pts": [
-    "Spot near $3,595",
-    "Down about 17% year over year",
-    "52-week range about $3,533 to $5,518"
+    "Minutes out Wed. at 2 p.m. ET",
+    "December hike passed 12-0",
+    "Markets closed Friday for New Year's Day"
    ],
-   "why": "Gold's slide shows how rising real yields are hurting traditional hedges, a backdrop that also pressures bond funds."
+   "why": "Hawkish minutes could push yields higher and weigh on both bond funds and stocks."
   },
   {
-   "id": "btc-rebounds-49k-dec29",
-   "h": "Bitcoin slips back below $49,000 as Mt. Gox transfers offset fresh ETF inflows",
-   "s": "Investing.com",
-   "u": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-above-49000-as-asia-stocks-rebound-but-spot-demand-lags-5105745",
-   "ts": "2026-12-29T10:20:00Z",
-   "imp": "m",
-   "cat": "Crypto",
+   "id": "nifty-close-dec29",
+   "h": "Indian blue chips mixed; Bharat Electronics and Tata Consumer fall over 3%",
+   "s": "HDFC Sky",
+   "u": "https://hdfcsky.com/news/nifty-50-top-gainers-losers-december-29-2026-at-3-30-pm-ist",
+   "ts": "2026-12-29T10:17:00Z",
+   "imp": "l",
+   "cat": "World",
    "rel": [
-    "BTC",
-    "ETH",
-    "IBIT",
-    "COIN"
+    "INDA",
+    "VXUS"
    ],
-   "sum": "Bitcoin briefly topped $49,000 overnight but drifted back to about $48,600, while ether held near $1,560. US spot bitcoin ETFs logged a third straight day of inflows, roughly $148 million on Dec. 28, yet December remains a month of net outflows. Wallets tied to the defunct Mt. Gox exchange moved about 34,000 coins worth roughly $1.66 billion, raising worries about new supply.",
+   "sum": "India's Nifty 50 ended Tuesday's session with mixed moves among its members. Trent and Bajaj Auto led gainers with modest increases. Bharat Electronics and Tata Consumer each dropped more than 3%, while State Bank of India and Maruti Suzuki also slid. Derivatives expiry this week kept trading choppy.",
    "pts": [
-    "BTC range roughly $48,100 to $49,400",
-    "Third straight day of ETF inflows",
-    "Sentiment gauge sits in extreme fear"
+    "Trent up about 1.3%",
+    "Bharat Electronics down 3.3%",
+    "SBI and Maruti each down near 2%"
    ],
-   "why": "BTC holders face continued choppiness as weak demand meets possible Mt. Gox selling."
+   "why": "India is a growing slice of VXUS, so its moves feed into international fund returns."
   },
   {
    "id": "russia-ukraine-700-pow-swap",
@@ -367,6 +650,25 @@
     "Cuba did not retaliate, easing nerves"
    ],
    "why": "Europe's resilience supports international funds like VXUS while US tech struggles."
+  },
+  {
+   "id": "eu-kyrgyz-crypto-ban",
+   "h": "EU to bar business with Kyrgyzstan-based crypto providers from Jan. 7",
+   "s": "CryptoTicker",
+   "u": "https://cryptoticker.io/en/crypto-market-december-29-2026/",
+   "ts": "2026-12-29T07:15:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC"
+   ],
+   "sum": "A new EU sanctions package tied to Russia will prohibit dealings with all crypto service providers based in Kyrgyzstan starting Jan. 7, 2027. Regulators see the country as a channel for sanctions evasion. Separately, crypto sentiment remains depressed, with a widely watched fear gauge near 12.",
+   "pts": [
+    "Ban starts Jan. 7, 2027",
+    "Part of 22nd Russia sanctions package",
+    "Fear and Greed gauge near 12"
+   ],
+   "why": "Tighter sanctions enforcement adds to regulatory headwinds facing crypto markets and BTC."
   },
   {
    "id": "qatar-lng-carrier-hit-hormuz",
@@ -1199,400 +1501,6 @@
    "why": "Renewed escalation would add to European risk and energy-price worries that affect international funds like VXUS."
   },
   {
-   "id": "google-gemini-crypto-safeguards",
-   "h": "Google follows Anthropic and OpenAI in barring AI use to break widely used encryption",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html",
-   "ts": "2026-12-28T14:12:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "GOOGL",
-    "BTC",
-    "AMZN"
-   ],
-   "sum": "Google DeepMind said it has begun adding safeguards to some Gemini models that block attempts to break common encryption, after discussions with the US government. Anthropic introduced similar limits on Dec. 8 and OpenAI followed on Dec. 17, with defensive security work still allowed. The labs have said they found cryptographic weaknesses while testing unreleased models, a worry that has unsettled crypto markets this month.",
-   "pts": [
-    "Gemini gets anti-cryptanalysis guardrails",
-    "Follows Anthropic and OpenAI moves",
-    "Crypto-security fears have hit digital assets"
-   ],
-   "why": "Concerns about AI cracking encryption have been one weight on bitcoin, so coordinated guardrails may ease some of that pressure."
-  },
-  {
-   "id": "unh-surgery-partners-bid",
-   "h": "UnitedHealth makes unsolicited bid for Surgery Partners",
-   "s": "SquawkNews",
-   "u": "https://squawknews.com/brief/livecast/2026-12-28",
-   "ts": "2026-12-28T14:08:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "UNH",
-    "SGRY",
-    "PRHCX"
-   ],
-   "sum": "Surgery Partners disclosed an unsolicited takeover proposal from UnitedHealth Group. The surgical center operator already has an amended merger agreement with another buyer that it says remains in effect. Surgery Partners shares hit a 52-week high. A bidding contest could lift the final price.",
-   "pts": [
-    "UNH bid is unsolicited",
-    "Existing merger deal still in place",
-    "SGRY at 52-week high"
-   ],
-   "why": "Healthcare M&A activity matters for health funds like PRHCX that hold managed-care and provider stocks."
-  },
-  {
-   "id": "nvidia-frontier-model-plan",
-   "h": "Nvidia plans its own frontier AI models, competing with customers OpenAI and Anthropic",
-   "s": "JournalArta",
-   "u": "https://journalarta.com/en/2026/12/28/nvidia-ai-models-chip-customers-nemotron/",
-   "ts": "2026-12-28T13:52:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA"
-   ],
-   "sum": "Nvidia CEO Jensen Huang said the company intends to build top-tier AI models of its own and offer them openly for others to adapt. The first Nemotron 4 Super model is due in early 2027, with partners such as Perplexity and Mistral. The move puts Nvidia in competition with major chip buyers it has also invested in heavily. Investors are weighing whether it broadens Nvidia's reach or strains key customer relationships.",
-   "pts": [
-    "Nemotron 4 Super due early 2027",
-    "Nvidia has large stakes in Anthropic and OpenAI",
-    "Gross margin guided to 71-72% next quarter"
-   ],
-   "why": "A new model business could diversify NVDA revenue but risks friction with its biggest chip customers."
-  },
-  {
-   "id": "goods-trade-deficit-nov-162b",
-   "h": "US goods trade deficit widens to $162.7 billion in November",
-   "s": "SquawkNews",
-   "u": "https://squawknews.com/brief/livecast/2026-12-28",
-   "ts": "2026-12-28T13:30:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "VTI"
-   ],
-   "sum": "The advance estimate showed the US goods trade gap widened to about $162.7 billion in November from a revised $149.7 billion in October. That is a jump of nearly 9% in one month. A wider deficit subtracts from GDP, so economists may trim fourth-quarter growth estimates. The figure lands as tariffs and a strong dollar reshape trade flows.",
-   "pts": [
-    "Deficit $162.7B vs $149.7B prior",
-    "Roughly 9% month-over-month widening",
-    "Could shave Q4 GDP estimates"
-   ],
-   "why": "A bigger trade drag could soften Q4 growth readings just as the Fed weighs a January hike."
-  },
-  {
-   "id": "openai-q4-miss-suppliers-slide",
-   "h": "OpenAI suppliers CoreWeave, Oracle and Nebius slide on report of missed Q4 target",
-   "s": "Benzinga",
-   "u": "https://benzinga.com/trading-ideas/movers/26/12/64447077/whats-going-on-with-coreweave-stock-on-monday",
-   "ts": "2026-12-28T13:28:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "CRWV",
-    "ORCL",
-    "NBIS",
-    "NVDA",
-    "MSFT"
-   ],
-   "sum": "Shares of companies that supply computing power to OpenAI fell before the open after a Financial Times report said the AI lab fell short of an internal fourth-quarter revenue goal. CoreWeave dropped more than 5% to around $54, with Oracle and Nebius also lower. The report piles onto worries about chip export curbs and broader AI spending, coming after earlier reports of OpenAI's huge 2027 compute bills.",
-   "pts": [
-    "CRWV down about 5% premarket",
-    "Raises questions about AI infrastructure demand",
-    "Adds to pressure on AI-linked stocks"
-   ],
-   "why": "If OpenAI's growth stalls, the AI capex boom that has driven NVDA, cloud providers and index gains could slow."
-  },
-  {
-   "id": "openai-ipo-revenue-doubts",
-   "h": "Investors say OpenAI needs far higher sales to justify a $1 trillion-plus IPO",
-   "s": "Financial Times",
-   "u": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a",
-   "ts": "2026-12-28T13:25:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "MSFT",
-    "NVDA",
-    "ORCL",
-    "CRWV"
-   ],
-   "sum": "Investors are questioning whether OpenAI can justify a valuation above $1 trillion in a planned 2027 listing without a sharp rise in revenue. People familiar with the plans say the company hopes to boost sales partly by selling its own custom chips. The doubts follow reports that it missed a fourth-quarter target.",
-   "pts": [
-    "IPO eyed for 2027 at $1T+",
-    "Revenue must rise sharply, investors say",
-    "Custom chip sales part of growth plan"
-   ],
-   "why": "Doubts about OpenAI's finances ripple into NVDA and other AI suppliers that depend on its spending."
-  },
-  {
-   "id": "ukraine-new-year-truce-dec30",
-   "h": "Russia-Ukraine New Year truce set to start Dec. 30 as Kyiv braces for a big strike first",
-   "s": "Kyiv Post",
-   "u": "https://www.kyivpost.com/post/94109",
-   "ts": "2026-12-28T12:35:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "VXUS",
-    "VGK",
-    "BZ=F"
-   ],
-   "sum": "A 48-hour New Year ceasefire between Russia and Ukraine is scheduled to begin late on Dec. 30 and run through Jan. 1, the second of three holiday pauses. Ukraine said Russia committed thousands of violations during the Christmas truce, and Kyiv was hit by an attack shortly after it ended. Ukrainian officials warn Moscow may launch a major missile strike before the new pause, while Kyiv proposes resuming three-way talks with the US and Russia after New Year.",
-   "pts": [
-    "Truce runs about 48 hours from Dec. 30",
-    "Ukraine reported over 7,000 violations of the Christmas pause",
-    "Kyiv seeks new talks in Abu Dhabi after New Year"
-   ],
-   "why": "Progress or setbacks in the war affect European energy prices and sentiment, which feed into international stock funds like VXUS."
-  },
-  {
-   "id": "treasury-10y-5pct-dec28",
-   "h": "Treasury yields dip slightly as traders return; 10-year holds near 5%",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html",
-   "ts": "2026-12-28T12:30:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "TLT",
-    "BND",
-    "AGG"
-   ],
-   "sum": "US Treasury yields edged slightly lower Monday as bond traders returned from the Christmas break and stocks wobbled. The 10-year yield hovered just above 5%, with the 2-year near 4.85% and the 30-year around 5.4%. Treasury is selling $183 billion of 2-, 5- and 7-year notes this week, and the Fed minutes arrive Wednesday.",
-   "pts": [
-    "10-year near 5.02%",
-    "Heavy note auctions this week",
-    "Fed minutes on Dec. 30"
-   ],
-   "why": "Yields around 5% set the tone for bond fund returns and stock valuations heading into 2027."
-  },
-  {
-   "id": "mtgox-moves-1-6b-btc",
-   "h": "Mt. Gox wallets move about $1.6 billion of bitcoin, stoking supply fears",
-   "s": "Ted Pillows",
-   "u": "https://tedpillows.substack.com/p/crypto-and-finance-market-report-d61",
-   "ts": "2026-12-28T12:00:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "COIN"
-   ],
-   "sum": "Wallets tied to the defunct Mt. Gox exchange shifted roughly $1.6 billion worth of bitcoin on Monday. Such moves often precede creditor repayments, which traders fear could add selling pressure. The transfer came as bitcoin fell about 3.5% toward $48,000 on the Cuba strike and chip-law news. Futures open interest dropped about 4% as leveraged longs were flushed.",
-   "pts": [
-    "About $1.6B BTC moved from Mt. Gox wallets",
-    "BTC down about 3.5% near $48,000",
-    "Roughly $67M of liquidations, mostly longs"
-   ],
-   "why": "Potential creditor selling adds near-term downside risk for BTC holders."
-  },
-  {
-   "id": "dollar-gains-cuba-risk-off",
-   "h": "Dollar climbs toward 106.4 while bitcoin and gold fall as investors pull back after Cuba strike",
-   "s": "The National",
-   "u": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/",
-   "ts": "2026-12-28T11:52:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "UUP",
-    "BTC",
-    "GLD",
-    "VXUS"
-   ],
-   "sum": "The dollar index rose about 0.2% to near 106.4, close to a 21-month high, as investors reacted to the US strike on Cuba. Bitcoin dropped nearly 4% to under $48,000 and spot gold fell about 1% to around $3,600, unusual for a geopolitical shock. US stock futures were pointing lower, with Nasdaq contracts down about 1%.",
-   "pts": [
-    "Dollar index near 106.4",
-    "Bitcoin down ~3.7%, gold down ~1%",
-    "Analysts see bitcoin most exposed to more de-risking"
-   ],
-   "why": "A stronger dollar trims returns on international funds like VXUS, while weak bitcoin and gold show investors are cutting risk rather than hedging."
-  },
-  {
-   "id": "world-reacts-cuba-strike",
-   "h": "China, Russia, Brazil and Mexico condemn US strike on Cuba; allies urge restraint",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
-   "ts": "2026-12-28T11:43:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "VXUS"
-   ],
-   "sum": "Governments including Brazil, China, Russia, Iran, Mexico and South Africa condemned the US attack on a military facility and shipyard in Havana. The UK said it played no part, while Germany and Belgium called for restraint, and Colombia's president backed the action. The strike came a day after Caribbean leaders offered to mediate between Washington and Havana.",
-   "pts": [
-    "Broad condemnation from major emerging economies",
-    "European allies urge restraint",
-    "Colombia supports the strikes"
-   ],
-   "why": "Diplomatic fallout with China and Latin America adds geopolitical risk that could weigh on trade and emerging-market holdings."
-  },
-  {
-   "id": "deepseek-moonshot-huawei-chips",
-   "h": "DeepSeek and Moonshot AI lean on Huawei chips, adding to Nvidia's China worries",
-   "s": "Benzinga",
-   "u": "https://benzinga.com/markets/tech/26/12/64445048/why-is-nvidia-stock-falling-monday-2",
-   "ts": "2026-12-28T11:08:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "AMD"
-   ],
-   "sum": "Chinese AI developer DeepSeek disclosed it trained a recent model partly on Huawei's chips alongside Nvidia hardware, according to a Nikkei Asia report, and Moonshot AI is expanding its use of Huawei Ascend processors. The news landed as the new US export-control law, which would block Blackwell sales to China, is set to take effect Jan. 1. Nvidia shares were down about 3% before the bell, near $138.",
-   "pts": [
-    "Chinese labs reducing reliance on Nvidia",
-    "Chip law takes effect Jan. 1 without Trump's signature",
-    "NVDA down roughly 3% premarket"
-   ],
-   "why": "Signals Nvidia could lose more of the China market permanently, not just during the export ban."
-  },
-  {
-   "id": "nvda-megaspeed-singapore-charges",
-   "h": "Nvidia slips as chip law nears and Singapore charges ex-customer Megaspeed over servers",
-   "s": "Benzinga",
-   "u": "https://www.benzinga.com/markets/tech/26/12/64445048/why-is-nvidia-stock-falling-monday-2",
-   "ts": "2026-12-28T11:08:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA"
-   ],
-   "sum": "Nvidia shares fell about 3% before Monday's open as the export controls law, which would block Blackwell sales to China and require chip tracking, heads toward taking effect. Singapore also charged Megaspeed, a former Nvidia customer blacklisted in November, over servers worth about $162 million; the company denies wrongdoing. Reports that Chinese AI labs are shifting to Huawei chips added pressure. The stock trades well below its 50-day and 200-day averages.",
-   "pts": [
-    "Export law would bar Blackwell sales to China",
-    "Megaspeed imported at least $4.6B of Nvidia gear",
-    "Stock far below long-term moving averages"
-   ],
-   "why": "NVDA holders face a tougher China outlook just as Nvidia's stock is already down sharply from its peak."
-  },
-  {
-   "id": "us-letter-iran-direct-talks",
-   "h": "Iran rules out US talks unless sanctions and naval blockade are lifted",
-   "s": "Reuters via Deccan Herald",
-   "u": "https://www.deccanherald.com/world/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-4269991",
-   "ts": "2026-12-28T10:51:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "BZ=F",
-    "CL=F"
-   ],
-   "sum": "Iran's foreign ministry spokesman said Tehran won't negotiate with Washington unless sanctions are removed, the US naval blockade ends and fighting stops on all fronts. He dismissed the US offer of direct talks, which left those issues out, as not real diplomacy. Iranian state TV separately said talks could begin and the Strait of Hormuz reopen if seven Iranian conditions are met, including releasing frozen assets.",
-   "pts": [
-    "Tehran sets preconditions for talks",
-    "Seven conditions include lifting oil sanctions",
-    "Hormuz reopening tied to US concessions"
-   ],
-   "why": "Hopes for a deal that reopens Hormuz and cools oil prices look further off, keeping inflation and rate risks elevated."
-  },
-  {
-   "id": "btc-48k-eth-1530-dec28",
-   "h": "Bitcoin slides toward $48,000 and ether near $1,530 as chip law spooks risk assets",
-   "s": "The Crypto Times",
-   "u": "https://www.cryptotimes.io/2026/12/28/why-is-ethereum-price-down-trumps-china-chip-law-drags-eth-to-1532/",
-   "ts": "2026-12-28T10:35:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "ETH",
-    "COIN"
-   ],
-   "sum": "Bitcoin fell about 3% to around $48,300 on Monday and ether dropped roughly 4% to near $1,530 as investors pulled back from risky assets. More than $300 million of leveraged crypto positions were wiped out over 24 hours, mostly bets on higher prices. The sentiment gauge sits at extreme fear, and traders are watching Wednesday's Fed minutes and the return of US ETF flow data.",
-   "pts": [
-    "BTC down about 45% year to date",
-    "Fear and Greed index around 13-15",
-    "About $316M in liquidations"
-   ],
-   "why": "Bitcoin is breaking below the $50,000 area again, deepening losses for BTC holders heading into year-end."
-  },
-  {
-   "id": "taiwan-rejects-trump-china-remark",
-   "h": "Taiwan rejects Trump post calling the island part of China",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
-   "ts": "2026-12-28T09:06:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "TSM",
-    "NVDA",
-    "VXUS"
-   ],
-   "sum": "Taiwan's foreign ministry called Trump's remarks erroneous after a social media post criticizing the chip export bill referred to chips being made in China, with Taiwan in parentheses. Taipei said Taiwan and China are separate and that products made in Taiwan are Taiwanese. Beijing said the Taiwan issue is its internal affair. The comments add uncertainty to US policy toward the world's main chipmaking hub.",
-   "pts": [
-    "Taipei calls the remarks erroneous",
-    "Comes amid fight over China chip bill"
-   ],
-   "why": "Any doubt about US support for Taiwan raises risk for chip supply chains that NVDA and much of the tech sector depend on."
-  },
-  {
-   "id": "asia-stocks-chip-law-dec28",
-   "h": "Kospi sinks 2% and Hang Seng 1.6% as chip curbs hit Asian tech",
-   "s": "AP via News4JAX",
-   "u": "https://www.news4jax.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/",
-   "ts": "2026-12-28T08:10:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "VXUS",
-    "EWY",
-    "EWJ",
-    "FXI",
-    "005930.KS"
-   ],
-   "sum": "Asian markets closed lower Monday as the new US chip export law weighed on technology shares across the region. South Korea's Kospi fell about 2% to around 5,139 and Hong Kong's Hang Seng dropped about 1.6%, with Xiaomi, Alibaba and Tencent among the decliners. Japan's Nikkei slipped about 0.5% to near 60,000 and Shanghai was nearly flat. Australia was shut for a holiday.",
-   "pts": [
-    "Samsung down nearly 3%",
-    "Nikkei holds near 60,000",
-    "Yen weakens past 162 per dollar"
-   ],
-   "why": "Asia's chip-heavy markets are a big part of VXUS, so tighter US export rules hit international fund holders directly."
-  },
-  {
-   "id": "xplr-ares-11-deal",
-   "h": "XPLR Infrastructure nearly doubles on $11-per-unit Ares buyout",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-28-2026-070800222.html",
-   "ts": "2026-12-28T07:08:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "XIFR",
-    "ARES",
-    "NEE"
-   ],
-   "sum": "XPLR Infrastructure, the renewable energy partnership tied to NextEra, agreed to be taken private by Ares Management at $11 per unit in cash. Units jumped about 95% on the news. Unitholders will be asked to approve the deal. It is one of the larger year-end private equity moves into clean power assets.",
-   "pts": [
-    "$11 per unit cash offer",
-    "XIFR up about 95%",
-    "Needs unitholder approval"
-   ],
-   "why": "Shows private capital still paying up for energy infrastructure despite high rates."
-  },
-  {
-   "id": "brent-91-talks-vs-tankers",
-   "h": "Brent steadies near $90 as talk hopes offset another tanker hit near Oman",
-   "s": "Reuters via Arab News",
-   "u": "https://www.arabnews.com/energy/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-3018003",
-   "ts": "2026-12-28T07:07:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "BZ=F",
-    "CL=F",
-    "XOM",
-    "CVX"
-   ],
-   "sum": "Brent crude hovered around $90-91 a barrel on Monday while US crude held near $81. A tanker was struck by an unknown projectile off Khasab in Oman, following Iranian reports of four tankers catching fire on mines near Hormuz over the weekend. Traders are balancing that against the US offer of direct talks with Iran, which Tehran has met with tough preconditions. One analyst sees Brent ranging between $84 and $102 until talks become clearer.",
-   "pts": [
-    "WTI near $81",
-    "New tanker strike off Oman",
-    "Analyst range of $84-$102 for Brent"
-   ],
-   "why": "Oil near $90 keeps inflation sticky, supporting the case for a January Fed hike that would pressure bonds and stocks."
-  },
-  {
    "id": "us-strikes-cuba-havana",
    "h": "US launches 'precision' strike on Havana, hitting Cuban drone and naval sites",
    "s": "CBS News",
@@ -1614,26 +1522,6 @@
     "Second US military intervention in the region this year"
    ],
    "why": "A new geopolitical flashpoint near the US adds to risk-off pressure at year-end, weighing on travel stocks and lifting defense names and volatility."
-  },
-  {
-   "id": "coinbase-xmas-hack-86m",
-   "h": "Coinbase's Christmas Day deposit exploit estimated at $86 million; stock falls",
-   "s": "CoinDesk",
-   "u": "https://www.coindesk.com/markets/2026/12/28/coinbase-s-estimated-usd86-million-christmas-theft-topped-its-quarterly-operating-earnings",
-   "ts": "2026-12-28T05:30:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "COIN",
-    "BTC"
-   ],
-   "sum": "Blockchain trackers estimate attackers took about $86 million from Coinbase on Christmas morning by exploiting a flaw in how the exchange handles incoming deposits. Coinbase says the bug is fixed and customer funds were not affected, but has not confirmed the amount. The estimated loss is larger than the company's entire third-quarter operating profit, though small relative to its cash pile. Coinbase shares fell about 4% premarket.",
-   "pts": [
-    "Loss roughly 40% above Q3 operating profit",
-    "Coinbase calls the incident small",
-    "Shares down about 4% before the open"
-   ],
-   "why": "Security lapses at the largest US exchange hurt confidence in crypto at a time when bitcoin is already in extreme-fear territory."
   },
   {
    "id": "chip-bill-jan1-deadline",
