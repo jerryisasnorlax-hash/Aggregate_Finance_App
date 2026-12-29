@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-28T23:39:37Z",
+ "updated": "2026-12-29T02:40:54Z",
  "items": [
+  {
+   "id": "oil-edges-up-spr-record-low",
+   "h": "Oil ticks up in Asia as Hormuz tanker attacks continue; US emergency reserve hits record low",
+   "s": "Reuters via Yahoo Finance",
+   "u": "https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html",
+   "ts": "2026-12-29T01:44:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "CL=F",
+    "BZ=F",
+    "XLE",
+    "USO"
+   ],
+   "sum": "Crude prices rose about half a percent in early Asian trading Tuesday, with Brent near $90.56 and WTI around $80.33, after two more tankers were hit near Oman on Monday. Government data showed the US Strategic Petroleum Reserve has fallen to about 255.7 million barrels, the lowest level since record keeping began in 1982. Iran continues to rule out talks unless sanctions and the US naval blockade are lifted.",
+   "pts": [
+    "Brent about $90.56, up more than 48% this year",
+    "SPR at roughly 255.7 million barrels, lowest since 1982",
+    "Two tankers struck near Oman on Monday"
+   ],
+   "why": "A depleted emergency reserve leaves less cushion against a supply shock, keeping energy-driven inflation risk alive for bond funds and the broad market."
+  },
+  {
+   "id": "asia-shares-gain-cuba-brief",
+   "h": "Asian stocks open higher on bets the Cuba clash stays short; Nikkei up 0.8%",
+   "s": "Reuters via Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/articles/asia-shares-gain-hopes-cuba-004821572.html",
+   "ts": "2026-12-29T00:48:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "EWJ",
+    "EWY",
+    "SPY"
+   ],
+   "sum": "Asian markets started Tuesday on firmer footing as traders wagered that the US strike on Cuba would not turn into a drawn-out conflict. Japan's Nikkei rose about 0.8% and South Korean shares gained about 1.1% after Monday's chip-driven selloff, while a broad Asia ex-Japan gauge edged up 0.2%. US stock futures slipped about 0.2% and the dollar held near 106.4, with the yen around 162.6 per dollar.",
+   "pts": [
+    "Nikkei +0.8%, Korea +1.1% after Monday's 2% Kospi drop",
+    "S&P 500 futures down about 0.2%",
+    "10-year Treasury yield near 5.03%"
+   ],
+   "why": "A rebound in Japan and Korea supports VXUS after a rough start to the week, but the strong dollar keeps trimming returns on foreign holdings for US investors."
+  },
+  {
+   "id": "equityclock-defensive-tilt",
+   "h": "S&P 500 stalls near 7,400 resistance as defensive sectors take the lead",
+   "s": "Equity Clock",
+   "u": "https://equityclock.com/2026/12/28/stock-market-outlook-for-december-29-2026/",
+   "ts": "2026-12-28T22:30:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "VTI",
+    "XLP",
+    "XLU"
+   ],
+   "sum": "Equity Clock noted that the S&P 500 is sitting just under resistance around 7,400, near its early-December high, and right at its 200-day moving average. Market leadership has tilted toward defensive sectors in the final days of the Santa Claus rally window. The firm said much of December's typical seasonal gain has likely already been captured.",
+   "pts": [
+    "Resistance near 7,400, support near 6,900",
+    "Index sitting on its 200-day average",
+    "Seasonal tailwind largely used up"
+   ],
+   "why": "A defensive tilt into year-end suggests limited near-term upside for VTI and a market still nervous about rates and geopolitics."
+  },
   {
    "id": "yen-weakest-since-july",
    "h": "Dollar index rises to 106.4 as yen slides to its weakest level since July",
@@ -44,6 +110,49 @@
    "why": "Doubts from a top AI spender could cool demand expectations for Nvidia chips and Amazon's cloud rivals."
   },
   {
+   "id": "new-fortress-gopro-jump",
+   "h": "New Fortress Energy and GoPro each jump about 26% in Monday trading",
+   "s": "The Motley Fool",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/",
+   "ts": "2026-12-28T21:56:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "NFE",
+    "GPRO",
+    "TSLA"
+   ],
+   "sum": "Small-cap names New Fortress Energy and GoPro were standout gainers Monday, each rising roughly 26%, though both remain low-priced stocks. Elsewhere, Tesla fell about 2% and Strategy dropped about 3.5% after pausing its bitcoin purchases. The broader market ended slightly lower, weighed by the Cuba strike and new chip export curbs.",
+   "pts": [
+    "NFE about +27% to $5.56; GoPro about +26%",
+    "Tesla down about 2%",
+    "Gold fell about 1% to near $3,608"
+   ],
+   "why": "Speculative small-cap spikes have little effect on broad funds but show traders are still chasing beaten-down names into year-end."
+  },
+  {
+   "id": "trump-cuba-not-finished",
+   "h": "Trump says US is 'not finished' with Cuba and warns Havana against retaliating",
+   "s": "TIME",
+   "u": "https://time.com/article/2026/12/28/us-cuba-strike-attack-trump/",
+   "ts": "2026-12-28T21:42:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "SPY",
+    "CCL",
+    "RCL",
+    "NCLH"
+   ],
+   "sum": "President Trump defended Monday's strike on a military facility and naval shipyard in Havana as a full success and signaled more action could follow, while cautioning Cuba that striking back would be a mistake. US military leaders said small bombs were used and US aircraft faced no fire. Cuba said one person was hurt, suspended diplomatic relations and told US diplomats to leave, while the UN chief said the attack broke international law and Senate Democrats said Congress was not consulted.",
+   "pts": [
+    "Trump hints at further strikes on Cuba",
+    "Cuba reports one injury and cuts diplomatic ties",
+    "UN Secretary-General calls the attack a breach of international law"
+   ],
+   "why": "Signs that the Cuba operation may widen keep a geopolitical risk premium in markets and weigh on cruise lines and airlines with Caribbean exposure."
+  },
+  {
    "id": "us-futures-slip-chip-law",
    "h": "Wall Street ends barely lower after Cuba strike as chip stocks claw back losses",
    "s": "CBS News",
@@ -66,6 +175,28 @@
     "Early losses were cut as oil's spike faded"
    ],
    "why": "A calm close despite a military strike suggests broad US funds like VTI are being driven more by Fed and chip-policy worries than geopolitics."
+  },
+  {
+   "id": "crypto-stocks-slide-dec28",
+   "h": "Robinhood, Coinbase and Strategy drop over 3% as rare-earth miners surge",
+   "s": "The Company Chronicle",
+   "u": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
+   "ts": "2026-12-28T21:10:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "HOOD",
+    "COIN",
+    "MSTR",
+    "USAR"
+   ],
+   "sum": "Crypto-linked stocks were among Monday's weakest, with Robinhood down about 3.7%, Coinbase about 3.6% and Strategy about 3.5% as bitcoin slid below $49,000. Rare-earth names moved the other way, with Critical Metals up about 19% and USA Rare Earth up about 13% on China supply worries. The chip index finished up about 0.8% even as the broader market slipped.",
+   "pts": [
+    "COIN, HOOD and MSTR each down roughly 3.5%",
+    "Critical Metals +19%, USA Rare Earth +13%",
+    "Semiconductor index closed up about 0.8%"
+   ],
+   "why": "Crypto stocks are moving in step with bitcoin's slide, a signal of weak risk appetite that BTC holders should watch."
   },
   {
    "id": "cuba-cuts-ties-us",
@@ -151,6 +282,28 @@
    "why": "A stalled diplomatic track keeps an oil-price risk premium in place, a lingering threat to inflation and bond yields."
   },
   {
+   "id": "fda-ends-covid-device-euas",
+   "h": "FDA ends all remaining emergency authorizations for COVID-19 tests and devices",
+   "s": "Reuters via Investing.com",
+   "u": "https://investing.com/news/stock-market-news/us-fda-ends-all-covid19-medical-device-emergency-use-authorizations-5104954",
+   "ts": "2026-12-28T18:15:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "ABT",
+    "DHR",
+    "TMO",
+    "PRHCX"
+   ],
+   "sum": "The FDA said all leftover emergency use authorizations for COVID-19 medical devices, including diagnostic tests and protective gear, lapsed on Dec. 26. The change follows a mid-year determination by the health secretary that emergency conditions no longer applied. Products still on the market will need standard clearances going forward.",
+   "pts": [
+    "Covers tests, respirators and other devices",
+    "Ends three emergency declarations from 2020",
+    "Products now need normal FDA pathways"
+   ],
+   "why": "A minor regulatory change for diagnostics makers held in health funds like PRHCX, closing a chapter on pandemic-era rules."
+  },
+  {
    "id": "ukraine-smolensk-strike-putin-finland",
    "h": "Ukraine hits Russian missile plant; Putin admits missile strayed into Finland",
    "s": "SquawkNews",
@@ -228,24 +381,6 @@
     "Warmer outlook trims heating demand"
    ],
    "why": "Cheaper gas lowers utility and household energy costs, a small disinflationary offset for bond investors."
-  },
-  {
-   "id": "quantum-stocks-slide-dec28",
-   "h": "Quantum computing stocks slide, with Quantinuum down about 8% and IonQ near 6%",
-   "s": "Benzinga",
-   "u": "https://www.benzinga.com/markets/equities/26/12/64458985/stock-market-today-cuba-strike-china-chip-curbs-natural-gas",
-   "ts": "2026-12-28T17:39:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "IONQ"
-   ],
-   "sum": "Speculative quantum computing shares fell sharply in Monday's risk-off trading. Quantinuum dropped close to 8% and IonQ fell about 6% by midday. The group has been volatile into year-end as investors trim high-flying, unprofitable tech names.",
-   "pts": [
-    "Quantinuum about -7.8%, IonQ about -5.9% midday",
-    "Part of a broader pullback in speculative tech"
-   ],
-   "why": "Shows how quickly speculative tech can swing, a reminder of concentration risk beyond broad index funds."
   },
   {
    "id": "defensives-gain-dec28",
@@ -372,6 +507,29 @@
    "why": "Moderna is a big 2026 health-care winner, so sharp swings can move health-care funds like PRHCX."
   },
   {
+   "id": "mag7-2026-scorecard",
+   "h": "Only three Magnificent 7 stocks are up for 2026, led by Apple and Amazon",
+   "s": "Finbold",
+   "u": "https://finbold.com/biggest-magnificent-7-winners-and-losers-of-2026/",
+   "ts": "2026-12-28T15:53:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "AAPL",
+    "AMZN",
+    "META",
+    "NVDA",
+    "TSLA"
+   ],
+   "sum": "With days left in the year, just three of the seven megacap tech stocks are higher for 2026. Apple leads with a gain of about 27%, Amazon is up about 21% and Meta about 12%. Microsoft is slightly negative, Alphabet is down about 8%, Tesla about 13% and Nvidia is the laggard at roughly 26% lower.",
+   "pts": [
+    "Apple +27%, Amazon +21%, Meta +12%",
+    "Nvidia down about 26%, worst of the group",
+    "Microsoft, Alphabet and Tesla also negative"
+   ],
+   "why": "Your AMZN position is one of the few megacap winners this year, while NVDA has been the biggest drag among them."
+  },
+  {
    "id": "openai-20b-raise-struggles",
    "h": "OpenAI seeks up to $20 billion at $1.25 trillion valuation as Anthropic shares soar",
    "s": "Yahoo Finance",
@@ -435,23 +593,24 @@
    "why": "A softer factory reading slightly eases growth expectations but does little to change hike odds driven by inflation."
   },
   {
-   "id": "kohls-jumps-short-squeeze",
-   "h": "Kohl's climbs about 7% on an upgrade and heavy short interest",
-   "s": "Investing.com",
-   "u": "https://www.investing.com/news/stock-market-news/why-is-kohls-stock-rallying-today-93CH-5104793",
-   "ts": "2026-12-28T15:12:00Z",
+   "id": "apple-stock-of-year-247",
+   "h": "24/7 Wall St. names Apple its stock of the year as its value nears $5 trillion",
+   "s": "24/7 Wall St.",
+   "u": "https://247wallst.com/investing/2026/12/28/stock-of-the-year-apple/",
+   "ts": "2026-12-28T15:13:00Z",
    "imp": "l",
    "cat": "Business",
    "rel": [
-    "KSS"
+    "AAPL",
+    "GOOGL"
    ],
-   "sum": "Kohl's shares rose roughly 7% in morning trade, rebounding from multi-week lows. A weekend upgrade pointed to the retailer's first positive comparable sales in 18 quarters, and short interest above a quarter of the float amplified the move. Thin holiday volume also made the shares more volatile; gains later narrowed.",
+   "sum": "24/7 Wall St. picked Apple as its top stock of 2026 after a gain of about 28% that pushed its market value to around $5 trillion. The outlet credited Apple's deal to use Google's Gemini as the AI engine across its devices, reportedly costing about $1 billion a year. Among Dow stocks, Chevron and Coca-Cola were also strong performers this year.",
    "pts": [
-    "Up about 7% early, later pared",
-    "Short interest above 27% of float",
-    "Upgrade cites return to sales growth"
+    "Apple up about 28% in 2026",
+    "Gemini licensing deal central to AI strategy",
+    "Chevron and Coca-Cola also big Dow gainers"
    ],
-   "why": "A minor retail story, but it shows how heavily shorted stocks can swing in thin year-end trading."
+   "why": "Apple is one of the largest weights in VTI, so its strength has helped offset weakness in other tech names this year."
   },
   {
    "id": "trump-iran-final-period",
@@ -514,24 +673,6 @@
    "why": "Security incidents add to fragile crypto sentiment, which also weighs on bitcoin."
   },
   {
-   "id": "valvoline-proxy-fight",
-   "h": "Valvoline faces activist proxy fight",
-   "s": "EverHint",
-   "u": "https://www.everhint.com/global-business-news-december-28-2026-midday-update-last-12-hours-pacific-time/",
-   "ts": "2026-12-28T15:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "VVV"
-   ],
-   "sum": "Quick-lube chain Valvoline is facing a proxy contest from an activist investor seeking changes at the company. Details of the board nominees and demands are expected in upcoming filings. Activist campaigns often push for cost cuts, buybacks or a sale.",
-   "pts": [
-    "Activist launches proxy fight at Valvoline",
-    "Board changes and strategy at stake"
-   ],
-   "why": "Activist pressure can unlock value in mid-cap holdings found in broad US index funds."
-  },
-  {
    "id": "microsoft-adds-gpt63-claude56",
    "h": "Microsoft adds OpenAI's GPT-6.3 Astra and Anthropic's new Claude models to Copilot",
    "s": "Dataconomy",
@@ -550,46 +691,6 @@
     "Early GPT-Ada access for select firms"
    ],
    "why": "Wider enterprise use of Anthropic models supports the value of Amazon's large Anthropic stake and AI cloud demand broadly."
-  },
-  {
-   "id": "etf-worst-post-xmas-open",
-   "h": "QQQ and SPY post their worst post-Christmas opens since launch",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
-   "ts": "2026-12-28T14:40:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "QQQ",
-    "SPY"
-   ],
-   "sum": "The Nasdaq 100 ETF opened about 0.7% lower Monday, its weakest post-Christmas open since 1999. The S&P 500 ETF opened down about 0.5%, its worst such open since 1993. Losses narrowed later in the session. The weak start dents hopes for a traditional Santa Claus rally.",
-   "pts": [
-    "QQQ opened -0.7%",
-    "SPY opened -0.5%",
-    "Santa rally window under pressure"
-   ],
-   "why": "Seasonal year-end strength is in question, though losses for broad funds eased later in the day."
-  },
-  {
-   "id": "jnj-ollin-2-2b-close",
-   "h": "Johnson & Johnson completes $2.2 billion Ollin Biosciences purchase",
-   "s": "SquawkNews",
-   "u": "https://squawknews.com/brief/livecast/2026-12-28",
-   "ts": "2026-12-28T14:20:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "JNJ",
-    "PRHCX"
-   ],
-   "sum": "Johnson & Johnson closed its roughly $2.2 billion acquisition of Ollin Biosciences. The deal adds eye disease drug candidates to J&J's pipeline. It is part of a busy year of biotech buyouts by large drugmakers. No change to J&J guidance was announced.",
-   "pts": [
-    "$2.2B deal closed",
-    "Adds ophthalmology pipeline",
-    "Continues big-pharma biotech buying"
-   ],
-   "why": "Steady pharma M&A supports valuations of the biotech holdings in health funds like PRHCX."
   },
   {
    "id": "russia-massive-strike-warning",
@@ -651,25 +752,6 @@
     "SGRY at 52-week high"
    ],
    "why": "Healthcare M&A activity matters for health funds like PRHCX that hold managed-care and provider stocks."
-  },
-  {
-   "id": "fervo-geoblocks-online",
-   "h": "Fervo Energy brings two more geothermal plants online ahead of schedule",
-   "s": "EverHint",
-   "u": "https://www.everhint.com/global-business-news-december-28-2026-midday-update-last-12-hours-pacific-time/",
-   "ts": "2026-12-28T14:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "ICLN"
-   ],
-   "sum": "Geothermal developer Fervo Energy said its GeoBlocks 2 and 3 projects reached commercial operation earlier than planned. The additional capacity comes as data centers hunt for round-the-clock clean power. Fervo is one of the most closely watched private next-generation energy firms.",
-   "pts": [
-    "GeoBlocks 2 and 3 now commercially operating",
-    "Finished ahead of schedule",
-    "Targets 24/7 clean power demand from data centers"
-   ],
-   "why": "New firm power sources matter for AI data center growth that drives Nvidia and Amazon spending."
   },
   {
    "id": "nvidia-frontier-model-plan",
@@ -773,26 +855,6 @@
    "why": "If OpenAI's growth stalls, the AI capex boom that has driven NVDA, cloud providers and index gains could slow."
   },
   {
-   "id": "anthropic-shares-dip-premarket",
-   "h": "Anthropic shares slip 2% premarket after hitting post-IPO high last week",
-   "s": "Benzinga",
-   "u": "https://www.benzinga.com/trading-ideas/movers/26/12/64446708/bilibili-strive-anthropic-and-other-big-stocks-moving-lower-in-mondays-pre-market-session",
-   "ts": "2026-12-28T13:02:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "ANT",
-    "AMZN",
-    "GOOGL"
-   ],
-   "sum": "Anthropic stock fell about 2.3% to roughly $154 in premarket trading Monday, a day after closing at its highest level since its Nov. 19 market debut. The drop came amid a broad tech pullback tied to the new chip export law and Chinese AI labs shifting to Huawei hardware. Other AI and crypto-linked names such as Super Micro and Bitdeer also fell.",
-   "pts": [
-    "Shares near $154 premarket",
-    "Part of a broad AI-stock pullback"
-   ],
-   "why": "Amazon is a major Anthropic backer, so swings in Anthropic's value can affect sentiment around AMZN's AI bets."
-  },
-  {
    "id": "nvda-down-24pct-2026-revenue",
    "h": "Nvidia heads into 2027 down nearly 24% for the year even as revenue almost doubled",
    "s": "24/7 Wall St.",
@@ -812,24 +874,25 @@
    "why": "For NVDA holders, the year shows sentiment and policy risk overpowering strong fundamentals."
   },
   {
-   "id": "bitmine-buyback-eth",
-   "h": "Bitmine buys back $27 million of stock and lifts ether holdings above 6.1 million",
-   "s": "The Crypto Basic",
-   "u": "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/",
-   "ts": "2026-12-28T13:00:00Z",
-   "imp": "l",
-   "cat": "Crypto",
+   "id": "ukraine-new-year-truce-dec30",
+   "h": "Russia-Ukraine New Year truce set to start Dec. 30 as Kyiv braces for a big strike first",
+   "s": "Kyiv Post",
+   "u": "https://www.kyivpost.com/post/94109",
+   "ts": "2026-12-28T12:35:00Z",
+   "imp": "m",
+   "cat": "World",
    "rel": [
-    "BMNR",
-    "ETH"
+    "VXUS",
+    "VGK",
+    "BZ=F"
    ],
-   "sum": "Ether treasury company Bitmine repurchased about 2 million of its shares at an average near $13.48 over the past week. It also added roughly 1,100 ETH, bringing its holdings to about 6.12 million, most of which is staked. The firm's ether stash is worth around $10 billion, about 5% of total supply.",
+   "sum": "A 48-hour New Year ceasefire between Russia and Ukraine is scheduled to begin late on Dec. 30 and run through Jan. 1, the second of three holiday pauses. Ukraine said Russia committed thousands of violations during the Christmas truce, and Kyiv was hit by an attack shortly after it ended. Ukrainian officials warn Moscow may launch a major missile strike before the new pause, while Kyiv proposes resuming three-way talks with the US and Russia after New Year.",
    "pts": [
-    "~2M shares repurchased for about $27M",
-    "Holds ~6.12M ETH, mostly staked",
-    "Roughly 5% of ether supply"
+    "Truce runs about 48 hours from Dec. 30",
+    "Ukraine reported over 7,000 violations of the Christmas pause",
+    "Kyiv seeks new talks in Abu Dhabi after New Year"
    ],
-   "why": "Crypto treasury firms trading below asset value are turning to buybacks, a sign of stress in that corner of the market."
+   "why": "Progress or setbacks in the war affect European energy prices and sentiment, which feed into international stock funds like VXUS."
   },
   {
    "id": "treasury-10y-5pct-dec28",
@@ -934,25 +997,6 @@
    "why": "Diplomatic fallout with China and Latin America adds geopolitical risk that could weigh on trade and emerging-market holdings."
   },
   {
-   "id": "megaspeed-singapore-nvidia-servers",
-   "h": "Singapore charges Megaspeed over $162 million of Nvidia-equipped servers",
-   "s": "FXStreet",
-   "u": "https://www.fxstreet.com/analysis/singapore-identifies-576-nvidia-servers-in-megaspeed-prosecution-202612281123",
-   "ts": "2026-12-28T11:23:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "DELL"
-   ],
-   "sum": "Singapore prosecutors have charged Megaspeed with conspiring to move about $162 million worth of servers fitted with Nvidia chips, covering 576 Dell and Asus H800 systems. Five people and seven companies face charges, and the case returns to court in February. The prosecution sharpens scrutiny of how high-end AI chips may be diverted around export rules.",
-   "pts": [
-    "576 H800 servers named in charges",
-    "Case adjourned until Feb. 22"
-   ],
-   "why": "Chip diversion cases raise compliance and reputational risks for Nvidia as export rules tighten."
-  },
-  {
    "id": "deepseek-moonshot-huawei-chips",
    "h": "DeepSeek and Moonshot AI lean on Huawei chips, adding to Nvidia's China worries",
    "s": "Benzinga",
@@ -973,26 +1017,6 @@
    "why": "Signals Nvidia could lose more of the China market permanently, not just during the export ban."
   },
   {
-   "id": "anthropic-device-check-pulled",
-   "h": "Anthropic pulls hidden Windows device-check module from Claude Desktop",
-   "s": "Carly AI",
-   "u": "https://www.usecarly.com/blog/ai-news-2026-12-28/",
-   "ts": "2026-12-28T11:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "ANT",
-    "AMZN"
-   ],
-   "sum": "Researchers found a hidden module in Claude Desktop for Windows that gathered detailed system information. Anthropic said it was a limited test to catch account farms and resold access and did not read chats. New builds released Monday remove it. Privacy questions could draw scrutiny as the company trades near record highs.",
-   "pts": [
-    "Module collected dozens of system fields",
-    "Anthropic says it targeted account abuse",
-    "Removed in Monday builds"
-   ],
-   "why": "A minor reputational issue for Anthropic, in which AMZN holds a large stake."
-  },
-  {
    "id": "us-letter-iran-direct-talks",
    "h": "Iran rules out US talks unless sanctions and naval blockade are lifted",
    "s": "Reuters via Deccan Herald",
@@ -1011,30 +1035,6 @@
     "Hormuz reopening tied to US concessions"
    ],
    "why": "Hopes for a deal that reopens Hormuz and cools oil prices look further off, keeping inflation and rate risks elevated."
-  },
-  {
-   "id": "cruise-airlines-cuba-premarket",
-   "h": "Cruise lines and airlines fall premarket after US strike on Cuba",
-   "s": "Investing.com",
-   "u": "https://za.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-4644099",
-   "ts": "2026-12-28T10:50:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "CCL",
-    "RCL",
-    "NCLH",
-    "DAL",
-    "AAL",
-    "MP",
-    "USAR"
-   ],
-   "sum": "Travel stocks slid in early trading as investors reacted to the US strikes on Havana. Royal Caribbean and Carnival each fell about 3%, Norwegian Cruise Line lost more than 2%, and Delta and American Airlines dropped 1.5-2%. Rare-earth names moved the other way, with USA Rare Earth and MP Materials gaining on expectations of tighter Chinese export rules.",
-   "pts": [
-    "Caribbean-exposed travel names hit hardest",
-    "Rare-earth stocks rally on China supply worries"
-   ],
-   "why": "Shows how geopolitical shocks rotate money across sectors within broad index funds."
   },
   {
    "id": "btc-48k-eth-1530-dec28",
@@ -1076,78 +1076,6 @@
     "No effective date yet"
    ],
    "why": "New Chinese AI rules could shape the outlook for Chinese tech stocks in international funds."
-  },
-  {
-   "id": "vietnam-first-crypto-exchange",
-   "h": "Vietnam licenses its first crypto exchange under a five-year pilot",
-   "s": "The Crypto Basic",
-   "u": "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/",
-   "ts": "2026-12-28T10:00:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "BTC"
-   ],
-   "sum": "Vietnam granted its first licence to a domestic digital asset exchange, Sacom Crypto Asset Exchange, as part of a five-year pilot program. The platform has about $381 million in charter capital. Local investors get six months to move activity onto licensed venues.",
-   "pts": [
-    "First licensed exchange is SCEX",
-    "Five-year regulatory pilot",
-    "Six-month transition for domestic users"
-   ],
-   "why": "Gradual legal access in large retail markets supports longer-term crypto adoption."
-  },
-  {
-   "id": "kremlin-condemns-cuba-strike",
-   "h": "Kremlin calls US strike on Cuba unprovoked aggression that may hurt ties",
-   "s": "The Moscow Times",
-   "u": "https://www.themoscowtimes.com/2026/12/28/russia-denounces-us-strike-on-cuba-as-unprovoked-act-of-aggression-a812626",
-   "ts": "2026-12-28T09:35:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [],
-   "sum": "Russia denounced the US strike on Havana as an unprovoked act of aggression and warned it could damage relations between Moscow and Washington. Iran and China also criticized the attack. The reaction comes as the US and Russia are trying to hold a New Year ceasefire in Ukraine together.",
-   "pts": [
-    "Russia, Iran and China condemn the strike",
-    "Risk to fragile US-Russia diplomacy"
-   ],
-   "why": "Wider diplomatic fallout could complicate Ukraine truce efforts that markets have been watching."
-  },
-  {
-   "id": "china-gold-imports-nov",
-   "h": "China's November gold imports via Hong Kong drop about 18%",
-   "s": "SquawkNews",
-   "u": "https://squawknews.com/brief/livecast/2026-12-28",
-   "ts": "2026-12-28T09:35:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "GLD"
-   ],
-   "sum": "China's net gold imports through Hong Kong fell nearly 18% in November from October. Weaker Chinese buying adds to pressure on bullion, which fell about 1% Monday. Gold is on track for its weakest year in over a decade as the dollar and rate-hike bets climb. Silver and platinum also slid.",
-   "pts": [
-    "Net imports down 17.8% m/m",
-    "Gold down about 1% Monday",
-    "Third straight weekly drop"
-   ],
-   "why": "Fading Chinese demand removes a key support for gold prices."
-  },
-  {
-   "id": "prysmian-tkh-fiber-deal",
-   "h": "Prysmian agrees to buy TKH's optical fiber business for 225 million euros",
-   "s": "Reuters via Devdiscourse",
-   "u": "https://www.devdiscourse.com/article/international/4026138-european-shares-inch-up-as-energy-gains-offset-chip-concerns",
-   "ts": "2026-12-28T09:30:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "PRY"
-   ],
-   "sum": "Italian cable maker Prysmian will acquire the optical fiber operations of Dutch group TKH in a deal valuing the unit at 225 million euros. The transaction is expected to close in the first half of 2027. Prysmian shares rose modestly on the news.",
-   "pts": [
-    "Enterprise value of EUR 225M",
-    "Closing expected H1 2027"
-   ],
-   "why": "Fiber demand tied to data centers keeps driving dealmaking among European industrial names held in international funds."
   },
   {
    "id": "taiwan-rejects-trump-china-remark",
@@ -1277,6 +1205,27 @@
     "Shares down about 4% before the open"
    ],
    "why": "Security lapses at the largest US exchange hurt confidence in crypto at a time when bitcoin is already in extreme-fear territory."
+  },
+  {
+   "id": "btc-mining-difficulty-annual-drop",
+   "h": "Bitcoin mining difficulty on course for its first yearly decline",
+   "s": "KuCoin News",
+   "u": "https://www.kucoin.com/news/flash/bitcoin-mining-difficulty-on-track-for-first-annual-decline-amid-rising-costs",
+   "ts": "2026-12-28T05:00:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "MARA",
+    "RIOT"
+   ],
+   "sum": "Bitcoin's mining difficulty, a measure of how hard it is to mine new coins, is set to end 2026 lower than it started for the first time since the network launched in 2009. Rising costs and a weaker bitcoin price have squeezed miner profits and pushed some operators to shut down machines. The trend reflects stress among miners rather than a direct change in demand for bitcoin.",
+   "pts": [
+    "First annual decline in network history",
+    "Miner margins pressured by costs and lower prices",
+    "Some hashpower has gone offline"
+   ],
+   "why": "Miner stress can lead to forced bitcoin sales, adding supply pressure for BTC holders already facing a weak market."
   },
   {
    "id": "gold-slips-3600-dec28",
@@ -1507,6 +1456,92 @@
     "Arrived ahead of the original timeline"
    ],
    "why": "Earlier supply of next-generation memory supports Nvidia's product roadmap and pressures rival Micron."
+  },
+  {
+   "id": "intel-china-crescent-island",
+   "h": "Intel reportedly lines up over $20 billion of Chinese AI chip commitments",
+   "s": "The CODEW",
+   "u": "https://www.thecodew.com/2026/12/the-newsroom-december-28-2026.html",
+   "ts": "2026-12-27T23:22:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "INTC",
+    "NVDA",
+    "AMD",
+    "BABA"
+   ],
+   "sum": "Intel has reportedly secured preliminary commitments from ByteDance, Alibaba and Tencent for more than two million of its Crescent Island AI chips, a package said to be worth over $20 billion. The chips are reportedly priced between about $8,000 and $11,000 each, with mass production expected in the second quarter of 2027. No formal orders have been confirmed, and the reports come as new US chip export curbs are set to become law.",
+   "pts": [
+    "ByteDance, Alibaba and Tencent named as buyers",
+    "More than 2 million chips, priced $8,000-$11,000",
+    "Volume production targeted for Q2 2027"
+   ],
+   "why": "If confirmed, Intel could win China AI demand that Nvidia is increasingly shut out of, though the new export law may limit or block such sales."
+  },
+  {
+   "id": "sk-hynix-10b-ai-fund",
+   "h": "SK hynix approves about $10 billion fund for AI and chip investments through 2027",
+   "s": "The CODEW",
+   "u": "https://www.thecodew.com/2026/12/the-newsroom-december-28-2026.html",
+   "ts": "2026-12-27T23:22:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "000660.KS",
+    "NVDA",
+    "MU"
+   ],
+   "sum": "SK hynix's board signed off on roughly 13.4 trillion won, around $10 billion, for an externally managed fund focused on AI and semiconductor investments. The money will be contributed in quarterly installments through 2027. The move comes after a record quarter for the memory maker, which is a key supplier of high-bandwidth memory for Nvidia's AI chips.",
+   "pts": [
+    "About 13.4 trillion won committed",
+    "Fund run by outside managers through 2027",
+    "Follows record profits on AI memory demand"
+   ],
+   "why": "Heavy reinvestment by a top Nvidia memory supplier signals the AI hardware build-out is still being funded aggressively heading into 2027."
+  },
+  {
+   "id": "nvidia-hardware-rental-idea",
+   "h": "Nvidia's Huang floats renting out AI hardware instead of only selling it",
+   "s": "The CODEW",
+   "u": "https://www.thecodew.com/2026/12/the-newsroom-december-28-2026.html",
+   "ts": "2026-12-27T23:22:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "CRWV",
+    "ORCL"
+   ],
+   "sum": "Nvidia CEO Jensen Huang said on a podcast that the company is weighing renting AI computing hardware to customers rather than relying solely on outright sales. The idea comes alongside Nvidia's push to build its own frontier AI models. Nvidia shares are down roughly a quarter this year even though Wall Street analysts remain overwhelmingly bullish.",
+   "pts": [
+    "Rental model would compete more directly with cloud providers",
+    "Pairs with Nvidia's frontier-model plans",
+    "Stock down roughly 25% in 2026"
+   ],
+   "why": "A shift toward renting compute could smooth Nvidia's revenue but put it in competition with its own cloud customers, a key debate for NVDA holders."
+  },
+  {
+   "id": "william-blair-ai-monetization",
+   "h": "William Blair calls 2027 a make-or-break year for turning AI spending into profit",
+   "s": "The CODEW",
+   "u": "https://www.thecodew.com/2026/12/the-newsroom-december-28-2026.html",
+   "ts": "2026-12-27T23:22:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "MSFT",
+    "ORCL",
+    "AMZN",
+    "NVDA"
+   ],
+   "sum": "Analysts at William Blair said 2027 will test whether the huge AI investment wave starts paying off. Microsoft and Oracle together spent about 97% of their operating cash flow on capital projects in the first nine months of 2026, leaving combined free cash flow slightly negative versus a large positive figure a year earlier. Big cloud companies have also sold more than $200 billion of bonds to fund the build-out.",
+   "pts": [
+    "MSFT and ORCL capex roughly matched operating cash flow",
+    "Combined free cash flow swung to about -$17.5 billion",
+    "Cloud giants issued about $217 billion of bonds"
+   ],
+   "why": "Rising debt-funded AI spending raises the stakes for Amazon, Nvidia and other megacaps that dominate VTI if revenue growth does not keep pace."
   },
   {
    "id": "trump-china-farm-deal-dead",
