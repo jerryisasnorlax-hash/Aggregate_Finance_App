@@ -1,6 +1,256 @@
 {
- "updated": "2026-12-30T20:50:00Z",
+ "updated": "2026-12-30T23:39:53Z",
  "items": [
+  {
+   "id": "btc-holds-48k-after-minutes",
+   "h": "Bitcoin holds above $48,000 after Fed minutes signal more hikes",
+   "s": "Motley Fool",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead/",
+   "ts": "2026-12-30T22:30:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "ETH",
+    "IBIT"
+   ],
+   "sum": "Bitcoin hovered above $48,000 late Wednesday after the Fed minutes pointed to more rate increases next year. The token gave back part of an earlier move toward $49,000. It is down roughly 44% in 2026 with two sessions left, and sentiment gauges sit in extreme fear.",
+   "pts": [
+    "Bitcoin holding above $48,000",
+    "Down ~44% in 2026",
+    "Fed hike outlook weighs on risk assets"
+   ],
+   "why": "Tighter policy keeps pressure on BTC heading into 2027."
+  },
+  {
+   "id": "china-condemns-cuba-strike",
+   "h": "China joins global criticism of US strike on Cuba as pressure builds for evidence",
+   "s": "Reuters via Investing.com",
+   "u": "https://au.investing.com/news/economy-news/world-shares-stay-down-after-hawkish-fed-minutes-oil-drops-4858478",
+   "ts": "2026-12-30T22:00:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "FXI",
+    "VXUS"
+   ],
+   "sum": "China added its voice to international condemnation of this week's US strike on Cuba. The White House faces growing pressure to show evidence that Cuba posed a serious threat. The episode adds to US-China friction already heightened by the new chip export law.",
+   "pts": [
+    "China condemns US strike on Cuba",
+    "White House pressed for evidence",
+    "Adds to US-China tensions"
+   ],
+   "why": "Rising US-China friction is a risk for international holdings in VXUS."
+  },
+  {
+   "id": "gold-steadies-3605-dec29",
+   "h": "Gold heads for its worst year since 2013 as it settles near $3,523",
+   "s": "Reuters via Investing.com",
+   "u": "https://au.investing.com/news/economy-news/world-shares-stay-down-after-hawkish-fed-minutes-oil-drops-4858478",
+   "ts": "2026-12-30T21:30:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD",
+    "SLV"
+   ],
+   "sum": "Spot gold slipped about 0.5% to roughly $3,523 an ounce Wednesday, and February futures settled about 0.9% lower near $3,534. The metal is down more than 18% in 2026, on track for its biggest annual drop since 2013. It now sits more than 37% below its January record near $5,595. A strong dollar and rising rate-hike expectations have weighed on prices.",
+   "pts": [
+    "Spot gold ~$3,523, down 0.5%",
+    "Down 18%+ in 2026, worst since 2013",
+    "37% below January's record"
+   ],
+   "why": "Gold's slide reflects the same tight-money pressure weighing on bond funds."
+  },
+  {
+   "id": "nvda-meta-slide-dec30",
+   "h": "Nvidia falls 2.5% and Meta 3% as tech leads the year-end slide",
+   "s": "AP via WPTF",
+   "u": "https://www.wptf.com/2026/12/30/the-closing-bell-wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day/",
+   "ts": "2026-12-30T21:15:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "META",
+    "MU",
+    "QQQ"
+   ],
+   "sum": "Big tech names led Wednesday's decline. Nvidia closed down about 2.5% and is now off roughly 27% for 2026, while Meta lost about 3.1%. Apple, Alphabet, Broadcom and Micron also fell between about 1% and 2.5%. Chip stocks were pressured by rate worries and a new US law restricting AI chip sales to China that takes effect in the new year.",
+   "pts": [
+    "Nvidia -2.5%, down ~27% in 2026",
+    "Meta -3.1%, Micron -2.4%",
+    "China chip law looms Jan. 1"
+   ],
+   "why": "Directly affects NVDA holders and the tech-heavy growth funds in the portfolio."
+  },
+  {
+   "id": "vix-17-small-caps-dec30",
+   "h": "Small caps drop 1.6% and the VIX jumps nearly 9% to about 16.9",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+   "ts": "2026-12-30T21:10:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "VIX",
+    "IWM"
+   ],
+   "sum": "The Russell 2000 small-cap index closed down about 1.6% at roughly 2,642, underperforming the large-cap benchmarks. The CBOE Volatility Index rose close to 9% to near 16.9. Smaller, more indebted companies tend to suffer most when rate-hike expectations climb.",
+   "pts": [
+    "Russell 2000 -1.6% to ~2,642",
+    "VIX up ~8.6% to ~16.9"
+   ],
+   "why": "Rising volatility signals investors are hedging more into the new year."
+  },
+  {
+   "id": "us-futures-edge-up-dec30",
+   "h": "Stocks fall for a third day after hawkish Fed minutes; Dow closes below 50,000",
+   "s": "Motley Fool",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/",
+   "ts": "2026-12-30T21:05:00Z",
+   "imp": "h",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "QQQ",
+    "DIA",
+    "VTI"
+   ],
+   "sum": "Wall Street closed lower for a third straight session after the Fed minutes pointed to more rate hikes in 2027. The S&P 500 lost 0.84% to about 7,331, the Dow fell 0.98% to roughly 49,960 and the Nasdaq Composite dropped 0.83% to about 24,730. Energy was the only sector to finish higher, and around nine in ten S&P stocks declined. The S&P is still up roughly 6.7% for 2026 with one session left.",
+   "pts": [
+    "S&P 500 -0.84%, Dow -0.98%, Nasdaq -0.83%",
+    "Third straight losing session",
+    "Energy the only sector higher"
+   ],
+   "why": "A weak finish trims 2026 returns for broad funds like VTI heading into the final trading day."
+  },
+  {
+   "id": "china-pmi-due-dec31",
+   "h": "China's December factory PMI due tonight; Japan and Korea markets closed",
+   "s": "InvestingLive",
+   "u": "https://investinglive.com/central-banks/event-calendar-in-asia-thursday-dec-31-2026-china-pmis-after-impactful-fomc-minutes/",
+   "ts": "2026-12-30T20:54:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "FXI",
+    "VXUS"
+   ],
+   "sum": "China's official December purchasing managers' indexes are due at 01:30 GMT Thursday. Economists expect manufacturing near 49.5, still below the 50 line separating growth from contraction. Japan and South Korea are closed for the holiday, while Hong Kong and Australia close early. A private manufacturing survey follows on Jan. 4.",
+   "pts": [
+    "Manufacturing PMI seen ~49.5",
+    "Released 01:30 GMT Thursday",
+    "Japan, Korea closed; HK, Australia half day"
+   ],
+   "why": "China's factory data sets the tone for Asian holdings in VXUS."
+  },
+  {
+   "id": "trump-media-truth-social-ruling",
+   "h": "Trump Media sinks 10% after judge questions early access to Truth Social posts",
+   "s": "AP via WPTF",
+   "u": "https://www.wptf.com/2026/12/30/the-closing-bell-wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day/",
+   "ts": "2026-12-30T20:45:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "DJT"
+   ],
+   "sum": "Shares of Trump Media and Technology Group fell about 10% on Wednesday. A federal judge said the president is likely violating the Constitution by letting Wall Street firms see his Truth Social posts before the public. The ruling threatens a data product the company had been selling to traders. It adds legal risk to an already volatile stock.",
+   "pts": [
+    "Trump Media down ~10%",
+    "Judge sees likely constitutional violation",
+    "Early-access data product at risk"
+   ],
+   "why": "A niche stock, but it shows legal risk around market-moving political posts."
+  },
+  {
+   "id": "oil-drops-2pct-stockpiles-dec30",
+   "h": "Oil settles down about 3% after surprise US crude build",
+   "s": "Reuters via Investing.com",
+   "u": "https://au.investing.com/news/economy-news/world-shares-stay-down-after-hawkish-fed-minutes-oil-drops-4858478",
+   "ts": "2026-12-30T20:30:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "CL=F",
+    "BZ=F",
+    "XLE"
+   ],
+   "sum": "Crude prices fell sharply after government data showed US inventories rose by about 5 million barrels when a draw had been expected. Brent settled down roughly 2.6% at about $87.03 and WTI lost around 3.3% to about $76.36. Even so, both benchmarks remain on course for their largest annual gains since 2021 because of supply disruptions from the Iran war. Energy was still the only S&P sector to finish higher.",
+   "pts": [
+    "Brent ~$87.03, -2.6%; WTI ~$76.36, -3.3%",
+    "US crude stocks rose ~5M barrels",
+    "Still set for biggest yearly gain since 2021"
+   ],
+   "why": "Cheaper oil eases inflation pressure that has been pushing the Fed toward more hikes."
+  },
+  {
+   "id": "cyber-networking-records-dec29",
+   "h": "Cybersecurity stocks rally again: Rubrik up ~9%, Okta and CrowdStrike gain",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+   "ts": "2026-12-30T20:15:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "CRWD",
+    "PANW",
+    "FTNT",
+    "RBRK",
+    "OKTA",
+    "S",
+    "CIBR",
+    "BUG"
+   ],
+   "sum": "Security software names rose for another day even as the broad market fell, driven by the theft of Google Gemini model code. Rubrik gained close to 9%, SentinelOne about 7.5%, Okta around 4% to 5% and CrowdStrike about 3%. Palo Alto Networks, Fortinet and Akamai also rose. The Global X Cybersecurity ETF set a new high.",
+   "pts": [
+    "Rubrik ~+9%, SentinelOne ~+7.5%",
+    "Okta ~+5%, CrowdStrike ~+3%",
+    "Rally tied to the Gemini code theft"
+   ],
+   "why": "Cybersecurity is one of the few tech pockets rising this week, a meaningful weight in growth funds like FACGX."
+  },
+  {
+   "id": "fermi-605mw-sublease-plunge",
+   "h": "Fermi falls 18% despite a 605 MW data-center lease with a hyperscaler",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+   "ts": "2026-12-30T20:10:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "FRMI"
+   ],
+   "sum": "Fermi shares reversed an early 10% gain to close down nearly 18%. The company signed a sublease with an unnamed hyperscaler for 605 megawatts, phased in from late 2027 to mid-2028. Investors focused on a clause that lets the customer walk away if final terms aren't agreed by March 31, 2027. The swing shows growing skepticism about AI infrastructure deals.",
+   "pts": [
+    "605 MW lease with unnamed hyperscaler",
+    "Customer can exit by March 31, 2027",
+    "Stock -18% after early gains"
+   ],
+   "why": "A sign the market is demanding firmer commitments from AI data-center plays."
+  },
+  {
+   "id": "sp500-death-cross-dec30",
+   "h": "S&P 500 flashes a 'death cross' for the first time since April 2025",
+   "s": "TLDR Daily News",
+   "u": "https://tldrdailynews.com/news/business/markets/us-stocks-extend-decline-as-ai-concerns-and-fed-minutes-fuel-selloff-yfghklyrnv",
+   "ts": "2026-12-30T20:04:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "DIA",
+    "VTI"
+   ],
+   "sum": "The S&P 500 and the Dow both formed a so-called death cross, where the 50-day moving average falls below the 200-day average. It is the first such signal since April 2025. Chart watchers see it as a sign of weakening momentum, though it has a mixed record as a predictor. The S&P is also on pace for a fourth straight monthly decline.",
+   "pts": [
+    "50-day average below the 200-day",
+    "First since April 2025",
+    "S&P set for fourth monthly loss"
+   ],
+   "why": "Technical weakness can make the early-2027 path bumpier for broad index funds like VTI."
+  },
   {
    "id": "fed-jan-hike-85-march-odds",
    "h": "Traders lift bets on January and March Fed hikes after the minutes",
@@ -23,65 +273,25 @@
    "why": "Repeated hikes would keep short-term yields high and weigh on bond fund prices."
   },
   {
-   "id": "gold-steadies-3605-dec29",
-   "h": "Gold slips to about $3,527 and silver drops 1.5% after the Fed minutes",
-   "s": "Benzinga",
-   "u": "https://www.benzinga.com/markets/macro-economic-events/26/12/64516598/fed-minutes-hawkish-santa-rally-vanishes-wall-street-sinks",
+   "id": "fed-minutes-neutral-rate-3-4",
+   "h": "Fed minutes: officials lift neutral-rate estimate and call inflation broad-based",
+   "s": "Vista Partners",
+   "u": "https://vistapglobal.com/stocks-slide-as-fed-minutes-point-to-more-2027-rate-hikes-while-cybersecurity-shares-surge-ant-bug-crwd-eprx-hstxf-modd-nvda-okta-panw-spcx-tsla-vix-zs/",
    "ts": "2026-12-30T19:30:00Z",
-   "imp": "l",
-   "cat": "Commodities",
+   "imp": "m",
+   "cat": "Economy",
    "rel": [
-    "GLD",
-    "SLV"
+    "TLT",
+    "BND",
+    "SPY"
    ],
-   "sum": "Precious metals lost ground as the Fed minutes reinforced expectations for more rate hikes. Gold fell about 0.4% to near $3,527 an ounce after briefly steadying above $3,550 earlier, and silver slid about 1.5% to around $40.55. A dollar near a 21-month high adds pressure. Gold is down roughly 17% this year and silver about 40%.",
+   "sum": "Details in the December minutes show officials raised their estimate of the neutral interest rate to about 3.4%, up from September. A majority described inflation as broad-based, pointing to data-center construction demand, high energy prices and tariffs. The median projection calls for two more hikes in 2027, and eight of 19 officials see three. Futures now price a high chance of a January hike.",
    "pts": [
-    "Gold ~$3,527, down 0.4%",
-    "Silver ~$40.55, down 1.5%",
-    "Gold down ~17% in 2026"
+    "Neutral rate estimate ~3.4%",
+    "Median sees two 2027 hikes; 8 of 19 see three",
+    "Data centers, energy, tariffs cited"
    ],
-   "why": "Gold's slide reflects the same tight-money pressure weighing on bond funds."
-  },
-  {
-   "id": "us-futures-edge-up-dec30",
-   "h": "Stocks slide more than 1% after hawkish Fed minutes; Santa rally fades",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
-   "ts": "2026-12-30T19:23:00Z",
-   "imp": "h",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "QQQ",
-    "DIA",
-    "VTI"
-   ],
-   "sum": "US stocks extended their losses Wednesday afternoon after the Fed minutes signaled more rate hikes. By about 2:20 p.m. ET the S&P 500 was down roughly 1.2% near 7,308, the Dow was off about 1.1% below 50,000 and the Nasdaq Composite fell around 1.3%. Small caps fared worse, with the Russell 2000 down about 1.6%. The pullback has left the S&P below where the traditional Santa Claus rally window began.",
-   "pts": [
-    "S&P 500 down ~1.2% near 7,308",
-    "Dow slips below 50,000",
-    "Russell 2000 down ~1.6%"
-   ],
-   "why": "A fourth losing session into year-end trims 2026 returns for broad funds like VTI."
-  },
-  {
-   "id": "vix-17-small-caps-dec30",
-   "h": "Volatility gauge jumps about 9% toward 17 as small caps lead declines",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
-   "ts": "2026-12-30T19:20:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "VIX",
-    "IWM"
-   ],
-   "sum": "The CBOE Volatility Index rose roughly 9% to near 17 as stocks fell after the Fed minutes. The Russell 2000 small-cap index lost around 1.6%, more than the large-cap benchmarks. Rate-sensitive small companies tend to suffer most when hike expectations rise.",
-   "pts": [
-    "VIX near 17, up ~9%",
-    "Russell 2000 down ~1.6%"
-   ],
-   "why": "Rising volatility signals investors are hedging more into the new year."
+   "why": "A higher neutral rate implies yields stay elevated, a headwind for bond funds."
   },
   {
    "id": "yields-after-minutes-dec30",
@@ -146,49 +356,104 @@
    "why": "A higher-for-longer path argues for shorter duration in bond holdings."
   },
   {
-   "id": "cyber-networking-records-dec29",
-   "h": "Cybersecurity stocks keep rallying after Gemini hack; Fortinet and Rubrik hit records",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
-   "ts": "2026-12-30T18:30:00Z",
+   "id": "tesla-cybercab-dmv-permit",
+   "h": "Tesla seeks California driverless testing permit and delivers its first Cybercab",
+   "s": "Vista Partners",
+   "u": "https://vistapglobal.com/stocks-slide-as-fed-minutes-point-to-more-2027-rate-hikes-while-cybersecurity-shares-surge-ant-bug-crwd-eprx-hstxf-modd-nvda-okta-panw-spcx-tsla-vix-zs/",
+   "ts": "2026-12-30T18:45:00Z",
    "imp": "m",
-   "cat": "Tech",
+   "cat": "Business",
    "rel": [
-    "CRWD",
-    "PANW",
-    "FTNT",
-    "RBRK",
-    "CIBR"
+    "TSLA"
    ],
-   "sum": "Security software stocks extended their run for another session as investors bet the theft of Google's Gemini code will spur more corporate security spending. CrowdStrike rose around 4% and Palo Alto Networks more than 3% even as the broader market fell. Fortinet, Qualys, Rubrik and SailPoint all set record highs. The CIBR cybersecurity ETF was among the day's best performers.",
+   "sum": "Tesla has applied for a California permit to test Robotaxi vehicles without a safety driver. It also delivered its first Cybercab to a private buyer in Austin, priced at $29,990 plus a $299 monthly fee. Shares rose nearly 1% to around $388 on a down day. Fourth-quarter delivery figures are due Saturday.",
    "pts": [
-    "CrowdStrike ~+4%, Palo Alto ~+3%",
-    "Fortinet, Rubrik, Qualys at records",
-    "Rally tied to the Gemini breach"
+    "California driverless testing application",
+    "First Cybercab sold for $29,990 + $299/month",
+    "Q4 deliveries due Saturday"
    ],
-   "why": "Cybersecurity is one of the few tech pockets rising this week, a meaningful weight in growth funds like FACGX."
+   "why": "Tesla is a large weight in US index funds, so robotaxi progress moves VTI."
   },
   {
-   "id": "nvda-meta-slide-dec30",
-   "h": "Nvidia and Meta each fall about 2% as megacaps drag on Wall Street",
-   "s": "SSBCrack News",
-   "u": "https://news.ssbcrack.com/us-stocks-slide-as-ai-concerns-geopolitical-uncertainty-and-fed-minutes-weigh-on-markets/",
+   "id": "saas-down-40pct-2026",
+   "h": "Salesforce and ServiceNow each down more than 40% in 2026 as AI fears hit software",
+   "s": "Vista Partners",
+   "u": "https://vistapglobal.com/stocks-slide-as-fed-minutes-point-to-more-2027-rate-hikes-while-cybersecurity-shares-surge-ant-bug-crwd-eprx-hstxf-modd-nvda-okta-panw-spcx-tsla-vix-zs/",
+   "ts": "2026-12-30T18:15:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "CRM",
+    "NOW",
+    "IGV"
+   ],
+   "sum": "Salesforce and ServiceNow are each on track to finish the year more than 40% lower. Investors have worried that AI agents will undercut traditional software subscriptions. Security software has been the exception, rallying on the wave of AI-assisted hacks.",
+   "pts": [
+    "CRM and NOW each down 40%+",
+    "AI seen threatening seat-based software",
+    "Security names the exception"
+   ],
+   "why": "Software losses have been a drag on growth funds like FACGX this year."
+  },
+  {
+   "id": "death-bets-act-prediction-markets",
+   "h": "Trump signs first federal law regulating prediction markets",
+   "s": "Vista Partners",
+   "u": "https://vistapglobal.com/stocks-slide-as-fed-minutes-point-to-more-2027-rate-hikes-while-cybersecurity-shares-surge-ant-bug-crwd-eprx-hstxf-modd-nvda-okta-panw-spcx-tsla-vix-zs/",
    "ts": "2026-12-30T18:00:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "HOOD",
+    "COIN"
+   ],
+   "sum": "President Trump signed the DEATH BETS Act, the first federal law aimed specifically at prediction markets. It bars CFTC-registered platforms from listing contracts tied to war, terrorism or someone's death. The law arrives a day after a court paused CFTC approvals of single-stock perpetual contracts. Together the moves tighten the rules for fast-growing event-betting platforms.",
+   "pts": [
+    "Bans contracts on war, terrorism, death",
+    "Applies to CFTC-registered platforms",
+    "Follows court pause on stock perps"
+   ],
+   "why": "New limits could slow growth at brokers and crypto platforms that have leaned into event contracts."
+  },
+  {
+   "id": "jnj-talc-5-5b",
+   "h": "Johnson & Johnson moves to advance a $5.5 billion talc settlement",
+   "s": "Vista Partners",
+   "u": "https://vistapglobal.com/stocks-slide-as-fed-minutes-point-to-more-2027-rate-hikes-while-cybersecurity-shares-surge-ant-bug-crwd-eprx-hstxf-modd-nvda-okta-panw-spcx-tsla-vix-zs/",
+   "ts": "2026-12-30T17:45:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "JNJ",
+    "PRHCX"
+   ],
+   "sum": "Johnson & Johnson plans to push forward a $5.5 billion settlement of lawsuits claiming its talc products caused cancer. The company has spent years trying to resolve the litigation through various legal routes. A final deal would remove a long-running overhang on the stock.",
+   "pts": [
+    "$5.5 billion talc settlement",
+    "Long-running litigation overhang"
+   ],
+   "why": "J&J is a top holding in health care funds such as PRHCX."
+  },
+  {
+   "id": "apple-samsung-memory-30pct",
+   "h": "Apple reportedly agrees to pay Samsung about 30% more for memory chips",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+   "ts": "2026-12-30T17:30:00Z",
    "imp": "m",
    "cat": "Tech",
    "rel": [
-    "NVDA",
-    "META",
+    "AAPL",
     "MU",
-    "QQQ"
+    "005930.KS"
    ],
-   "sum": "Large tech names weighed on indexes Wednesday, with Nvidia and Meta each down about 2% and Micron off more than 1%. Worries about AI spending and debt, high yields and Middle East tensions all hit sentiment. Cybersecurity names were a bright spot. Nvidia is heading for a steep yearly loss despite strong sales growth.",
+   "sum": "Apple has reportedly agreed to pay Samsung roughly 30% more for memory, according to a Korean newspaper citing an industry tracker; the report is unconfirmed. Apple's inventory has more than doubled in six months to about $14.5 billion as it stockpiles parts. Its newest iPhone Pro models already cost $100 more. The report underscores how tight memory supply is lifting chip prices.",
    "pts": [
-    "Nvidia and Meta each down ~2%",
-    "Micron down more than 1%",
-    "AI debt and yields weigh"
+    "~30% higher memory prices (unconfirmed)",
+    "Apple inventory ~$14.5B, more than doubled",
+    "iPhone Pro prices up $100"
    ],
-   "why": "Directly affects NVDA holders and the tech-heavy growth funds in the portfolio."
+   "why": "Rising memory costs squeeze device makers but support memory chipmakers in tech funds."
   },
   {
    "id": "spacex-anthropic-access",
@@ -209,6 +474,25 @@
     "Anthropic shares little changed"
    ],
    "why": "Shows AI competition getting sharper among the newly public AI giants held in growth funds."
+  },
+  {
+   "id": "restaurant-bankruptcies-record",
+   "h": "Restaurant bankruptcies hit a record in 2026, including a Wendy's franchisee",
+   "s": "Vista Partners",
+   "u": "https://vistapglobal.com/stocks-slide-as-fed-minutes-point-to-more-2027-rate-hikes-while-cybersecurity-shares-surge-ant-bug-crwd-eprx-hstxf-modd-nvda-okta-panw-spcx-tsla-vix-zs/",
+   "ts": "2026-12-30T17:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "WEN",
+    "XLY"
+   ],
+   "sum": "At least 790 restaurant bankruptcy filings had been made by mid-December, up from 656 for all of 2025. A Wendy's franchisee is among the latest operators to file. High borrowing costs and cautious consumers are squeezing smaller chains and franchisees.",
+   "pts": [
+    "At least 790 filings vs 656 in 2025",
+    "Wendy's franchisee among them"
+   ],
+   "why": "Rising bankruptcies point to strain in consumer spending as rates climb."
   },
   {
    "id": "stoxx-edges-up-dec30",
@@ -232,25 +516,61 @@
    "why": "European strength supports international funds like VXUS as US stocks lag."
   },
   {
-   "id": "oil-drops-2pct-stockpiles-dec30",
-   "h": "Oil falls 2.5% after EIA shows surprise 5 million barrel US crude build",
-   "s": "Reuters via BOE Report",
-   "u": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/",
-   "ts": "2026-12-30T16:01:00Z",
-   "imp": "m",
-   "cat": "Commodities",
+   "id": "slate-auto-24950-pickup",
+   "h": "Slate Auto starts building a $24,950 electric pickup in Indiana",
+   "s": "Vista Partners",
+   "u": "https://vistapglobal.com/stocks-slide-as-fed-minutes-point-to-more-2027-rate-hikes-while-cybersecurity-shares-surge-ant-bug-crwd-eprx-hstxf-modd-nvda-okta-panw-spcx-tsla-vix-zs/",
+   "ts": "2026-12-30T16:30:00Z",
+   "imp": "l",
+   "cat": "Business",
    "rel": [
-    "CL=F",
-    "BZ=F",
-    "XLE"
+    "TSLA",
+    "F",
+    "GM"
    ],
-   "sum": "Government data showed US crude inventories rose by 5 million barrels in the week to Dec. 25, against expectations for a draw of about 2 million. Distillate stocks also climbed more than forecast while gasoline stocks dipped slightly. WTI fell about $2 to near $76.90 and Brent dropped to roughly $87.10. The build outweighed fresh tanker attacks in the Gulf region.",
+   "sum": "Startup Slate Auto has begun production of a low-cost electric pickup priced at $24,950 at its Indiana plant. The launch comes as Tesla winds down Cybertruck production. A cheap EV truck could add price pressure in the US pickup market.",
    "pts": [
-    "Crude stocks up 5M barrels vs expected 2.1M draw",
-    "WTI near $76.90, Brent near $87.10",
-    "Refinery utilization slipped to 97.3%"
+    "$24,950 EV pickup in production",
+    "Tesla winding down Cybertruck"
    ],
-   "why": "Cheaper oil eases inflation pressure that has been pushing the Fed toward more hikes."
+   "why": "New low-cost EV competition matters for automakers in US index funds."
+  },
+  {
+   "id": "space-investment-100b",
+   "h": "Private space investment tops $100 billion in 2026, Space Capital says",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+   "ts": "2026-12-30T16:15:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "SPCX",
+    "RKLB"
+   ],
+   "sum": "Venture firm Space Capital estimates private investment in the space economy passed $100 billion in 2026. That is up from about $61 billion in 2025. The surge was driven in large part by the SpaceX listing and the rush of satellite and launch funding around it.",
+   "pts": [
+    "Over $100B invested in 2026",
+    "Up from ~$61B in 2025"
+   ],
+   "why": "Space is a fast-growing theme inside growth funds after the SpaceX IPO."
+  },
+  {
+   "id": "ionq-midcap-400",
+   "h": "IonQ jumps about 7% on joining the S&P MidCap 400",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+   "ts": "2026-12-30T16:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "IONQ"
+   ],
+   "sum": "Quantum computing company IonQ rose roughly 6.7% after being added to the S&P MidCap 400 index. Index inclusion forces funds that track the benchmark to buy the shares. The gain came on a day when most tech stocks fell.",
+   "pts": [
+    "IonQ up ~6.7%",
+    "Added to S&P MidCap 400"
+   ],
+   "why": "Index additions create forced buying that can briefly lift smaller tech names."
   },
   {
    "id": "btc-retests-48k-yields-5-1",
@@ -293,6 +613,45 @@
    "why": "Corporate hacks are becoming a recurring earnings risk across global holdings."
   },
   {
+   "id": "nrg-data-center-1gw",
+   "h": "NRG signs long-term deal to power about 1.2 GW of new data centers in Texas",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+   "ts": "2026-12-30T15:30:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "NRG",
+    "VST"
+   ],
+   "sum": "NRG Energy agreed to supply roughly 1.2 gigawatts of new data-center demand for an unnamed cloud and AI company. The deal is backed by a new Texas gas plant costing about $3.2 billion, with the first unit due in late 2029. Shares jumped about 4% early but finished slightly lower with the market. It is the latest in a string of utility deals tied to AI power demand.",
+   "pts": [
+    "~1.2 GW for an unnamed AI customer",
+    "Backed by ~$3.2B Texas gas plant",
+    "First unit due late 2029"
+   ],
+   "why": "AI power demand keeps feeding utility growth, and the Fed cites it as an inflation source."
+  },
+  {
+   "id": "snap-500m-child-safety",
+   "h": "Snap agrees to pay up to $500 million to settle child-safety claims",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+   "ts": "2026-12-30T15:00:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "SNAP"
+   ],
+   "sum": "Snap reached a settlement with 38 state attorneys general plus Nevada over child-safety claims. The base deal is about $350 million paid over eight years, rising to as much as $500 million if more states join. Shares rose around 4% as investors welcomed the end of a major legal overhang. Social media firms remain under wide scrutiny over youth harms.",
+   "pts": [
+    "~$350M over eight years, up to $500M",
+    "38 states plus Nevada",
+    "Shares up ~4%"
+   ],
+   "why": "Social media legal risk is a recurring theme for internet holdings in broad equity funds."
+  },
+  {
    "id": "chicago-pmi-53-9-dec",
    "h": "Chicago business barometer drops 3.5 points to 53.9 in December",
    "s": "StockTitan",
@@ -311,25 +670,6 @@
     "Adds to evidence of a cooling economy"
    ],
    "why": "Softer activity data could eventually temper the Fed's hiking path, which matters for bond funds."
-  },
-  {
-   "id": "snap-500m-child-safety",
-   "h": "Snap agrees to pay up to $500 million to settle child-safety claims",
-   "s": "Bloomberg via Swissinfo",
-   "u": "https://www.swissinfo.ch/eng/stocks-fall-into-year-end-with-fed-minutes-ahead:-markets-wrap/92612489",
-   "ts": "2026-12-30T14:30:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "SNAP"
-   ],
-   "sum": "Snap has agreed to pay as much as $500 million to resolve claims related to child safety on its platform. Shares rose nearly 4% in early trading as investors welcomed the removal of a legal overhang. The settlement comes amid broader legal and regulatory scrutiny of social media companies over youth harms. Details of the payment schedule were not immediately clear.",
-   "pts": [
-    "Settlement of up to $500 million",
-    "Shares up about 4% early",
-    "Removes a major legal overhang"
-   ],
-   "why": "Social media legal risk is a recurring theme for internet holdings in broad equity funds."
   },
   {
    "id": "tankers-mines-hormuz-dec30",
@@ -1181,6 +1521,26 @@
    "why": "Higher yields lower bond fund prices and raise the hurdle for stock valuations across VTI, VXUS and growth funds."
   },
   {
+   "id": "iran-vance-bessent-letter",
+   "h": "Vance and Bessent letter sought direct talks with Iran; Tehran calls the leak propaganda",
+   "s": "EA WorldView",
+   "u": "https://eaworldview.com/2026/12/us-war-on-iran-vance-bessent-seek-talks-with-tehran/",
+   "ts": "2026-12-29T06:37:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "CL=F",
+    "BZ=F"
+   ],
+   "sum": "Reports say Vice President Vance and Treasury Secretary Bessent sent Iran a letter seeking direct talks without mediators, while offering no immediate relief from sanctions or the naval blockade. Iran's foreign ministry confirmed receiving a message weeks ago but rejected direct talks unless its demands are met. Meanwhile a Qatari LNG carrier was struck in Hormuz and a drone hit a cargo ship in the Gulf, killing a crew member.",
+   "pts": [
+    "US reportedly proposed direct talks",
+    "Iran rejects talks without its conditions",
+    "Qatari LNG carrier struck in Hormuz"
+   ],
+   "why": "Any path to talks could ease oil prices that have fed inflation and rate-hike fears."
+  },
+  {
    "id": "us-strikes-cuba-havana",
    "h": "US launches 'precision' strike on Havana, hitting Cuban drone and naval sites",
    "s": "CBS News",
@@ -1202,28 +1562,6 @@
     "Second US military intervention in the region this year"
    ],
    "why": "A new geopolitical flashpoint near the US adds to risk-off pressure at year-end, weighing on travel stocks and lifting defense names and volatility."
-  },
-  {
-   "id": "chip-bill-jan1-deadline",
-   "h": "Trump says he won't sign the China chip bill but will let it become law",
-   "s": "Axios",
-   "u": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
-   "ts": "2026-12-27T21:49:00Z",
-   "imp": "h",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "AMD",
-    "AVGO",
-    "SMH"
-   ],
-   "sum": "In a reversal from earlier in the week, President Trump said Sunday he will not put his signature on the export-control bill aimed at China. He stopped short of a veto, which means the measure, passed unanimously by Congress, is still on course to take effect around Jan. 1. The law would block sales of Nvidia's Blackwell chips to China and give Congress a review role over licenses for H200 sales. A message to lawmakers reportedly warned the White House sees the bill as dangerously escalatory with Beijing.",
-   "pts": [
-    "No signature, but no veto either",
-    "Law expected to take effect around Jan. 1",
-    "Bars Blackwell sales to China; adds congressional review of H200 licenses"
-   ],
-   "why": "Nvidia's China upside is now likely shut off by law, and Trump's open unease raises the odds of a sharper US-China clash that could hit chip stocks and broad tech-heavy funds."
   }
  ]
 }
