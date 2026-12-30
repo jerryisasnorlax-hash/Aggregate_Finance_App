@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:45:00Z",
+ "updated": "2026-12-30T02:50:00Z",
  "items": [
   {
    "id": "meta-wang-apology",
@@ -19,6 +19,69 @@
     "Adds scrutiny ahead of Feb. hearing"
    ],
    "why": "A reputational issue for Meta, a large holding in broad US index funds, rather than a financial one."
+  },
+  {
+   "id": "sp500-death-cross-dec29",
+   "h": "S&P 500 and Dow both log first 'death cross' since April 2025",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/market-commentary/tuesdays-charts-a-death-cross-for-the-sp-500-but-its-daily-macd-pushes-to-go-long",
+   "ts": "2026-12-29T23:09:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "DIA",
+    "VOO",
+    "VTI"
+   ],
+   "sum": "Both the S&P 500 and the Dow Jones Industrial Average saw their 50-day moving averages close below their 200-day averages on Tuesday, a bearish chart signal known as a death cross. It is the first for each since April 2025, following similar crossovers in the Nasdaq indexes earlier in December. The S&P 500 closed near 7,393 and is still up about 8% for 2026. Some technicians point out that shorter-term momentum gauges are starting to turn up, so the signal is not one-sided.",
+   "pts": [
+    "S&P 500 and Dow cross below 200-day trend",
+    "First such signals since April 2025",
+    "S&P still up about 8% on the year"
+   ],
+   "why": "A technical caution flag for VTI holders, though crossovers lag price and often fail as sell signals."
+  },
+  {
+   "id": "gold-steadies-3605-dec29",
+   "h": "Gold slides about 1% to $3,564, its lowest close since late November",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/market-commentary/tuesdays-charts-a-death-cross-for-the-sp-500-but-its-daily-macd-pushes-to-go-long",
+   "ts": "2026-12-29T23:09:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD",
+    "SLV"
+   ],
+   "sum": "Gold gave up an early bounce and finished Tuesday down roughly 1.1% near $3,564 an ounce, its weakest close since Nov. 25. The drop came as the dollar index rose to its strongest finish in about 21 months and the 10-year yield held above 5%. Silver had outperformed earlier in the session. Traders are looking to Wednesday's Fed minutes for clues on a possible January hike.",
+   "pts": [
+    "Gold down about 1.1% to near $3,564",
+    "Lowest close since Nov. 25",
+    "Strong dollar and 5% yields weigh"
+   ],
+   "why": "Falling gold reflects the same high-rate pressure hitting bond funds, and removes a diversifier's cushion."
+  },
+  {
+   "id": "dollar-21-month-high-dec29",
+   "h": "Dollar index closes at its strongest level since February 2025",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/market-commentary/tuesdays-charts-a-death-cross-for-the-sp-500-but-its-daily-macd-pushes-to-go-long",
+   "ts": "2026-12-29T22:45:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "UUP",
+    "VXUS",
+    "FXY"
+   ],
+   "sum": "The US dollar index gained about 0.3% on Tuesday to near 106.8, its highest close since late February 2025. Rising Treasury yields and growing bets on a January Fed rate hike are drawing money into the greenback. The strong dollar helped push gold to a one-month low and weighed on crude, with WTI down about 1.2% to near $78.90. Bitcoin futures also slipped about 1.5% to around $48,100.",
+   "pts": [
+    "Dollar index near 106.8, a 21-month closing high",
+    "WTI fell about 1.2% to near $78.90",
+    "Gold and bitcoin also lower"
+   ],
+   "why": "A stronger dollar trims the US-dollar value of foreign holdings in VXUS and pressures commodities and bitcoin."
   },
   {
    "id": "us-stocks-midday-dec29",
@@ -87,6 +150,25 @@
    "why": "Direct hit to NVDA and to growth funds with heavy semiconductor exposure."
   },
   {
+   "id": "truth-api-judge-dec29",
+   "h": "Judge says Trump's paid early-access Truth Social feed is likely unconstitutional",
+   "s": "Political.org",
+   "u": "https://political.org/2026/12/29/judge-says-trump-likely-violating-constitution-with-paid-early-access-to-truth-social-posts/",
+   "ts": "2026-12-29T21:02:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "DJT"
+   ],
+   "sum": "A federal judge in Manhattan said Tuesday that the President is probably violating the Constitution through Truth API, a Trump Media service that sells Wall Street firms early access to his posts. The service launched in August and charges up to about $100,000 a month. The judge did not issue an injunction and asked for more briefing by Jan. 15. The suit was brought by a news outlet and a press-freedom group.",
+   "pts": [
+    "Truth API charges up to $100,000 a month",
+    "No injunction yet; briefs due Jan. 15",
+    "Trump is Trump Media's largest shareholder"
+   ],
+   "why": "Paid early access to market-moving posts raises fairness questions for ordinary investors trading on the same news."
+  },
+  {
    "id": "yields-5-1pct-futures-dip-dec29",
    "h": "10-year Treasury yield climbs to 5.1%, its highest level since early December",
    "s": "Reuters via MarketScreener",
@@ -109,25 +191,47 @@
    "why": "Higher yields lower bond fund prices and raise the hurdle for stock valuations across VTI, VXUS and growth funds."
   },
   {
-   "id": "sp500-death-cross-dec29",
-   "h": "S&P 500 flashes first 'death cross' since April 2025",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+   "id": "nvda-competition-column-dec29",
+   "h": "Analysis: Nvidia faces rising chip competition, raising the question of who gains",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/portfolio/nvidia-is-facing-more-competition-but-who-benefits",
    "ts": "2026-12-29T20:30:00Z",
-   "imp": "m",
-   "cat": "Markets",
+   "imp": "l",
+   "cat": "Tech",
    "rel": [
-    "SPY",
-    "VOO",
-    "VTI"
+    "NVDA",
+    "AVGO",
+    "GOOGL",
+    "MU"
    ],
-   "sum": "The S&P 500's 50-day moving average slipped below its 200-day average on Tuesday, a chart pattern traders call a death cross. It is the first such signal for the index since April 2025. The Nasdaq indexes flashed similar signals earlier this month. Analysts note the pattern is a lagging indicator with a mixed track record.",
+   "sum": "A TheStreet Pro portfolio column on Tuesday looked at the growing field of rivals to Nvidia's AI processors and which suppliers stand to benefit. The piece comes after Broadcom said its custom accelerators are winning share at major AI labs. Custom chips from cloud giants still rely on memory, networking and manufacturing partners. Nvidia shares fell about 1.2% on the day alongside other chipmakers.",
    "pts": [
-    "50-day average fell below 200-day",
-    "First S&P death cross since April 2025",
-    "Signal often follows, rather than predicts, weakness"
+    "Custom AI chips are gaining traction",
+    "Suppliers to all chipmakers may benefit",
+    "Nvidia slipped with the chip sector Tuesday"
    ],
-   "why": "A technical warning for VTI holders, though history shows it is not a reliable sell signal on its own."
+   "why": "Competitive pressure on NVDA margins is a key long-term risk for that holding and for growth funds."
+  },
+  {
+   "id": "treasury-final-auction-weak-dec29",
+   "h": "Year's last Treasury note auction draws one of 2026's weakest receptions",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/stock-market-today/the-years-last-treasury-auction-is-one-of-its-worst",
+   "ts": "2026-12-29T20:27:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "IEF",
+    "TLT",
+    "BND"
+   ],
+   "sum": "The Treasury's final coupon auction of 2026 on Tuesday met soft demand, ranking among the weakest sales of the year by TheStreet's assessment. It follows sluggish results at this week's 2-year and 5-year note sales. Market commentators cited the poor auction as one reason stocks slipped and longer yields climbed. Weak demand for new government debt is a recurring worry as deficits stay large.",
+   "pts": [
+    "Final 2026 note sale saw soft demand",
+    "Third tepid auction this week",
+    "Added to upward pressure on yields"
+   ],
+   "why": "Weak auction demand can keep yields elevated, weighing on bond fund prices and stock valuations."
   },
   {
    "id": "oil-near-90-yearly-gain",
@@ -149,6 +253,51 @@
     "Up roughly 48% year to date"
    ],
    "why": "Oil near $90 keeps inflation pressure alive, which feeds into Fed hike odds and bond yields."
+  },
+  {
+   "id": "health-extenders-signed-dec29",
+   "h": "Trump signs bipartisan health care extenders package into law",
+   "s": "Political.org",
+   "u": "https://political.org/2026/12/29/trump-signs-bipartisan-health-care-extenders-package-into-law/",
+   "ts": "2026-12-29T19:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "UNH",
+    "CVS",
+    "CI",
+    "XLV"
+   ],
+   "sum": "President Trump signed the year-end bipartisan health care package into law on Tuesday, after Congress cleared it earlier this month. The bill extends a set of expiring health programs and, according to earlier coverage, includes hospital and insurer price-transparency rules and curbs on pharmacy benefit managers in Medicaid. Its signing removes a near-term policy cliff for providers. Investors will watch how the PBM provisions affect insurers and drug-benefit firms.",
+   "pts": [
+    "Year-end health extenders now law",
+    "Includes price-transparency and PBM measures",
+    "Ends uncertainty over expiring programs"
+   ],
+   "why": "PBM and pricing rules matter for health insurers and services firms held in PRHCX."
+  },
+  {
+   "id": "sanders-ai-ceos-senate-dec29",
+   "h": "Sanders asks six tech CEOs to testify on AI before Senate health committee",
+   "s": "Political.org",
+   "u": "https://political.org/2026/12/29/sanders-asks-six-tech-ceos-to-testify-before-senate-health-committee-on-ai/",
+   "ts": "2026-12-29T18:30:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "MSFT",
+    "GOOGL",
+    "META",
+    "AMZN",
+    "NVDA"
+   ],
+   "sum": "Senator Bernie Sanders on Tuesday invited six technology chief executives to appear before the Senate health committee to discuss artificial intelligence. The request adds to a House committee hearing with top AI CEOs already set for Feb. 9. Sanders has pressed AI leaders for months over safety, jobs and the pace of development. Growing congressional scrutiny could shape future AI rules.",
+   "pts": [
+    "Six tech CEOs asked to testify",
+    "Adds to House hearing set for Feb. 9",
+    "Focus on AI safety and jobs"
+   ],
+   "why": "More AI scrutiny in Congress is a policy risk for megacap tech names like AMZN and NVDA."
   },
   {
    "id": "vix-15-cuba-yields",
@@ -295,6 +444,28 @@
    "why": "Persistent Hormuz attacks keep oil elevated, which feeds inflation and rate-hike risk."
   },
   {
+   "id": "faa-narrows-cuba-ban-dec29",
+   "h": "FAA narrows Cuba flight restrictions, leaving Havana outside the no-fly zone",
+   "s": "Political.org",
+   "u": "https://political.org/2026/12/29/faa-narrows-cuba-flight-ban-leaving-havana-outside-restricted-zone/",
+   "ts": "2026-12-29T17:00:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "AAL",
+    "DAL",
+    "UAL",
+    "JETS"
+   ],
+   "sum": "US aviation regulators scaled back the airspace restrictions put in place around Cuba after Monday's US strike, so that the Havana area is no longer inside the restricted zone. American Airlines had cancelled all of its Cuba flights on Monday after the strike. The narrower ban could let some service resume, though European regulators have told carriers to avoid Cuban airspace. Travel stocks have been under pressure since the strike.",
+   "pts": [
+    "Havana left outside the restricted zone",
+    "American had cancelled 24 Cuba flights Monday",
+    "EU regulator still advises avoiding Cuba"
+   ],
+   "why": "A sign of de-escalation that eases one pressure point on airline and cruise stocks."
+  },
+  {
    "id": "ionq-sp400-xerox-premarket",
    "h": "IonQ jumps about 12% ahead of S&P MidCap 400 entry; quantum peers rally",
    "s": "StockTitan",
@@ -375,25 +546,6 @@
    "why": "Slowing growth while the Fed is still hiking raises stagflation risk for stock and bond funds alike."
   },
   {
-   "id": "maas-plunges-36pct",
-   "h": "Maase shares plunge 36%, wiping out a month-long rally",
-   "s": "GuruFocus",
-   "u": "https://www.gurufocus.com/news/9274429/maas-shares-plunge-36-after-sharp-monthly-rally",
-   "ts": "2026-12-29T15:56:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "MAAS"
-   ],
-   "sum": "Nasdaq-listed Maase fell about 36% to $13.10 on Tuesday, erasing most of an 83% gain over the prior month. The stock had traded at an extreme price-to-sales multiple. The company's chairman resigned in mid-December. The move shows how fragile speculative small-cap rallies can be.",
-   "pts": [
-    "Down 36% to $13.10",
-    "Erases a roughly 83% monthly run",
-    "Chairman resigned Dec. 14"
-   ],
-   "why": "Minor for diversified funds; a reminder of speculative froth at the market's edges."
-  },
-  {
    "id": "coinbase-btig-target-cut",
    "h": "BTIG cuts Coinbase price target 29% on security worries and weak crypto prices",
    "s": "CNBC",
@@ -434,26 +586,6 @@
     "Bonds did not act as a safe haven"
    ],
    "why": "When bonds and stocks fall together, diversified portfolios lose some of their usual cushion."
-  },
-  {
-   "id": "gold-steadies-3605-dec29",
-   "h": "Gold holds near $3,600 while silver climbs about 1.3%",
-   "s": "USAGOLD",
-   "u": "https://www.usagold.com/daily-precious-metals-market-report-december-29-2026/",
-   "ts": "2026-12-29T14:37:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "GLD",
-    "SLV"
-   ],
-   "sum": "Gold traded flat around $3,601 an ounce on Tuesday, after touching about $3,624 earlier. Silver outperformed, rising roughly 1.3% to near $42.90. A firm dollar near 106 and 10-year yields above 5% are limiting any year-end bounce. Traders are waiting for Fed minutes on Wednesday.",
-   "pts": [
-    "Gold about $3,601, flat",
-    "Silver up about 1.3% to near $42.90",
-    "Strong dollar and 5% yields cap gains"
-   ],
-   "why": "Gold's stall reflects the pull of high real yields, the same force pressuring bond funds."
   },
   {
    "id": "case-shiller-oct-due",
@@ -550,26 +682,6 @@
     "Markets closed Friday for New Year's Day"
    ],
    "why": "Hawkish minutes could push yields higher and weigh on both bond funds and stocks."
-  },
-  {
-   "id": "nifty-close-dec29",
-   "h": "Indian blue chips mixed; Bharat Electronics and Tata Consumer fall over 3%",
-   "s": "HDFC Sky",
-   "u": "https://hdfcsky.com/news/nifty-50-top-gainers-losers-december-29-2026-at-3-30-pm-ist",
-   "ts": "2026-12-29T10:17:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "INDA",
-    "VXUS"
-   ],
-   "sum": "India's Nifty 50 ended Tuesday's session with mixed moves among its members. Trent and Bajaj Auto led gainers with modest increases. Bharat Electronics and Tata Consumer each dropped more than 3%, while State Bank of India and Maruti Suzuki also slid. Derivatives expiry this week kept trading choppy.",
-   "pts": [
-    "Trent up about 1.3%",
-    "Bharat Electronics down 3.3%",
-    "SBI and Maruti each down near 2%"
-   ],
-   "why": "India is a growing slice of VXUS, so its moves feed into international fund returns."
   },
   {
    "id": "russia-ukraine-700-pow-swap",
@@ -1038,28 +1150,6 @@
    "why": "Regulatory risk to frontier AI labs matters to AMZN and other big backers whose AI spending depends on these models."
   },
   {
-   "id": "equityclock-defensive-tilt",
-   "h": "S&P 500 stalls near 7,400 resistance as defensive sectors take the lead",
-   "s": "Equity Clock",
-   "u": "https://equityclock.com/2026/12/28/stock-market-outlook-for-december-29-2026/",
-   "ts": "2026-12-28T22:30:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "VTI",
-    "XLP",
-    "XLU"
-   ],
-   "sum": "Equity Clock noted that the S&P 500 is sitting just under resistance around 7,400, near its early-December high, and right at its 200-day moving average. Market leadership has tilted toward defensive sectors in the final days of the Santa Claus rally window. The firm said much of December's typical seasonal gain has likely already been captured.",
-   "pts": [
-    "Resistance near 7,400, support near 6,900",
-    "Index sitting on its 200-day average",
-    "Seasonal tailwind largely used up"
-   ],
-   "why": "A defensive tilt into year-end suggests limited near-term upside for VTI and a market still nervous about rates and geopolitics."
-  },
-  {
    "id": "msft-nadella-ai-essay",
    "h": "Nadella questions AI spending payoff as Microsoft heads for first yearly drop since 2022",
    "s": "TheStreet",
@@ -1079,27 +1169,6 @@
     "Azure still growing about 48%"
    ],
    "why": "Doubts from a top AI spender could cool demand expectations for Nvidia chips and Amazon's cloud rivals."
-  },
-  {
-   "id": "new-fortress-gopro-jump",
-   "h": "New Fortress Energy and GoPro each jump about 26% in Monday trading",
-   "s": "The Motley Fool",
-   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/",
-   "ts": "2026-12-28T21:56:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "NFE",
-    "GPRO",
-    "TSLA"
-   ],
-   "sum": "Small-cap names New Fortress Energy and GoPro were standout gainers Monday, each rising roughly 26%, though both remain low-priced stocks. Elsewhere, Tesla fell about 2% and Strategy dropped about 3.5% after pausing its bitcoin purchases. The broader market ended slightly lower, weighed by the Cuba strike and new chip export curbs.",
-   "pts": [
-    "NFE about +27% to $5.56; GoPro about +26%",
-    "Tesla down about 2%",
-    "Gold fell about 1% to near $3,608"
-   ],
-   "why": "Speculative small-cap spikes have little effect on broad funds but show traders are still chasing beaten-down names into year-end."
   },
   {
    "id": "china-chip-law-retaliation-rare-earth",
@@ -1144,29 +1213,6 @@
     "UN Secretary-General calls the attack a breach of international law"
    ],
    "why": "Signs that the Cuba operation may widen keep a geopolitical risk premium in markets and weigh on cruise lines and airlines with Caribbean exposure."
-  },
-  {
-   "id": "asml-sox-gain-crml-19pct",
-   "h": "Chip index ends higher as ASML rises 4%; rare-earth stock Critical Metals jumps 19%",
-   "s": "TechFlow",
-   "u": "https://www.techflowpost.com/en-US/article/36444/us-stocks-dec-29-cuba-strike-stocks-dip-sox-turns-higher-asml-up-4-crml-surges-19",
-   "ts": "2026-12-28T21:15:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "ASML",
-    "SOXX",
-    "CRML",
-    "TSLA",
-    "NVDA"
-   ],
-   "sum": "The Philadelphia semiconductor index finished Monday up about 0.8% even as the main US indexes slipped. ASML gained about 4.3% to roughly $1,402, and rare-earth miner Critical Metals rose about 19%. Tesla fell nearly 2% and Meta about 1%, while Nvidia ended flat near $142. The VIX rose about 4% to 15.4.",
-   "pts": [
-    "SOX up 0.84% to 9,825",
-    "ASML up 4.3%",
-    "VIX at 15.43"
-   ],
-   "why": "Chip stocks holding up despite the China export law is a modest positive for NVDA holders."
   },
   {
    "id": "us-futures-slip-chip-law",
@@ -1544,6 +1590,48 @@
     "Bars Blackwell sales to China; adds congressional review of H200 licenses"
    ],
    "why": "Nvidia's China upside is now likely shut off by law, and Trump's open unease raises the odds of a sharper US-China clash that could hit chip stocks and broad tech-heavy funds."
+  },
+  {
+   "id": "eth-down-47pct-2026",
+   "h": "Ether heads for a roughly 47% loss in 2026, one of its worst years",
+   "s": "crypto.news",
+   "u": "https://crypto.news/ethereum-price-in-2027-and-how-much-ground-eth-could-realistically-recover/",
+   "ts": "2026-12-27T14:54:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "ETH",
+    "BTC",
+    "ETHA"
+   ],
+   "sum": "Ether closed near $1,578 on Dec. 26, down close to 47% for the year, and would need to rally roughly 88% to get back to where it started 2026. A strong summer rebound from June to September was almost fully erased. BitMine ended a long buying streak after amassing about 5% of supply. US spot ether ETFs saw modest inflows of about $64.5 million in the two weeks to Dec. 24.",
+   "pts": [
+    "ETH near $1,578, down about 47% in 2026",
+    "Needs about 88% gain to recover",
+    "Spot ETFs saw small inflows late December"
+   ],
+   "why": "Ether's slump tracks the broad crypto downturn that has also pulled BTC well below its highs."
+  },
+  {
+   "id": "kospi-2026-boom-bust",
+   "h": "Korea's Kospi doubled in the first half of 2026, then gave back much of it",
+   "s": "The Korea Herald (Yonhap)",
+   "u": "https://koreaherald.com/article/10980837",
+   "ts": "2026-12-27T02:26:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "EWY",
+    "VXUS",
+    "MU"
+   ],
+   "sum": "South Korea's benchmark Kospi rose about 101% in the first half of 2026, peaking above 9,385 in June on an AI-driven chip rally. It then slid to around 4,587 by late November and has hovered near 5,000 in December. The US-Iran conflict, rate hikes, AI spending doubts and the US midterm result were cited as drivers of the reversal. Trading volume has dropped sharply, and Korea's market closes for the year on Dec. 30, reopening Jan. 4.",
+   "pts": [
+    "Kospi up 101% in first half, record 9,385 in June",
+    "Fell to about 4,587 in November",
+    "December turnover well below summer levels"
+   ],
+   "why": "Korea is a sizable slice of VXUS, and its chip-heavy swings mirror the risks in NVDA and AI stocks."
   }
  ]
 }
