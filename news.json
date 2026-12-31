@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T20:50:00Z",
+ "updated": "2026-12-31T23:50:00Z",
  "items": [
   {
    "id": "us-futures-flat-final-day",
-   "h": "Stocks fall over 1% on 2026's last day, trimming the S&P 500's yearly gain to about 6%",
+   "h": "Stocks close 2026 down about 0.9% on the day; S&P 500 ends the year up roughly 6%",
    "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
-   "ts": "2026-12-31T18:30:00Z",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-end-bumpy-2026-215406862.html",
+   "ts": "2026-12-31T21:54:00Z",
    "imp": "h",
    "cat": "Markets",
    "rel": [
@@ -15,13 +15,251 @@
     "QQQ",
     "DIA"
    ],
-   "sum": "US stocks slid across the board in the final session of 2026 as a 6% jump in oil and a 10-year yield above 5.19% weighed on sentiment. By early afternoon the S&P 500 was down roughly 1.2-1.35%, the Dow about 1.2% and the Nasdaq about 1.4-1.6%, with all 11 sectors lower and tech the weakest. The S&P 500 is on a four-day losing streak and set for a fourth straight monthly decline, leaving its 2026 gain near 6%, the weakest year since 2022. The VIX volatility gauge climbed about 15% to around 19.",
+   "sum": "US stocks fell for a fourth straight session on the final trading day of 2026. The S&P 500 slipped about 0.9% to roughly 7,266, the Dow lost about 440 points to near 49,521 and the Nasdaq dropped close to 1%. For the full year the S&P 500 gained about 6%, the Nasdaq about 5.4% and the Dow about 3%, the weakest showing in several years.",
    "pts": [
-    "S&P 500 near 7,240 midday, about +5.7% to +6% for 2026",
-    "Tech sector fund down about 1.9%; small caps down 1.6%",
-    "Markets shut Jan. 1 and reopen Monday, Jan. 4"
+    "S&P 500 up ~6.1% in 2026 vs ~16% in 2025",
+    "Dow +3%, Nasdaq +5.4% for the year",
+    "Oil spike, copper tariffs and rising yields weighed on the last session"
    ],
-   "why": "A down finish with rising volatility sets a cautious tone for VTI and other broad US stock funds heading into January."
+   "why": "Broad US funds like VTI finish 2026 with single-digit gains after a weak fourth quarter, setting a cautious tone for January."
+  },
+  {
+   "id": "nvda-down-30pct-2026",
+   "h": "Nvidia ends 2026 down nearly 30% as memory and chip rivals soar",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-end-bumpy-2026-215406862.html",
+   "ts": "2026-12-31T21:50:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AMD",
+    "MU",
+    "SNDK",
+    "MRNA"
+   ],
+   "sum": "Nvidia fell about 1.3% on the final day and finished 2026 down close to 30%, making it one of the biggest drags on the S&P 500. Other chip names did far better, with AMD up about 108%, Micron about 115% and SanDisk about 143% for the year. Moderna was among the year's standout gainers with a rise of more than 700%.",
+   "pts": [
+    "NVDA ~-30% in 2026, closed near $134.85",
+    "AMD, Micron, SanDisk each more than doubled",
+    "Healthcare and staples were the strongest sectors"
+   ],
+   "why": "Nvidia's slump hit cap-weighted funds like VTI hard, even as other chipmakers boomed."
+  },
+  {
+   "id": "sp500-four-month-losing-streak",
+   "h": "S&P 500 falls for a fourth straight month, its longest monthly slide since 2011",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+   "ts": "2026-12-31T21:32:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "VTI",
+    "DIA"
+   ],
+   "sum": "The S&P 500 lost about 1.1% in December, marking its fourth consecutive monthly decline. That is the longest such streak since 2011. The Dow fared worse with a December drop of about 2.6%, while the Nasdaq ended the month roughly flat.",
+   "pts": [
+    "S&P -1.1% in December",
+    "Four monthly losses in a row",
+    "Dow -2.6% for the month"
+   ],
+   "why": "A multi-month slide shows momentum has faded heading into 2027, which matters for broad US fund holders."
+  },
+  {
+   "id": "yields-5-13-dec31",
+   "h": "10-year Treasury yield ends 2026 near 5.2%, highest year-end level since 1999",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+   "ts": "2026-12-31T21:30:00Z",
+   "imp": "h",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "IEF",
+    "BND"
+   ],
+   "sum": "Treasury yields climbed again on the last day of the year, with the 10-year note finishing around 5.2%, up from about 5.06% a day earlier. That marks the highest year-end close for the benchmark since 1999. The two-year yield rose toward 4.98% and the 30-year to about 5.58% as thin holiday trading amplified moves and markets priced more Fed hikes for 2027.",
+   "pts": [
+    "10-year ~5.2%, highest year-end since 1999",
+    "2-year near 4.98%, 30-year near 5.58%",
+    "Futures see high odds of a January Fed hike"
+   ],
+   "why": "Higher yields pressure bond fund prices and stock valuations, but also raise the income new bond money can earn."
+  },
+  {
+   "id": "btc-49-8k-asia-dec31",
+   "h": "Bitcoin slips back below $50,000 to end 2026 down about 43%",
+   "s": "Nasdaq",
+   "u": "https://www.nasdaq.com/articles/crypto-market-today-dec-31-bitcoins-rally-fizzles-prices-slip-below-50000-can-crypto",
+   "ts": "2026-12-31T21:30:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT",
+    "MSTR",
+    "COIN"
+   ],
+   "sum": "Bitcoin's brief rally above $50,000 faded late on the final day of the year, with the coin trading near $49,200. Earlier in the session it had traded near $50,900 after a burst of short liquidations. The token ends 2026 down roughly 43%, though sentiment gauges have lifted slightly from extreme-fear lows.",
+   "pts": [
+    "BTC near $49,200, down ~1% on the day",
+    "Down about 43% for 2026",
+    "Fear and Greed index ~16, up from 11 a week ago"
+   ],
+   "why": "Bitcoin holders close a painful year; rising real yields remain a headwind for speculative assets."
+  },
+  {
+   "id": "gold-rises-nye-dec31",
+   "h": "Gold gains about 1.5% to near $3,586 on the final day of 2026",
+   "s": "The Motley Fool",
+   "u": "https://fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day",
+   "ts": "2026-12-31T21:29:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD",
+    "IAU"
+   ],
+   "sum": "Gold rose roughly 1.5% to around $3,586 an ounce on the last trading day of the year as Iran tensions lifted demand for havens. The bounce did little to change a weak year for the metal. Higher US yields and a strong dollar kept pressure on bullion through most of 2026.",
+   "pts": [
+    "Gold ~+1.5% to about $3,586",
+    "Haven demand from Iran headlines",
+    "Strong dollar and high yields capped gains"
+   ],
+   "why": "Gold's daily bounce offered a small hedge against the stock selloff, but it was a poor diversifier over 2026."
+  },
+  {
+   "id": "energy-only-sector-up-dec31",
+   "h": "Energy is the only S&P 500 sector to rise on the year's last day",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+   "ts": "2026-12-31T21:20:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "XLE",
+    "XLI",
+    "XLK",
+    "XLRE"
+   ],
+   "sum": "Of the 11 S&P 500 sector funds, only energy ended the final session higher, and only slightly. Industrials, technology and real estate each fell more than 1.3%. Financials held up better than most groups.",
+   "pts": [
+    "Energy fund +0.1%",
+    "Industrials -1.5%, tech -1.4%",
+    "Real estate -1.3% as yields rose"
+   ],
+   "why": "Rate-sensitive and growth sectors are lagging as yields climb, a pattern to watch in diversified funds."
+  },
+  {
+   "id": "airlines-cruise-oil-slide-dec31",
+   "h": "Airlines and cruise lines sink as fuel spikes; JetBlue falls 13%, Frontier 10%",
+   "s": "The Motley Fool",
+   "u": "https://fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day",
+   "ts": "2026-12-31T21:15:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "JBLU",
+    "ULCC",
+    "UAL",
+    "CCL",
+    "NCLH",
+    "ALK"
+   ],
+   "sum": "Travel stocks were the hardest hit by the oil surge on the year's last session. JetBlue dropped about 13% and Frontier about 10%, while United lost around 4% and Alaska Air nearly 7%. Cruise operators Norwegian and Carnival fell roughly 4-5% as fuel cost worries mounted.",
+   "pts": [
+    "JetBlue -13%, Frontier -10%",
+    "United -4%, Alaska Air -6.7%",
+    "Norwegian Cruise -5%, Carnival -4%"
+   ],
+   "why": "Fuel-sensitive sectors are a drag inside broad index funds whenever oil spikes."
+  },
+  {
+   "id": "copper-tariff-15pct-jan1",
+   "h": "Copper futures jump 10% as 15% US tariff on refined copper starts Jan. 1",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+   "ts": "2026-12-31T21:00:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "FCX",
+    "SCCO",
+    "HBM",
+    "COPX"
+   ],
+   "sum": "Comex copper settled near $6.03 a pound, up about 10%, after the administration set a 15% tariff on refined copper imports effective Jan. 1. The rate is scheduled to rise to 30% in 2028, while ores and concentrates are excluded. US-linked miners rallied, with Freeport-McMoRan up about 12.5% and Hudbay up about 13%.",
+   "pts": [
+    "Copper +10% to ~$6.03/lb",
+    "Tariff 15% now, 30% from 2028",
+    "Freeport +12.5%, Southern Copper +4.5%"
+   ],
+   "why": "Higher copper costs ripple into manufacturing, autos and data centers, adding to goods inflation."
+  },
+  {
+   "id": "anthropic-stock-security-pivot",
+   "h": "Anthropic shares close down about 5.7% after CEO prioritizes security over model speed",
+   "s": "Bullstory",
+   "u": "https://bullstory.io/en/markets/us/movers/2026-12-31",
+   "ts": "2026-12-31T21:00:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "ANT",
+    "NVDA",
+    "AMZN"
+   ],
+   "sum": "Anthropic stock finished the year's last session down roughly 5.7% at about $144.70, after being off more than 7% midday. Investors reacted to the CEO's message that security work will take precedence over faster model releases. It was among the most actively traded US stocks of the day.",
+   "pts": [
+    "Closed ~$144.70, -5.65%",
+    "Down as much as 7% intraday",
+    "Second most active stock by volume"
+   ],
+   "why": "Anthropic is a major AI customer for Amazon's cloud, so its outlook matters for AMZN and AI chip demand."
+  },
+  {
+   "id": "brent-biggest-year-since-2021",
+   "h": "Brent ends 2026 up about 48% and US crude about 41%, the biggest yearly gains in five years",
+   "s": "StockTitan",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+   "ts": "2026-12-31T20:30:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "USO",
+    "XLE"
+   ],
+   "sum": "After the year-end surge, Brent crude finished 2026 up roughly 48% and US crude about 41%. That makes 2026 the strongest year for oil since 2021, driven by repeated Middle East supply disruptions around the Strait of Hormuz. Energy was the only S&P 500 sector to close higher on the final day.",
+   "pts": [
+    "Brent +48% for 2026, WTI ~+41%",
+    "Best annual gain in about five years",
+    "Hormuz shipping attacks were a key driver"
+   ],
+   "why": "Elevated oil prices are a major inflation input for 2027 and help explain why the Fed is still hiking."
+  },
+  {
+   "id": "oil-rebounds-asia-dec31",
+   "h": "Oil settles up 6-7% on 2026's last day as Trump weighs new Iran strikes",
+   "s": "UPI",
+   "u": "https://www.upi.com/Top_News/US/2026/12/31/oil-prices-iran-trump/9041798746658",
+   "ts": "2026-12-31T20:00:00Z",
+   "imp": "h",
+   "cat": "Commodities",
+   "rel": [
+    "USO",
+    "XLE",
+    "CVX",
+    "XOM"
+   ],
+   "sum": "Crude prices jumped sharply on the final trading day of the year after reports that the White House is seriously considering renewed military strikes on Iran. Brent settled near $90.33 a barrel, up about 7%, while US crude finished around $80.87, up nearly 6%. Iran said its forces were ready to respond to any attack, while regional mediators pushed for talks.",
+   "pts": [
+    "Brent ~$90.33 (+7%), WTI ~$80.87 (+5.9%)",
+    "Driven by reports of possible US strikes on Iran",
+    "Pentagon declined to comment on the reports"
+   ],
+   "why": "An oil shock lifts energy holdings but feeds inflation and rate-hike fears that hurt broad stock and bond funds."
   },
   {
    "id": "regional-banks-52wk-lows",
@@ -69,159 +307,64 @@
    "why": "Gives a read on risk appetite for BTC heading into 2027 after a roughly 45% annual drop."
   },
   {
-   "id": "gold-rises-nye-dec31",
-   "h": "Gold rises about 1.4% to near $3,573 as oil shock lifts haven demand",
-   "s": "The Motley Fool",
-   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/",
-   "ts": "2026-12-31T16:31:00Z",
+   "id": "gold-silver-2026-slump",
+   "h": "Gold heads for worst year since 2013, sitting about 36% below its January record",
+   "s": "USAGOLD",
+   "u": "https://www.usagold.com/daily-precious-metals-market-report-december-31-2026/",
+   "ts": "2026-12-31T16:38:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "GLD",
+    "SLV"
+   ],
+   "sum": "Despite a year-end bounce, gold is down roughly 13-18% for 2026, its weakest year since 2013. The metal is about 36% below the record near $5,595 it hit in January. Silver has fallen even further, trading about 64% below its January peak, as hawkish Fed policy and high yields hurt non-yielding assets.",
+   "pts": [
+    "Gold down ~13-18% in 2026",
+    "About 36% below January record",
+    "Silver ~64% below its January peak"
+   ],
+   "why": "Precious metals failed as a hedge in 2026 because rising real yields outweighed geopolitical fears."
+  },
+  {
+   "id": "silver-7pct-dec31",
+   "h": "Silver jumps about 7% in a final-day rally; gold/silver ratio falls to 82",
+   "s": "USAGOLD",
+   "u": "https://www.usagold.com/daily-precious-metals-market-report-december-31-2026/",
+   "ts": "2026-12-31T16:30:00Z",
    "imp": "l",
    "cat": "Commodities",
    "rel": [
-    "GC=F",
-    "GLD"
+    "SLV",
+    "PAAS"
    ],
-   "sum": "Gold climbed about 1.4% to roughly $3,573 an ounce by late morning as investors sought shelter from the Iran headlines and falling stocks. Even with the bounce, the metal is set for its worst annual performance since 2013 after a steep slide this year. A strong dollar and rising real yields have weighed on gold throughout 2026.",
+   "sum": "Silver surged roughly 7% to near $43.86 an ounce on the last trading day of 2026, outpacing gold. The rally pulled the gold-to-silver ratio down to about 82 from 86 a day earlier. Industrial metals buying linked to the copper tariff news helped lift silver.",
    "pts": [
-    "Gold near $3,573, up ~1.4%",
-    "Still heading for worst year since 2013"
+    "Silver ~$43.86, +7%",
+    "Gold/silver ratio ~82",
+    "Moved with copper's tariff surge"
    ],
-   "why": "Gold is acting as a short-term hedge, but higher yields remain a headwind."
+   "why": "Silver's swings show how volatile metals remain; it is a small factor for broad fund holders."
   },
   {
-   "id": "brent-biggest-year-since-2021",
-   "h": "Brent heads for about a 47% annual gain, its biggest since 2021",
-   "s": "The Capitalist (via CNBC)",
-   "u": "https://www.thecapitalistmag.com/p/crude-oi-surges-past-89-as-trump",
-   "ts": "2026-12-31T16:30:00Z",
-   "imp": "m",
-   "cat": "Commodities",
+   "id": "yardeni-nvidia-ai-labs",
+   "h": "Yardeni warns Nvidia could give away AI models to sell chips, a risk for Anthropic and OpenAI",
+   "s": "TheStreet",
+   "u": "https://www.thestreet.com/investing/stocks/wall-street-veteran-warns-anthropic-stock-investors-about-nvidia",
+   "ts": "2026-12-31T16:03:00Z",
+   "imp": "l",
+   "cat": "Tech",
    "rel": [
-    "USO",
-    "XLE",
-    "BZ"
+    "NVDA",
+    "ANT"
    ],
-   "sum": "After today's roughly 6-7% jump, Brent crude near $90 is on course for about a 47% gain in 2026, and WTI around 41%. The rally reflects a year of Iran conflict and repeated attacks on shipping near Hormuz. Analysts expect continued volatility in 2027 even as some forecasters see a supply surplus.",
+   "sum": "Market strategist Ed Yardeni argued Nvidia could release advanced models cheaply or free to drive demand for its hardware, which would pressure AI labs' pricing. Nvidia has said it no longer ships H200 chips to China and is not seeking licenses for a successor. The company expects frontier AI labs to make up about 15% of its data center sales this fiscal year.",
    "pts": [
-    "Brent about +47% in 2026, WTI about +41%",
-    "Biggest Brent annual rise since 2021",
-    "Shipping attacks keep a risk premium in prices"
+    "Nvidia open models could undercut AI labs",
+    "No more H200 shipments to China",
+    "Frontier labs ~15% of Nvidia data center sales"
    ],
-   "why": "Higher oil feeds inflation and Fed hikes, hurting bond funds while helping energy stocks in broad funds."
-  },
-  {
-   "id": "oil-rebounds-asia-dec31",
-   "h": "Oil jumps about 6% as Washington weighs new strikes on Iran",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
-   "ts": "2026-12-31T16:01:00Z",
-   "imp": "h",
-   "cat": "Commodities",
-   "rel": [
-    "CL=F",
-    "BZ=F",
-    "XOM",
-    "CVX",
-    "USO"
-   ],
-   "sum": "Crude extended its overnight rally, with March Brent trading near $89.94 a barrel, up roughly 6.7% from Wednesday's settlement, and WTI around $81. The move followed reports that the Trump administration is considering resuming major military action against Iran, breaking a fragile ceasefire. Iran's foreign minister warned the country is ready for war, and fresh vessel strikes near Hormuz added to supply fears. Exxon and Chevron edged higher while fuel-sensitive stocks sold off.",
-   "pts": [
-    "Brent near $90, up about 6.7% on the day",
-    "No final US decision on strikes yet",
-    "Energy shares gain; airlines and cruise lines fall"
-   ],
-   "why": "Higher oil feeds inflation fears that push yields up and weigh on bond funds and rate-sensitive stocks."
-  },
-  {
-   "id": "yields-5-13-dec31",
-   "h": "10-year Treasury yield climbs toward 5.19%, set for highest year-end since 1999",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
-   "ts": "2026-12-31T16:01:00Z",
-   "imp": "h",
-   "cat": "Economy",
-   "rel": [
-    "^TNX",
-    "TLT",
-    "BND",
-    "AGG"
-   ],
-   "sum": "The benchmark 10-year yield rose to about 5.19% by late morning, up from roughly 5.06% at Wednesday's close. It has not ended a year above 5% since 2001, and a finish above about 5.12% would be the highest year-end level since 1999. Oil's spike revived inflation worries a day after Fed minutes showed officials expect further rate hikes. Bond trading closes early today and the market is shut on New Year's Day.",
-   "pts": [
-    "10-year near 5.19%, up about 13 basis points",
-    "Highest year-end yield in about 27 years if it holds",
-    "Bond market closes at 2 p.m. ET"
-   ],
-   "why": "Rising yields mean falling prices for bond funds and tougher valuations for stocks, especially growth names."
-  },
-  {
-   "id": "copper-tariff-15pct-jan1",
-   "h": "Copper soars as much as 18% on new US tariff; Freeport and Hudbay jump",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
-   "ts": "2026-12-31T16:01:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "HG=F",
-    "FCX",
-    "HBM",
-    "SCCO"
-   ],
-   "sum": "A presidential proclamation puts a 15% tariff on refined copper imports from Jan. 1, rising to 30% in 2028, while ores, concentrates and scrap are exempt. Comex copper futures leapt as much as 18% overnight and were up about 10.7% near $6.07 a pound by late morning, with London and Shanghai prices also surging. US-focused miners rallied, with Freeport-McMoRan up about 13% and Hudbay near 12%. Freeport supplies a large share of domestic refined copper.",
-   "pts": [
-    "15% tariff on refined copper from Jan. 1, rising to 30% in 2028",
-    "Freeport up about 12-14%; Hudbay up about 12%",
-    "Covers cathodes, not ore, concentrate or scrap"
-   ],
-   "why": "Pricier copper raises costs for manufacturers, utilities and data-center builders that broad funds hold."
-  },
-  {
-   "id": "airlines-cruise-oil-slide-dec31",
-   "h": "Airline and cruise stocks tumble as fuel costs spike; JetBlue drops 10%",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
-   "ts": "2026-12-31T16:01:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "JBLU",
-    "ULCC",
-    "UAL",
-    "DAL",
-    "AAL",
-    "CCL",
-    "NCLH",
-    "RCL"
-   ],
-   "sum": "Travel stocks were among the day's biggest losers as the oil jump threatened fuel budgets. JetBlue and Frontier each fell about 10%, United dropped around 4% and American and Delta lost more than 3%. Cruise operators also slid, with Norwegian and Carnival down about 4% to 5%. Industrials were the weakest sector in the S&P 500 by late morning.",
-   "pts": [
-    "JetBlue and Frontier down ~10%",
-    "UAL, AAL, DAL off 3-4%",
-    "Cruise lines down 3-5%"
-   ],
-   "why": "Shows how an oil shock hits consumer and transport stocks inside broad market funds."
-  },
-  {
-   "id": "btc-49-8k-asia-dec31",
-   "h": "Bitcoin touches four-week high above $51,500, then gives back gains",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
-   "ts": "2026-12-31T16:00:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC-USD",
-    "MSTR",
-    "COIN",
-    "IBIT"
-   ],
-   "sum": "Bitcoin rose as high as about $51,567, its best level in nearly four weeks, before easing back toward $49,000 as stocks sold off. The early rally was linked to reports of progress on a security fix after this week's cyberattacks. Bitcoin is still down more than 40% for 2026 and is set for its first back-to-back annual losses. Bitcoin-linked stocks such as Strategy and Coinbase traded higher.",
-   "pts": [
-    "Intraday high near $51,567",
-    "Back near $49,100 by midday",
-    "Down ~43% for the year"
-   ],
-   "why": "BTC remains highly volatile into year-end; a holder should expect large swings either way."
+   "why": "Competition between chipmakers and AI labs could reshape profits across NVDA and AI-exposed funds."
   },
   {
    "id": "cyber-memory-top-ai-trades-2026",
@@ -303,27 +446,6 @@
     "Political pressure rises as Fed hikes"
    ],
    "why": "Doubts over Fed independence can push long-term yields higher, hurting bond fund prices."
-  },
-  {
-   "id": "anthropic-stock-security-pivot",
-   "h": "Anthropic stock falls about 6% as CEO puts security ahead of model speed",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html",
-   "ts": "2026-12-31T15:51:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "ANT",
-    "GOOGL",
-    "SPCX"
-   ],
-   "sum": "Anthropic shares slid roughly 5% to 6% to near $145 after CEO Dario Amodei said the company will move more researchers onto security work in January, even if that slows new model releases. He said Anthropic was not compromised in this week's wave of cyberattacks, which included the theft of Gemini model code from Google. The stock remains about 75% above its $83 IPO price. Rival xAI-SpaceX opened a limited Grok 5 beta the same day.",
-   "pts": [
-    "ANT near $145, down ~5-6%",
-    "More staff shifted to security in January",
-    "Still ~75% above IPO price"
-   ],
-   "why": "A sign that AI-security worries could slow product cycles across the AI names that dominate tech funds."
   },
   {
    "id": "grok-5-beta-limited",
@@ -444,6 +566,27 @@
    "why": "Lilly is a top holding in health care funds such as PRHCX, so its pricing strategy matters for returns."
   },
   {
+   "id": "iran-ready-qatar-oman-talks",
+   "h": "Iran says its forces are ready as Qatar and Oman push de-escalation talks",
+   "s": "Around Prague",
+   "u": "https://aroundprague.cz/en/news/world/iran-news-today-december-31-2026-trump-weighs-new-strikes-tehran-says-it-is",
+   "ts": "2026-12-31T14:24:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "USO",
+    "XLE",
+    "LMT"
+   ],
+   "sum": "Iran's foreign minister said the country's forces are prepared to answer any new attack after reports that Trump met his security team about possible strikes. A US official said no decision has been made and the aim would be to push Tehran back to talks. Qatar and Oman are mediating, while the US added sanctions on more than 300 Iran-linked targets.",
+   "pts": [
+    "Tehran vows to respond to any strike",
+    "No US decision yet, official says",
+    "New US sanctions on 300+ targets"
+   ],
+   "why": "Any escalation would hit oil, inflation expectations and risk assets heading into January."
+  },
+  {
    "id": "us-agencies-public-key-crypto-alert",
    "h": "US agencies warn AI-driven math advances threaten widely used encryption",
    "s": "The Capitalist (via Fox Business)",
@@ -544,6 +687,47 @@
     "Bet on Vaca Muerta growth"
    ],
    "why": "A small energy deal; signals oil-services firms are expanding while crude is high."
+  },
+  {
+   "id": "ecma-ai-chip-law-jan1",
+   "h": "AI chip export law takes effect Jan. 1 without Trump's signature; penalties jump to $1.2M",
+   "s": "RIO Rundown",
+   "u": "https://riorundown.substack.com/p/ai-news-dec-31-2026-ai-chip-geopolitics",
+   "ts": "2026-12-31T14:00:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "NVDA",
+    "AMD",
+    "AVGO"
+   ],
+   "sum": "The Export Controls Modernization Act becomes law on Jan. 1 after Trump declined to sign or veto it despite criticizing it. The law has Commerce block licenses for advanced AI processors to China and other designated countries, while allowing older chips. Fines rise to about $1.2 million per violation, and data center chips must carry anti-diversion verification within a year.",
+   "pts": [
+    "Becomes law Jan. 1, 2027 unsigned",
+    "Bars licenses for top AI chips to China",
+    "Penalties and statute of limitations both increased"
+   ],
+   "why": "The law locks Nvidia out of its most advanced China sales, limiting a potential growth market."
+  },
+  {
+   "id": "eth-rebounds-dec31",
+   "h": "Ether rises about 4% to near $1,635 but ends the year down roughly 45%",
+   "s": "Fortune",
+   "u": "https://fortune.com/article/price-of-ethereum-12-31-2026",
+   "ts": "2026-12-31T14:00:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "ETH",
+    "BTC"
+   ],
+   "sum": "Ether climbed nearly 4% to about $1,635 on Thursday morning, tracking bitcoin's brief bounce. The token is still down close to 45% from a year earlier. Its market value stands near $233 billion versus roughly $1.33 trillion for bitcoin.",
+   "pts": [
+    "ETH ~$1,635, +3.7% on the day",
+    "Down ~45% year over year",
+    "Market cap about $233 billion"
+   ],
+   "why": "Ether's weakness mirrors the broad crypto slump that also hit bitcoin in 2026."
   },
   {
    "id": "palantir-record-maven",
@@ -781,6 +965,48 @@
    "why": "Tighter policy in Europe affects European stocks and bonds held in VXUS and international bond funds."
   },
   {
+   "id": "ma-5-2-trillion-2026",
+   "h": "Global M&A rises 15% to $5.2 trillion in 2026; bankers expect another big year",
+   "s": "The Daily Record / Reuters",
+   "u": "https://thedailyrecord.com/2026/12/31/megadeals-mergers-acquisitions-2027/",
+   "ts": "2026-12-31T10:00:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "GS",
+    "MS",
+    "JPM"
+   ],
+   "sum": "Worldwide deal value climbed about 15% to roughly $5.2 trillion this year, led by a record number of transactions above $5 billion. Tech was the busiest sector, and the biggest deal was SpaceX's $250 billion purchase of xAI. Bankers expect 2027 to be strong too, though a tech selloff and higher rates are risks.",
+   "pts": [
+    "Global M&A ~$5.2T, +15%",
+    "Tech deals +27% to ~$1.09T",
+    "SpaceX-xAI the largest deal on record"
+   ],
+   "why": "Strong deal flow supports bank earnings and can lift takeover targets held in broad funds."
+  },
+  {
+   "id": "imperial-brands-bidding-war",
+   "h": "Altria and Japan Tobacco vie to acquire Imperial Brands",
+   "s": "The Daily Record / Reuters",
+   "u": "https://thedailyrecord.com/2026/12/31/megadeals-mergers-acquisitions-2027/",
+   "ts": "2026-12-31T10:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "MO",
+    "IMBBY",
+    "JAPAY"
+   ],
+   "sum": "Altria and Japan Tobacco have been competing to take over UK cigarette maker Imperial Brands in the last days of 2026. No price was given for the contest. It caps a year of large cross-border deals, which rose about 26% in value.",
+   "pts": [
+    "Two bidders for Imperial Brands",
+    "Cross-border M&A up 26% in 2026",
+    "No deal value disclosed yet"
+   ],
+   "why": "A tobacco takeover fight could affect Altria and international holdings in VXUS."
+  },
+  {
    "id": "trump-iran-cabinet-meeting",
    "h": "Trump weighs resuming Iran strikes as Tehran says seven tankers caught fire near Hormuz",
    "s": "The New Arab",
@@ -989,6 +1215,27 @@
    "why": "A strong dollar shrinks the US-dollar value of foreign stock returns in funds like VXUS."
   },
   {
+   "id": "anthropic-blocked-hack-attempts",
+   "h": "Anthropic blocked hacking attempts around the time of Google's Gemini breach, source says",
+   "s": "U.S. News / Reuters",
+   "u": "https://money.usnews.com/investing/news/articles/2026-12-30/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says",
+   "ts": "2026-12-30T22:00:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "ANT",
+    "GOOGL",
+    "CRWD"
+   ],
+   "sum": "Anthropic detected and stopped intrusion attempts similar to the attack that exposed Google Gemini 4 code over Christmas, according to a person familiar with the matter. There is no sign that Anthropic code, data or model weights were affected. It is unclear whether the same attacker was behind both incidents, and Mistral also reported a security incident.",
+   "pts": [
+    "Attempts were blocked, per a source",
+    "No sign code or weights were taken",
+    "Mistral also reported an incident"
+   ],
+   "why": "A wave of attacks on AI labs supports cybersecurity spending and helps explain Anthropic's security pivot."
+  },
+  {
    "id": "spacex-grok-claude-distill",
    "h": "Report: SpaceX engineers used Claude outputs to help train Grok",
    "s": "RTTNews",
@@ -1010,25 +1257,25 @@
    "why": "The dispute highlights competitive and legal risks in the AI race, which involves Anthropic backers like Amazon and Alphabet."
   },
   {
-   "id": "ecma-ai-chip-law-jan1",
-   "h": "New law barring advanced AI chip sales to China takes effect Jan. 1",
-   "s": "CBS News",
-   "u": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
-   "ts": "2026-12-30T21:40:00Z",
+   "id": "nrg-hyperscaler-1gw",
+   "h": "NRG signs 15-year deal to power about 1 GW of AI data center load, plans $3.2B gas plant",
+   "s": "SEC filing (NRG Energy)",
+   "u": "https://www.sec.gov/Archives/edgar/data/0001013871/000110465926141492/tm2632852d1_ex99-1.htm",
+   "ts": "2026-12-30T21:30:00Z",
    "imp": "m",
-   "cat": "Tech",
+   "cat": "Business",
    "rel": [
-    "NVDA",
-    "AMD",
-    "SMH"
+    "NRG",
+    "VST",
+    "CEG"
    ],
-   "sum": "The Export Controls Modernization Act becomes law on Jan. 1 without President Trump's signature after passing both chambers unanimously. It directs the Commerce Department to refuse licenses for advanced AI processors bound for China and other countries of concern, though Nvidia's H200 stays eligible. Penalties per violation jump to $1.2 million and the window to bring cases doubles to ten years. China is reportedly weighing tighter rare-earth export curbs in response.",
+   "sum": "NRG Energy agreed to a 15-year power purchase deal with an unnamed cloud and AI customer covering roughly one gigawatt of new data center demand. To serve it, NRG plans a roughly $3.2 billion, 1.2 GW natural gas plant in Texas, though the first unit is not expected before late 2029. Talks are underway for a further 2.4 GW with the same customer.",
    "pts": [
-    "Law takes effect Jan. 1 without Trump's signature",
-    "Licenses for top AI chips to China to be denied; H200 still eligible",
-    "China may answer with rare-earth curbs"
+    "15-year PPA for ~1 GW",
+    "$3.2B Texas gas plant, online late 2029",
+    "Talks on 2.4 GW more"
    ],
-   "why": "Locks in limits on Nvidia's China sales and raises the risk of Chinese retaliation that could hit chip supply chains."
+   "why": "AI's power needs keep driving long-term utility deals, a theme tied to Amazon and other hyperscalers."
   },
   {
    "id": "nvda-meta-slide-dec30",
@@ -1160,6 +1407,26 @@
     "S&P set for fourth monthly loss"
    ],
    "why": "Technical weakness can make the early-2027 path bumpier for broad index funds like VTI."
+  },
+  {
+   "id": "snap-500m-settlement",
+   "h": "Snap agrees to pay up to $500 million to settle state youth-safety claims",
+   "s": "The CODEW",
+   "u": "https://www.thecodew.com/2026/12/the-newsroom-december-31-2026.html",
+   "ts": "2026-12-30T20:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "SNAP",
+    "META"
+   ],
+   "sum": "Snap agreed to pay as much as $500 million to resolve youth-safety claims brought by state attorneys general and Washington, D.C. About $350 million would go to participating jurisdictions, and the deal takes effect Feb. 1 pending court approval. The company did not admit wrongdoing.",
+   "pts": [
+    "Up to $500M total",
+    "~$350M to participating states",
+    "Effective Feb. 1 if approved"
+   ],
+   "why": "Legal costs for social media firms are rising, a modest risk for the sector inside index funds."
   },
   {
    "id": "fed-jan-hike-85-march-odds",
@@ -1385,274 +1652,6 @@
     "Anthropic shares little changed"
    ],
    "why": "Shows AI competition getting sharper among the newly public AI giants held in growth funds."
-  },
-  {
-   "id": "chicago-pmi-53-9-dec",
-   "h": "Chicago business barometer drops 3.5 points to 53.9 in December",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
-   "ts": "2026-12-30T14:45:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "SPY",
-    "VTI"
-   ],
-   "sum": "The Chicago region's business activity gauge fell 3.5 points to 53.9 in December, a step down from November but still above the 50 line that separates growth from contraction. The reading follows a weak national flash PMI earlier in the month that pointed to a slowdown in manufacturing. It adds to signs that higher rates are cooling activity. Fourth-quarter growth trackers have also been cut sharply.",
-   "pts": [
-    "Index fell 3.5 points to 53.9",
-    "Still in expansion territory above 50",
-    "Adds to evidence of a cooling economy"
-   ],
-   "why": "Softer activity data could eventually temper the Fed's hiking path, which matters for bond funds."
-  },
-  {
-   "id": "tankers-mines-hormuz-dec30",
-   "h": "Iran says several tankers hit mines and caught fire near Hormuz",
-   "s": "Around Prague",
-   "u": "https://aroundprague.cz/en/news/world/iran-news-today-december-30-2026-trump-blames-u-s-divisions-for-no-deal-irgc",
-   "ts": "2026-12-30T14:25:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "CL=F",
-    "BZ=F",
-    "XLE"
-   ],
-   "sum": "Iran's Revolutionary Guards said three tankers struck naval mines early Wednesday, with one catching fire north of Khasab in Oman. Iran's navy separately said four tankers burned east of the strait overnight. The claims could not be independently confirmed. Oil prices still fell on the day as a big US inventory build dominated.",
-   "pts": [
-    "IRGC says three tankers hit mines",
-    "Navy says four tankers on fire",
-    "Claims unverified"
-   ],
-   "why": "Ongoing shipping attacks keep a risk premium in oil despite the price drop."
-  },
-  {
-   "id": "skhynix-asml-7b",
-   "h": "SK Hynix to spend about $7 billion on ASML chipmaking tools",
-   "s": "Bloomberg via Swissinfo",
-   "u": "https://www.swissinfo.ch/eng/stocks-fall-into-year-end-with-fed-minutes-ahead:-markets-wrap/92612489",
-   "ts": "2026-12-30T12:00:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "ASML",
-    "000660.KS",
-    "MU"
-   ],
-   "sum": "South Korea's SK Hynix plans to spend roughly $7 billion on deep-ultraviolet lithography equipment from ASML. The order signals the memory maker is still expanding capacity despite a sharp drop in chip shares in recent sessions. It is a sizable boost to ASML's order book heading into 2027. Memory demand from AI data centers remains the key driver.",
-   "pts": [
-    "About $7 billion of ASML DUV tools",
-    "Memory capacity expansion continues",
-    "Supports ASML's 2027 order outlook"
-   ],
-   "why": "Big equipment orders point to sustained AI-driven chip spending, relevant to semiconductor exposure in VXUS and NVDA."
-  },
-  {
-   "id": "chips-premarket-sox-36pct",
-   "h": "Chipmakers edge higher before the bell; semiconductor index up 36% in 2026",
-   "s": "Reuters via Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html",
-   "ts": "2026-12-30T11:15:00Z",
-   "imp": "m",
-   "cat": "Tech",
-   "rel": [
-    "NVDA",
-    "AVGO",
-    "AMD",
-    "INTC"
-   ],
-   "sum": "Semiconductor shares inched up in premarket trading as Nasdaq futures firmed. Broadcom gained about 1%, with AMD, Intel and Nvidia posting smaller gains. AI stocks have been weighed down by the China chip bill that Trump will let become law and by scrutiny of Nvidia's export practices. Even so, the Philadelphia chip index is up roughly 36% this year, far ahead of the S&P 500.",
-   "pts": [
-    "Broadcom +1.1%, Nvidia +0.2% premarket",
-    "SOX up 36% YTD vs S&P 500 up 8%",
-    "LPL sees signs of chip-stock capitulation"
-   ],
-   "why": "Chip sentiment drives NVDA and a large slice of tech-heavy index funds."
-  },
-  {
-   "id": "btc-etfs-first-annual-outflow",
-   "h": "Spot bitcoin ETFs set for about $7 billion of net outflows in 2026",
-   "s": "Decrypt",
-   "u": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
-   "ts": "2026-12-30T11:01:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "IBIT",
-    "BTC",
-    "MSBT"
-   ],
-   "sum": "US spot bitcoin ETFs are headed for roughly $7 billion in net outflows this year, after attracting about $35 billion in 2024 and $21 billion in 2025. Total assets have fallen to about $64 billion from more than $100 billion in October. November set a monthly outflow record of about $6.2 billion. Issuers still launched new products, including lower-fee and staking funds.",
-   "pts": [
-    "About $7B net outflows in 2026",
-    "Assets down to about $64B from over $100B",
-    "November outflows a record $6.2B"
-   ],
-   "why": "Shrinking ETF demand removes a key buyer that supported BTC prices in prior years."
-  },
-  {
-   "id": "jazan-tanker-hit-dec30",
-   "h": "Tanker struck at Saudi Jazan refinery as another vessel is hit near Hormuz",
-   "s": "Gulf News",
-   "u": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-   "ts": "2026-12-30T10:52:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "BZ=F",
-    "XLE"
-   ],
-   "sum": "UK maritime authorities reported a tanker hit by an unknown projectile in the Strait of Hormuz overnight, and a second tanker struck at Saudi Arabia's Jazan refinery early Wednesday. The attacks follow Houthi strikes on Saudi energy sites. Iranian officials also urged Cuba to resist the US. The US issued a security alert for the Middle East.",
-   "pts": [
-    "Tanker hit in Hormuz overnight",
-    "Second tanker struck at Saudi Jazan refinery",
-    "US issues Middle East security alert"
-   ],
-   "why": "Continued attacks on Gulf energy infrastructure keep a risk premium in oil despite soft US demand data."
-  },
-  {
-   "id": "dollar-best-year-since-2015",
-   "h": "Dollar heads for its biggest annual gain since 2015, up more than 8% in 2026",
-   "s": "Finwire",
-   "u": "https://finwire.io/news/stock-markets-news/premarket-world-stocks-us-dollar-steady-ahead-of-fed-minutes",
-   "ts": "2026-12-30T10:29:00Z",
-   "imp": "m",
-   "cat": "Economy",
-   "rel": [
-    "UUP",
-    "VXUS"
-   ],
-   "sum": "The dollar held near a 22-month high against major currencies ahead of the Fed minutes. It is up more than 8% this year, its strongest annual performance in over a decade, as the Fed raised rates. The euro sits near multi-month lows around $1.061 and the yen near 162.5 per dollar. Money markets expect at least two more Fed hikes next year.",
-   "pts": [
-    "Dollar up over 8% YTD",
-    "EUR/USD near 1.061, USD/JPY near 162.5",
-    "Markets price two or more 2027 hikes"
-   ],
-   "why": "A strong dollar cuts the US-dollar value of international holdings like VXUS."
-  },
-  {
-   "id": "nikkei-kospi-2026-gains",
-   "h": "Tokyo and Seoul close the books on 2026 with gains above 20%",
-   "s": "Taipei Times",
-   "u": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870357",
-   "ts": "2026-12-30T07:00:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "EWJ",
-    "EWY",
-    "VXUS"
-   ],
-   "sum": "Japan's Nikkei 225 finished its final 2026 session up 0.5% at about 61,060, leaving it up roughly 21% for the year. South Korea's KOSPI fell 1.2% on the day to about 5,178 but still gained close to 23% in 2026. Both markets are shut for the New Year holiday, though each ended well below its mid-year peak.",
-   "pts": [
-    "Nikkei ~61,060, up ~21% in 2026",
-    "KOSPI ~5,178, up ~23% in 2026",
-    "Both markets closed Dec. 31"
-   ],
-   "why": "Strong Japanese and Korean returns were a key contributor to international funds like VXUS this year."
-  },
-  {
-   "id": "us-china-truce-july-2027",
-   "h": "US and China extend their trade truce to July 10, 2027",
-   "s": "OilPrice.com",
-   "u": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html",
-   "ts": "2026-12-29T16:15:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "FXI",
-    "VXUS",
-    "NVDA",
-    "AMZN"
-   ],
-   "sum": "Washington and Beijing agreed to extend their trade truce until July 10, 2027, postponing a return to higher tariffs. The extension eases one source of uncertainty for global supply chains. It comes alongside new US curbs on Chinese cars and AI chip exports.",
-   "pts": [
-    "Truce extended to July 10, 2027",
-    "Delays a tariff escalation",
-    "Chip and auto restrictions continue separately"
-   ],
-   "why": "Lower tariff risk supports global trade-exposed holdings in VXUS and companies like AMZN that rely on Chinese suppliers."
-  },
-  {
-   "id": "hormuz-attacks-monthly-high",
-   "h": "Ship attacks near Hormuz hit a 2026 monthly high as transits slow",
-   "s": "OilPrice.com",
-   "u": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html",
-   "ts": "2026-12-29T16:15:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "USO",
-    "XLE"
-   ],
-   "sum": "Attacks on vessels in the Gulf and Strait of Hormuz reached 43 in December by the 29th, topping October's tally and setting a new monthly high for the year. Outbound tanker transits fell to their lowest since August. Iran says it won't negotiate until the US lifts its naval blockade and oil sanctions.",
-   "pts": [
-    "43 attacks in December, a 2026 high",
-    "Outbound transits lowest since August",
-    "Iran sets conditions for talks"
-   ],
-   "why": "Ongoing disruption keeps oil prices and inflation risks elevated, a headwind for bond funds."
-  },
-  {
-   "id": "eu-russian-lng-ban-jan1",
-   "h": "EU ban on Russian LNG takes full effect on Jan. 1",
-   "s": "OilPrice.com",
-   "u": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html",
-   "ts": "2026-12-29T16:15:00Z",
-   "imp": "l",
-   "cat": "Commodities",
-   "rel": [
-    "UNG",
-    "VXUS"
-   ],
-   "sum": "The European Union's ban on Russian liquefied natural gas becomes fully effective at the start of 2027. Europe will need to lean more on US, Qatari and other LNG suppliers. Meanwhile, Russian crude is trading at record discounts below $50 a barrel.",
-   "pts": [
-    "Full EU ban starts Jan. 1, 2027",
-    "Europe shifts to other LNG suppliers",
-    "Russian oil discounts at record levels"
-   ],
-   "why": "Energy costs in Europe affect corporate profits for European stocks in VXUS and favor US LNG exporters."
-  },
-  {
-   "id": "coinbase-christmas-exploit",
-   "h": "Coinbase says a Christmas Day flaw was used to steal corporate, not customer, funds",
-   "s": "Caleb & Brown",
-   "u": "https://calebandbrown.com/blog/weekly-rollup-december-29-2026/",
-   "ts": "2026-12-29T12:00:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "COIN",
-    "BTC"
-   ],
-   "sum": "Coinbase disclosed that attackers exploited a deposit-processing flaw on Christmas Day to take company funds, while customer balances were not affected. An on-chain analysis estimated losses near $86 million, though Coinbase did not confirm a figure. Separately, Lido is moving about 259,600 ETH away from a validator operator after a security incident.",
-   "pts": [
-    "Loss estimated near $86M by on-chain analysts",
-    "Customer funds said to be safe",
-    "Lido shifts ETH after a separate incident"
-   ],
-   "why": "Security lapses at major exchanges can dent confidence in crypto holdings like BTC."
-  },
-  {
-   "id": "spr-lowest-since-1982",
-   "h": "US Strategic Petroleum Reserve falls to its lowest level since 1982",
-   "s": "Khaleej Times",
-   "u": "https://www.khaleejtimes.com/business/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern",
-   "ts": "2026-12-29T06:05:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "USO",
-    "XLE"
-   ],
-   "sum": "Energy Department data show the US emergency oil stockpile has dropped to about 255.7 million barrels, the lowest since 1982. The drawdown leaves less buffer against supply shocks as attacks on tankers near Hormuz continue. Brent has climbed nearly 50% this year.",
-   "pts": [
-    "SPR at about 255.7 million barrels",
-    "Lowest since 1982",
-    "Smaller cushion against Gulf disruptions"
-   ],
-   "why": "A thin reserve raises the risk of further oil spikes that feed inflation and pressure bonds."
   }
  ]
 }
