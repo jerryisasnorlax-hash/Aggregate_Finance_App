@@ -1,6 +1,90 @@
 {
- "updated": "2026-12-31T02:40:45Z",
+ "updated": "2026-12-31T05:39:13Z",
  "items": [
+  {
+   "id": "trump-iran-cabinet-meeting",
+   "h": "Trump weighs resuming major Iran combat as a sixth tanker burns near Hormuz",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
+   "ts": "2026-12-31T05:15:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "CL=F",
+    "XLE",
+    "LMT"
+   ],
+   "sum": "President Trump met his national security team at Mar-a-Lago to discuss whether to restart large-scale combat operations against Iran. Iran's navy said a sixth tanker caught fire in the Strait of Hormuz within roughly a day after vessels struck mines. Separately, the Saudi-led coalition said a Houthi projectile landed in Jazan, with no details on damage.",
+   "pts": [
+    "Mar-a-Lago security meeting on Iran",
+    "Sixth tanker fire reported near Hormuz",
+    "Houthi projectile lands in Saudi Jazan"
+   ],
+   "why": "A return to full-scale war with Iran could spike oil prices and revive inflation pressure just as the Fed leans toward hikes."
+  },
+  {
+   "id": "india-gift-nifty-dec31",
+   "h": "India set for a soft start to the year's last session as foreign funds sell",
+   "s": "Marketcalls",
+   "u": "https://www.marketcalls.in/futures-and-options/pre-market-report-31-december-2026.html",
+   "ts": "2026-12-31T02:53:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "INDA",
+    "VXUS"
+   ],
+   "sum": "GIFT Nifty futures pointed to a slightly lower open for Indian stocks on Thursday after the Nifty 50 fell 0.8% to about 25,079 on Wednesday. Foreign institutions were net sellers for the session while domestic funds bought about seven times as much. The rupee was near 93.7 per dollar.",
+   "pts": [
+    "GIFT Nifty down ~0.25% pre-open",
+    "FIIs net sellers, DIIs strong buyers",
+    "Rupee ~93.7 per dollar"
+   ],
+   "why": "Foreign outflows and a weak rupee weigh on emerging-market returns inside international funds."
+  },
+  {
+   "id": "btc-49-8k-asia-dec31",
+   "h": "Bitcoin reclaims $50,000 and touches about $51,500 on the year's last day",
+   "s": "KuCoin News",
+   "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026",
+   "ts": "2026-12-31T02:29:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT",
+    "FBTC"
+   ],
+   "sum": "Bitcoin pushed back above $50,000 after the US close on Wednesday and reached roughly $51,500 in Asian hours, extending a bounce from near $48,000 when the Fed minutes were released. The rally came even as markets priced a high chance of a January rate hike and US stocks fell for a third day. The move trims, but does not erase, a loss of more than 40% for the year.",
+   "pts": [
+    "BTC back above $50K, near $51.5K",
+    "Bounce began after Wall Street closed",
+    "Still down 40%+ for 2026"
+   ],
+   "why": "A year-end bounce in BTC is welcome but comes against a hawkish Fed backdrop that has weighed on risk assets."
+  },
+  {
+   "id": "oil-rebounds-asia-dec31",
+   "h": "Oil rebounds over 2% in Asia after a steep drop; yen hovers near 162",
+   "s": "AFP via Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html",
+   "ts": "2026-12-31T02:26:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "CL=F",
+    "BZ=F",
+    "XLE",
+    "USDJPY"
+   ],
+   "sum": "Crude clawed back part of Wednesday's slide in early Asian trading on Thursday, with WTI up about 2.7% near $78.40 and Brent up roughly 2.5% near $86.40. The bounce follows a selloff tied to a surprise build in US crude stocks. In currencies, the dollar held near 162.3 yen and the euro sat around $1.059 after hawkish Fed minutes.",
+   "pts": [
+    "WTI ~$78.4, Brent ~$86.4",
+    "Partial rebound after Wednesday's drop",
+    "Dollar near 162.3 yen"
+   ],
+   "why": "Swinging oil prices feed directly into the inflation outlook that is pushing the Fed toward more hikes."
+  },
   {
    "id": "us-futures-flat-final-day",
    "h": "US futures flat heading into 2026's last session; S&P up about 7% on the year",
@@ -45,6 +129,27 @@
    "why": "Year-end weakness in Asia trims last-day returns for international funds like VXUS."
   },
   {
+   "id": "btc-2026-loss-45pct",
+   "h": "Bitcoin set for about a 45% loss in 2026, its first back-to-back yearly drop",
+   "s": "Bloomingbit",
+   "u": "https://en.bloomingbit.io/feed/news/127725",
+   "ts": "2026-12-31T01:48:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "IBIT",
+    "COIN"
+   ],
+   "sum": "Bitcoin is heading for a roughly 45% decline in 2026, which would be the first time it has fallen in two consecutive calendar years. The total crypto market has shed about $1.2 trillion in value this year. The report points to a $6.3 billion Binance hack in October among the blows to confidence, and notes bitcoin would need a huge rally to get back to its January level.",
+   "pts": [
+    "BTC down ~45% in 2026",
+    "Crypto market cap down ~$1.2T",
+    "First back-to-back annual loss"
+   ],
+   "why": "The scale of the drawdown is a reminder of BTC's volatility relative to diversified stock and bond funds."
+  },
+  {
    "id": "china-pmi-due-dec31",
    "h": "China's factory PMI rises to 49.5 in December but stays in contraction",
    "s": "FXStreet",
@@ -83,27 +188,6 @@
     "May limit room for rate cuts"
    ],
    "why": "Korea is a big weight in international funds through its chip giants, so its rate path matters for VXUS."
-  },
-  {
-   "id": "btc-49-8k-asia-dec31",
-   "h": "Bitcoin climbs toward $50,000 in Asian trade despite hawkish Fed",
-   "s": "FX Leaders",
-   "u": "https://www.fxleaders.com/news/2026/12/30/bitcoin-price-prediction-fed-minutes-etf-outflows/",
-   "ts": "2026-12-30T23:28:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "IBIT",
-    "FBTC"
-   ],
-   "sum": "Bitcoin pushed up to around $49,800 early Thursday in Asia, a gain of about 3.5% in a day, after trading near $48,000 when the Fed minutes came out. The bounce began after US stocks closed rather than on the minutes themselves. Spot bitcoin ETFs saw a small net outflow on Dec. 29, ending a three-day run of inflows, and remain about $7.4 billion in net outflows for the year.",
-   "pts": [
-    "BTC near $49,800, up ~3.5% in 24h",
-    "Small ETF outflow on Dec. 29",
-    "~$7.4B net ETF outflows in 2026"
-   ],
-   "why": "A late-year bounce offers little relief after BTC lost roughly 45% in 2026."
   },
   {
    "id": "gold-five-week-low-minutes",
@@ -397,6 +481,24 @@
     "S&P set for fourth monthly loss"
    ],
    "why": "Technical weakness can make the early-2027 path bumpier for broad index funds like VTI."
+  },
+  {
+   "id": "bittensor-exploit-37m",
+   "h": "Bittensor hit by exploit draining about 229,000 TAO, roughly $37 million",
+   "s": "KuCoin News",
+   "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026",
+   "ts": "2026-12-30T20:00:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "TAO"
+   ],
+   "sum": "The AI-focused blockchain Bittensor suffered an exploit in which about 229,000 TAO tokens, worth roughly $37 million, were moved out. The incident adds to a costly year for crypto security, with DefiLlama tallying just over $9 billion in losses in 2026 through Dec. 29. Details of the vulnerability were still emerging.",
+   "pts": [
+    "~229K TAO (~$37M) drained",
+    "2026 crypto hack losses ~$9.05B"
+   ],
+   "why": "Recurring hacks keep weighing on sentiment across crypto, including bitcoin."
   },
   {
    "id": "fed-jan-hike-85-march-odds",
@@ -744,26 +846,6 @@
    "why": "Rising bankruptcies point to strain in consumer spending as rates climb."
   },
   {
-   "id": "trump-iran-cabinet-meeting",
-   "h": "Trump holds cabinet-level meeting on Iran as strike options weighed",
-   "s": "TASS",
-   "u": "https://tass.com/world/2243741",
-   "ts": "2026-12-30T17:00:00Z",
-   "imp": "m",
-   "cat": "World",
-   "rel": [
-    "CL=F",
-    "XLE",
-    "LMT"
-   ],
-   "sum": "President Trump was set to convene a cabinet-level meeting on Iran at Mar-a-Lago on Wednesday, according to a CBS News report relayed by TASS. Israeli television reported he is still weighing a large-scale military operation against Iran in the coming weeks. The talks come as tanker attacks near the Strait of Hormuz keep energy markets on edge.",
-   "pts": [
-    "Closed-door Iran meeting at Mar-a-Lago",
-    "Larger military operation reportedly under consideration"
-   ],
-   "why": "Any escalation with Iran could send oil sharply higher and revive inflation fears."
-  },
-  {
    "id": "ny-stablecoin-genius",
    "h": "New York says revamped stablecoin rules meet federal GENIUS Act standard",
    "s": "CoinDesk",
@@ -1061,6 +1143,25 @@
    "why": "Removes a legal overhang for a large European consumer stock held in international funds."
   },
   {
+   "id": "naver-dunamu-blocked",
+   "h": "Korea antitrust regulator rejects Naver Financial's ~$11B Dunamu takeover",
+   "s": "KuCoin News",
+   "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026",
+   "ts": "2026-12-30T12:00:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "035420.KS"
+   ],
+   "sum": "South Korea's Fair Trade Commission turned down Naver Financial's planned all-share acquisition of Dunamu, the operator of the Upbit crypto exchange, valued at about $11 billion. The deal had been under extended antitrust review over competition concerns in payments and won-based stablecoins. The decision ends one of Asia's biggest crypto-related mergers of the year.",
+   "pts": [
+    "KFTC blocks ~$11B Naver-Dunamu deal",
+    "Upbit is Korea's largest crypto exchange",
+    "Review focused on competition risks"
+   ],
+   "why": "Blocked crypto consolidation in Korea signals tougher regulatory scrutiny for exchange deals in a weak crypto year."
+  },
+  {
    "id": "binance-stablecoin-inflows",
    "h": "Binance logs biggest stablecoin inflows since March as reserves top $34B",
    "s": "crypto.news",
@@ -1220,6 +1321,68 @@
     "Markets price two or more 2027 hikes"
    ],
    "why": "A strong dollar cuts the US-dollar value of international holdings like VXUS."
+  },
+  {
+   "id": "nikkei-kospi-2026-gains",
+   "h": "Tokyo and Seoul close the books on 2026 with gains above 20%",
+   "s": "Taipei Times",
+   "u": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870357",
+   "ts": "2026-12-30T07:00:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "EWJ",
+    "EWY",
+    "VXUS"
+   ],
+   "sum": "Japan's Nikkei 225 finished its final 2026 session up 0.5% at about 61,060, leaving it up roughly 21% for the year. South Korea's KOSPI fell 1.2% on the day to about 5,178 but still gained close to 23% in 2026. Both markets are shut for the New Year holiday, though each ended well below its mid-year peak.",
+   "pts": [
+    "Nikkei ~61,060, up ~21% in 2026",
+    "KOSPI ~5,178, up ~23% in 2026",
+    "Both markets closed Dec. 31"
+   ],
+   "why": "Strong Japanese and Korean returns were a key contributor to international funds like VXUS this year."
+  },
+  {
+   "id": "ocean-freedom-crew-killed",
+   "h": "Indian sailor killed in drone strike on tanker as Gulf shipping attacks spread",
+   "s": "Gulf News",
+   "u": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225",
+   "ts": "2026-12-30T06:40:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "CL=F",
+    "BZ=F"
+   ],
+   "sum": "An Indian crew member died in a drone attack on the tanker MV Ocean Freedom, as strikes on ships spread from the Strait of Hormuz to waters near Saudi Arabia's Jazan refinery. At least 53 Iranian oil tankers remain stuck under the US naval blockade, according to an advocacy group. Oil prices nonetheless edged lower that morning.",
+   "pts": [
+    "Crew member killed on MV Ocean Freedom",
+    "Attacks spread toward Jazan",
+    "53 Iranian tankers stranded by blockade"
+   ],
+   "why": "Wider attacks on shipping raise insurance and freight costs and keep a risk premium in oil."
+  },
+  {
+   "id": "taiex-tsmc-dec30",
+   "h": "Taiwan stocks rise 0.8% as TSMC gains 1.6% in thin pre-holiday trade",
+   "s": "Taipei Times",
+   "u": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870357",
+   "ts": "2026-12-30T05:30:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "TSM",
+    "EWT",
+    "NVDA"
+   ],
+   "sum": "Taiwan's TAIEX added about 0.8% to close near 39,076 on Wednesday, helped by a 1.6% gain in TSMC to NT$2,175 and a 1.2% rise in MediaTek. Turnover was among the lowest of the year as holiday trading thinned. CHT Security jumped by its 10% daily limit.",
+   "pts": [
+    "TAIEX +0.78% to ~39,076",
+    "TSMC +1.64%, MediaTek +1.22%",
+    "Second-lowest turnover of 2026"
+   ],
+   "why": "TSMC strength supports the AI chip supply chain that NVDA and broad international funds depend on."
   },
   {
    "id": "us-strikes-cuba-havana",
