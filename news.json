@@ -1,6 +1,280 @@
 {
- "updated": "2026-12-31T05:39:13Z",
+ "updated": "2026-12-31T14:05:00Z",
  "items": [
+  {
+   "id": "copper-tariff-15pct-jan1",
+   "h": "US slaps 15% tariff on refined copper imports; London copper spikes as much as 8.5%",
+   "s": "Bloomberg via Swissinfo",
+   "u": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
+   "ts": "2026-12-31T09:51:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "HG=F",
+    "FCX",
+    "SCCO",
+    "COPX"
+   ],
+   "sum": "The US government said it will impose a 15% Section 232 tariff on imported refined copper starting January 1, rising to 30% at the start of 2028. Refined metal had previously been left out of earlier copper duties, so the move caught traders off guard. Copper prices in London jumped as much as 8.5% on the news. Higher US copper costs could ripple through wiring, construction, electronics and data-center build-outs.",
+   "pts": [
+    "15% from Jan. 1, rising to 30% in 2028",
+    "LME copper up as much as 8.5% intraday",
+    "Refined copper was previously exempt"
+   ],
+   "why": "Tariff-driven metal costs add to goods inflation and can squeeze margins for US manufacturers and AI infrastructure builders."
+  },
+  {
+   "id": "gold-rises-nye-dec31",
+   "h": "Gold climbs about 1% to near $3,565 but still heads for an 18% annual drop",
+   "s": "RTTNews",
+   "u": "https://www.rttnews.com/3726249/gold-edges-higher-on-new-year-s-eve.aspx?type=bn",
+   "ts": "2026-12-31T09:41:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GC=F",
+    "GLD"
+   ],
+   "sum": "Spot gold gained roughly 1% on the last trading day of the year, rising to about $3,561-3,566 an ounce as geopolitical worries around Iran flared. Silver and platinum also moved higher. Even so, gold is down about 18% in 2026, its steepest yearly fall since 2013, as higher rates and a stronger dollar weighed on it.",
+   "pts": [
+    "Spot gold near $3,566",
+    "Down about 18% for 2026",
+    "Silver and platinum also up"
+   ],
+   "why": "Gold's weak year reflects the rising-rate backdrop that also hurts bond fund returns."
+  },
+  {
+   "id": "somalia-transfers-ban",
+   "h": "Trump signs order barring money transfers to Somalia",
+   "s": "RTTNews",
+   "u": "https://www.rttnews.com/3726247/trump-signs-order-prohibiting-money-transfers-to-somalia.aspx?type=bn",
+   "ts": "2026-12-31T09:29:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "WU",
+    "RMTI",
+    "XYZ"
+   ],
+   "sum": "President Trump signed an executive order prohibiting money transfers from the US to Somalia. The measure affects remittance channels that many Somali families depend on. Money-transfer companies may need to halt or rework services along that corridor.",
+   "pts": [
+    "Executive order bans transfers to Somalia",
+    "Remittance providers affected",
+    "Part of broader sanctions-style actions"
+   ],
+   "why": "A minor issue for most portfolios, but it signals more use of financial restrictions as a policy tool."
+  },
+  {
+   "id": "euro-1-056-dollar-annual",
+   "h": "Euro slips to about $1.056 as a broad dollar gauge heads for a near-6% yearly gain",
+   "s": "Bloomberg via Swissinfo",
+   "u": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
+   "ts": "2026-12-31T09:22:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "EURUSD",
+    "DXY",
+    "UUP",
+    "VXUS"
+   ],
+   "sum": "The euro eased roughly 0.3% to around $1.056 on the year's final day, while the yen hovered near 162.5 per dollar. The Bloomberg Dollar Spot Index is on track to finish 2026 up close to 6%. Rate hikes by the Fed and safe-haven demand linked to the Gulf conflict have supported the greenback.",
+   "pts": [
+    "EUR/USD near 1.0562",
+    "Yen around 162.50 per dollar",
+    "Dollar gauge up about 6% in 2026"
+   ],
+   "why": "A strong dollar reduces returns on international funds like VXUS for US-based investors."
+  },
+  {
+   "id": "yields-5-13-dec31",
+   "h": "US 10-year yield rises to about 5.13% as oil jump revives inflation fears",
+   "s": "Bloomberg via Swissinfo",
+   "u": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
+   "ts": "2026-12-31T09:20:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "IEF",
+    "BND",
+    "^TNX"
+   ],
+   "sum": "Treasuries sold off early on New Year's Eve, lifting the 10-year yield about 6 basis points to roughly 5.13%. UK 10-year gilt yields climbed a similar amount to around 5.14%, while German Bund yields held near 3.29%. The move follows Fed minutes showing most officials expect further hikes and comes as oil prices surged.",
+   "pts": [
+    "10-year Treasury near 5.13%",
+    "UK 10-year gilt near 5.14%",
+    "German 10-year steady at about 3.29%"
+   ],
+   "why": "Higher long-term yields lower the value of existing bond funds and raise the bar for stock valuations."
+  },
+  {
+   "id": "oil-rebounds-asia-dec31",
+   "h": "Oil jumps 4-5% on report Trump is weighing fresh major strikes on Iran",
+   "s": "Bloomberg via Swissinfo",
+   "u": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
+   "ts": "2026-12-31T09:19:00Z",
+   "imp": "h",
+   "cat": "Commodities",
+   "rel": [
+    "BZ=F",
+    "CL=F",
+    "XLE"
+   ],
+   "sum": "Crude prices surged on the final day of 2026 after a New York Times report said President Trump is considering a new round of large-scale military strikes on Iran. Brent climbed roughly 4-5% to the high $80s a barrel and WTI rose above $80. No decision has been made, and Trump has reportedly approached and backed away from similar moves several times this year. The spike reverses much of Wednesday's inventory-driven drop.",
+   "pts": [
+    "Brent near $88-89, WTI around $80.7",
+    "Report says no final decision on strikes",
+    "Adds to tanker attacks near Hormuz this week"
+   ],
+   "why": "A renewed oil spike feeds inflation worries that are already pushing the Fed toward more hikes, which pressures both stock and bond funds."
+  },
+  {
+   "id": "btc-49-8k-asia-dec31",
+   "h": "Bitcoin rises nearly 5% to about $51,000; ether gains 4.5%",
+   "s": "Bloomberg via Swissinfo",
+   "u": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
+   "ts": "2026-12-31T09:18:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "BTC",
+    "ETH",
+    "IBIT"
+   ],
+   "sum": "Bitcoin extended its year-end rebound, gaining about 4.6% to trade near $51,000 even as stocks futures slipped. Ether rose by a similar amount to roughly $1,640. The bounce comes as the token heads for a heavy loss of around 45% for 2026, its second annual decline in a row.",
+   "pts": [
+    "BTC near $51,040",
+    "Ether around $1,639",
+    "Still on track for a steep yearly loss"
+   ],
+   "why": "The bounce helps BTC holders into year-end, but the asset remains far below its highs and highly volatile."
+  },
+  {
+   "id": "us-futures-flat-final-day",
+   "h": "US futures slip about 0.5% on the year's last day, eyeing a fourth straight loss",
+   "s": "Bloomberg via Swissinfo",
+   "u": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
+   "ts": "2026-12-31T09:18:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "QQQ",
+    "DIA",
+    "VTI"
+   ],
+   "sum": "Stock futures turned lower ahead of the final session of 2026, with S&P 500, Nasdaq 100 and Dow contracts each down around 0.4-0.5%. That puts the S&P 500 on course for a fourth consecutive daily decline, although the index is still up about 7% for the year. The oil jump, rising yields, hawkish Fed minutes and new chip-export curbs on China are weighing on sentiment.",
+   "pts": [
+    "S&P 500 still up roughly 7.1% in 2026",
+    "Nasdaq 100 futures down about 0.5%",
+    "Thin holiday volume can exaggerate moves"
+   ],
+   "why": "A soft finish trims annual gains for broad US funds like VTI but does not change the year's overall positive result."
+  },
+  {
+   "id": "stoxx-flat-nye-open",
+   "h": "European stocks edge slightly lower in shortened New Year's Eve trade",
+   "s": "Bloomberg via Swissinfo",
+   "u": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
+   "ts": "2026-12-31T08:10:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "FEZ",
+    "VGK",
+    "VXUS"
+   ],
+   "sum": "The Stoxx Europe 600 dipped about 0.1% early in a holiday-shortened session, with several bourses closed or trading only half a day. The index had posted nine straight gains into Wednesday and is set to beat the S&P 500 for 2026. Higher energy prices helped oil producers but weighed on other sectors.",
+   "pts": [
+    "Stoxx 600 down about 0.1% early",
+    "Many European exchanges shut or on half-day hours",
+    "Europe set to outperform US in 2026"
+   ],
+   "why": "European outperformance this year has been a tailwind for international funds such as VXUS."
+  },
+  {
+   "id": "smfg-yes-bank-62pct",
+   "h": "Sumitomo Mitsui moves to raise its YES Bank stake to at least 62%; YES shares drop",
+   "s": "RTTNews",
+   "u": "https://www.rttnews.com/3726227/sumitomo-mitsui-financial-in-deal-to-lift-yes-bank-stake-to-at-least-62-yes-bank-stock-drops.aspx?type=bn",
+   "ts": "2026-12-31T07:12:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "SMFG",
+    "YESBANK.NS",
+    "INDA"
+   ],
+   "sum": "Japan's Sumitomo Mitsui Financial Group agreed a deal that would take its holding in India's YES Bank to at least 62%, giving it majority control. YES Bank shares fell after the announcement. It is one of the largest foreign moves into Indian banking and deepens Japanese lenders' push into fast-growing Asian markets.",
+   "pts": [
+    "SMFG to own at least 62% of YES Bank",
+    "YES Bank stock declined",
+    "Japanese banks expanding in India"
+   ],
+   "why": "Cross-border bank deals in India matter to emerging-market holdings inside international funds like VXUS."
+  },
+  {
+   "id": "ameren-fuel-cells-157mw",
+   "h": "Ameren Missouri files plans for three fuel-cell plants totaling 157 MW",
+   "s": "RTTNews",
+   "u": "https://www.rttnews.com/3726215/ameren-missouri-files-for-three-fuel-cell-facilities-totaling-157-mw.aspx?type=bn",
+   "ts": "2026-12-31T06:11:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "AEE",
+    "BE",
+    "XLU"
+   ],
+   "sum": "Utility Ameren Missouri asked regulators to approve three fuel-cell generating facilities with combined capacity of about 157 megawatts. Utilities are adding fast-to-build generation as data-center and industrial power demand climbs. Fuel cells can be deployed more quickly than large conventional plants.",
+   "pts": [
+    "Three sites, about 157 MW total",
+    "Regulatory filing in Missouri",
+    "Part of push to meet rising power demand"
+   ],
+   "why": "AI-driven power demand is lifting utility capex, a theme touching broad US funds and AI-linked stocks like NVDA."
+  },
+  {
+   "id": "cts-eventim-muenchen-ticket",
+   "h": "CTS Eventim agrees to buy München Ticket from the city of Munich",
+   "s": "RTTNews",
+   "u": "https://www.rttnews.com/3726204/cts-eventim-to-buy-100-stake-in-m-nchen-ticket-from-the-city-of-munich.aspx?type=bn",
+   "ts": "2026-12-31T05:26:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "EVD.DE",
+    "LYV"
+   ],
+   "sum": "German ticketing group CTS Eventim will acquire all of München Ticket from the city of Munich. The deal strengthens Eventim's hold on ticket sales in one of Germany's biggest event markets. Terms were not prominently disclosed.",
+   "pts": [
+    "Eventim buys 100% of München Ticket",
+    "Seller is the city of Munich",
+    "Bolsters German market share"
+   ],
+   "why": "A small European deal with limited impact on broad international funds."
+  },
+  {
+   "id": "woolworths-cyber-a1b",
+   "h": "Woolworths says cyber incidents knocked about A$1 billion off December sales",
+   "s": "RTTNews",
+   "u": "https://www.rttnews.com/3726202/woolworths-group-reports-about-a-1-bln-hit-on-group-sales-by-cyber-incidents-in-dec.aspx?type=bn",
+   "ts": "2026-12-31T05:24:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "WOW.AX",
+    "EWA"
+   ],
+   "sum": "Australian supermarket giant Woolworths Group disclosed that cyber incidents during December hurt group sales by roughly A$1 billion. The disruption hit during the busy holiday shopping period. It adds to a string of corporate cyberattacks this month, including at UK distributor RS Group and India's Bandhan Bank.",
+   "pts": [
+    "About A$1 billion sales impact",
+    "Hit during holiday peak",
+    "Latest in a run of corporate cyberattacks"
+   ],
+   "why": "Rising cyberattack costs are a theme supporting cybersecurity stocks and a risk for retailers in international funds."
+  },
   {
    "id": "trump-iran-cabinet-meeting",
    "h": "Trump weighs resuming major Iran combat as a sixth tanker burns near Hormuz",
@@ -41,71 +315,6 @@
     "Rupee ~93.7 per dollar"
    ],
    "why": "Foreign outflows and a weak rupee weigh on emerging-market returns inside international funds."
-  },
-  {
-   "id": "btc-49-8k-asia-dec31",
-   "h": "Bitcoin reclaims $50,000 and touches about $51,500 on the year's last day",
-   "s": "KuCoin News",
-   "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026",
-   "ts": "2026-12-31T02:29:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "BTC",
-    "IBIT",
-    "FBTC"
-   ],
-   "sum": "Bitcoin pushed back above $50,000 after the US close on Wednesday and reached roughly $51,500 in Asian hours, extending a bounce from near $48,000 when the Fed minutes were released. The rally came even as markets priced a high chance of a January rate hike and US stocks fell for a third day. The move trims, but does not erase, a loss of more than 40% for the year.",
-   "pts": [
-    "BTC back above $50K, near $51.5K",
-    "Bounce began after Wall Street closed",
-    "Still down 40%+ for 2026"
-   ],
-   "why": "A year-end bounce in BTC is welcome but comes against a hawkish Fed backdrop that has weighed on risk assets."
-  },
-  {
-   "id": "oil-rebounds-asia-dec31",
-   "h": "Oil rebounds over 2% in Asia after a steep drop; yen hovers near 162",
-   "s": "AFP via Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html",
-   "ts": "2026-12-31T02:26:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "CL=F",
-    "BZ=F",
-    "XLE",
-    "USDJPY"
-   ],
-   "sum": "Crude clawed back part of Wednesday's slide in early Asian trading on Thursday, with WTI up about 2.7% near $78.40 and Brent up roughly 2.5% near $86.40. The bounce follows a selloff tied to a surprise build in US crude stocks. In currencies, the dollar held near 162.3 yen and the euro sat around $1.059 after hawkish Fed minutes.",
-   "pts": [
-    "WTI ~$78.4, Brent ~$86.4",
-    "Partial rebound after Wednesday's drop",
-    "Dollar near 162.3 yen"
-   ],
-   "why": "Swinging oil prices feed directly into the inflation outlook that is pushing the Fed toward more hikes."
-  },
-  {
-   "id": "us-futures-flat-final-day",
-   "h": "US futures flat heading into 2026's last session; S&P up about 7% on the year",
-   "s": "Dimsum Daily",
-   "u": "https://www.dimsumdaily.hk/us-stock-futures-flat-as-traders-enter-final-trading-day-of-2026/",
-   "ts": "2026-12-31T02:16:00Z",
-   "imp": "m",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "QQQ",
-    "DIA",
-    "VTI"
-   ],
-   "sum": "Stock futures barely moved in early Asian hours Thursday after three straight losing days on Wall Street. S&P 500 futures were down less than 0.1% and Nasdaq-100 futures slipped about 0.1%. Going into the final session, the S&P 500 is up about 7.1% for 2026, the Nasdaq about 6.4% and the Dow close to 4%. Energy has been the standout sector with a gain of roughly 40%.",
-   "pts": [
-    "Futures little changed after 3-day slide",
-    "S&P ~+7.1% YTD, Nasdaq ~+6.4%, Dow ~+4%",
-    "Energy sector up ~40% in 2026"
-   ],
-   "why": "Sets the starting point for the final day that will lock in 2026 returns for VTI and other broad funds."
   },
   {
    "id": "hk-half-day-lower-dec31",
@@ -271,6 +480,27 @@
     "Adds to US-China tensions"
    ],
    "why": "Rising US-China friction is a risk for international holdings in VXUS."
+  },
+  {
+   "id": "spacex-grok-claude-distill",
+   "h": "Report: SpaceX engineers used Claude outputs to help train Grok",
+   "s": "RTTNews",
+   "u": "https://www.rttnews.com/3726174/spacex-reportedly-tapped-anthropic-s-ai-models-to-train-grok.aspx?type=bn",
+   "ts": "2026-12-30T21:47:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "SPACEX",
+    "GOOGL",
+    "AMZN"
+   ],
+   "sum": "A report said engineers at SpaceX, which now houses xAI's Grok, used a technique known as distillation on outputs from Anthropic's Claude models to train Grok. The claim follows news earlier this week that Anthropic cut SpaceX's access to its models. Distillation from a rival's model is typically barred by AI providers' terms of service.",
+   "pts": [
+    "Follows Anthropic cutting SpaceX's access",
+    "Distillation usually violates provider terms",
+    "SpaceX shares already fell on the access news"
+   ],
+   "why": "The dispute highlights competitive and legal risks in the AI race, which involves Anthropic backers like Amazon and Alphabet."
   },
   {
    "id": "ecma-ai-chip-law-jan1",
@@ -1103,6 +1333,26 @@
    "why": "Signs of de-escalation in Ukraine support European assets in international funds."
   },
   {
+   "id": "kia-recall-93000",
+   "h": "Kia America recalls nearly 93,000 vehicles over a display problem",
+   "s": "RTTNews",
+   "u": "https://www.rttnews.com/3726079/kia-america-to-recall-nearly-93000-vehicles-over-display-issue.aspx",
+   "ts": "2026-12-30T12:23:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "000270.KS",
+    "EWY"
+   ],
+   "sum": "Kia America is recalling close to 93,000 vehicles because of an issue with the instrument display. A faulty display can keep drivers from seeing key information such as speed or warning lights. Owners will be notified and the fix is expected to be handled by dealers.",
+   "pts": [
+    "About 93,000 vehicles affected",
+    "Problem involves the dashboard display",
+    "Dealers to remedy the issue"
+   ],
+   "why": "A minor event for Korean auto stocks held in international funds."
+  },
+  {
    "id": "skhynix-asml-7b",
    "h": "SK Hynix to spend about $7 billion on ASML chipmaking tools",
    "s": "Bloomberg via Swissinfo",
@@ -1264,45 +1514,6 @@
    "why": "Continued attacks on Gulf energy infrastructure keep a risk premium in oil despite soft US demand data."
   },
   {
-   "id": "arab-league-ramadan-ceasefire",
-   "h": "Arab League proposes a Ramadan ceasefire starting Feb. 8 in the Gulf war",
-   "s": "Gulf News",
-   "u": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-   "ts": "2026-12-30T10:52:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "BZ=F"
-   ],
-   "sum": "The Arab League has floated a ceasefire to begin with Ramadan on Feb. 8, 2027. The proposal comes as attacks on shipping and Saudi energy sites continue. It is unclear whether Iran or the US would accept. Any credible truce would likely ease the oil risk premium.",
-   "pts": [
-    "Ceasefire proposed from Feb. 8, 2027",
-    "Attacks on shipping still ongoing",
-    "Acceptance by the parties uncertain"
-   ],
-   "why": "A truce would lower oil prices and inflation risk, a plus for bonds and stocks."
-  },
-  {
-   "id": "india-stocks-fall-dec30",
-   "h": "Indian stocks drop nearly 0.8% as selling hits 14 of 16 sectors",
-   "s": "Marketcalls",
-   "u": "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html",
-   "ts": "2026-12-30T10:50:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "INDA",
-    "VXUS"
-   ],
-   "sum": "India's Nifty 50 fell about 0.8% to near 25,080 and the Sensex lost a similar amount on broad selling. Small caps fared worse, dropping about 1.5%, and metals stocks fell more than 2%. The rupee stayed weak near 93.7 per dollar. A strong dollar and high US yields continue to weigh on emerging markets.",
-   "pts": [
-    "Nifty 50 down about 0.8%",
-    "Small caps down about 1.5%",
-    "Rupee near 93.7 per dollar"
-   ],
-   "why": "Emerging-market weakness from a strong dollar weighs on the EM slice of VXUS."
-  },
-  {
    "id": "dollar-best-year-since-2015",
    "h": "Dollar heads for its biggest annual gain since 2015, up more than 8% in 2026",
    "s": "Finwire",
@@ -1344,68 +1555,46 @@
    "why": "Strong Japanese and Korean returns were a key contributor to international funds like VXUS this year."
   },
   {
-   "id": "ocean-freedom-crew-killed",
-   "h": "Indian sailor killed in drone strike on tanker as Gulf shipping attacks spread",
-   "s": "Gulf News",
-   "u": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225",
-   "ts": "2026-12-30T06:40:00Z",
-   "imp": "l",
-   "cat": "World",
+   "id": "chip-curbs-allies-asml-tel",
+   "h": "New US chip curbs give allies 150 days to comply, putting ASML and Tokyo Electron in focus",
+   "s": "AP via Fast Company",
+   "u": "https://www.fastcompany.com/91664170/trump-china-chips-ai-controls",
+   "ts": "2026-12-28T21:24:00Z",
+   "imp": "m",
+   "cat": "Tech",
    "rel": [
-    "CL=F",
-    "BZ=F"
+    "NVDA",
+    "ASML",
+    "TOELY",
+    "AMAT",
+    "LRCX"
    ],
-   "sum": "An Indian crew member died in a drone attack on the tanker MV Ocean Freedom, as strikes on ships spread from the Strait of Hormuz to waters near Saudi Arabia's Jazan refinery. At least 53 Iranian oil tankers remain stuck under the US naval blockade, according to an advocacy group. Oil prices nonetheless edged lower that morning.",
+   "sum": "The chip-control package that becomes law on January 1 bundles three measures, the MATCH Act, the AI Overwatch Act and the Chip Security Act, and became law without the president's signature. US allies have 150 days to align their own rules, which could hit equipment makers like ASML and Tokyo Electron, the latter getting over a third of sales from China. Beijing warned of serious disruption, even as the US-China trade truce was extended to July 10.",
    "pts": [
-    "Crew member killed on MV Ocean Freedom",
-    "Attacks spread toward Jazan",
-    "53 Iranian tankers stranded by blockade"
+    "Three bills take effect Jan. 1",
+    "Allies get 150 days to comply",
+    "China warns of major disruption"
    ],
-   "why": "Wider attacks on shipping raise insurance and freight costs and keep a risk premium in oil."
+   "why": "Tighter export limits could cut China revenue for Nvidia and chip-equipment makers that are big weights in tech and growth funds."
   },
   {
-   "id": "taiex-tsmc-dec30",
-   "h": "Taiwan stocks rise 0.8% as TSMC gains 1.6% in thin pre-holiday trade",
-   "s": "Taipei Times",
-   "u": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870357",
-   "ts": "2026-12-30T05:30:00Z",
-   "imp": "l",
-   "cat": "Markets",
+   "id": "tesla-q4-deliveries-preview",
+   "h": "Tesla needs about 484,000 Q4 deliveries to match its 2023 annual record",
+   "s": "Electrek",
+   "u": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/",
+   "ts": "2026-12-28T14:14:00Z",
+   "imp": "m",
+   "cat": "Business",
    "rel": [
-    "TSM",
-    "EWT",
-    "NVDA"
+    "TSLA"
    ],
-   "sum": "Taiwan's TAIEX added about 0.8% to close near 39,076 on Wednesday, helped by a 1.6% gain in TSMC to NT$2,175 and a 1.2% rise in MediaTek. Turnover was among the lowest of the year as holiday trading thinned. CHT Security jumped by its 10% daily limit.",
+   "sum": "Tesla would have to deliver roughly 483,900 vehicles in the fourth quarter to equal its 2023 record of about 1.81 million cars in a year. Analyst consensus sits near 479,600, with bank estimates ranging from about 482,500 to 510,000. Deliveries for the first nine months of 2026 were up about 9% from a year earlier. The company is expected to report early in January.",
    "pts": [
-    "TAIEX +0.78% to ~39,076",
-    "TSMC +1.64%, MediaTek +1.22%",
-    "Second-lowest turnover of 2026"
+    "Consensus about 479,600 for Q4",
+    "Goldman estimates 510,000",
+    "Q4 2025 deliveries were about 418,000"
    ],
-   "why": "TSMC strength supports the AI chip supply chain that NVDA and broad international funds depend on."
-  },
-  {
-   "id": "us-strikes-cuba-havana",
-   "h": "US launches 'precision' strike on Havana, hitting Cuban drone and naval sites",
-   "s": "CBS News",
-   "u": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
-   "ts": "2026-12-28T07:00:00Z",
-   "imp": "h",
-   "cat": "World",
-   "rel": [
-    "RTX",
-    "LMT",
-    "CCL",
-    "RCL",
-    "NCLH"
-   ],
-   "sum": "US forces struck military targets in Havana early Monday, with officials saying F-35s hit warehouses used for Cuban underwater and aerial drones. Trump said the naval shipyard at the Port of Havana was destroyed and described the action as aimed at Cuba's drone and missile programs. US officials called it a limited operation with no further strikes planned, while Cuba's president reported one person injured. Lawmakers from both parties questioned the lack of congressional authorization.",
-   "pts": [
-    "Operation began around 2 a.m. ET, led by Southern Command",
-    "Officials say no more strikes are planned for now",
-    "Second US military intervention in the region this year"
-   ],
-   "why": "A new geopolitical flashpoint near the US adds to risk-off pressure at year-end, weighing on travel stocks and lifting defense names and volatility."
+   "why": "Tesla is a large weight in US index and growth funds, so its delivery report can move broad benchmarks early in January."
   }
  ]
 }
