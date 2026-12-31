@@ -1,28 +1,72 @@
 {
- "updated": "2026-12-31T17:45:00Z",
+ "updated": "2026-12-31T20:50:00Z",
  "items": [
   {
    "id": "us-futures-flat-final-day",
-   "h": "Stocks slide more than 1% on 2026's last day as oil and yields surge",
+   "h": "Stocks fall over 1% on 2026's last day, trimming the S&P 500's yearly gain to about 6%",
    "s": "Yahoo Finance",
    "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
-   "ts": "2026-12-31T17:32:00Z",
+   "ts": "2026-12-31T18:30:00Z",
    "imp": "h",
    "cat": "Markets",
    "rel": [
     "SPY",
     "VTI",
     "QQQ",
-    "DIA",
-    "IWM"
+    "DIA"
    ],
-   "sum": "Wall Street was heading for a fourth straight losing session on the final trading day of the year. By midday the S&P 500 was down about 1.3% near 7,234, the Dow off about 1.2% near 49,341 and the Nasdaq down roughly 1.6%. A jump in crude on Iran headlines and a climb in Treasury yields drove the selling, while the VIX rose almost 12% to near 18.8. The S&P 500 is on course for a gain of under 6% in 2026, its weakest year since 2022.",
+   "sum": "US stocks slid across the board in the final session of 2026 as a 6% jump in oil and a 10-year yield above 5.19% weighed on sentiment. By early afternoon the S&P 500 was down roughly 1.2-1.35%, the Dow about 1.2% and the Nasdaq about 1.4-1.6%, with all 11 sectors lower and tech the weakest. The S&P 500 is on a four-day losing streak and set for a fourth straight monthly decline, leaving its 2026 gain near 6%, the weakest year since 2022. The VIX volatility gauge climbed about 15% to around 19.",
    "pts": [
-    "S&P 500 near 7,234, Dow near 49,341",
-    "Fourth straight daily loss; December likely a losing month",
-    "Energy and materials the only sectors holding up"
+    "S&P 500 near 7,240 midday, about +5.7% to +6% for 2026",
+    "Tech sector fund down about 1.9%; small caps down 1.6%",
+    "Markets shut Jan. 1 and reopen Monday, Jan. 4"
    ],
-   "why": "A weak finish trims the year's gain for VTI and other broad US stock funds heading into January."
+   "why": "A down finish with rising volatility sets a cautious tone for VTI and other broad US stock funds heading into January."
+  },
+  {
+   "id": "regional-banks-52wk-lows",
+   "h": "Regional banks and municipal bond funds sink to 52-week lows as yields climb",
+   "s": "Everhint",
+   "u": "https://www.everhint.com/stock-market-news-december-31-2026-midday-update-last-12-hours-pacific-time/",
+   "ts": "2026-12-31T17:30:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "KRE",
+    "TCBI",
+    "LOB",
+    "WAFD",
+    "MUB"
+   ],
+   "sum": "More than a dozen regional bank stocks, including Texas Capital, Live Oak, WaFd, Glacier and Prosperity, hit 52-week lows as long-term yields pushed toward 5.2%. Several municipal bond closed-end funds from BlackRock and Nuveen also touched yearly lows. Lam Research, HubSpot, Figma, Whirlpool and Carrier were among other names at one-year lows.",
+   "pts": [
+    "Over a dozen regional banks at 52-week lows",
+    "Muni closed-end funds such as NUV and MUC hit lows",
+    "Lam Research fell to about $171, far below its $438 high"
+   ],
+   "why": "Rising yields are pressuring both rate-sensitive stocks and bond funds, a direct hit to fixed-income holdings."
+  },
+  {
+   "id": "crypto-stocks-rally-dec31",
+   "h": "Crypto stocks rally into year end: Strategy jumps as much as 7%, Coinbase and Circle gain",
+   "s": "Everhint",
+   "u": "https://www.everhint.com/stock-market-news-december-31-2026-midday-update-last-12-hours-pacific-time/",
+   "ts": "2026-12-31T17:30:00Z",
+   "imp": "l",
+   "cat": "Crypto",
+   "rel": [
+    "MSTR",
+    "COIN",
+    "CRCL",
+    "BTC"
+   ],
+   "sum": "Crypto-linked equities bucked the broad sell-off on the final day of 2026. Strategy rose as much as about 7% early, while Coinbase, Circle and Bullish also gained as bitcoin traded near $49,000 after touching a four-week high. Strategy's bitcoin holdings stand at 855,000 coins after it paused purchases last week.",
+   "pts": [
+    "Strategy up as much as about 7% early",
+    "Coinbase and Circle rose 1-5%",
+    "Bitcoin near $49,000 midday"
+   ],
+   "why": "Gives a read on risk appetite for BTC heading into 2027 after a roughly 45% annual drop."
   },
   {
    "id": "gold-rises-nye-dec31",
@@ -42,6 +86,27 @@
     "Still heading for worst year since 2013"
    ],
    "why": "Gold is acting as a short-term hedge, but higher yields remain a headwind."
+  },
+  {
+   "id": "brent-biggest-year-since-2021",
+   "h": "Brent heads for about a 47% annual gain, its biggest since 2021",
+   "s": "The Capitalist (via CNBC)",
+   "u": "https://www.thecapitalistmag.com/p/crude-oi-surges-past-89-as-trump",
+   "ts": "2026-12-31T16:30:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "USO",
+    "XLE",
+    "BZ"
+   ],
+   "sum": "After today's roughly 6-7% jump, Brent crude near $90 is on course for about a 47% gain in 2026, and WTI around 41%. The rally reflects a year of Iran conflict and repeated attacks on shipping near Hormuz. Analysts expect continued volatility in 2027 even as some forecasters see a supply surplus.",
+   "pts": [
+    "Brent about +47% in 2026, WTI about +41%",
+    "Biggest Brent annual rise since 2021",
+    "Shipping attacks keep a risk premium in prices"
+   ],
+   "why": "Higher oil feeds inflation and Fed hikes, hurting bond funds while helping energy stocks in broad funds."
   },
   {
    "id": "oil-rebounds-asia-dec31",
@@ -104,9 +169,9 @@
    ],
    "sum": "A presidential proclamation puts a 15% tariff on refined copper imports from Jan. 1, rising to 30% in 2028, while ores, concentrates and scrap are exempt. Comex copper futures leapt as much as 18% overnight and were up about 10.7% near $6.07 a pound by late morning, with London and Shanghai prices also surging. US-focused miners rallied, with Freeport-McMoRan up about 13% and Hudbay near 12%. Freeport supplies a large share of domestic refined copper.",
    "pts": [
-    "Tariff 15% from Jan 1, 30% from Jan 2028",
-    "Comex copper up ~11% near $6.07/lb",
-    "FCX +13%, HBM +12%, SCCO +5.5%"
+    "15% tariff on refined copper from Jan. 1, rising to 30% in 2028",
+    "Freeport up about 12-14%; Hudbay up about 12%",
+    "Covers cathodes, not ore, concentrate or scrap"
    ],
    "why": "Pricier copper raises costs for manufacturers, utilities and data-center builders that broad funds hold."
   },
@@ -157,6 +222,87 @@
     "Down ~43% for the year"
    ],
    "why": "BTC remains highly volatile into year-end; a holder should expect large swings either way."
+  },
+  {
+   "id": "cyber-memory-top-ai-trades-2026",
+   "h": "Cybersecurity and memory chip stocks end 2026 as the top AI trades, up about 140% each",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
+   "ts": "2026-12-31T16:00:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "CRWD",
+    "PANW",
+    "MU",
+    "SNDK"
+   ],
+   "sum": "A year-end tally shows cybersecurity names such as CrowdStrike and Palo Alto Networks averaging roughly 143% gains in 2026. Memory and storage stocks including Micron and Sandisk rose about 140%, after being up around 450% at their June peak. The leadership contrasts with Nvidia, which lost its place as the most valuable US company during the year.",
+   "pts": [
+    "Five cybersecurity leaders averaged about +143% in 2026",
+    "Memory stocks peaked near +450% in June",
+    "AI winners rotated away from the biggest chipmakers"
+   ],
+   "why": "Shows how AI gains broadened beyond NVDA, which matters for concentration in VTI and tech-heavy funds."
+  },
+  {
+   "id": "citi-sp500-8300-2027",
+   "h": "Citi sets 8,300 base-case target for the S&P 500 at the end of 2027",
+   "s": "Everhint",
+   "u": "https://www.everhint.com/global-business-news-december-31-2026-midday-update-last-12-hours-pacific-time/",
+   "ts": "2026-12-31T16:00:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "SPY",
+    "VTI"
+   ],
+   "sum": "Citi strategists led by Scott Chronert set a base-case year-end 2027 target of 8,300 for the S&P 500. That implies roughly a 14% gain from where the index traded on the final day of 2026. The forecast arrives as investors weigh Fed hikes, 5%-plus Treasury yields and high oil prices.",
+   "pts": [
+    "Target 8,300 for end of 2027",
+    "Implies mid-teens upside from about 7,250",
+    "Comes despite a hawkish Fed backdrop"
+   ],
+   "why": "Strategist targets frame expectations for VTI returns in 2027, though they are often wrong."
+  },
+  {
+   "id": "agoa-south-africa-rwanda",
+   "h": "US drops South Africa and Rwanda from AGOA duty-free trade program from Jan. 1",
+   "s": "Kalkine",
+   "u": "https://kalkine.com/news/general-news/us-stocks-sp-500-falls-for-fourth-day-as-oil-jumps-6-on-iran-report-leaving-2026-gain-above-6",
+   "ts": "2026-12-31T16:00:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "EZA"
+   ],
+   "sum": "The US is removing South Africa and Rwanda from the African Growth and Opportunity Act, ending their duty-free access starting Jan. 1. South African exporters of autos, citrus and metals are likely to be affected. It adds to the wave of trade measures taking effect at the start of 2027.",
+   "pts": [
+    "Duty-free access ends Jan. 1",
+    "South African autos and agriculture exposed",
+    "Part of a broader set of Jan. 1 trade changes"
+   ],
+   "why": "Emerging market exposure in VXUS includes South Africa, which could see export pressure."
+  },
+  {
+   "id": "hassett-warsh-confidence",
+   "h": "Hassett says Trump still backs Fed Chair Warsh after Trump calls the Fed the biggest enemy",
+   "s": "Kalkine",
+   "u": "https://kalkine.com/news/general-news/us-stocks-sp-500-falls-for-fourth-day-as-oil-jumps-6-on-iran-report-leaving-2026-gain-above-6",
+   "ts": "2026-12-31T16:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "SPY"
+   ],
+   "sum": "White House economic adviser Kevin Hassett said President Trump retains confidence in Fed Chair Kevin Warsh. The reassurance followed a Truth Social post in which Trump called the Fed the country's biggest enemy as the central bank keeps raising rates. Tension between the White House and the Fed is a growing theme for markets.",
+   "pts": [
+    "Hassett: Trump still confident in Warsh",
+    "Trump attacked the Fed on Truth Social",
+    "Political pressure rises as Fed hikes"
+   ],
+   "why": "Doubts over Fed independence can push long-term yields higher, hurting bond fund prices."
   },
   {
    "id": "anthropic-stock-security-pivot",
@@ -217,6 +363,187 @@
     "Proposed class action filed in California"
    ],
    "why": "Large share unlocks can pressure a stock that now sits in major tech indexes."
+  },
+  {
+   "id": "pentagon-china-taiwan-report",
+   "h": "Pentagon report says China is rehearsing ways to block US help in a Taiwan conflict",
+   "s": "The Capitalist (via CNBC)",
+   "u": "https://www.thecapitalistmag.com/p/crude-oi-surges-past-89-as-trump",
+   "ts": "2026-12-31T15:00:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VXUS",
+    "TSM"
+   ],
+   "sum": "The Pentagon's annual China military report says Beijing practiced operations aimed at keeping US forces out of a potential Taiwan conflict. PLA aircraft entries into Taiwan's air defense zone rose to about 3,800 last year from roughly 3,075, and live-fire drills came the closest to the island since 1996. The report frames 2027 as a capability goal, though a US intelligence assessment earlier this year found no concrete invasion plan. China recently staged a simulated port blockade after a large US arms sale to Taipei.",
+   "pts": [
+    "About 3,800 PLA aircraft entered Taiwan's air zone",
+    "Beijing targets invasion capability by August 2027",
+    "China staged a blockade drill after $11.1B US arms sale"
+   ],
+   "why": "Taiwan tension is a tail risk for chip supply chains that NVDA depends on and for Asian holdings in VXUS."
+  },
+  {
+   "id": "kering-ceo-gucci-video",
+   "h": "Kering CEO apologizes after leaked video shows him mocking top Gucci clients",
+   "s": "Everhint",
+   "u": "https://www.everhint.com/global-business-news-december-31-2026-midday-update-last-12-hours-pacific-time/",
+   "ts": "2026-12-31T15:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "KER.PA"
+   ],
+   "sum": "Kering chief executive Luca de Meo apologized after a leaked video captured him disparaging some of Gucci's biggest customers. The episode adds to pressure on a luxury group already working to revive Gucci's sales. Kering also disclosed that it disposed of more than 157,000 unsold items in 2025.",
+   "pts": [
+    "De Meo apologized over remarks about Gucci's top clients",
+    "Kering discarded 157,000-plus items in 2025",
+    "Gucci turnaround remains under scrutiny"
+   ],
+   "why": "European luxury is a sizable part of international funds like VXUS, and brand damage can weigh on the sector."
+  },
+  {
+   "id": "bowman-could-shift-view",
+   "h": "Fed's Bowman says she could change her view if energy prices fall or the AI boom cools",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
+   "ts": "2026-12-31T15:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "TLT",
+    "SPY"
+   ],
+   "sum": "Fed Governor Michelle Bowman signaled her outlook is not fixed, saying lower energy prices or a slowdown in AI investment could change her stance. The remarks follow minutes showing most officials expect more hikes, with two or three moves seen in 2027. Markets still lean toward a January hike.",
+   "pts": [
+    "Bowman open to shifting if energy falls",
+    "AI capex slowdown also a factor",
+    "Minutes pointed to 2-3 hikes in 2027"
+   ],
+   "why": "Any softening in Fed resolve would help bond funds and rate-sensitive stocks."
+  },
+  {
+   "id": "lilly-zepbound-self-pay",
+   "h": "Eli Lilly plans new self-pay discounts on Zepbound starting early 2027",
+   "s": "Everhint",
+   "u": "https://www.everhint.com/global-business-news-december-31-2026-midday-update-last-12-hours-pacific-time/",
+   "ts": "2026-12-31T15:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "LLY",
+    "PRHCX"
+   ],
+   "sum": "Eli Lilly will offer new discounts for patients paying cash for its weight-loss drug Zepbound beginning in early 2027. The move aims to widen access as insurance coverage remains patchy. Pricing for obesity drugs remains a key battleground with Novo Nordisk.",
+   "pts": [
+    "Self-pay discounts start early 2027",
+    "Targets patients without coverage",
+    "Competition with Novo continues"
+   ],
+   "why": "Lilly is a top holding in health care funds such as PRHCX, so its pricing strategy matters for returns."
+  },
+  {
+   "id": "us-agencies-public-key-crypto-alert",
+   "h": "US agencies warn AI-driven math advances threaten widely used encryption",
+   "s": "The Capitalist (via Fox Business)",
+   "u": "https://www.thecapitalistmag.com/p/crude-oi-surges-past-89-as-trump",
+   "ts": "2026-12-31T14:00:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "AMZN",
+    "MSFT",
+    "GOOGL",
+    "NET",
+    "BTC"
+   ],
+   "sum": "A joint alert from US intelligence and cyber agencies, including the NSA, CISA and NIST, says AI-assisted mathematical breakthroughs put several public-key cryptography schemes at risk. It flags algorithms such as DSA, older Diffie-Hellman groups, pairing-based curves and even P-256 and Ed25519 for faster replacement. Eight major tech firms, including Amazon, Apple, Google, Microsoft, Anthropic and OpenAI, backed a quicker move to post-quantum standards. The warning builds on an NSA notice from early December.",
+   "pts": [
+    "P-256 and Ed25519 among schemes flagged for replacement",
+    "Amazon, Google, Microsoft and others back faster migration",
+    "Raises pressure on crypto networks to upgrade signatures"
+   ],
+   "why": "Encryption upgrades mean big security spending for cloud giants like AMZN and a long-term question for bitcoin's signature scheme."
+  },
+  {
+   "id": "china-recall-bmw-toyota-mercedes",
+   "h": "China announces recalls of over 900,000 BMW, Toyota and Mercedes vehicles",
+   "s": "Everhint",
+   "u": "https://www.everhint.com/global-business-news-december-31-2026-midday-update-last-12-hours-pacific-time/",
+   "ts": "2026-12-31T14:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "BMW.DE",
+    "TM",
+    "MBG.DE"
+   ],
+   "sum": "China's market regulator said BMW, Toyota and Mercedes-Benz plan to recall more than 900,000 vehicles in the country. The recalls come as foreign carmakers already face fierce price competition from Chinese brands. It also lands the same week the US signed a long-term ban on Chinese cars.",
+   "pts": [
+    "More than 900,000 vehicles affected",
+    "BMW, Toyota and Mercedes-Benz involved",
+    "Adds to strain on foreign automakers in China"
+   ],
+   "why": "Japanese and German automakers are large VXUS weights, and China is a key market for them."
+  },
+  {
+   "id": "apple-siri-beta-2027",
+   "h": "Apple's upgraded Siri stays in opt-in beta, broader rollout expected in spring 2027",
+   "s": "The Capitalist (via Yahoo Finance)",
+   "u": "https://www.thecapitalistmag.com/p/crude-oi-surges-past-89-as-trump",
+   "ts": "2026-12-31T14:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "AAPL"
+   ],
+   "sum": "Apple's revamped Siri remains in an opt-in beta, and wider third-party app integration is not expected until spring 2027. CEO John Ternus has outlined ambitions for AI, but analysts say Apple still needs to show more concrete progress. Apple also faces higher memory costs, having reportedly agreed to pay Samsung more for chips.",
+   "pts": [
+    "New Siri still opt-in beta",
+    "Third-party integration expected spring 2027",
+    "Investors want proof of AI progress"
+   ],
+   "why": "Apple is a top VTI weight, so its AI execution matters for broad US funds."
+  },
+  {
+   "id": "caris-sp-smallcap-600",
+   "h": "Caris Life Sciences joins the S&P SmallCap 600; shares rise about 5%",
+   "s": "Everhint",
+   "u": "https://www.everhint.com/stock-market-news-december-31-2026-midday-update-last-12-hours-pacific-time/",
+   "ts": "2026-12-31T14:00:00Z",
+   "imp": "l",
+   "cat": "Markets",
+   "rel": [
+    "CAI",
+    "PRHCX"
+   ],
+   "sum": "Caris Life Sciences was added to the S&P SmallCap 600 index, lifting its shares more than 5% before the open. Index inclusion typically brings buying from passive funds that track the benchmark.",
+   "pts": [
+    "Added to S&P SmallCap 600",
+    "Shares up about 5% premarket",
+    "Index funds must buy the stock"
+   ],
+   "why": "A small reshuffle that affects broad funds like VTI only marginally."
+  },
+  {
+   "id": "patterson-uti-ensign-argentina",
+   "h": "Patterson-UTI to buy Ensign Energy's Argentina drilling unit for $45 million",
+   "s": "Everhint",
+   "u": "https://www.everhint.com/stock-market-news-december-31-2026-midday-update-last-12-hours-pacific-time/",
+   "ts": "2026-12-31T14:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "PTEN"
+   ],
+   "sum": "Patterson-UTI agreed to acquire the Argentina contract drilling business of Canada's Ensign Energy Services for about $45 million. The deal expands its exposure to Argentina's Vaca Muerta shale region as oil prices stay high.",
+   "pts": [
+    "Deal value about $45M",
+    "Adds Argentine drilling rigs",
+    "Bet on Vaca Muerta growth"
+   ],
+   "why": "A small energy deal; signals oil-services firms are expanding while crude is high."
   },
   {
    "id": "palantir-record-maven",
@@ -295,6 +622,25 @@
    "why": "Long-term security upgrades matter for confidence in crypto holdings such as BTC."
   },
   {
+   "id": "carters-store-closures",
+   "h": "Carter's closes nearly 40 stores this year, with about 150 slated to shut through 2028",
+   "s": "The Capitalist (via Fox Business)",
+   "u": "https://www.thecapitalistmag.com/p/crude-oi-surges-past-89-as-trump",
+   "ts": "2026-12-31T13:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "CRI"
+   ],
+   "sum": "Children's apparel retailer Carter's closed close to 40 North American stores in 2026 as part of a plan to shut around 150 by 2028. Third-quarter net sales slipped about 0.7% to roughly $752.5 million. Several OshKosh B'gosh locations have already closed.",
+   "pts": [
+    "About 40 closures in 2026",
+    "Roughly 150 planned through 2028",
+    "Q3 sales down 0.7% to $752.5M"
+   ],
+   "why": "Another sign of strain on mall-based retail as consumers face high rates."
+  },
+  {
    "id": "ftse-ends-2026-up-10pct",
    "h": "FTSE 100 ends 2026 up about 10%, its sixth straight annual gain",
    "s": "MLQ.ai",
@@ -355,6 +701,25 @@
    "why": "The biggest corporate bitcoin buyer pausing removes one source of steady demand for BTC."
   },
   {
+   "id": "trump-accounts-spacex-shares",
+   "h": "Nearly 5 million more Trump Accounts claimed, each getting two SpaceX shares",
+   "s": "The Capitalist (via Yahoo Finance)",
+   "u": "https://www.thecapitalistmag.com/p/crude-oi-surges-past-89-as-trump",
+   "ts": "2026-12-31T12:00:00Z",
+   "imp": "l",
+   "cat": "Business",
+   "rel": [
+    "SPCX"
+   ],
+   "sum": "Close to 5 million additional Trump Accounts were claimed between Dec. 17 and Dec. 27, each receiving two free SpaceX shares. That brings the total to about 14 million accounts holding over $4 billion of SpaceX stock. The program has created a large new base of small retail holders in the company.",
+   "pts": [
+    "About 14 million accounts claimed in total",
+    "Over $4 billion of SpaceX shares distributed",
+    "Two shares per account"
+   ],
+   "why": "A big new retail holder base could add volatility to SpaceX, now a large public company."
+  },
+  {
    "id": "hk-half-day-lower-dec31",
    "h": "Hong Kong edges up in half-day finale but ends 2026 down about 11%; Shanghai gains",
    "s": "TalkMarkets",
@@ -394,6 +759,26 @@
     "Down ~$1.2 trillion in value in 2026"
    ],
    "why": "Nvidia is a direct holding and a large weight in VTI, so its slide matters twice for this portfolio."
+  },
+  {
+   "id": "ecb-hike-bets-2027",
+   "h": "Traders boost bets on ECB rate hikes, now pricing two more in 2027",
+   "s": "SquawkNews",
+   "u": "https://squawknews.com/brief/livecast/2026-12-31",
+   "ts": "2026-12-31T10:10:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "VXUS",
+    "EUR"
+   ],
+   "sum": "Money markets increased wagers that the European Central Bank will raise rates further, now favoring two additional quarter-point hikes in 2027. The shift follows the oil spike and broad-based inflation pressures. Higher euro-area rates could support the euro, which has slumped against a strong dollar this year.",
+   "pts": [
+    "Two 25bp ECB hikes now favored for 2027",
+    "Driven by energy-led inflation",
+    "Could ease the euro's slide vs the dollar"
+   ],
+   "why": "Tighter policy in Europe affects European stocks and bonds held in VXUS and international bond funds."
   },
   {
    "id": "trump-iran-cabinet-meeting",
@@ -1002,25 +1387,6 @@
    "why": "Shows AI competition getting sharper among the newly public AI giants held in growth funds."
   },
   {
-   "id": "snap-500m-child-safety",
-   "h": "Snap agrees to pay up to $500 million to settle child-safety claims",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
-   "ts": "2026-12-30T15:00:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "SNAP"
-   ],
-   "sum": "Snap reached a settlement with 38 state attorneys general plus Nevada over child-safety claims. The base deal is about $350 million paid over eight years, rising to as much as $500 million if more states join. Shares rose around 4% as investors welcomed the end of a major legal overhang. Social media firms remain under wide scrutiny over youth harms.",
-   "pts": [
-    "~$350M over eight years, up to $500M",
-    "38 states plus Nevada",
-    "Shares up ~4%"
-   ],
-   "why": "Social media legal risk is a recurring theme for internet holdings in broad equity funds."
-  },
-  {
    "id": "chicago-pmi-53-9-dec",
    "h": "Chicago business barometer drops 3.5 points to 53.9 in December",
    "s": "StockTitan",
@@ -1062,26 +1428,6 @@
    "why": "Ongoing shipping attacks keep a risk premium in oil despite the price drop."
   },
   {
-   "id": "stellantis-starplus-samsung-sdi",
-   "h": "Stellantis sells its StarPlus battery stake to Samsung SDI for $812 million",
-   "s": "MLQ.ai",
-   "u": "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/",
-   "ts": "2026-12-30T14:00:00Z",
-   "imp": "m",
-   "cat": "Business",
-   "rel": [
-    "STLA",
-    "006400.KS"
-   ],
-   "sum": "Stellantis agreed to sell its 49% stake in the StarPlus Energy US battery venture to partner Samsung SDI for about $812 million, according to Reuters. The deal gives Samsung SDI full control and is expected to close in 2027. Stellantis shares slipped about 0.5% in Milan and are down around 70% this year.",
-   "pts": [
-    "49% stake sold for ~$812M",
-    "Samsung SDI takes full control",
-    "Closing expected in 2027"
-   ],
-   "why": "Shows automakers retreating from EV battery bets, a theme across international funds."
-  },
-  {
    "id": "skhynix-asml-7b",
    "h": "SK Hynix to spend about $7 billion on ASML chipmaking tools",
    "s": "Bloomberg via Swissinfo",
@@ -1101,25 +1447,6 @@
     "Supports ASML's 2027 order outlook"
    ],
    "why": "Big equipment orders point to sustained AI-driven chip spending, relevant to semiconductor exposure in VXUS and NVDA."
-  },
-  {
-   "id": "naver-dunamu-blocked",
-   "h": "Korea antitrust regulator rejects Naver Financial's ~$11B Dunamu takeover",
-   "s": "KuCoin News",
-   "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-31-2026",
-   "ts": "2026-12-30T12:00:00Z",
-   "imp": "m",
-   "cat": "Crypto",
-   "rel": [
-    "035420.KS"
-   ],
-   "sum": "South Korea's Fair Trade Commission turned down Naver Financial's planned all-share acquisition of Dunamu, the operator of the Upbit crypto exchange, valued at about $11 billion. The deal had been under extended antitrust review over competition concerns in payments and won-based stablecoins. The decision ends one of Asia's biggest crypto-related mergers of the year.",
-   "pts": [
-    "KFTC blocks ~$11B Naver-Dunamu deal",
-    "Upbit is Korea's largest crypto exchange",
-    "Review focused on competition risks"
-   ],
-   "why": "Blocked crypto consolidation in Korea signals tougher regulatory scrutiny for exchange deals in a weak crypto year."
   },
   {
    "id": "chips-premarket-sox-36pct",
@@ -1226,27 +1553,106 @@
    "why": "Strong Japanese and Korean returns were a key contributor to international funds like VXUS this year."
   },
   {
-   "id": "chip-curbs-allies-asml-tel",
-   "h": "New US chip curbs give allies 150 days to comply, putting ASML and Tokyo Electron in focus",
-   "s": "AP via Fast Company",
-   "u": "https://www.fastcompany.com/91664170/trump-china-chips-ai-controls",
-   "ts": "2026-12-28T21:24:00Z",
+   "id": "us-china-truce-july-2027",
+   "h": "US and China extend their trade truce to July 10, 2027",
+   "s": "OilPrice.com",
+   "u": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html",
+   "ts": "2026-12-29T16:15:00Z",
    "imp": "m",
-   "cat": "Tech",
+   "cat": "World",
    "rel": [
+    "FXI",
+    "VXUS",
     "NVDA",
-    "ASML",
-    "TOELY",
-    "AMAT",
-    "LRCX"
+    "AMZN"
    ],
-   "sum": "The chip-control package that becomes law on January 1 bundles three measures, the MATCH Act, the AI Overwatch Act and the Chip Security Act, and became law without the president's signature. US allies have 150 days to align their own rules, which could hit equipment makers like ASML and Tokyo Electron, the latter getting over a third of sales from China. Beijing warned of serious disruption, even as the US-China trade truce was extended to July 10.",
+   "sum": "Washington and Beijing agreed to extend their trade truce until July 10, 2027, postponing a return to higher tariffs. The extension eases one source of uncertainty for global supply chains. It comes alongside new US curbs on Chinese cars and AI chip exports.",
    "pts": [
-    "Three bills take effect Jan. 1",
-    "Allies get 150 days to comply",
-    "China warns of major disruption"
+    "Truce extended to July 10, 2027",
+    "Delays a tariff escalation",
+    "Chip and auto restrictions continue separately"
    ],
-   "why": "Tighter export limits could cut China revenue for Nvidia and chip-equipment makers that are big weights in tech and growth funds."
+   "why": "Lower tariff risk supports global trade-exposed holdings in VXUS and companies like AMZN that rely on Chinese suppliers."
+  },
+  {
+   "id": "hormuz-attacks-monthly-high",
+   "h": "Ship attacks near Hormuz hit a 2026 monthly high as transits slow",
+   "s": "OilPrice.com",
+   "u": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html",
+   "ts": "2026-12-29T16:15:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "USO",
+    "XLE"
+   ],
+   "sum": "Attacks on vessels in the Gulf and Strait of Hormuz reached 43 in December by the 29th, topping October's tally and setting a new monthly high for the year. Outbound tanker transits fell to their lowest since August. Iran says it won't negotiate until the US lifts its naval blockade and oil sanctions.",
+   "pts": [
+    "43 attacks in December, a 2026 high",
+    "Outbound transits lowest since August",
+    "Iran sets conditions for talks"
+   ],
+   "why": "Ongoing disruption keeps oil prices and inflation risks elevated, a headwind for bond funds."
+  },
+  {
+   "id": "eu-russian-lng-ban-jan1",
+   "h": "EU ban on Russian LNG takes full effect on Jan. 1",
+   "s": "OilPrice.com",
+   "u": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html",
+   "ts": "2026-12-29T16:15:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "UNG",
+    "VXUS"
+   ],
+   "sum": "The European Union's ban on Russian liquefied natural gas becomes fully effective at the start of 2027. Europe will need to lean more on US, Qatari and other LNG suppliers. Meanwhile, Russian crude is trading at record discounts below $50 a barrel.",
+   "pts": [
+    "Full EU ban starts Jan. 1, 2027",
+    "Europe shifts to other LNG suppliers",
+    "Russian oil discounts at record levels"
+   ],
+   "why": "Energy costs in Europe affect corporate profits for European stocks in VXUS and favor US LNG exporters."
+  },
+  {
+   "id": "coinbase-christmas-exploit",
+   "h": "Coinbase says a Christmas Day flaw was used to steal corporate, not customer, funds",
+   "s": "Caleb & Brown",
+   "u": "https://calebandbrown.com/blog/weekly-rollup-december-29-2026/",
+   "ts": "2026-12-29T12:00:00Z",
+   "imp": "m",
+   "cat": "Crypto",
+   "rel": [
+    "COIN",
+    "BTC"
+   ],
+   "sum": "Coinbase disclosed that attackers exploited a deposit-processing flaw on Christmas Day to take company funds, while customer balances were not affected. An on-chain analysis estimated losses near $86 million, though Coinbase did not confirm a figure. Separately, Lido is moving about 259,600 ETH away from a validator operator after a security incident.",
+   "pts": [
+    "Loss estimated near $86M by on-chain analysts",
+    "Customer funds said to be safe",
+    "Lido shifts ETH after a separate incident"
+   ],
+   "why": "Security lapses at major exchanges can dent confidence in crypto holdings like BTC."
+  },
+  {
+   "id": "spr-lowest-since-1982",
+   "h": "US Strategic Petroleum Reserve falls to its lowest level since 1982",
+   "s": "Khaleej Times",
+   "u": "https://www.khaleejtimes.com/business/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern",
+   "ts": "2026-12-29T06:05:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "USO",
+    "XLE"
+   ],
+   "sum": "Energy Department data show the US emergency oil stockpile has dropped to about 255.7 million barrels, the lowest since 1982. The drawdown leaves less buffer against supply shocks as attacks on tankers near Hormuz continue. Brent has climbed nearly 50% this year.",
+   "pts": [
+    "SPR at about 255.7 million barrels",
+    "Lowest since 1982",
+    "Smaller cushion against Gulf disruptions"
+   ],
+   "why": "A thin reserve raises the risk of further oil spikes that feed inflation and pressure bonds."
   }
  ]
 }
