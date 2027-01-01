@@ -1,26 +1,25 @@
 {
- "updated": "2026-12-31T20:28:00Z",
+ "updated": "2027-01-01T16:30:00Z",
  "q": {
   "NVDA": {
-   "p": 141.85,
-   "pc": 141.83,
-   "t": "2026-12-28T21:00:00Z",
+   "p": 134.85,
+   "t": "2026-12-31T21:00:00Z",
    "s": "close",
-   "src": "Benzinga"
+   "src": "Motley Fool"
   },
   "AMZN": {
-   "p": 273.9,
-   "pc": 274.21,
-   "t": "2026-12-28T18:08:41Z",
-   "s": "regular",
-   "src": "Benzinga"
+   "p": 270.02,
+   "pc": 271.84,
+   "t": "2026-12-31T21:00:00Z",
+   "s": "close",
+   "src": "StockAnalysis"
   },
   "VTI": {
-   "p": 364.72,
-   "pc": 364.72,
-   "t": "2026-12-24T21:00:00Z",
+   "p": 356.39,
+   "pc": 359.52,
+   "t": "2026-12-31T21:00:00Z",
    "s": "close",
-   "src": "NetXInvestor"
+   "src": "Massive"
   },
   "VXUS": {
    "p": 78.5,
@@ -30,11 +29,10 @@
    "src": "NetXInvestor"
   },
   "GPRO": {
-   "p": 0.6726,
-   "pc": 0.7534,
-   "t": "2026-12-31T18:20:56Z",
-   "s": "regular",
-   "src": "Investing.com"
+   "p": 0.69,
+   "t": "2026-12-31T21:00:00Z",
+   "s": "close",
+   "src": "Yahoo Finance via Defense World"
   },
   "FACGX": {
    "p": 169.33,
@@ -51,16 +49,16 @@
    "src": "NetXInvestor"
   },
   "BTC": {
-   "p": 49271.95,
-   "t": "2026-12-31T19:59:00Z",
+   "p": 48959.9,
+   "t": "2027-01-01T15:41:00Z",
    "s": "regular",
-   "src": "Binance"
+   "src": "CoinGlass"
   },
   "TSLA": {
-   "p": 385.83,
-   "t": "2026-12-28T21:00:00Z",
+   "p": 389.99,
+   "t": "2026-12-31T21:00:00Z",
    "s": "close",
-   "src": "Benzinga"
+   "src": "GuruFocus"
   }
  }
 }
