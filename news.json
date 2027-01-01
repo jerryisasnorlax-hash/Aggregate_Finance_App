@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-31T23:50:00Z",
+ "updated": "2027-01-01T02:50:00Z",
  "items": [
+  {
+   "id": "new-laws-jan1-2027",
+   "h": "401(k) limits, tax deductions and 16 state minimum wages rise as 2027 begins",
+   "s": "Newsweek",
+   "u": "https://newsweek.com/the-laws-changing-for-millions-of-americans-on-january-1-12798271",
+   "ts": "2027-01-01T05:00:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [],
+   "sum": "A batch of federal and state changes kicks in on Jan. 1. The 401(k) contribution cap climbs to $25,500, with larger catch-up amounts for savers over 50 and a bigger boost for those aged 60 to 63, while the IRA limit holds at $7,500. The standard deduction and child tax credit also step up, and 16 states lift their minimum wage, with Michigan posting the biggest dollar increase.",
+   "pts": [
+    "401(k) limit rises $1,000 to $25,500; IRA cap unchanged at $7,500",
+    "Standard deduction for married couples rises to $33,200",
+    "California minimum wage goes to $17.40; Michigan gains $1.27 to $15"
+   ],
+   "why": "Higher tax-advantaged contribution limits let you put more into VTI, VXUS and bond funds this year."
+  },
   {
    "id": "us-futures-flat-final-day",
    "h": "Stocks close 2026 down about 0.9% on the day; S&P 500 ends the year up roughly 6%",
@@ -1050,47 +1067,6 @@
    "why": "A strong dollar reduces returns on international funds like VXUS for US-based investors."
   },
   {
-   "id": "smfg-yes-bank-62pct",
-   "h": "Sumitomo Mitsui moves to raise its YES Bank stake to at least 62%; YES shares drop",
-   "s": "RTTNews",
-   "u": "https://www.rttnews.com/3726227/sumitomo-mitsui-financial-in-deal-to-lift-yes-bank-stake-to-at-least-62-yes-bank-stock-drops.aspx?type=bn",
-   "ts": "2026-12-31T07:12:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "SMFG",
-    "YESBANK.NS",
-    "INDA"
-   ],
-   "sum": "Japan's Sumitomo Mitsui Financial Group agreed a deal that would take its holding in India's YES Bank to at least 62%, giving it majority control. YES Bank shares fell after the announcement. It is one of the largest foreign moves into Indian banking and deepens Japanese lenders' push into fast-growing Asian markets.",
-   "pts": [
-    "SMFG to own at least 62% of YES Bank",
-    "YES Bank stock declined",
-    "Japanese banks expanding in India"
-   ],
-   "why": "Cross-border bank deals in India matter to emerging-market holdings inside international funds like VXUS."
-  },
-  {
-   "id": "woolworths-cyber-a1b",
-   "h": "Woolworths says cyber incidents knocked about A$1 billion off December sales",
-   "s": "RTTNews",
-   "u": "https://www.rttnews.com/3726202/woolworths-group-reports-about-a-1-bln-hit-on-group-sales-by-cyber-incidents-in-dec.aspx?type=bn",
-   "ts": "2026-12-31T05:24:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "WOW.AX",
-    "EWA"
-   ],
-   "sum": "Australian supermarket giant Woolworths Group disclosed that cyber incidents during December hurt group sales by roughly A$1 billion. The disruption hit during the busy holiday shopping period. It adds to a string of corporate cyberattacks this month, including at UK distributor RS Group and India's Bandhan Bank.",
-   "pts": [
-    "About A$1 billion sales impact",
-    "Hit during holiday peak",
-    "Latest in a run of corporate cyberattacks"
-   ],
-   "why": "Rising cyberattack costs are a theme supporting cybersecurity stocks and a risk for retailers in international funds."
-  },
-  {
    "id": "china-car-ban-2042",
    "h": "Trump signs law barring Chinese cars from the US until at least 2042",
    "s": "The Washington Post",
@@ -1152,25 +1128,6 @@
     "Services gauge improves from 49.7"
    ],
    "why": "Sluggish Chinese factories cap demand for commodities and weigh on emerging-market holdings in VXUS."
-  },
-  {
-   "id": "korea-cpi-2-9-dec",
-   "h": "South Korea's December inflation jumps to 2.9%, above forecasts",
-   "s": "Dimsum Daily",
-   "u": "https://www.dimsumdaily.hk/us-stock-futures-flat-as-traders-enter-final-trading-day-of-2026/",
-   "ts": "2026-12-31T00:00:00Z",
-   "imp": "l",
-   "cat": "Economy",
-   "rel": [
-    "EWY",
-    "VXUS"
-   ],
-   "sum": "South Korean consumer prices rose 2.9% from a year earlier in December, faster than the roughly 2.7% economists expected. The hotter reading comes as Korea's stock market wraps up a volatile year led by chipmakers. Firmer inflation could make the Bank of Korea more cautious about easing.",
-   "pts": [
-    "Korea CPI 2.9% y/y vs ~2.7% forecast",
-    "May limit room for rate cuts"
-   ],
-   "why": "Korea is a big weight in international funds through its chip giants, so its rate path matters for VXUS."
   },
   {
    "id": "btc-holds-48k-after-minutes",
@@ -1388,6 +1345,25 @@
    "why": "Cybersecurity is one of the few tech pockets rising this week, a meaningful weight in growth funds like FACGX."
   },
   {
+   "id": "amzn-2026-year-review",
+   "h": "Amazon's 2026: $3 trillion value, $220 billion capex plan and a debt pile near $181 billion",
+   "s": "GeekWire",
+   "u": "https://www.geekwire.com/2026/the-year-in-amazon-new-highs-record-layoffs-and-a-220-billion-spending-spree/",
+   "ts": "2026-12-30T20:13:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "AMZN"
+   ],
+   "sum": "A year-end review shows Amazon overtook Walmart as the biggest US company by revenue and crossed a $3 trillion market value for the first time. It lifted its capital spending plan to about $220 billion, largely for AI data centers, and its long-term debt roughly tripled to around $181 billion by September. The company also cut 16,000 corporate jobs in January, closed its Fresh and Go stores, and struck large investment-and-cloud deals with both OpenAI and Anthropic.",
+   "pts": [
+    "Capex forecast raised from about $200B to $220B",
+    "Long-term debt about $181B vs $69B at start of year",
+    "Big AWS spending commitments from OpenAI and Anthropic"
+   ],
+   "why": "AMZN's heavy AI spending and rising debt make AWS growth the key thing to watch in its next earnings."
+  },
+  {
    "id": "sp500-death-cross-dec30",
    "h": "S&P 500 flashes a 'death cross' for the first time since April 2025",
    "s": "TLDR Daily News",
@@ -1407,26 +1383,6 @@
     "S&P set for fourth monthly loss"
    ],
    "why": "Technical weakness can make the early-2027 path bumpier for broad index funds like VTI."
-  },
-  {
-   "id": "snap-500m-settlement",
-   "h": "Snap agrees to pay up to $500 million to settle state youth-safety claims",
-   "s": "The CODEW",
-   "u": "https://www.thecodew.com/2026/12/the-newsroom-december-31-2026.html",
-   "ts": "2026-12-30T20:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "SNAP",
-    "META"
-   ],
-   "sum": "Snap agreed to pay as much as $500 million to resolve youth-safety claims brought by state attorneys general and Washington, D.C. About $350 million would go to participating jurisdictions, and the deal takes effect Feb. 1 pending court approval. The company did not admit wrongdoing.",
-   "pts": [
-    "Up to $500M total",
-    "~$350M to participating states",
-    "Effective Feb. 1 if approved"
-   ],
-   "why": "Legal costs for social media firms are rising, a modest risk for the sector inside index funds."
   },
   {
    "id": "fed-jan-hike-85-march-odds",
@@ -1652,6 +1608,46 @@
     "Anthropic shares little changed"
    ],
    "why": "Shows AI competition getting sharper among the newly public AI giants held in growth funds."
+  },
+  {
+   "id": "dec-jobs-preview-jan8",
+   "h": "December jobs report due Jan. 8; forecaster sees payrolls rebounding to about 125,000",
+   "s": "Continuum Economics",
+   "u": "https://continuumeconomics.com/a/5eaa7dac/preview-due-january-8-us-december-employment-non-farm-payrolls-a-rebound-after-a-weak-month",
+   "ts": "2026-12-29T22:54:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "SPY",
+    "TLT"
+   ],
+   "sum": "The first big data test of 2027 arrives Friday, Jan. 8, with the December employment report. Continuum Economics expects payrolls to bounce back by roughly 125,000 after November's small decline, with unemployment holding at 4.0%. It also sees hourly pay rising 0.3% for the month, nudging annual wage growth up to about 3.2%.",
+   "pts": [
+    "Forecast: +125k jobs, private payrolls +135k",
+    "Unemployment seen steady at 4.0%",
+    "Wage growth could tick up to 3.2% year on year"
+   ],
+   "why": "A firm jobs and wage print would support the case for another Fed hike in January, pressuring bond funds and rate-sensitive stocks."
+  },
+  {
+   "id": "spr-lowest-since-1982",
+   "h": "US emergency oil reserve drops to lowest since 1982 as Hormuz tanker attacks mount",
+   "s": "Khaleej Times (Reuters)",
+   "u": "https://www.khaleejtimes.com/business/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern",
+   "ts": "2026-12-29T04:59:00Z",
+   "imp": "m",
+   "cat": "Commodities",
+   "rel": [
+    "CL=F",
+    "BZ=F"
+   ],
+   "sum": "Government data showed the US Strategic Petroleum Reserve fell to about 255.7 million barrels, the smallest stockpile in records going back to 1982. The drawdown comes as a fresh wave of attacks on ships around the Strait of Hormuz revives worries about Gulf supply, and the US military said it destroyed an Iranian sea drone suspected of laying mines. Brent has climbed close to 50% this year.",
+   "pts": [
+    "SPR at about 255.7 million barrels, a record low in data since 1982",
+    "US says it destroyed an Iranian mine-laying sea drone",
+    "Brent up nearly 50% in 2026"
+   ],
+   "why": "A thin emergency cushion leaves oil, and therefore inflation and bond yields, more exposed to any new Gulf disruption."
   }
  ]
 }
