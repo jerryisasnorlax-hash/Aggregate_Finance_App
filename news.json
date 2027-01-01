@@ -1,6 +1,27 @@
 {
- "updated": "2027-01-01T17:50:00Z",
+ "updated": "2027-01-01T20:50:00Z",
  "items": [
+  {
+   "id": "week-ahead-jobs-cpi-jan2027",
+   "h": "First full week of 2027 brings ISM, JOLTS and the December jobs report; CPI follows Jan. 13",
+   "s": "Earnings Whispers",
+   "u": "https://www.earningswhispers.com/economic-calendar/20270104",
+   "ts": "2027-01-01T18:00:00Z",
+   "imp": "h",
+   "cat": "Economy",
+   "rel": [
+    "VTI",
+    "SPY",
+    "TLT"
+   ],
+   "sum": "The US data calendar picks up quickly after the holiday. ISM manufacturing and JOLTS job openings arrive Tuesday, ADP on Wednesday, ISM services Thursday, and the December payrolls report on Friday, Jan. 8. The prior report showed a small payroll decline of about 6,000 with unemployment at 4.0%. December CPI is due Jan. 13, with PPI and retail sales later that week.",
+   "pts": [
+    "Jobs report Friday Jan. 8; prior payrolls about -6K",
+    "CPI Jan. 13; prior headline 3.7% y/y, core 2.9%",
+    "Data will shape odds of a January Fed hike"
+   ],
+   "why": "With markets leaning toward more Fed hikes, these releases can move Treasury yields, bond funds and broad stock funds sharply."
+  },
   {
    "id": "ukraine-truce-breaches",
    "h": "Russia and Ukraine trade thousands of breach claims as New Year truce nears its end",
@@ -1144,6 +1165,26 @@
    "why": "A hawkish Fed keeps yields high, a headwind for bond funds and richly valued growth stocks alike."
   },
   {
+   "id": "stoxx600-ninth-gain-dec30",
+   "h": "European stocks rise for a ninth straight day, ending 2026 up about 12%",
+   "s": "The Irish Times",
+   "u": "https://www.irishtimes.com/business/2026/12/30/european-stocks-extend-gains-for-ninth-day-in-year-end-rally/",
+   "ts": "2026-12-30T18:27:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "VGK"
+   ],
+   "sum": "The Stoxx Europe 600 edged up 0.2% on Dec. 30, its longest winning run since May 2025, leaving it about 12% higher for the year. London's FTSE 100 notched an eighth straight gain. Traders were pricing close to a 90% chance of a quarter-point Fed hike at the next meeting, while the US 10-year yield climbed to about 5.07%. Reckitt agreed to pay up to $425 million to settle US baby-formula lawsuits.",
+   "pts": [
+    "Stoxx 600 up about 12% in 2026",
+    "Markets see roughly 90% odds of a Fed hike next month",
+    "UK house prices fell 0.1% year on year, per Nationwide"
+   ],
+   "why": "European strength supported international funds like VXUS even as US stocks lagged into year-end."
+  },
+  {
    "id": "tariffs-cabinets-coal-jan2027",
    "h": "New US tariffs kick in with the new year: cabinet duties double to 50%, coal levy due Jan. 11",
    "s": "TheStreet Pro",
@@ -1165,6 +1206,25 @@
    "why": "More tariffs feed goods inflation at a time when the Fed is already raising rates, a headwind for both stock and bond funds."
   },
   {
+   "id": "ss-cola-medicare-2027",
+   "h": "Social Security checks rise 3.6% in 2027 as Medicare Part B premium climbs to $209.40",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/portfolio/trade-and-geopolitical-developments-will-remain-a-factor-as-we-begin-2027",
+   "ts": "2026-12-30T18:10:00Z",
+   "imp": "l",
+   "cat": "Economy",
+   "rel": [
+    "VTI"
+   ],
+   "sum": "Retirees get a 3.6% cost-of-living increase in Social Security benefits starting this month. The standard Medicare Part B premium rises to $209.40 a month from $202.90, eating into part of that raise. The same preview notes higher tariffs on cabinets and some furniture effective Jan. 1 and a new anthracite coal tariff on Jan. 11.",
+   "pts": [
+    "Social Security COLA is 3.6% for 2027",
+    "Medicare Part B standard premium rises to $209.40",
+    "CES 2027 runs Jan. 6-9"
+   ],
+   "why": "A larger benefit bump supports consumer spending but also reflects persistent inflation that keeps pressure on bond yields."
+  },
+  {
    "id": "russia-ukraine-talks-january",
    "h": "Kremlin says US is arranging a new round of Russia-Ukraine peace talks in January",
    "s": "Reuters via The Star",
@@ -1183,6 +1243,25 @@
     "350-for-350 prisoner swap on Dec. 30"
    ],
    "why": "Progress toward peace could ease European energy and defense risk premiums, which matters for the international stocks in VXUS."
+  },
+  {
+   "id": "nvda-ces-2027-physical-ai",
+   "h": "Nvidia plans physical AI and robotics showcase at CES 2027, with no new gaming hardware confirmed",
+   "s": "Crypto Briefing",
+   "u": "https://cryptobriefing.com/nvidia-physical-ai-ces-2027-las-vegas/",
+   "ts": "2026-12-30T17:24:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "NVDA"
+   ],
+   "sum": "Nvidia will run a CES exhibit in Las Vegas focused on robotics and physical AI, with a Jan. 6 panel on taking physical AI from concept to production. An Nvidia data-center executive is also set to discuss computing in orbit with a Starlink executive the same day. Hands-on labs will cover AI agents and simulation tools, but the company has not confirmed any new gaming products for the show.",
+   "pts": [
+    "Main Nvidia panel on physical AI set for Jan. 6",
+    "Fireside chat with SpaceX Starlink on orbital computing",
+    "No new gaming hardware confirmed"
+   ],
+   "why": "CES is an early-year catalyst for Nvidia, which ended 2026 deeply down and needs new growth stories."
   },
   {
    "id": "ipo-2026-record-230b",
@@ -1206,25 +1285,85 @@
    "why": "A busy IPO calendar adds new mega-cap supply that broad index funds like VTI will eventually absorb."
   },
   {
-   "id": "mortgage-rates-721-year-end",
-   "h": "30-year mortgage rate ends 2026 at 7.21%, its highest year-end level since 1999",
-   "s": "Kalkine Media",
-   "u": "https://kalkine.ca/news/real-estate/why-is-2026-closing-with-us-mortgage-rates-at-721-a-year-end-peak-unseen-since-1999",
-   "ts": "2026-12-29T18:20:00Z",
+   "id": "memory-chip-winners-2026",
+   "h": "Memory stocks dominate 2026: SanDisk up 192%, Micron up 150%, while Nvidia falls 25%",
+   "s": "Benzinga",
+   "u": "https://www.benzinga.com/markets/tech/26/12/64498678/ai-memory-semiconductorb-2026",
+   "ts": "2026-12-30T11:30:00Z",
    "imp": "m",
-   "cat": "Economy",
+   "cat": "Tech",
    "rel": [
-    "ITB",
-    "XHB",
-    "VNQ"
+    "NVDA",
+    "MU",
+    "SNDK",
+    "AMD"
    ],
-   "sum": "The average 30-year fixed mortgage rate rose to 7.21% in the last weekly survey of 2026, up from 6.18% a year earlier and above 7% for 14 straight weeks. Rates are tracking the 10-year Treasury yield, which sits above 5%. Housing activity has weakened, with November new home sales down about 26% from a year ago and existing sales down about 15%. National home price growth slowed to 1.9% a year in October.",
+   "sum": "The AI hardware trade split sharply in 2026. Storage and memory names led, with SanDisk nearly tripling and Micron, Seagate and Western Digital more than doubling, and AMD up about 123%. Nvidia lost roughly a quarter of its value, and SK Hynix's US-listed shares fell about 30% despite record margins. Industry forecasts call for tight memory supply through 2027, though price increases are slowing.",
    "pts": [
-    "30-year rate 7.21%, up about a point in a year",
-    "New home sales down ~26% year over year",
-    "Home price growth slowing to under 2%"
+    "SanDisk +192%, Micron +150%, AMD +123% in 2026",
+    "Nvidia about -25%, SK Hynix ADRs about -30%",
+    "IDC sees memory supply staying tight through 2027"
    ],
-   "why": "High mortgage rates weigh on housing, builders and consumer spending, and show how much tighter financial conditions have become."
+   "why": "Shows how leadership within AI chips rotated away from Nvidia, a key holding, toward memory makers."
+  },
+  {
+   "id": "kospi-2026-g20-best",
+   "h": "Korea's Kospi ends 2026 up 22.9%, best in the G20 despite a 43% slide from its peak",
+   "s": "Asia Economy",
+   "u": "https://view.asiae.co.kr/en/article/2026123018400395091",
+   "ts": "2026-12-30T09:40:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "EWY"
+   ],
+   "sum": "South Korea's benchmark closed the year at 5,177.80, a 22.9% gain that topped all G20 indexes. The index roughly doubled in the first half to a record above 9,100 in June before tumbling in the second half on tighter monetary policy and doubts about AI spending. Foreign investors were record net sellers, dumping about 262 trillion won of shares, while individuals bought.",
+   "pts": [
+    "Kospi +22.9% for 2026; Kosdaq -15.8%",
+    "Record high of 9,114 on June 22",
+    "Foreigners net sold a record 262.6 trillion won"
+   ],
+   "why": "Korea's chip-heavy market is a bellwether for global AI hardware demand and a sizable part of emerging-market exposure in VXUS."
+  },
+  {
+   "id": "cuba-cuts-diplomatic-ties",
+   "h": "Cuba cuts remaining diplomatic ties with US and orders American diplomats out",
+   "s": "Newswav (The Independent)",
+   "u": "https://newswav.com/article/us-cuba-strikes-latest-trump-says-washington-will-never-apologise-as-rubio-A2612_ntUfO6",
+   "ts": "2026-12-30T09:24:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "AAL"
+   ],
+   "sum": "After the Dec. 28 US bombing of Havana's port, Cuba severed its remaining diplomatic links and told US diplomats to leave, while Washington said it was arranging orderly departures. Trump said the US would not apologize and that Secretary of State Rubio was talking with Havana, which Cuba denied. A UN Security Council emergency session ended without action, and US airlines suspended Cuba flights.",
+   "pts": [
+    "Cuba orders US diplomats to leave",
+    "UN Security Council meets but takes no action",
+    "American Airlines cancels Cuba flights through Jan. 1"
+   ],
+   "why": "Adds a second active US military front alongside Iran, raising geopolitical risk premiums for stocks and oil."
+  },
+  {
+   "id": "nikkei-2026-up-21pct",
+   "h": "Japan's Nikkei closes 2026 up 21.3%, a fourth straight yearly gain",
+   "s": "The Nation (Jiji Press)",
+   "u": "https://www.nationthailand.com/news/world/40075252",
+   "ts": "2026-12-30T06:30:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "VXUS",
+    "EWJ"
+   ],
+   "sum": "The Nikkei 225 finished the year at about 61,060, up 21.3% after a 26% gain in 2025. It hit a record close above 72,000 in late June but slid after the US-Israel strikes on Iran and on doubts about AI profits. Some strategists see room to reach 80,000 by the end of 2027, while others expect gains to slow.",
+   "pts": [
+    "Closed at 61,060, up 21.3% for 2026",
+    "Record close of 72,366 set June 25",
+    "Daiwa strategist targets 80,000 by end-2027"
+   ],
+   "why": "Japan is one of the largest weights in international funds like VXUS, so its strong year helped offset weaker US returns."
   }
  ]
 }
