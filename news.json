@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:50:00Z",
+ "updated": "2027-01-01T05:50:00Z",
  "items": [
   {
    "id": "new-laws-jan1-2027",
@@ -17,6 +17,90 @@
     "California minimum wage goes to $17.40; Michigan gains $1.27 to $15"
    ],
    "why": "Higher tax-advantaged contribution limits let you put more into VTI, VXUS and bond funds this year."
+  },
+  {
+   "id": "india-opens-2027-lower",
+   "h": "Sensex and Nifty open 2027 lower as oil spike weighs; both fell in 2026",
+   "s": "The Hindu via KhanList",
+   "u": "https://khanlist.com/story/stock-markets-begin-first-trading-session-of-2027-on-f187c83c",
+   "ts": "2027-01-01T04:55:00Z",
+   "imp": "m",
+   "cat": "Markets",
+   "rel": [
+    "INDA",
+    "VXUS"
+   ],
+   "sum": "Indian stocks slipped in early trade on the first session of 2027, with the Sensex down about 280 points near 81,970 and the Nifty down about 110 points near 25,200. The drop followed Thursday's jump in crude prices on fears of a wider US-Iran conflict, a big concern for oil-importing India. Both benchmarks fell a little over 3% in 2026, their first annual loss in more than a decade. Markets in Japan, China and South Korea were closed for the holiday.",
+   "pts": [
+    "Sensex down about 0.3% at the open",
+    "Both indexes lost about 3% in 2026",
+    "Most of Asia closed for New Year's Day"
+   ],
+   "why": "India is one of the few major markets open today, giving an early read on how global stocks may react to the oil spike."
+  },
+  {
+   "id": "trump-nothing-imminent-iran",
+   "h": "Trump says no Iran strike is 'imminent' but warns Tehran is 'misbehaving'",
+   "s": "ABC News",
+   "u": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+   "ts": "2027-01-01T02:30:00Z",
+   "imp": "h",
+   "cat": "World",
+   "rel": [
+    "USO",
+    "XLE",
+    "BZ=F"
+   ],
+   "sum": "Speaking to reporters at Mar-a-Lago on New Year's Eve, President Trump said nothing was imminent on Iran, while refusing to rule out future strikes and saying Iran was misbehaving. The remarks came a day after reports that he was seriously weighing a return to major strikes, which sent oil sharply higher on Thursday. Iran's foreign minister said its forces were ready to respond to any attack, and US-Iran talks remain stalled. The US continues a naval blockade of Iranian ports while Iran claims control of the Strait of Hormuz.",
+   "pts": [
+    "Trump: nothing imminent, but declined to discuss strike plans",
+    "Oil jumped 6-7% Thursday on strike reports",
+    "Talks stalled; US blockade and Hormuz standoff continue"
+   ],
+   "why": "The Iran question is the main driver of oil, inflation expectations and bond yields right now, so any de-escalation or renewed strikes will swing stock and bond funds."
+  },
+  {
+   "id": "korea-exports-record-dec-2026",
+   "h": "South Korea's December exports double to a record $141 billion on a 258% chip surge",
+   "s": "The Korea Times",
+   "u": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales",
+   "ts": "2027-01-01T00:31:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VXUS",
+    "EWY",
+    "MU",
+    "NVDA"
+   ],
+   "sum": "South Korea's exports rose about 103% from a year earlier in December to a record $141.3 billion, the 19th straight month of growth. Semiconductor shipments more than tripled to about $74.5 billion, driven by AI-related memory demand from both the US and China. For all of 2026, exports climbed 68% to about $1.19 trillion, the first year above $1 trillion. The trade ministry flagged protectionism and geopolitics as risks for 2027.",
+   "pts": [
+    "Chip exports up 258% to about $74.5B",
+    "Full-year exports top $1 trillion for the first time",
+    "December trade surplus about $61.6B"
+   ],
+   "why": "Korea's chip exports are a real-time gauge of AI hardware demand, relevant to Nvidia and the memory makers held in international funds."
+  },
+  {
+   "id": "us-tankers-israel-bandar-abbas",
+   "h": "US refueling planes land in Israel; explosions reported at Iran's Bandar Abbas",
+   "s": "The Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog-january-1-2027/",
+   "ts": "2026-12-31T22:00:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "USO",
+    "XLE",
+    "ITA"
+   ],
+   "sum": "Reports said US aerial refueling aircraft landed in Tel Aviv, fueling speculation about renewed strikes on Iran. Separately, explosions were reported around Bandar Abbas in southern Iran, a key port on the Strait of Hormuz, though the White House denied US involvement. An Israeli official has said Israel would almost certainly take part in any new US operation. Iran also denied supplying drones to Cuba after claims by Trump.",
+   "pts": [
+    "US tankers reported arriving in Israel",
+    "White House denies striking Bandar Abbas",
+    "Israel expected to join any new US strikes"
+   ],
+   "why": "Military moves near Hormuz keep a risk premium in oil that feeds into inflation and rates."
   },
   {
    "id": "us-futures-flat-final-day",
@@ -237,6 +321,27 @@
    "why": "Anthropic is a major AI customer for Amazon's cloud, so its outlook matters for AMZN and AI chip demand."
   },
   {
+   "id": "cuba-airspace-pentagon-plans",
+   "h": "Pentagon readies plans for Cuban retaliation after US strike on Havana; airspace closed",
+   "s": "The War Zone via Yahoo",
+   "u": "https://www.yahoo.com/news/politics/articles/trump-mulls-iran-strikes-while-203829451.html",
+   "ts": "2026-12-31T20:38:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "JBLU",
+    "CCL",
+    "RCL"
+   ],
+   "sum": "Following a US strike on Havana earlier in the week, the Pentagon has ordered contingency plans in case Cuba retaliates. The FAA closed eastern Cuban airspace into Friday afternoon and European regulators told airlines to avoid Cuba until Jan. 4. The situation adds a second regional flashpoint alongside Iran. Airlines and cruise lines were already under pressure from higher fuel costs.",
+   "pts": [
+    "FAA closes eastern Cuba airspace",
+    "EU regulator advises avoiding Cuba to Jan. 4",
+    "Adds to airline and cruise headwinds"
+   ],
+   "why": "A widening set of conflicts adds to geopolitical risk and hurts travel stocks."
+  },
+  {
    "id": "brent-biggest-year-since-2021",
    "h": "Brent ends 2026 up about 48% and US crude about 41%, the biggest yearly gains in five years",
    "s": "StockTitan",
@@ -255,6 +360,25 @@
     "Hormuz shipping attacks were a key driver"
    ],
    "why": "Elevated oil prices are a major inflation input for 2027 and help explain why the Fed is still hiking."
+  },
+  {
+   "id": "anthropic-privacy-apology",
+   "h": "Anthropic apologizes for two Claude Desktop privacy incidents; class action filed",
+   "s": "AI Weekly",
+   "u": "https://aiweekly.co/ai-news-today",
+   "ts": "2026-12-31T20:00:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "ANT"
+   ],
+   "sum": "An Anthropic executive apologized on Dec. 31 for two privacy incidents involving its Claude Desktop app and promised third-party audits. A proposed class action filed in federal court in California on Dec. 30 targets device scans carried out in a test, which the company says reached fewer than 10% of accounts in mid-to-late December. The issue adds to a rough week for the newly public AI company, whose shares fell after a shift in priorities toward security. Rival apps are also facing scrutiny over data collection.",
+   "pts": [
+    "Company promises independent audits",
+    "Class action over device scans filed Dec. 30",
+    "Adds pressure ahead of the Jan. 5 lockup expiry"
+   ],
+   "why": "Legal and trust issues at a major AI lab can weigh on AI sentiment and on the recently listed stock before its first lockup expiry."
   },
   {
    "id": "oil-rebounds-asia-dec31",
@@ -277,6 +401,28 @@
     "Pentagon declined to comment on the reports"
    ],
    "why": "An oil shock lifts energy holdings but feeds inflation and rate-hike fears that hurt broad stock and bond funds."
+  },
+  {
+   "id": "xcel-hyperscaler-4400mw",
+   "h": "Xcel Energy signs 20-year deal to supply about 4,400 MW to a hyperscaler, about $8B capex",
+   "s": "HDFC Sky",
+   "u": "https://hdfcsky.com/news/tonx-surges-42percent-on-buyback-concorde-gains-24percent-on-earnings-xcel-unveils-8bn-deal",
+   "ts": "2026-12-31T18:00:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "XEL",
+    "AMZN",
+    "MSFT",
+    "GOOGL"
+   ],
+   "sum": "Xcel Energy disclosed a 20-year service agreement to deliver roughly 4,400 megawatts to an unnamed large cloud provider. About 3,000 MW would come from plants Xcel owns and the rest from power purchase agreements, with about $8 billion of related capital spending. The shares were little changed on the news on the year's last trading day. It is one of several big utility deals this week tied to AI data centers, following NRG's 1 GW agreement.",
+   "pts": [
+    "About 4.4 GW over 20 years",
+    "Roughly $8B in new capex",
+    "Second major utility AI deal this week"
+   ],
+   "why": "AI data-center power deals show hyperscalers like Amazon are still scaling capex, supporting utilities and the AI buildout theme."
   },
   {
    "id": "regional-banks-52wk-lows",
@@ -322,6 +468,25 @@
     "Bitcoin near $49,000 midday"
    ],
    "why": "Gives a read on risk appetite for BTC heading into 2027 after a roughly 45% annual drop."
+  },
+  {
+   "id": "starcloud-fcc-orbital-datacenters",
+   "h": "FCC authorizes Nvidia-backed Starcloud to launch up to 88,000 satellites for space data centers",
+   "s": "AI Weekly",
+   "u": "https://aiweekly.co/ai-news-today",
+   "ts": "2026-12-31T17:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "NVDA"
+   ],
+   "sum": "Regulators approved Starcloud, a startup backed by Nvidia, to deploy as many as 88,000 satellites intended to host AI computing in orbit. The 15-year license requires a first launch by the end of 2033. The idea is to tap solar power and avoid land and grid limits facing data centers on Earth. It is a long-dated bet but signals how far the AI infrastructure race is stretching.",
+   "pts": [
+    "Up to 88,000 satellites approved",
+    "First launch required by Dec. 2033",
+    "Nvidia is an investor"
+   ],
+   "why": "A speculative but notable extension of AI compute demand that Nvidia hopes to supply."
   },
   {
    "id": "gold-silver-2026-slump",
@@ -382,6 +547,25 @@
     "Frontier labs ~15% of Nvidia data center sales"
    ],
    "why": "Competition between chipmakers and AI labs could reshape profits across NVDA and AI-exposed funds."
+  },
+  {
+   "id": "gemini-flash-api-prices-double",
+   "h": "Google doubles Gemini Flash API prices as introductory rates end Jan. 1",
+   "s": "AI Weekly",
+   "u": "https://aiweekly.co/ai-news-today",
+   "ts": "2026-12-31T16:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "GOOGL"
+   ],
+   "sum": "Google's launch pricing for its latest Gemini Flash models expired at midnight, doubling the cost for developers. Input prices rise from 75 cents to $1.50 per million tokens and output from $3.75 to $7.50. The move suggests demand is strong enough for Google to push prices up rather than compete purely on cost. It also follows the company's disclosure that Gemini 4 model code was stolen.",
+   "pts": [
+    "Input and output prices both double",
+    "Takes effect Jan. 1, 2027",
+    "Signals pricing power in AI services"
+   ],
+   "why": "Rising AI prices point to better monetization for cloud providers like Alphabet and Amazon."
   },
   {
    "id": "cyber-memory-top-ai-trades-2026",
@@ -504,6 +688,28 @@
    "why": "Large share unlocks can pressure a stock that now sits in major tech indexes."
   },
   {
+   "id": "ai-state-laws-jan1-2027",
+   "h": "New AI laws take effect Jan. 1 in Colorado, California and Minnesota",
+   "s": "AI Weekly",
+   "u": "https://aiweekly.co/ai-news-today",
+   "ts": "2026-12-31T15:00:00Z",
+   "imp": "l",
+   "cat": "Tech",
+   "rel": [
+    "GOOGL",
+    "MSFT",
+    "META",
+    "UNH"
+   ],
+   "sum": "Several state AI rules began with the new year, including Colorado's chatbot-safety and automated-decision laws and California's content-provenance requirements. Minnesota's ban on insurers denying prior authorization using AI alone also took effect. Together they add compliance work for AI developers and health insurers. Federal AI export rules also changed on Jan. 1.",
+   "pts": [
+    "Colorado chatbot and decision-making laws live",
+    "California provenance rules begin",
+    "Minnesota limits AI-only insurance denials"
+   ],
+   "why": "A growing patchwork of state rules raises costs for AI companies and health insurers held in health funds like PRHCX."
+  },
+  {
    "id": "pentagon-china-taiwan-report",
    "h": "Pentagon report says China is rehearsing ways to block US help in a Taiwan conflict",
    "s": "The Capitalist (via CNBC)",
@@ -604,6 +810,26 @@
    "why": "Any escalation would hit oil, inflation expectations and risk assets heading into January."
   },
   {
+   "id": "tesla-q4-deliveries-preview",
+   "h": "Tesla reports Q4 deliveries Jan. 2; analysts expect about 482,000 vehicles",
+   "s": "Not a Tesla App",
+   "u": "https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2",
+   "ts": "2026-12-31T14:00:00Z",
+   "imp": "m",
+   "cat": "Business",
+   "rel": [
+    "TSLA",
+    "VTI"
+   ],
+   "sum": "Tesla is due to post fourth-quarter and full-year 2026 delivery numbers on Saturday, Jan. 2. A company-compiled consensus of 28 analysts calls for about 481,900 vehicles, a bit below the third quarter but well above a year earlier. That would put 2026 deliveries at roughly 1.81 million, just shy of the 2023 record, so the company needs about 484,000 to set a new high. Energy storage deployments are expected near 16.8 GWh, which would be a record.",
+   "pts": [
+    "Consensus: about 481,900 deliveries",
+    "About 484,000 needed for a record year",
+    "Storage seen at a record 16.8 GWh"
+   ],
+   "why": "Tesla is a large weight in the S&P 500 and VTI, so a delivery beat or miss can move index funds when trading resumes."
+  },
+  {
    "id": "us-agencies-public-key-crypto-alert",
    "h": "US agencies warn AI-driven math advances threaten widely used encryption",
    "s": "The Capitalist (via Fox Business)",
@@ -625,46 +851,6 @@
     "Raises pressure on crypto networks to upgrade signatures"
    ],
    "why": "Encryption upgrades mean big security spending for cloud giants like AMZN and a long-term question for bitcoin's signature scheme."
-  },
-  {
-   "id": "china-recall-bmw-toyota-mercedes",
-   "h": "China announces recalls of over 900,000 BMW, Toyota and Mercedes vehicles",
-   "s": "Everhint",
-   "u": "https://www.everhint.com/global-business-news-december-31-2026-midday-update-last-12-hours-pacific-time/",
-   "ts": "2026-12-31T14:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "BMW.DE",
-    "TM",
-    "MBG.DE"
-   ],
-   "sum": "China's market regulator said BMW, Toyota and Mercedes-Benz plan to recall more than 900,000 vehicles in the country. The recalls come as foreign carmakers already face fierce price competition from Chinese brands. It also lands the same week the US signed a long-term ban on Chinese cars.",
-   "pts": [
-    "More than 900,000 vehicles affected",
-    "BMW, Toyota and Mercedes-Benz involved",
-    "Adds to strain on foreign automakers in China"
-   ],
-   "why": "Japanese and German automakers are large VXUS weights, and China is a key market for them."
-  },
-  {
-   "id": "apple-siri-beta-2027",
-   "h": "Apple's upgraded Siri stays in opt-in beta, broader rollout expected in spring 2027",
-   "s": "The Capitalist (via Yahoo Finance)",
-   "u": "https://www.thecapitalistmag.com/p/crude-oi-surges-past-89-as-trump",
-   "ts": "2026-12-31T14:00:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "AAPL"
-   ],
-   "sum": "Apple's revamped Siri remains in an opt-in beta, and wider third-party app integration is not expected until spring 2027. CEO John Ternus has outlined ambitions for AI, but analysts say Apple still needs to show more concrete progress. Apple also faces higher memory costs, having reportedly agreed to pay Samsung more for chips.",
-   "pts": [
-    "New Siri still opt-in beta",
-    "Third-party integration expected spring 2027",
-    "Investors want proof of AI progress"
-   ],
-   "why": "Apple is a top VTI weight, so its AI execution matters for broad US funds."
   },
   {
    "id": "caris-sp-smallcap-600",
@@ -747,24 +933,6 @@
    "why": "Ether's weakness mirrors the broad crypto slump that also hit bitcoin in 2026."
   },
   {
-   "id": "palantir-record-maven",
-   "h": "Palantir notches record high, up 24% in December on defense AI demand",
-   "s": "Yahoo Finance",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
-   "ts": "2026-12-31T13:57:00Z",
-   "imp": "l",
-   "cat": "Tech",
-   "rel": [
-    "PLTR"
-   ],
-   "sum": "Palantir closed at a record on Wednesday and has gained about 24% this month. A William Blair note estimated its Maven military AI system has an annualized revenue run rate near $1.1 billion, up about 158% from a year ago, and could reach about $2 billion in 2027. Stopgap federal funding includes up to $568 million for Maven through March.",
-   "pts": [
-    "Record close Dec 30",
-    "Maven run rate ~$1.1B, +158%"
-   ],
-   "why": "A rare AI winner in a weak month for tech, and a sizable holding in broad growth funds."
-  },
-  {
    "id": "jobless-claims-188k-dec26",
    "h": "Jobless claims tick up to 188,000 as 2026 ends with lowest average since 1969",
    "s": "ZeroHedge",
@@ -783,63 +951,6 @@
     "Some state data estimated after cyberattacks"
    ],
    "why": "A still-tight labor market supports the Fed's case for more hikes, which keeps pressure on bonds."
-  },
-  {
-   "id": "houthi-saudi-energy-attacks",
-   "h": "Houthis claim four attacks on Saudi energy sites and an airport",
-   "s": "TMGM",
-   "u": "https://www.tmgm.com/en/analysis/market-insight/morning-brief-2026-12-30",
-   "ts": "2026-12-31T13:30:00Z",
-   "imp": "l",
-   "cat": "World",
-   "rel": [
-    "BZ=F",
-    "CL=F"
-   ],
-   "sum": "Yemen's Houthi movement said it carried out four attacks on energy facilities and an airport in Saudi Arabia. The claims add a second front of supply risk alongside the tanker strikes near Hormuz. Earlier this week a tanker was hit at Saudi Arabia's Jazan refinery.",
-   "pts": [
-    "Four attacks claimed on Saudi targets",
-    "Adds to Gulf supply worries"
-   ],
-   "why": "More threats to Gulf supply support oil prices and add to inflation risk."
-  },
-  {
-   "id": "eth-quantum-resistant-accounts",
-   "h": "Ethereum advances quantum-resistant account plan as US agencies urge crypto upgrades",
-   "s": "TMGM",
-   "u": "https://www.tmgm.com/en/analysis/market-insight/morning-brief-2026-12-30",
-   "ts": "2026-12-31T13:30:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "ETH-USD",
-    "BTC-USD"
-   ],
-   "sum": "Vitalik Buterin revised a proposal for quantum-resistant Ethereum accounts, and verifier contracts for post-quantum signature schemes have been deployed on mainnet. Separately, US security agencies led by the NSA called for an urgent move to post-quantum encryption. Ether rose roughly 4% to 5% on the day to near $1,640.",
-   "pts": [
-    "Post-quantum verifiers live on Ethereum",
-    "Ether near $1,640"
-   ],
-   "why": "Long-term security upgrades matter for confidence in crypto holdings such as BTC."
-  },
-  {
-   "id": "carters-store-closures",
-   "h": "Carter's closes nearly 40 stores this year, with about 150 slated to shut through 2028",
-   "s": "The Capitalist (via Fox Business)",
-   "u": "https://www.thecapitalistmag.com/p/crude-oi-surges-past-89-as-trump",
-   "ts": "2026-12-31T13:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "CRI"
-   ],
-   "sum": "Children's apparel retailer Carter's closed close to 40 North American stores in 2026 as part of a plan to shut around 150 by 2028. Third-quarter net sales slipped about 0.7% to roughly $752.5 million. Several OshKosh B'gosh locations have already closed.",
-   "pts": [
-    "About 40 closures in 2026",
-    "Roughly 150 planned through 2028",
-    "Q3 sales down 0.7% to $752.5M"
-   ],
-   "why": "Another sign of strain on mall-based retail as consumers face high rates."
   },
   {
    "id": "ftse-ends-2026-up-10pct",
@@ -864,63 +975,6 @@
    "why": "European markets beat the US this year, helping international funds such as VXUS."
   },
   {
-   "id": "markets-closed-jan1-2027",
-   "h": "US stock and bond markets close for New Year's Day; bonds end early today",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
-   "ts": "2026-12-31T12:18:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "SPY",
-    "TLT"
-   ],
-   "sum": "US stock exchanges keep normal hours on Thursday but will be shut on Friday, Jan. 1. The bond market follows an early 2 p.m. ET close today, as recommended by the industry group SIFMA. Trading resumes Monday, Jan. 4.",
-   "pts": [
-    "Bonds close 2 p.m. ET Dec 31",
-    "All US markets closed Jan 1"
-   ],
-   "why": "Thin holiday trading can exaggerate price swings in funds over the next few sessions."
-  },
-  {
-   "id": "strategy-855k-btc-pause",
-   "h": "Strategy holds 855,000 bitcoin after skipping purchases last week",
-   "s": "StockTitan",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
-   "ts": "2026-12-31T12:09:00Z",
-   "imp": "l",
-   "cat": "Crypto",
-   "rel": [
-    "MSTR",
-    "BTC-USD"
-   ],
-   "sum": "Strategy said it neither bought nor sold bitcoin from Dec. 21 to 27, leaving its holdings at about 855,000 coins. It spent about $242.6 million on its preferred stock during the period instead. Its shares rose roughly 5% to 7% on Thursday alongside bitcoin's bounce.",
-   "pts": [
-    "Holdings steady at ~855,000 BTC",
-    "~$242.6M spent on preferred stock"
-   ],
-   "why": "The biggest corporate bitcoin buyer pausing removes one source of steady demand for BTC."
-  },
-  {
-   "id": "trump-accounts-spacex-shares",
-   "h": "Nearly 5 million more Trump Accounts claimed, each getting two SpaceX shares",
-   "s": "The Capitalist (via Yahoo Finance)",
-   "u": "https://www.thecapitalistmag.com/p/crude-oi-surges-past-89-as-trump",
-   "ts": "2026-12-31T12:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "SPCX"
-   ],
-   "sum": "Close to 5 million additional Trump Accounts were claimed between Dec. 17 and Dec. 27, each receiving two free SpaceX shares. That brings the total to about 14 million accounts holding over $4 billion of SpaceX stock. The program has created a large new base of small retail holders in the company.",
-   "pts": [
-    "About 14 million accounts claimed in total",
-    "Over $4 billion of SpaceX shares distributed",
-    "Two shares per account"
-   ],
-   "why": "A big new retail holder base could add volatility to SpaceX, now a large public company."
-  },
-  {
    "id": "hk-half-day-lower-dec31",
    "h": "Hong Kong edges up in half-day finale but ends 2026 down about 11%; Shanghai gains",
    "s": "TalkMarkets",
@@ -940,6 +994,30 @@
     "Japan and Korea closed"
    ],
    "why": "Weak Hong Kong returns contrast with strong Japan and Korea gains inside international funds like VXUS."
+  },
+  {
+   "id": "canada-50pct-auto-steel-tariffs",
+   "h": "50% US tariffs on Canadian cars, parts and steel are set to start New Year's Day",
+   "s": "The Hill",
+   "u": "https://thehill.com/homenews/administration/6308812-newyear-tariffs-us-canada-trade-war/amp/",
+   "ts": "2026-12-31T11:00:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "GM",
+    "F",
+    "STLA",
+    "TM",
+    "HMC",
+    "X"
+   ],
+   "sum": "Tariffs of 50% on Canadian vehicles, auto parts and steel, announced by Trump in August, were scheduled to begin Jan. 1 with no sign of a delay. Canada has already matched earlier US duties with tariffs on about $27.6 billion of American goods, and talks with Ottawa have not produced a deal. Reports say it was unclear as of Dec. 30 whether a formal proclamation had been signed or whether USMCA-compliant parts would be exempt. Democrats, who take control of Congress days later, have said tariffs are on their early agenda.",
+   "pts": [
+    "Rate on Canadian auto goods rises from 25% to 50%",
+    "Legal authority and USMCA exemptions still unclear",
+    "Canada has retaliated dollar for dollar so far"
+   ],
+   "why": "Higher tariffs on a top trading partner raise costs for automakers and could add to US inflation at a time when the Fed is already hiking."
   },
   {
    "id": "nvda-falls-to-no4-mcap",
@@ -1003,27 +1081,6 @@
    "why": "Strong deal flow supports bank earnings and can lift takeover targets held in broad funds."
   },
   {
-   "id": "imperial-brands-bidding-war",
-   "h": "Altria and Japan Tobacco vie to acquire Imperial Brands",
-   "s": "The Daily Record / Reuters",
-   "u": "https://thedailyrecord.com/2026/12/31/megadeals-mergers-acquisitions-2027/",
-   "ts": "2026-12-31T10:00:00Z",
-   "imp": "l",
-   "cat": "Business",
-   "rel": [
-    "MO",
-    "IMBBY",
-    "JAPAY"
-   ],
-   "sum": "Altria and Japan Tobacco have been competing to take over UK cigarette maker Imperial Brands in the last days of 2026. No price was given for the contest. It caps a year of large cross-border deals, which rose about 26% in value.",
-   "pts": [
-    "Two bidders for Imperial Brands",
-    "Cross-border M&A up 26% in 2026",
-    "No deal value disclosed yet"
-   ],
-   "why": "A tobacco takeover fight could affect Altria and international holdings in VXUS."
-  },
-  {
    "id": "trump-iran-cabinet-meeting",
    "h": "Trump weighs resuming Iran strikes as Tehran says seven tankers caught fire near Hormuz",
    "s": "The New Arab",
@@ -1043,28 +1100,6 @@
     "Claims of mines not independently verified"
    ],
    "why": "A return to open conflict could send oil sharply higher and hit global stock and bond funds."
-  },
-  {
-   "id": "euro-1-056-dollar-annual",
-   "h": "Euro slips to about $1.056 as a broad dollar gauge heads for a near-6% yearly gain",
-   "s": "Bloomberg via Swissinfo",
-   "u": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
-   "ts": "2026-12-31T09:22:00Z",
-   "imp": "l",
-   "cat": "Markets",
-   "rel": [
-    "EURUSD",
-    "DXY",
-    "UUP",
-    "VXUS"
-   ],
-   "sum": "The euro eased roughly 0.3% to around $1.056 on the year's final day, while the yen hovered near 162.5 per dollar. The Bloomberg Dollar Spot Index is on track to finish 2026 up close to 6%. Rate hikes by the Fed and safe-haven demand linked to the Gulf conflict have supported the greenback.",
-   "pts": [
-    "EUR/USD near 1.0562",
-    "Yen around 162.50 per dollar",
-    "Dollar gauge up about 6% in 2026"
-   ],
-   "why": "A strong dollar reduces returns on international funds like VXUS for US-based investors."
   },
   {
    "id": "china-car-ban-2042",
@@ -1628,26 +1663,6 @@
     "Wage growth could tick up to 3.2% year on year"
    ],
    "why": "A firm jobs and wage print would support the case for another Fed hike in January, pressuring bond funds and rate-sensitive stocks."
-  },
-  {
-   "id": "spr-lowest-since-1982",
-   "h": "US emergency oil reserve drops to lowest since 1982 as Hormuz tanker attacks mount",
-   "s": "Khaleej Times (Reuters)",
-   "u": "https://www.khaleejtimes.com/business/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern",
-   "ts": "2026-12-29T04:59:00Z",
-   "imp": "m",
-   "cat": "Commodities",
-   "rel": [
-    "CL=F",
-    "BZ=F"
-   ],
-   "sum": "Government data showed the US Strategic Petroleum Reserve fell to about 255.7 million barrels, the smallest stockpile in records going back to 1982. The drawdown comes as a fresh wave of attacks on ships around the Strait of Hormuz revives worries about Gulf supply, and the US military said it destroyed an Iranian sea drone suspected of laying mines. Brent has climbed close to 50% this year.",
-   "pts": [
-    "SPR at about 255.7 million barrels, a record low in data since 1982",
-    "US says it destroyed an Iranian mine-laying sea drone",
-    "Brent up nearly 50% in 2026"
-   ],
-   "why": "A thin emergency cushion leaves oil, and therefore inflation and bond yields, more exposed to any new Gulf disruption."
   }
  ]
 }
