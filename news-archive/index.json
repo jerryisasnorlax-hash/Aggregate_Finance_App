@@ -29,6 +29,16 @@
  },
  "reports": [
   {
+   "id": "2027-01-01",
+   "type": "daily",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "title": "Friday, Jan 1, 2027",
+   "headline": "Markets shut for New Year's; copper tariff and China chip law take effect, bitcoin near $49.4K",
+   "path": "news-archive/2027/01/2027-01-01.md",
+   "bytes": 5031
+  },
+  {
    "id": "2026-12-31",
    "type": "daily",
    "start": "2026-12-31",
@@ -231,16 +241,16 @@
  ],
  "log": [],
  "storage": {
-  "bytes": 96545,
+  "bytes": 101576,
   "budgetBytes": 5242880,
-  "ratio": 0.01841,
+  "ratio": 0.01937,
   "tier": "Relaxed",
   "byType": {
    "daily": {
-    "count": 20,
-    "bytes": 96545
+    "count": 21,
+    "bytes": 101576
    }
   },
-  "measured": "2026-12-31T21:54:51Z"
+  "measured": "2027-01-01T21:53:51Z"
  }
 }
