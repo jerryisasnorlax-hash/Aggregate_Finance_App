@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:50:00Z",
+ "updated": "2027-01-01T23:50:00Z",
  "items": [
   {
    "id": "week-ahead-jobs-cpi-jan2027",
@@ -480,6 +480,26 @@
     "Service largely back by 20:05 GMT"
    ],
    "why": "Minor for investors, but reliability matters as AI services become core revenue for big tech."
+  },
+  {
+   "id": "zelensky-ny-address-2027",
+   "h": "Zelensky's New Year address touts EU talks progress and nearly €100B in support as truce ends",
+   "s": "President of Ukraine",
+   "u": "https://www.president.gov.ua/en/news/novorichne-privitannya-prezidenta-ukrayini-volodimira-zelens-108061",
+   "ts": "2026-12-31T21:34:00Z",
+   "imp": "m",
+   "cat": "World",
+   "rel": [
+    "VXUS",
+    "VGK"
+   ],
+   "sum": "Ukraine's president used his year-end address to list 2026 gains, saying Kyiv opened all six clusters of its EU accession talks and lined up close to 100 billion euros in partner support. He cited 11 drone-production agreements, the return of thousands of prisoners, and expected deliveries of Gripen jets from February. The speech came during a short US-brokered New Year truce that was set to expire on the evening of Jan. 1.",
+   "pts": [
+    "All six EU negotiating clusters opened in 2026",
+    "Nearly €100B in support; 11 drone deals signed",
+    "Gripen fighters expected from February"
+   ],
+   "why": "The path of the war and of Ukraine's EU integration shapes European energy costs, defense spending and sentiment toward the European stocks inside VXUS."
   },
   {
    "id": "sp500-four-month-losing-streak",
@@ -1264,6 +1284,48 @@
    "why": "CES is an early-year catalyst for Nvidia, which ended 2026 deeply down and needs new growth stories."
   },
   {
+   "id": "cuba-embassy-shelter-flights",
+   "h": "US Embassy in Havana tells Americans to shelter in place as airlines cancel Cuba flights",
+   "s": "Newsweek",
+   "u": "https://newsweek.com/us-embassy-in-cuba-issues-warning-what-americans-need-to-know-12895200",
+   "ts": "2026-12-30T15:53:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "AAL",
+    "DAL",
+    "LUV"
+   ],
+   "sum": "After the US strike on Havana, the American embassy urged citizens in Cuba to stay indoors and keep a low profile, though it stopped short of ordering an evacuation. Routine consular services were suspended through Jan. 1. American, Southwest and Delta cancelled about a dozen direct flights to Miami and Tampa, while Copa planned a limited daytime restart.",
+   "pts": [
+    "Shelter-in-place alert, no evacuation order",
+    "Consular services paused through Jan. 1",
+    "US carriers cancel Cuba flights"
+   ],
+   "why": "The Cuba standoff adds to geopolitical risk already lifting oil and hurting airline stocks, a drag on broad US stock funds."
+  },
+  {
+   "id": "congress-democrats-jan3",
+   "h": "Democratic Congress takes power Jan. 3, with tariff hearings and a March 19 funding deadline ahead",
+   "s": "AktienCheck",
+   "u": "https://aktiencheck.de/artikel/us-kongress-machtwechsel-am-3-januar-welche-termine-die-wall-street-2027-praegen",
+   "ts": "2026-12-30T15:42:00Z",
+   "imp": "m",
+   "cat": "Economy",
+   "rel": [
+    "VTI",
+    "AMZN",
+    "TLT"
+   ],
+   "sum": "Democrats will control 260 House seats and 56 Senate seats when the new Congress convenes on Jan. 3, short of the margins needed to override a veto. Early dates investors are tracking include a Jan. 5 comment deadline and a Jan. 25 hearing on proposed tariffs against 14 trading partners, and a March 19 government funding deadline. The FTC's antitrust trial against Amazon is set to open in Seattle on March 29, with a debt-ceiling fight expected around mid-year.",
+   "pts": [
+    "Democrats hold 260 House and 56 Senate seats",
+    "Tariff comments due Jan. 5; hearing Jan. 25",
+    "Funding deadline Mar. 19; FTC v. Amazon trial Mar. 29"
+   ],
+   "why": "Split government raises the odds of funding standoffs and tariff fights that can move Treasury yields and broad stock funds, and the FTC case is a direct risk for AMZN."
+  },
+  {
    "id": "ipo-2026-record-230b",
    "h": "2026 US IPO proceeds hit a record $230 billion, led by Anthropic and SpaceX; OpenAI eyed for 2027",
    "s": "Morningstar",
@@ -1283,6 +1345,26 @@
     "Most big 2026 debuts trade below IPO price"
    ],
    "why": "A busy IPO calendar adds new mega-cap supply that broad index funds like VTI will eventually absorb."
+  },
+  {
+   "id": "kim-mobile-icbm-jan2027",
+   "h": "Kim Jong Un says mobile ICBM units go on combat duty in January, rejects South Korea",
+   "s": "Kyunghyang Shinmun",
+   "u": "https://www.khan.co.kr/en/article/202612302041017",
+   "ts": "2026-12-30T11:41:00Z",
+   "imp": "l",
+   "cat": "World",
+   "rel": [
+    "EWY",
+    "VXUS"
+   ],
+   "sum": "In a policy speech to North Korea's parliament, Kim Jong Un said intercontinental missile systems were deployed in three areas this year and that two new strategic missile units will start combat duty with mobile ICBMs from January. He described South Korea as a country to be rejected outright. He also said he still holds good personal feelings toward Trump but wants Washington to drop its hostile policy.",
+   "pts": [
+    "Two new mobile ICBM units active from January 2027",
+    "Kim calls for rejecting South Korea entirely",
+    "Leaves door open to Trump, with conditions"
+   ],
+   "why": "Peninsula tension is a risk for South Korean chip stocks like Samsung and SK Hynix, which make up a meaningful slice of international funds such as VXUS."
   },
   {
    "id": "memory-chip-winners-2026",
@@ -1346,6 +1428,26 @@
    "why": "Adds a second active US military front alongside Iran, raising geopolitical risk premiums for stocks and oil."
   },
   {
+   "id": "gold-2027-rebound-forecast",
+   "h": "Gold heads into 2027 after steepest yearly drop in 13 years; forecasters see a bumpy rebound",
+   "s": "South China Morning Post",
+   "u": "https://scmp.com/business/commodities/article/3379770/gold-track-bumpy-2027-after-steepest-annual-decline-13-years",
+   "ts": "2026-12-30T08:00:00Z",
+   "imp": "l",
+   "cat": "Commodities",
+   "rel": [
+    "GLD",
+    "GDX"
+   ],
+   "sum": "Spot gold fell about 18% in 2026 and traded near $3,548 an ounce late in the year, far below January's record above $5,626. A hawkish Fed, stubborn inflation and a firmer dollar drove the slide. Some forecasters expect prices to recover in 2027, helped by Chinese demand, but warn the path is likely to be volatile.",
+   "pts": [
+    "Gold down about 18% in 2026, near $3,548",
+    "Record above $5,626 set in January 2026",
+    "Chinese demand seen as support for 2027"
+   ],
+   "why": "Gold's slump reflects high real yields, which also pressure bond funds; a rebound would signal easing rate expectations."
+  },
+  {
    "id": "nikkei-2026-up-21pct",
    "h": "Japan's Nikkei closes 2026 up 21.3%, a fourth straight yearly gain",
    "s": "The Nation (Jiji Press)",
@@ -1364,6 +1466,27 @@
     "Daiwa strategist targets 80,000 by end-2027"
    ],
    "why": "Japan is one of the largest weights in international funds like VXUS, so its strong year helped offset weaker US returns."
+  },
+  {
+   "id": "trendforce-dram-nand-1q27",
+   "h": "TrendForce sees DRAM price gains slowing to 3-8% in Q1 while NAND prices turn lower",
+   "s": "TrendForce",
+   "u": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+   "ts": "2026-12-29T12:00:00Z",
+   "imp": "m",
+   "cat": "Tech",
+   "rel": [
+    "MU",
+    "SNDK",
+    "NVDA"
+   ],
+   "sum": "Research firm TrendForce expects conventional DRAM contract prices to rise just 3% to 8% from the prior quarter in early 2027, a sharp slowdown after the 2026 memory boom. It forecasts overall NAND flash contract prices falling by a similar 3% to 8%, with NAND wafers dropping the most. It points to tighter US export rules that are curbing server purchases by Chinese cloud firms, along with soft consumer demand.",
+   "pts": [
+    "Q1 DRAM contract prices seen up 3-8%",
+    "NAND prices seen down 3-8%; wafers weakest",
+    "New US export curbs weigh on Chinese cloud buying"
+   ],
+   "why": "Memory makers led 2026's chip gains, so a cooling price cycle could shift leadership within semiconductors and affect tech-heavy funds and NVDA's supply costs."
   }
  ]
 }
